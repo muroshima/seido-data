@@ -1,0 +1,18 @@
+---
+title: 住まい
+lg_code: 045811
+lg_name: 女川町
+support: null
+url: https://www.town.onagawa.miyagi.jp/life_event_04.html
+source: onagawa-d7
+source_id: life_event_04-1cc32ad8
+source_updated: null
+license: 不明
+attribution: 女川町「女川町 定住促進事業補助金」を加工して作成
+content_sha256: 004740c99a3b502738ed91c4a53cab13cf4d02e2194d987be72f5a9b3cfdb080
+facts_sha256: null
+---
+
+# 住まい
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

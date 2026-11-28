@@ -1,0 +1,18 @@
+---
+title: 令和7年度起業家支援強化事業
+lg_code: '182109'
+lg_name: 坂井市
+support: null
+url: https://www.city.fukui-sakai.lg.jp/syoukou/kigyoukasienm.html
+source: fukui-sakai-d6
+source_id: kigyoukasienm-c7bf0259
+source_updated: null
+license: 不明
+attribution: 坂井市「坂井市 支援制度」を加工して作成
+content_sha256: 60182af3ab39998a2e75e6693a04edf962a029dadeace62e1691d004df95e288
+facts_sha256: null
+---
+
+# 令和7年度起業家支援強化事業
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

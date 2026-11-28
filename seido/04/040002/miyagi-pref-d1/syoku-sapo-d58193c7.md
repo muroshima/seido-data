@@ -1,0 +1,18 @@
+---
+title: 【募集を締め切りました】令和８年度食品製造業経営力強化サポート事業について
+lg_code: '040002'
+lg_name: 宮城県
+support: null
+url: https://www.pref.miyagi.jp/soshiki/syokushin/syoku-sapo.html
+source: miyagi-pref-d1
+source_id: syoku-sapo-d58193c7
+source_updated: null
+license: 不明
+attribution: 宮城県「宮城県 補助金・助成金」を加工して作成
+content_sha256: e533ec4747a8d9718be7cee9e1036ef27058c35149d38b784fb38c704eeb7562
+facts_sha256: null
+---
+
+# 【募集を締め切りました】令和８年度食品製造業経営力強化サポート事業について
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

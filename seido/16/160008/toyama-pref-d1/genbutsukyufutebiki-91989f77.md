@@ -1,0 +1,18 @@
+---
+title: 【医療機関等の皆様へ】65歳以上重中度心身障害者医療費助成における現物給付（併用レセプト方式）の導入について
+lg_code: '160008'
+lg_name: 富山県
+support: null
+url: https://www.pref.toyama.jp/1211/genbutsukyufutebiki.html
+source: toyama-pref-d1
+source_id: genbutsukyufutebiki-91989f77
+source_updated: null
+license: 不明
+attribution: 富山県「富山県 助成制度」を加工して作成
+content_sha256: e7403dad89c230466fc2fe01d86501760872bf42472be47ca7b53ecad85ed431
+facts_sha256: null
+---
+
+# 【医療機関等の皆様へ】65歳以上重中度心身障害者医療費助成における現物給付（併用レセプト方式）の導入について
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

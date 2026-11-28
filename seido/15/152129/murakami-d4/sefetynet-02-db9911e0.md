@@ -1,0 +1,18 @@
+---
+title: セーフティネット保証5号に係る中小企業者の認定について
+lg_code: '152129'
+lg_name: 村上市
+support: null
+url: https://www.city.murakami.lg.jp/soshiki/128/sefetynet-02.html
+source: murakami-d4
+source_id: sefetynet-02-db9911e0
+source_updated: null
+license: 不明
+attribution: 村上市「村上市 融資・助成」を加工して作成
+content_sha256: bcd8b1a13d78700a8792851b58b08c6bf56334144533fc52c976e8d1f80cdb04
+facts_sha256: null
+---
+
+# セーフティネット保証5号に係る中小企業者の認定について
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

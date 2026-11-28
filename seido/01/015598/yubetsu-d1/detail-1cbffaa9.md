@@ -1,0 +1,18 @@
+---
+title: 児童センター・学童保育
+lg_code: 015598
+lg_name: 湧別町
+support: null
+url: https://www.town.yubetsu.lg.jp/administration/education/detail.html?content=736
+source: yubetsu-d1
+source_id: detail-1cbffaa9
+source_updated: null
+license: 不明
+attribution: 湧別町「湧別町 補助･助成･支援」を加工して作成
+content_sha256: 36902165fc938a9b944fe36bcc14a4a0aac6df25ef59bc4372ca1020301b28cd
+facts_sha256: null
+---
+
+# 児童センター・学童保育
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

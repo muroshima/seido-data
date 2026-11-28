@@ -1,0 +1,18 @@
+---
+title: 湧別町大学夜間主コース修学補助金
+lg_code: 015598
+lg_name: 湧別町
+support: null
+url: https://www.town.yubetsu.lg.jp/administration/education/detail.html?content=1661
+source: yubetsu-d1
+source_id: detail-bf097717
+source_updated: null
+license: 不明
+attribution: 湧別町「湧別町 補助･助成･支援」を加工して作成
+content_sha256: e721d5357c0e270e069922de485f7f890fcfa963b920981a7f241054586607b5
+facts_sha256: null
+---
+
+# 湧別町大学夜間主コース修学補助金
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

@@ -1,0 +1,18 @@
+---
+title: チャイルドシート無償貸与制度
+lg_code: 015598
+lg_name: 湧別町
+support: null
+url: https://www.town.yubetsu.lg.jp/administration/education/detail.html?content=63
+source: yubetsu-d1
+source_id: detail-b41202c1
+source_updated: null
+license: 不明
+attribution: 湧別町「湧別町 補助･助成･支援」を加工して作成
+content_sha256: 15deae7eb75f176a06606ac47e5f01a3e1ebf044e675e63c2ebf706e3388797c
+facts_sha256: null
+---
+
+# チャイルドシート無償貸与制度
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

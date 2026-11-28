@@ -1,0 +1,18 @@
+---
+title: 事業者のみなさまへ
+lg_code: '062073'
+lg_name: 上山市
+support: null
+url: https://www.city.kaminoyama.yamagata.jp/life/6/index-2.html
+source: kaminoyama-d1
+source_id: index-2-7ace6f3c
+source_updated: null
+license: 不明
+attribution: 上山市「上山市 補助金」を加工して作成
+content_sha256: 915e33421b5d40369c55aacd55ddc9aca05b5b66ec3b8611070eab8a23f4d2ca
+facts_sha256: null
+---
+
+# 事業者のみなさまへ
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

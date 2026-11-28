@@ -1,0 +1,18 @@
+---
+title: メードインふくしまロボットカタログ「ふくロボ」（２０２６年度版）について
+lg_code: 070009
+lg_name: 福島県
+support: null
+url: https://www.pref.fukushima.lg.jp/sec/32021f/made-in-fukushima-robo-catalog8.html
+source: fukushima-pref-d1
+source_id: made-in-fukushima-robo-catalog8-9210bf9e
+source_updated: null
+license: 不明
+attribution: 福島県「福島県 助成金・補助金」を加工して作成
+content_sha256: 04352c6ca6cc03649d9d8f4e8422ff8f040bb0c89ccf3c2ca3f62dc52e78e54e
+facts_sha256: null
+---
+
+# メードインふくしまロボットカタログ「ふくロボ」（２０２６年度版）について
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

@@ -1,0 +1,18 @@
+---
+title: ふくしま産業復興雇用支援助成金のご案内
+lg_code: 070009
+lg_name: 福島県
+support: null
+url: https://www.pref.fukushima.lg.jp/site/portal/joseikin2601.html
+source: fukushima-pref-d1
+source_id: joseikin2601-e74aae95
+source_updated: null
+license: 不明
+attribution: 福島県「福島県 助成金・補助金」を加工して作成
+content_sha256: 571abca99972c068273fe3eecb01472e41b3b0835590f0998c58e4ee2de37e21
+facts_sha256: null
+---
+
+# ふくしま産業復興雇用支援助成金のご案内
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

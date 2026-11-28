@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 雨竜町「雨竜町 タクシー利用助成」を加工して作成
 content_sha256: 7b1ef6435f0c1298efaf7c3975ae714a3c0e78aa47ed741db348dbd885923a7a
-facts_sha256: null
+facts_sha256: 7b1ef6435f0c1298efaf7c3975ae714a3c0e78aa47ed741db348dbd885923a7a
 ---
 
 # 雨竜町地域公共交通計画について

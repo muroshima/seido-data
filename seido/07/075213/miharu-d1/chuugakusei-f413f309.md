@@ -1,0 +1,18 @@
+---
+title: 中学生の時期に関する支援
+lg_code: '075213'
+lg_name: 三春町
+support: null
+url: https://www.town.miharu.fukushima.jp/soshiki/25/chuugakusei.html
+source: miharu-d1
+source_id: chuugakusei-f413f309
+source_updated: null
+license: 不明
+attribution: 三春町「三春町 子どもの医療・助成・手当」を加工して作成
+content_sha256: cae97ba04a2c25dd35ca6cae1f5a33830cce6b6d42242f2c2a790516efe1a154
+facts_sha256: null
+---
+
+# 中学生の時期に関する支援
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

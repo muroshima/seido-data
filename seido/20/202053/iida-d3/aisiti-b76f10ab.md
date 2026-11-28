@@ -1,0 +1,18 @@
+---
+title: 飯田市Ict産業立地事業補助金
+lg_code: '202053'
+lg_name: 飯田市
+support: null
+url: https://www.city.iida.lg.jp/site/kougyou/aisiti.html
+source: iida-d3
+source_id: aisiti-b76f10ab
+source_updated: null
+license: 不明
+attribution: 飯田市「飯田市 起業者・事業者向けの補助制度・助成制度・融資制度」を加工して作成
+content_sha256: 142b50579e95b799ec861fdf3fc1577357496df9e10d0981d9acfe4f24d25648
+facts_sha256: null
+---
+
+# 飯田市Ict産業立地事業補助金
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

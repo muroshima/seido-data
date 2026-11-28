@@ -1,0 +1,18 @@
+---
+title: 3.売上・販路を拡大したい
+lg_code: '151009'
+lg_name: 新潟市
+support: null
+url: https://www.city.niigata.lg.jp/business/shoko/chusyo_shien/3hanrokakudai.html
+source: niigata-15-d1
+source_id: 3hanrokakudai-c9ead4c9
+source_updated: null
+license: 不明
+attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
+content_sha256: bebfc54bd9ce639db2a8bb8128aa57547b766aa8207eb97441722c8e090ae8a3
+facts_sha256: null
+---
+
+# 3.売上・販路を拡大したい
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

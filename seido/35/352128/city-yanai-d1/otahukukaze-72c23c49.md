@@ -1,0 +1,18 @@
+---
+title: おたふくかぜワクチンの予防接種費用一部助成について
+lg_code: '352128'
+lg_name: 柳井市
+support: null
+url: https://www.city-yanai.jp/soshiki/73/otahukukaze.html
+source: city-yanai-d1
+source_id: otahukukaze-72c23c49
+source_updated: null
+license: 不明
+attribution: 柳井市「柳井市 手当・助成」を加工して作成
+content_sha256: a7f8f7282665d3dd639a7769bad5a76ac9681336a2c369814e104253e70bf273
+facts_sha256: null
+---
+
+# おたふくかぜワクチンの予防接種費用一部助成について
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

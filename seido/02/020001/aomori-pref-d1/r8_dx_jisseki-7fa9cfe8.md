@@ -1,0 +1,18 @@
+---
+title: 【企業等のDXやデジタル人材の確保を支援します】令和8年度「産業DX推進事業」一覧
+lg_code: '020001'
+lg_name: 青森県
+support: null
+url: https://www.pref.aomori.lg.jp/soshiki/seisaku/dxsuishin/r8_dx_jisseki.html
+source: aomori-pref-d1
+source_id: r8_dx_jisseki-7fa9cfe8
+source_updated: null
+license: 不明
+attribution: 青森県「青森県 補助金・助成金」を加工して作成
+content_sha256: 8dff3b18893b858fd77ea8c858ec17e51784eabad866c2aa9e9aabc637824f5a
+facts_sha256: null
+---
+
+# 【企業等のDXやデジタル人材の確保を支援します】令和8年度「産業DX推進事業」一覧
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

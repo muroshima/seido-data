@@ -1,0 +1,18 @@
+---
+title: 市民雪置き場支援事業
+lg_code: '182010'
+lg_name: 福井市
+support: null
+url: https://www.city.fukui.lg.jp/kurasi/koutu/snow/siminyukiokiba.html
+source: fukui-18-d2
+source_id: siminyukiokiba-5f203106
+source_updated: null
+license: 不明
+attribution: 福井市「福井市 助成 助成・補助」を加工して作成
+content_sha256: b889aa26fb42567f3ecff98924bee4b14e2a1d24efd3872bf9508dcfd46149b6
+facts_sha256: null
+---
+
+# 市民雪置き場支援事業
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

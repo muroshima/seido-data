@@ -1,0 +1,18 @@
+---
+title: 妊婦歯科健康診査
+lg_code: '402036'
+lg_name: 久留米市
+support: null
+url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3020ninsanpu/2-1-3_ninpushika.html
+source: kurume-d1
+source_id: 2-1-3_ninpushika-eeeef9d1
+source_updated: null
+license: 不明
+attribution: 久留米市「久留米市 手当・助成金」を加工して作成
+content_sha256: 2b52937627ca53b37c6a93d71494eda583b2773e660abc45e733a11b8e630e3b
+facts_sha256: null
+---
+
+# 妊婦歯科健康診査
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

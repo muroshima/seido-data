@@ -9,7 +9,7 @@ source_id: news-3a55d2c2
 source_updated: null
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 船橋市「船橋市 子育てに関する手当・助成」を加工して作成
-content_sha256: 8d1f2bc80d84189e1d2c285a5ebbda8a76c141c233ce35038ce7fa653fa664ff
+content_sha256: f4f6d077bac8a4cbc680d19d5576a1ed0ab0ef6ab2fe78ca062361167f9795c3
 facts_sha256: 8d1f2bc80d84189e1d2c285a5ebbda8a76c141c233ce35038ce7fa653fa664ff
 ---
 

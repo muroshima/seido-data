@@ -10,9 +10,13 @@ source_updated: null
 license: 不明
 attribution: 南箕輪村「南箕輪村 助成・補助・融資」を加工して作成
 content_sha256: e523dc182d3cc9a21cea5d6b52472ac0517eb7050d8e40247107b17453fce4bb
-facts_sha256: null
+facts_sha256: e523dc182d3cc9a21cea5d6b52472ac0517eb7050d8e40247107b17453fce4bb
 ---
 
 # ブロック塀撤去の補助金について
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 対象者
+
+ブロック塀等の土地所有者または村長が認める者

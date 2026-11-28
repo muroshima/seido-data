@@ -1,0 +1,18 @@
+---
+title: 【令和8年度開始】垂水市乳児等通園支援事業（こども誰でも通園制度）【利用者募集】
+lg_code: '462144'
+lg_name: 垂水市
+support: null
+url: https://www.city.tarumizu.lg.jp/kosodateshien/kurashi/kosodate/kodomo/kodomodaredemobosyu.html
+source: tarumizu-d1
+source_id: kodomodaredemobosyu-3f2c6107
+source_updated: null
+license: 不明
+attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
+content_sha256: 1fb2306edcc826bfaa40aa2c082c99faaaf29be9813b24c40243398492e39f6e
+facts_sha256: null
+---
+
+# 【令和8年度開始】垂水市乳児等通園支援事業（こども誰でも通園制度）【利用者募集】
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

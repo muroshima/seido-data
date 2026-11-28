@@ -1,0 +1,18 @@
+---
+title: 地区公民館利用案内
+lg_code: '462144'
+lg_name: 垂水市
+support: null
+url: https://www.city.tarumizu.lg.jp/shakaikyoiku/kokyoshisetsu/kominkangaiyo.html
+source: tarumizu-d1
+source_id: kominkangaiyo-4eed383d
+source_updated: null
+license: 不明
+attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
+content_sha256: b479a02780f68225110511136d65521d574f6ab834244ebe658116b1b5e23053
+facts_sha256: null
+---
+
+# 地区公民館利用案内
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

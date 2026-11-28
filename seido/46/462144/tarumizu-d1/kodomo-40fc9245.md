@@ -1,0 +1,18 @@
+---
+title: 子ども教育（保育園・学校等）
+lg_code: '462144'
+lg_name: 垂水市
+support: null
+url: https://www.city.tarumizu.lg.jp/hisho/kurashi/kosodate/kyouiku/kodomo.html
+source: tarumizu-d1
+source_id: kodomo-40fc9245
+source_updated: null
+license: 不明
+attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
+content_sha256: 714167af1ae013639f16f1678af9df74c8485ae871c1bffb4c594c54d6c253e2
+facts_sha256: null
+---
+
+# 子ども教育（保育園・学校等）
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

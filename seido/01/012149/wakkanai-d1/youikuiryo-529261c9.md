@@ -1,0 +1,18 @@
+---
+title: 養育医療給付
+lg_code: 012149
+lg_name: 稚内市
+support: null
+url: https://www.city.wakkanai.hokkaido.jp/fukushi/iryohijosei/youikuiryo.html
+source: wakkanai-d1
+source_id: youikuiryo-529261c9
+source_updated: null
+license: 不明
+attribution: 稚内市「稚内市 医療費助成」を加工して作成
+content_sha256: 3f6bf658967b043540c7f429ed2271683f224ee277f50f01f942d950967abfeb
+facts_sha256: null
+---
+
+# 養育医療給付
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

@@ -1,0 +1,18 @@
+---
+title: 被爆者に対する各種手当
+lg_code: '190004'
+lg_name: 山梨県
+support: null
+url: https://www.pref.yamanashi.jp/kenko-zsn/gennbakutechou/teate.html
+source: yamanashi-pref-d1
+source_id: teate-f0d43101
+source_updated: null
+license: 不明
+attribution: 山梨県「山梨県 給付・助成制度」を加工して作成
+content_sha256: 2b71b8e2fd273e265750907fd65b2074ee4a99b7b7ce9656081f199e58c5fbf3
+facts_sha256: null
+---
+
+# 被爆者に対する各種手当
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

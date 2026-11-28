@@ -1,0 +1,18 @@
+---
+title: 通勤助成金
+lg_code: '202096'
+lg_name: 伊那市
+support: null
+url: https://www.inacity.jp/iju/hataraku/tsukin/174jkzatuukinteate.html
+source: inacity-d1
+source_id: 174jkzatuukinteate-504f8a24
+source_updated: null
+license: 不明
+attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
+content_sha256: cf6d51fe479285ade4787c1982708619c9f88969449762a020ee0439df1c3dff
+facts_sha256: null
+---
+
+# 通勤助成金
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

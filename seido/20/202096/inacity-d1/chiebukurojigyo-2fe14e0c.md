@@ -1,0 +1,18 @@
+---
+title: 地域で行う高齢者知恵袋事業への助成
+lg_code: '202096'
+lg_name: 伊那市
+support: null
+url: https://www.inacity.jp/kurashi/hojo_enjo/hojo_koreisha/koreisha_hojo_enjo/chiebukurojigyo.html
+source: inacity-d1
+source_id: chiebukurojigyo-2fe14e0c
+source_updated: null
+license: 不明
+attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
+content_sha256: 5d27f423db31c50e0bd2420dd64f2310a5b956a09f10bd3f56cc0d15719cb6b1
+facts_sha256: null
+---
+
+# 地域で行う高齢者知恵袋事業への助成
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

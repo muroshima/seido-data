@@ -1,0 +1,18 @@
+---
+title: 伊那市補助制度概要（区などへの補助）
+lg_code: '202096'
+lg_name: 伊那市
+support: null
+url: https://www.inacity.jp/kurashi/hojo_enjo/chiku_chiiki/hojoseido_gaiyo.html
+source: inacity-d1
+source_id: hojoseido_gaiyo-90e5fda3
+source_updated: null
+license: 不明
+attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
+content_sha256: 7ff16dcade1650918ace31db3d6702234b74ab59b6d5a0b2c10d92dbc7611ea3
+facts_sha256: null
+---
+
+# 伊那市補助制度概要（区などへの補助）
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

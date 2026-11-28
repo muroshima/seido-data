@@ -1,0 +1,18 @@
+---
+title: 税務証明書交付申請書
+lg_code: '035017'
+lg_name: 軽米町
+support: null
+url: https://www.town.karumai.iwate.jp/article/kurashitetsuduki/zeikin/zeisyoumei/entry-basename-3.html
+source: karumai-d3
+source_id: entry-basename-3-b8072189
+source_updated: null
+license: 不明
+attribution: 軽米町「軽米町 手続き助成」を加工して作成
+content_sha256: 4d23eaab9ae0be58f08dd82647128bfc63cb161d818f606512f2d1af42b255e4
+facts_sha256: null
+---
+
+# 税務証明書交付申請書
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

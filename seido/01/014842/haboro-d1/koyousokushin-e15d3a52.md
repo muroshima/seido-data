@@ -1,0 +1,18 @@
+---
+title: 羽幌町雇用促進助成制度
+lg_code: 014842
+lg_name: 羽幌町
+support: null
+url: https://www.town.haboro.lg.jp/kurashi/sangyou/roudou/koyousokushin.html
+source: haboro-d1
+source_id: koyousokushin-e15d3a52
+source_updated: null
+license: 不明
+attribution: 羽幌町「羽幌町 融資・助成制度」を加工して作成
+content_sha256: ce41bc9d32573aace6192677dc04616152196d7176a6880f1f3ac3c14160b349
+facts_sha256: null
+---
+
+# 羽幌町雇用促進助成制度
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

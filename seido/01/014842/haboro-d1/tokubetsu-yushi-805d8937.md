@@ -1,0 +1,18 @@
+---
+title: 羽幌町中小企業特別融資制度
+lg_code: 014842
+lg_name: 羽幌町
+support: null
+url: https://www.town.haboro.lg.jp/kurashi/sangyou/syoukougyou/tokubetsu-yushi.html
+source: haboro-d1
+source_id: tokubetsu-yushi-805d8937
+source_updated: null
+license: 不明
+attribution: 羽幌町「羽幌町 融資・助成制度」を加工して作成
+content_sha256: c45db024a989cf953be69293ad8c853c0781b1af4f6ca11fb28e9c84022d50df
+facts_sha256: null
+---
+
+# 羽幌町中小企業特別融資制度
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

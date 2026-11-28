@@ -1,0 +1,18 @@
+---
+title: 母子及び父子家庭等医療費助成制度について
+lg_code: '473286'
+lg_name: 中城村
+support: null
+url: https://www.vill.nakagusuku.okinawa.jp/kosodate/subsidy/fusibosikatei/
+source: nakagusuku-d1
+source_id: fusibosikatei-dd698bf4
+source_updated: null
+license: 不明
+attribution: 中城村「中城村 助成金・給付金」を加工して作成
+content_sha256: 992e4783eabd6b04bf6621fd6b25f30f399259e5ed92c1c25216699eb8a3dda5
+facts_sha256: null
+---
+
+# 母子及び父子家庭等医療費助成制度について
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

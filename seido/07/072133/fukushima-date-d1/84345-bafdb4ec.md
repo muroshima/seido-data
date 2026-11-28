@@ -1,0 +1,18 @@
+---
+title: 次世代自動車の導入費用（令和8年度分）を補助します
+lg_code: '072133'
+lg_name: 伊達市
+support: null
+url: https://www.city.fukushima-date.lg.jp/soshiki/86/84345.html
+source: fukushima-date-d1
+source_id: 84345-bafdb4ec
+source_updated: null
+license: 不明
+attribution: 伊達市「伊達市 助成・補助」を加工して作成
+content_sha256: 33d56fa626b50b2cc5faa7bf9305229859d10f009396c0fb72d0072e732bb613
+facts_sha256: null
+---
+
+# 次世代自動車の導入費用（令和8年度分）を補助します
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

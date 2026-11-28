@@ -1,0 +1,18 @@
+---
+title: 原爆被爆者に対する支援制度
+lg_code: '423076'
+lg_name: 長与町
+support: null
+url: https://webtown.nagayo.jp/list00900.html
+source: webtown-d4
+source_id: list00900-f3c3df9c
+source_updated: null
+license: 不明
+attribution: 長与町「長与町 原爆被爆者に対する支援制度」を加工して作成
+content_sha256: b19a2c5d68acee5e52812fe7c7d0aab1ed0d4f65dda2f030d80482c452ede2f5
+facts_sha256: null
+---
+
+# 原爆被爆者に対する支援制度
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

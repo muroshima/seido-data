@@ -1,0 +1,18 @@
+---
+title: 地域コミュニティ活性化推進事業の交付決定事業
+lg_code: '062065'
+lg_name: 寒河江市
+support: null
+url: https://www.city.sagae.yamagata.jp/jigyou/hojyoshien/chiikishien/tiiki_comunity.html
+source: sagae-d4
+source_id: tiiki_comunity-9ad28b25
+source_updated: null
+license: 不明
+attribution: 寒河江市「寒河江市 補助金・支援」を加工して作成
+content_sha256: e42d99758b886c15ac416fa146735da17cf33b06b362e1ae13a281e1d1dbc2bc
+facts_sha256: null
+---
+
+# 地域コミュニティ活性化推進事業の交付決定事業
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

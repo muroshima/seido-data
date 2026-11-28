@@ -1,0 +1,18 @@
+---
+title: 人・農地プラン（地域農業マスタープラン）
+lg_code: '024023'
+lg_name: 七戸町
+support: null
+url: https://www.town.shichinohe.lg.jp/jigyo/shien/nouringyou/post-136.html
+source: shichinohe-d2
+source_id: post-136-79bc7b5c
+source_updated: null
+license: 不明
+attribution: 七戸町「七戸町 「支援・助成」内のカテゴリ一覧ページへ移動する」を加工して作成
+content_sha256: 68dfbdb0d49481e28c3a8297a37f78db2b01f93883eb846603f967e50b41e974
+facts_sha256: null
+---
+
+# 人・農地プラン（地域農業マスタープラン）
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

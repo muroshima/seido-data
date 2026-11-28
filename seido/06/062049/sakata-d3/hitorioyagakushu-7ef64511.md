@@ -1,0 +1,18 @@
+---
+title: ひとり親家庭などの学習支援教室参加者募集
+lg_code: 062049
+lg_name: 酒田市
+support: null
+url: https://www.city.sakata.lg.jp/kosodate/kosodate/kosodateshien/hitorioyagakushu.html
+source: sakata-d3
+source_id: hitorioyagakushu-7ef64511
+source_updated: null
+license: 不明
+attribution: 酒田市「酒田市 子育て支援制度」を加工して作成
+content_sha256: 7511b7cf48744c5f8abe917b405b632cd4fbc0483910efb509629ded66f63515
+facts_sha256: null
+---
+
+# ひとり親家庭などの学習支援教室参加者募集
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

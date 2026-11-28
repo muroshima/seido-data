@@ -1,0 +1,18 @@
+---
+title: 第1号被保険者独自の給付
+lg_code: '473286'
+lg_name: 中城村
+support: null
+url: https://www.vill.nakagusuku.okinawa.jp/kurashi/hoken_nenkin/kinds/no1hihokenshadokuji/
+source: nakagusuku-d3
+source_id: no1hihokenshadokuji-76eaaac0
+source_updated: null
+license: 不明
+attribution: 中城村「中城村 国民年金の種類と給付」を加工して作成
+content_sha256: 2b89332137fcfd4afab9fcb0871573b9edeccf124bc55ada0b5d4e367882dce2
+facts_sha256: null
+---
+
+# 第1号被保険者独自の給付
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

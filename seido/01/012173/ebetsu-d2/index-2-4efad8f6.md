@@ -10,9 +10,25 @@ source_updated: null
 license: 不明
 attribution: 江別市「江別市 医療助成課」を加工して作成
 content_sha256: ae3ebff64454553812d94f59eaa27de33f8c9e243e899bd9234f374ede02c3fe
-facts_sha256: null
+facts_sha256: ae3ebff64454553812d94f59eaa27de33f8c9e243e899bd9234f374ede02c3fe
 ---
 
 # 医療助成課
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 対象者
+
+65歳以上
+
+## 支援内容
+
+介護保険料
+
+## 期間
+
+2026年4月1日更新
+
+## 問い合わせ
+
+江別市

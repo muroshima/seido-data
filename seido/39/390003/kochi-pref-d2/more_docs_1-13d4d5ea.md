@@ -1,0 +1,18 @@
+---
+title: 補助・支援
+lg_code: '390003'
+lg_name: 高知県
+support: null
+url: https://www.pref.kochi.lg.jp/category/bunya/shigoto_sangyo/hojo_shien/more@docs_1.html
+source: kochi-pref-d2
+source_id: more_docs_1-13d4d5ea
+source_updated: null
+license: 不明
+attribution: 高知県「高知県 補助・支援」を加工して作成
+content_sha256: 807bf4d3130963e705ae72565c0481d983414f4169415a2cc1b7d48457451d18
+facts_sha256: null
+---
+
+# 補助・支援
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

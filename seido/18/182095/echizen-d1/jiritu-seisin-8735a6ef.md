@@ -1,0 +1,18 @@
+---
+title: 医療費助成
+lg_code: '182095'
+lg_name: 越前市
+support: null
+url: https://www.city.echizen.lg.jp/office/050/010/iryou/jiritu-seisin.html
+source: echizen-d1
+source_id: jiritu-seisin-8735a6ef
+source_updated: null
+license: 不明
+attribution: 越前市「越前市 医療費助成」を加工して作成
+content_sha256: 24559e24aaa1052ef3b1a585a1b59eb6b6ada3121a6a194697d115cd99783174
+facts_sha256: null
+---
+
+# 医療費助成
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

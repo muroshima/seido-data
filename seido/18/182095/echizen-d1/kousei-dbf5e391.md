@@ -1,0 +1,18 @@
+---
+title: 医療費助成
+lg_code: '182095'
+lg_name: 越前市
+support: null
+url: https://www.city.echizen.lg.jp/office/050/010/kousei.html
+source: echizen-d1
+source_id: kousei-dbf5e391
+source_updated: null
+license: 不明
+attribution: 越前市「越前市 医療費助成」を加工して作成
+content_sha256: 47d82760020c5da5af7e44622358c574b8b01ef5c403cf331241fa1df21f5fc1
+facts_sha256: null
+---
+
+# 医療費助成
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

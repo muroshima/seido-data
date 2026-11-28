@@ -1,0 +1,18 @@
+---
+title: 【募集を締め切りました】中小企業等デジタル基盤強化事業費補助金の募集終了のお知らせ
+lg_code: '382060'
+lg_name: 西条市
+support: null
+url: https://www.city.saijo.ehime.jp/soshiki/sangyoshinko/digitalkahojokin.html
+source: saijo-d2
+source_id: digitalkahojokin-67309a31
+source_updated: null
+license: 不明
+attribution: 西条市「西条市 補助・助成」を加工して作成
+content_sha256: 02cfbd7e46536572d53e3af547d91abff5cb203dffd3926a818e4c2c58f7f878
+facts_sha256: null
+---
+
+# 【募集を締め切りました】中小企業等デジタル基盤強化事業費補助金の募集終了のお知らせ
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

@@ -1,0 +1,18 @@
+---
+title: 農業機械補助金
+lg_code: '204072'
+lg_name: 阿智村
+support: null
+url: https://www.vill.achi.lg.jp/site/teiju/nogyokikai.html
+source: achi-d1
+source_id: nogyokikai-6135bc0f
+source_updated: null
+license: 不明
+attribution: 阿智村「阿智村 補助制度の一覧」を加工して作成
+content_sha256: 6f2bb17ce46f44871b190f78ce47bc82f683debca8d8ac8ffd53f8fcfb12adbd
+facts_sha256: null
+---
+
+# 農業機械補助金
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

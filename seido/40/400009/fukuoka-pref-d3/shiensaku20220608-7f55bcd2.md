@@ -1,0 +1,18 @@
+---
+title: 原油価格・物価高騰に関する農林漁業者の支援制度について
+lg_code: '400009'
+lg_name: 福岡県
+support: null
+url: https://www.pref.fukuoka.lg.jp/contents/shiensaku20220608.html
+source: fukuoka-pref-d3
+source_id: shiensaku20220608-7f55bcd2
+source_updated: null
+license: 不明
+attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
+content_sha256: 5c5b6ef9da1ba3ea305509019663b4f1cfdaccd86fa3168083a2358b618fb247
+facts_sha256: null
+---
+
+# 原油価格・物価高騰に関する農林漁業者の支援制度について
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

@@ -1,0 +1,18 @@
+---
+title: 商工業関係市補助金について
+lg_code: '462161'
+lg_name: 日置市
+support: null
+url: https://www.city.hioki.kagoshima.jp/shoko/sangyo-business/sangyo/shokogyo/hojokin.html
+source: hioki-d4
+source_id: hojokin-6fa04cc0
+source_updated: null
+license: 不明
+attribution: 日置市「日置市 商工業関係市補助金について」を加工して作成
+content_sha256: cc973f9cfadc8fbab1c031a2930f51afc3d31681932b71551491ac5daa40490e
+facts_sha256: null
+---
+
+# 商工業関係市補助金について
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

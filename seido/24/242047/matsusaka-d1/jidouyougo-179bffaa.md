@@ -1,0 +1,18 @@
+---
+title: 松阪市児童養護施設退所者等奨学給付金について
+lg_code: '242047'
+lg_name: 松阪市
+support: null
+url: https://www.city.matsusaka.mie.jp/site/hojyoshien/jidouyougo.html
+source: matsusaka-d1
+source_id: jidouyougo-179bffaa
+source_updated: null
+license: 不明
+attribution: 松阪市「松阪市 助成・手当ての一覧」を加工して作成
+content_sha256: 33068198352db6f5a5dd01815d15c18cb642109ef0668a22faff112d7571a0f1
+facts_sha256: null
+---
+
+# 松阪市児童養護施設退所者等奨学給付金について
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

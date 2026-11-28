@@ -1,0 +1,18 @@
+---
+title: 乳児健康診査（4か月・10か月児対象）
+lg_code: '242047'
+lg_name: 松阪市
+support: null
+url: https://www.city.matsusaka.mie.jp/site/kosodate-zyouhou/nyujikenko.html
+source: matsusaka-d1
+source_id: nyujikenko-e6eeb06d
+source_updated: null
+license: 不明
+attribution: 松阪市「松阪市 助成・手当ての一覧」を加工して作成
+content_sha256: fb2f8227179d6f11c541b37a9236eb433e839046de2baecc0e5f1690e1b4fb3a
+facts_sha256: null
+---
+
+# 乳児健康診査（4か月・10か月児対象）
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

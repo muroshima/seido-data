@@ -1,0 +1,18 @@
+---
+title: 地域未来投資促進法に基づく基本計画
+lg_code: '016314'
+lg_name: 音更町
+support: null
+url: https://www.town.otofuke.hokkaido.jp/keizai/jigyosha/josei/chiikimirai_keikaku.html
+source: otofuke-d5
+source_id: chiikimirai_keikaku-1d0b91c6
+source_updated: null
+license: 不明
+attribution: 音更町「音更町 助成・融資制度」を加工して作成
+content_sha256: 5cf6edae81753a8f7533cd1b762f90e1288be1d7e48f14110694effc26fe7213
+facts_sha256: null
+---
+
+# 地域未来投資促進法に基づく基本計画
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

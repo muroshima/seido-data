@@ -1,0 +1,18 @@
+---
+title: 補助金・助成金
+lg_code: '202142'
+lg_name: 茅野市
+support: null
+url: https://www.city.chino.lg.jp/life/5/30/index-2.html
+source: chino-d2
+source_id: index-2-6afb5238
+source_updated: null
+license: 不明
+attribution: 茅野市「茅野市 補助金・助成金」を加工して作成
+content_sha256: 2b25636176d7179956f69fa36409e03d7fee49c092ba86425c7c6826ab196801
+facts_sha256: null
+---
+
+# 補助金・助成金
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

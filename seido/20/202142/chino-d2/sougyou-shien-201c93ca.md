@@ -1,0 +1,18 @@
+---
+title: 特定創業者等支援奨励金
+lg_code: '202142'
+lg_name: 茅野市
+support: null
+url: https://www.city.chino.lg.jp/soshiki/syoukou/sougyou-shien.html
+source: chino-d2
+source_id: sougyou-shien-201c93ca
+source_updated: null
+license: 不明
+attribution: 茅野市「茅野市 補助金・助成金」を加工して作成
+content_sha256: 603134594f0af4b57cf9176ade21858f3d4097aa62aa4b89e399898c9994fbb8
+facts_sha256: null
+---
+
+# 特定創業者等支援奨励金
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

@@ -1,0 +1,18 @@
+---
+title: 公共下水道私設汚水ポンプ設備設置費補助金
+lg_code: '202142'
+lg_name: 茅野市
+support: null
+url: https://www.city.chino.lg.jp/soshiki/suidou/gesui-pump-subsidy.html
+source: chino-d2
+source_id: gesui-pump-subsidy-c9ff2da2
+source_updated: null
+license: 不明
+attribution: 茅野市「茅野市 補助金・助成金」を加工して作成
+content_sha256: 6e6247e30a6b82ab457a87f654336a3c8f4e1cbdda1feee40d0f97d8e038ca9b
+facts_sha256: null
+---
+
+# 公共下水道私設汚水ポンプ設備設置費補助金
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

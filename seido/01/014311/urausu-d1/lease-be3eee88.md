@@ -1,0 +1,18 @@
+---
+title: 子育て用品リース（ベビー用品レンタル）助成
+lg_code: '014311'
+lg_name: 浦臼町
+support: null
+url: https://www.town.urausu.hokkaido.jp/kosodate/shien/lease.html
+source: urausu-d1
+source_id: lease-be3eee88
+source_updated: null
+license: 不明
+attribution: 浦臼町「浦臼町 子育て 支援制度」を加工して作成
+content_sha256: 3d1225174be7428a6f9046b17ef0de68629be8cea91dfa58204f2950f361a885
+facts_sha256: null
+---
+
+# 子育て用品リース（ベビー用品レンタル）助成
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

@@ -1,0 +1,18 @@
+---
+title: 妊婦歯科健診
+lg_code: '014311'
+lg_name: 浦臼町
+support: null
+url: https://www.town.urausu.hokkaido.jp/kosodate/ninshin/ninpu_shikakenshin.html
+source: urausu-d1
+source_id: ninpu_shikakenshin-ba3f0cc0
+source_updated: null
+license: 不明
+attribution: 浦臼町「浦臼町 子育て 支援制度」を加工して作成
+content_sha256: 01948c81de49fdfd243bba8cee156fe5c1882029d602c6da84a5cf401b1f9e7a
+facts_sha256: null
+---
+
+# 妊婦歯科健診
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

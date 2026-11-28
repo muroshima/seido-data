@@ -1,0 +1,18 @@
+---
+title: 児童手当の令和6年度制度改正について
+lg_code: '462250'
+lg_name: 姶良市
+support: null
+url: https://www.city.aira.lg.jp/kosodate/jidouteatekaisei.html
+source: aira-d2
+source_id: jidouteatekaisei-b86ebced
+source_updated: null
+license: 不明
+attribution: 姶良市「姶良市 手当て・助成」を加工して作成
+content_sha256: 007167386b16177ba20c4515c3659c958fdef62746e41ddc0715eaae717b9f51
+facts_sha256: null
+---
+
+# 児童手当の令和6年度制度改正について
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

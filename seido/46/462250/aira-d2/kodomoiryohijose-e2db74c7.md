@@ -1,0 +1,18 @@
+---
+title: 子ども医療費助成事業
+lg_code: '462250'
+lg_name: 姶良市
+support: null
+url: https://www.city.aira.lg.jp/kyufu/kurasi/ikuji/teate_josei/kodomoiryohijose.html
+source: aira-d2
+source_id: kodomoiryohijose-e2db74c7
+source_updated: null
+license: 不明
+attribution: 姶良市「姶良市 手当て・助成」を加工して作成
+content_sha256: 2a148566c0cca1c8a96a983352da4521cc5ca5489bedea3aa3a69350f5cc97d9
+facts_sha256: null
+---
+
+# 子ども医療費助成事業
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

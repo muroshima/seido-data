@@ -1,0 +1,18 @@
+---
+title: 創業したい方のための支援情報
+lg_code: 016934
+lg_name: 標津町
+support: null
+url: https://www.shibetsutown.jp/business/?content=366
+source: shibetsutown-d2
+source_id: business-96f8bb90
+source_updated: null
+license: 不明
+attribution: 標津町「標津町 事業者向け補助・助成」を加工して作成
+content_sha256: f43cebc48eea7eaeb9bf7e6abc782a488a696468f1f62c79e5480552587a8e57
+facts_sha256: null
+---
+
+# 創業したい方のための支援情報
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

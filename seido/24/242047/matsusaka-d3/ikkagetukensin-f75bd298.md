@@ -1,0 +1,18 @@
+---
+title: 1か月児健康診査を受けましょう
+lg_code: '242047'
+lg_name: 松阪市
+support: null
+url: https://www.city.matsusaka.mie.jp/site/kosodate-zyouhou/ikkagetukensin.html
+source: matsusaka-d3
+source_id: ikkagetukensin-f75bd298
+source_updated: null
+license: 不明
+attribution: 松阪市「松阪市 医療費助成・制度」を加工して作成
+content_sha256: 00e77c81389739fbe3086d1c13e5026f95d884f315e97599247d133b2f58389d
+facts_sha256: null
+---
+
+# 1か月児健康診査を受けましょう
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

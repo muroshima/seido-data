@@ -1,0 +1,18 @@
+---
+title: 【医療機関専用】三重県内で松阪地区3師会に非加入の医療機関への領収証明書料について
+lg_code: '242047'
+lg_name: 松阪市
+support: null
+url: https://www.city.matsusaka.mie.jp/soshiki/23/eriagairyousyu.html
+source: matsusaka-d3
+source_id: eriagairyousyu-6f9ac782
+source_updated: null
+license: 不明
+attribution: 松阪市「松阪市 医療費助成・制度」を加工して作成
+content_sha256: 589a2d4f398ee70413d7476b4a711a832016d147a380850854c4ecf08f57ba64
+facts_sha256: null
+---
+
+# 【医療機関専用】三重県内で松阪地区3師会に非加入の医療機関への領収証明書料について
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

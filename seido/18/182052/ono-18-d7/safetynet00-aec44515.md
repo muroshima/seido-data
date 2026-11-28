@@ -1,0 +1,18 @@
+---
+title: セーフティネット認定申請
+lg_code: '182052'
+lg_name: 大野市
+support: null
+url: https://www.city.ono.fukui.jp/sangyo/hojokin2/safetynet00.html
+source: ono-18-d7
+source_id: safetynet00-aec44515
+source_updated: null
+license: 不明
+attribution: 大野市「大野市 補助金・融資」を加工して作成
+content_sha256: 7ff290c793a546253c5c68c0f42eb3771887f7fdc9fde308f944516073ebfb87
+facts_sha256: null
+---
+
+# セーフティネット認定申請
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

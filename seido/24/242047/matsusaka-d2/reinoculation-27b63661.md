@@ -1,0 +1,18 @@
+---
+title: 特別の理由による任意予防接種の助成
+lg_code: '242047'
+lg_name: 松阪市
+support: null
+url: https://www.city.matsusaka.mie.jp/site/health-haruru/reinoculation.html
+source: matsusaka-d2
+source_id: reinoculation-27b63661
+source_updated: null
+license: 不明
+attribution: 松阪市「松阪市 手当・助成」を加工して作成
+content_sha256: 0cda5657202e4ebd3d56ca5f441e503f2e835442c981f09ac80ee961293c4854
+facts_sha256: null
+---
+
+# 特別の理由による任意予防接種の助成
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

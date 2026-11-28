@@ -1,0 +1,18 @@
+---
+title: 子育て支援ショートステイ（短期利用）事業
+lg_code: '242047'
+lg_name: 松阪市
+support: null
+url: https://www.city.matsusaka.mie.jp/soshiki/95/soudansien04.html
+source: matsusaka-d2
+source_id: soudansien04-ffd3cfb0
+source_updated: null
+license: 不明
+attribution: 松阪市「松阪市 手当・助成」を加工して作成
+content_sha256: df0fe1e0938dec23e9c54f6148f6b6ad0eafcf6089acd1fd94c9ec536bade1f6
+facts_sha256: null
+---
+
+# 子育て支援ショートステイ（短期利用）事業
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

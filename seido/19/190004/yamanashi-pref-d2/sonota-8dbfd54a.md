@@ -1,0 +1,18 @@
+---
+title: その他支援制度等
+lg_code: '190004'
+lg_name: 山梨県
+support: null
+url: https://www.pref.yamanashi.jp/shigoto/hojo/shokogyo/sonota.html
+source: yamanashi-pref-d2
+source_id: sonota-8dbfd54a
+source_updated: null
+license: 不明
+attribution: 山梨県「山梨県 補助・支援」を加工して作成
+content_sha256: 89898cdf781d54b373efe958cd5bbbb00455a5c7f8ecb8c9e28029e261448c08
+facts_sha256: null
+---
+
+# その他支援制度等
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

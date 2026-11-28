@@ -1,0 +1,18 @@
+---
+title: 新上五島町 町税の減免について
+lg_code: '424111'
+lg_name: 新上五島町
+support: null
+url: https://official.shinkamigoto.net/goto_faq_full.php?eid=07995&fcid=f00011&wcid=i00002x4
+source: official-d7
+source_id: goto_faq_full-618f712e
+source_updated: null
+license: 不明
+attribution: 新上五島町「新上五島町 町税の減免について」を加工して作成
+content_sha256: 8100ecb1a3789dc9f9049bc7b859e0832a3a7790ab658e049fa6302d68e56290
+facts_sha256: null
+---
+
+# 新上五島町 町税の減免について
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

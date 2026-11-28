@@ -1,0 +1,18 @@
+---
+title: 高等学校等修学支援金
+lg_code: '016322'
+lg_name: 士幌町
+support: null
+url: https://www.shihoro.jp/welfare/detail.php?content=1129
+source: shihoro-d1
+source_id: detail-be359ba6
+source_updated: null
+license: 不明
+attribution: 士幌町「士幌町 医療費の助成」を加工して作成
+content_sha256: 909c084704f306e59cd5be560fcfcb03420d4782c25a8d3976dcaa83e2e437d2
+facts_sha256: null
+---
+
+# 高等学校等修学支援金
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

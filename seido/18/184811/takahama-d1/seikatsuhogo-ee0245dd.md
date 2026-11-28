@@ -1,0 +1,18 @@
+---
+title: 生活に困窮したときの支援
+lg_code: '184811'
+lg_name: 高浜町
+support: null
+url: https://www.town.takahama.fukui.jp/page/tiikifukusisuishinnshitsu/seikatsuhogo.html
+source: takahama-d1
+source_id: seikatsuhogo-ee0245dd
+source_updated: null
+license: 不明
+attribution: 高浜町「高浜町 助成・手当」を加工して作成
+content_sha256: 41e77d9124b46f89c3fb82e3d9da8fd7bd7171bd22effa2b4effd7effabc1c7f
+facts_sha256: null
+---
+
+# 生活に困窮したときの支援
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

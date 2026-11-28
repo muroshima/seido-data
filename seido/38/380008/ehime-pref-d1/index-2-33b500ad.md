@@ -1,0 +1,18 @@
+---
+title: 助成・支援
+lg_code: '380008'
+lg_name: 愛媛県
+support: null
+url: https://www.pref.ehime.jp/life/sub/7/index-2.html
+source: ehime-pref-d1
+source_id: index-2-33b500ad
+source_updated: null
+license: 不明
+attribution: 愛媛県「愛媛県 助成・支援の一覧」を加工して作成
+content_sha256: 3dc1e493bb7aef4d8fae9ee13b51b75cd35a78abbbb482a04e666f3fa6bd2d88
+facts_sha256: null
+---
+
+# 助成・支援
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

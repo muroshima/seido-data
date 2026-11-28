@@ -1,0 +1,18 @@
+---
+title: 妊婦のための支援給付
+lg_code: '221007'
+lg_name: 静岡市
+support: null
+url: https://www.city.shizuoka.lg.jp/s2873/s001912.html
+source: shizuoka-22-d7
+source_id: s001912-bbdcd3ed
+source_updated: null
+license: 不明
+attribution: 静岡市「静岡市 妊婦のための支援給付」を加工して作成
+content_sha256: 9430a5cc8afff260fbbc684b362183ba7cfd7cabd41b38540f9c10a2957b6932
+facts_sha256: null
+---
+
+# 妊婦のための支援給付
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

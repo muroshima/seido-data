@@ -10,9 +10,17 @@ source_updated: null
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: 8a2c042b91a8eec728b8946e67fcdc6fdbaa23b2a858e3222ea620d53d73632a
-facts_sha256: null
+facts_sha256: 8a2c042b91a8eec728b8946e67fcdc6fdbaa23b2a858e3222ea620d53d73632a
 ---
 
 # 省エネ家電製品買換え等促進補助金
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 期間
+
+2026年9月19日～2027年2月28日
+
+## 問い合わせ
+
+環境政策課電話0536-23-7690

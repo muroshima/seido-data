@@ -1,0 +1,18 @@
+---
+title: 生活安定資金貸付事業
+lg_code: '043613'
+lg_name: 亘理町
+support: null
+url: https://www.town.watari.miyagi.jp/welfare/detail.php?content=568
+source: watari-d2
+source_id: detail-bc991a66
+source_updated: null
+license: 不明
+attribution: 亘理町「亘理町 助成・手当」を加工して作成
+content_sha256: 9f9fe75d7b1d27e4b97c43c78035729432a0568f63e467637f217b26ed8af61e
+facts_sha256: null
+---
+
+# 生活安定資金貸付事業
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

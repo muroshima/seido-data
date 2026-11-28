@@ -1,0 +1,18 @@
+---
+title: 自立支援教育訓練給付金支給事業
+lg_code: '382019'
+lg_name: 松山市
+support: null
+url: https://www.city.matsuyama.ehime.jp/kurashi/fukushi/hitorioya/bosisienkyouiku.html
+source: matsuyama-d1
+source_id: bosisienkyouiku-e088c22a
+source_updated: null
+license: 不明
+attribution: 松山市「松山市 補助金」を加工して作成
+content_sha256: 4f292d066a1b53eb9df7fae217c3d9ea63822b1fafa09b6af5dfb937341cd345
+facts_sha256: null
+---
+
+# 自立支援教育訓練給付金支給事業
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

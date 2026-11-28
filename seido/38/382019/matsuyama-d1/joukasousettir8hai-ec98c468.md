@@ -1,0 +1,18 @@
+---
+title: 合併処理浄化槽の設置費補助金制度（R8年度（2026年度）で終了となります）
+lg_code: '382019'
+lg_name: 松山市
+support: null
+url: https://www.city.matsuyama.ehime.jp/kurashi/kurashi/hojokin/joukasousettir8hai.html
+source: matsuyama-d1
+source_id: joukasousettir8hai-ec98c468
+source_updated: null
+license: 不明
+attribution: 松山市「松山市 補助金」を加工して作成
+content_sha256: 0b379c734f216c635c1ba622834bbadd530a4f5193ec3ecdfd9e839feb77cbfc
+facts_sha256: null
+---
+
+# 合併処理浄化槽の設置費補助金制度（R8年度（2026年度）で終了となります）
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

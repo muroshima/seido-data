@@ -1,0 +1,18 @@
+---
+title: 私道に共同排水設備を設置する方への助成
+lg_code: '382019'
+lg_name: 松山市
+support: null
+url: https://www.city.matsuyama.ehime.jp/kurashi/kurashi/josuido/tetuzuki/kouji/kyoudouhaisuisetubi.html
+source: matsuyama-d1
+source_id: kyoudouhaisuisetubi-e8533613
+source_updated: null
+license: 不明
+attribution: 松山市「松山市 補助金」を加工して作成
+content_sha256: 67a8800e344762b0e3e03ed9a7a971ffba162cb5308713d8051c3bab522b3f22
+facts_sha256: null
+---
+
+# 私道に共同排水設備を設置する方への助成
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

@@ -1,0 +1,18 @@
+---
+title: 入院時の食事代
+lg_code: '473286'
+lg_name: 中城村
+support: null
+url: https://www.vill.nakagusuku.okinawa.jp/kurashi/hoken_nenkin/kokuhoiroiro/shokujidai/
+source: nakagusuku-d7
+source_id: shokujidai-e0c2632f
+source_updated: null
+license: 不明
+attribution: 中城村「中城村 国民健康保険給付のいろいろ」を加工して作成
+content_sha256: 1ad156e1331ea8ddb4cc54d37afc029da7c0a24348805079b1b193ab6bdede29
+facts_sha256: null
+---
+
+# 入院時の食事代
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

@@ -1,0 +1,18 @@
+---
+title: 本宮市出張移住相談会！
+lg_code: '072141'
+lg_name: 本宮市
+support: null
+url: https://www.city.motomiya.lg.jp/site/teijyu/izyuusoudann2026.html
+source: motomiya-d1
+source_id: izyuusoudann2026-28ddf579
+source_updated: null
+license: 不明
+attribution: 本宮市「本宮市 手当・助成」を加工して作成
+content_sha256: bff203a794699de27d22ab06f3c44f6c7d9a351b183be8b9a5f8e6bd1ad61e95
+facts_sha256: null
+---
+
+# 本宮市出張移住相談会！
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

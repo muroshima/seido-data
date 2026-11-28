@@ -1,0 +1,18 @@
+---
+title: 国民健康保険制度
+lg_code: '063223'
+lg_name: 西川町
+support: null
+url: https://www.town.nishikawa.yamagata.jp/soshiki/kenko/1248.html
+source: nishikawa-d2
+source_id: 1248-bcecfb9e
+source_updated: null
+license: 不明
+attribution: 西川町「西川町 医療・給付」を加工して作成
+content_sha256: 6b27b0b27c7c650587c53aba1ab4f8f85d99170df065decab4b93ff63ac9f413
+facts_sha256: null
+---
+
+# 国民健康保険制度
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

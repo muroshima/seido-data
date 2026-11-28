@@ -1,0 +1,18 @@
+---
+title: 父母の離婚後の子の養育に関する見直しについて
+lg_code: 041009
+lg_name: 仙台市
+support: null
+url: https://www.city.sendai.jp/kate/kurashi/kenkotofukushi/kosodate/hitorioya/shiensedo/kyoudoushinken.html
+source: sendai-d1
+source_id: kyoudoushinken-97488f99
+source_updated: null
+license: 不明
+attribution: 仙台市「仙台市 各種支援・助成・給付」を加工して作成
+content_sha256: 4bf222eb52cd8dd44ce7b829f467e0ea3f4a6de0968ee32f16f73338db64f2dc
+facts_sha256: null
+---
+
+# 父母の離婚後の子の養育に関する見直しについて
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

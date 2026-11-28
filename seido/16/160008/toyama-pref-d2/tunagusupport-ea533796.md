@@ -1,0 +1,18 @@
+---
+title: 「富山県事業承継つなぐサポート事業費補助金」の公募について
+lg_code: '160008'
+lg_name: 富山県
+support: null
+url: https://www.pref.toyama.jp/1300/sangyou/shoukoukensetsu/shoukougyou/tunagusupport.html
+source: toyama-pref-d2
+source_id: tunagusupport-ea533796
+source_updated: null
+license: 不明
+attribution: 富山県「富山県 助成・融資」を加工して作成
+content_sha256: a6c437b0bf40a2514ef2c9895e7c68bfcd9264a287398f6217106887fd5160bc
+facts_sha256: null
+---
+
+# 「富山県事業承継つなぐサポート事業費補助金」の公募について
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

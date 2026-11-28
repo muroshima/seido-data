@@ -1,0 +1,18 @@
+---
+title: にいはま子育て応援ブック 『すくすく2026』 のご紹介です！
+lg_code: '382051'
+lg_name: 新居浜市
+support: null
+url: https://www.city.niihama.lg.jp/soshiki/kateicenter/sukusuku2026.html
+source: niihama-d1
+source_id: sukusuku2026-f6c4a684
+source_updated: null
+license: 不明
+attribution: 新居浜市「新居浜市 手当・給付・助成金」を加工して作成
+content_sha256: aadb9202388b1af01629ac640bde8e33ef52c5043aae5dd7a6941e913a0d6f6c
+facts_sha256: null
+---
+
+# にいはま子育て応援ブック 『すくすく2026』 のご紹介です！
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

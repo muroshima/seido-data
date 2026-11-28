@@ -128,7 +128,12 @@ def chunked_session():
 
 
 def run(
-    root: Path, sources: list[dict], entities: list[dict], budget: float, do_commit: bool
+    root: Path,
+    sources: list[dict],
+    entities: list[dict],
+    budget: float,
+    do_commit: bool,
+    from_end: bool = False,
 ) -> int:
     from .cli import git, uncommitted
 
@@ -139,6 +144,8 @@ def run(
         s for s in sources if s["status"] == "取込中" and not stopped_at(s) and s["kind"] == "web"
     ]
     todo = [(s, p) for s in rows if (p := pending(root, s["source_id"]))]
+    if from_end:  # 自宅 PC は前から、Mac は後ろから回し、待ちが尽きるまで重ならないようにする
+        todo.reverse()
     print(f"取り出し待ち: {sum(len(p) for _, p in todo)} ページ / {len(todo)} 取得元")
     deadline = time.monotonic() + budget
     total = 0

@@ -92,6 +92,11 @@ def main(argv: list[str] | None = None) -> int:
         "fill", help="巡回はせず、制度の情報をまだ取り出していないページだけを LLM に回す"
     )
     fl.add_argument("--commit", action="store_true", help="取得元ごとに git commit する")
+    fl.add_argument(
+        "--from-end",
+        action="store_true",
+        help="待ちの取得元を後ろから回す（2 台目の機械で、1 台目と重ならないように）",
+    )
     tr = sub.add_parser("trial", help="取得元の候補を書き込まずに試し取りし、採否を出す")
     tr.add_argument("source_ids", nargs="*", help="sources.csv の source_id")
     tr.add_argument(
@@ -141,7 +146,7 @@ def main(argv: list[str] | None = None) -> int:
     if args.cmd == "fill":
         entities, sources = registry.load(args.root)
         budget = extract.EXTRACT_BUDGET or 3600
-        return backlog.run(args.root, sources, entities, budget, args.commit)
+        return backlog.run(args.root, sources, entities, budget, args.commit, args.from_end)
     return registry_command(args)
 
 

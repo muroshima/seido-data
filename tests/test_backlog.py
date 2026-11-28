@@ -33,20 +33,24 @@ def repo(tmp_path):
     git(tmp_path, "init", "-q")
     git(tmp_path, "config", "user.name", "t")
     git(tmp_path, "config", "user.email", "t@example.invalid")
-    entities, sources = registry.load(tmp_path)
-    row = next(s for s in sources if s["source_id"] == SID)
+    add_pending(tmp_path, SID, "131016", "千代田区")
+    git(tmp_path, "add", "--all")
+    git(tmp_path, "commit", "-qm", "init")
+    return tmp_path
+
+
+def add_pending(root, sid, lg_code, lg_name):
+    entities, sources = registry.load(root)
+    row = next(s for s in sources if s["source_id"] == sid)
     raw = {
-        "url": "https://example.invalid/a.html",
+        "url": f"https://example.invalid/{sid}.html",
         "title": "児童手当",
         "content_sha256": hashlib.sha256(PAGE.encode()).hexdigest(),
         "content_length": len(PAGE),
     }
     seido = Seido(title="児童手当", support=None, url=raw["url"], source_updated=None)
-    record = Record(lg_code="131016", lg_name="千代田区", record_id="a", raw=raw, seido=seido)
-    write_units(tmp_path, source_info(row, entities), {"131016": [record]})
-    git(tmp_path, "add", "--all")
-    git(tmp_path, "commit", "-qm", "init")
-    return tmp_path
+    record = Record(lg_code=lg_code, lg_name=lg_name, record_id="a", raw=raw, seido=seido)
+    write_units(root, source_info(row, entities), {lg_code: [record]})
 
 
 @pytest.fixture
@@ -123,3 +127,21 @@ def test_unreachable_page_is_left_for_the_next_crawl(repo, llm, monkeypatch):
     monkeypatch.setattr(backlog, "page_text", gone)
     assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
     assert read_front(repo / MD)["facts_sha256"] is None
+
+
+def test_from_end_takes_sources_in_reverse(repo, llm, monkeypatch):
+    """2 台目の機械は待ちの後ろから回し、1 台目と同じ取得元を取り合わない。"""
+    add_pending(repo, "chuo-kosodate-teate", "131024", "中央区")
+    order = {}
+    fetched = []
+    monkeypatch.setattr(backlog, "page_text", lambda url, fmt: fetched.append(url) or PAGE)
+    for flag in ("", "--from-end"):
+        fetched.clear()
+        llm.answers = [GOOD] * 2
+        assert cli.main(["--root", str(repo), "fill", *filter(None, [flag])]) == 0
+        order[flag] = [u.rsplit("/", 1)[1].removesuffix(".html") for u in fetched]
+        git(repo, "checkout", "-q", "--", "seido")
+        git(repo, "clean", "-qfd", "--", "seido")
+        add_pending(repo, "chuo-kosodate-teate", "131024", "中央区")
+    assert order[""] == [SID, "chuo-kosodate-teate"]
+    assert order["--from-end"] == [SID, "chuo-kosodate-teate"][::-1]

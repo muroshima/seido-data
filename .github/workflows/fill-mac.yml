@@ -1,0 +1,46 @@
+# fill（fill.yml）と同じ取り出しを、2 台目の機械（Apple silicon の Mac）でも回す。
+# 自宅 PC の GPU は Kaggle のジョブが優先で、取り出し待ちが積み上がるため（#103）。
+# 自宅 PC は待ちの前から、Mac は後ろから回し、待ちが尽きるまで同じ取得元を取り合わない
+name: fill-mac
+
+on:
+  schedule:
+    - cron: "47 12,18 * * *" # 21:47・03:47 JST。Mac を使っていない時間
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fill-mac
+  cancel-in-progress: false
+
+jobs:
+  fill:
+    if: github.repository == 'muroshima/seido'
+    # Mac の runner は seido-mac のラベルだけを持ち、update と fill.yml（seido）には選ばれない
+    runs-on: [self-hosted, seido-mac]
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --frozen
+      - name: git の作者
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: 取り出し
+        env:
+          SEIDO_EXTRACT_BUDGET: "7200"
+          SEIDO_OLLAMA_BIN: /opt/homebrew/bin/ollama
+        run: uv run seido fill --commit --from-end
+      - if: ${{ !cancelled() }}
+        # 自宅 PC の fill や update と push が重なったら、取り込み直して押し直す
+        run: |
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 30
+          done
+          exit 1

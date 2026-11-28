@@ -9,7 +9,7 @@ source_id: carbon-led-sme-3f8cfaed
 source_updated: null
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
-content_sha256: 84b8cc6113554154dd2f6aefdb0d9913f653d319bc6241716326be62e8e2b5e2
+content_sha256: 95a5323279ae27efc9fc66851a7c54cae566620ac6da7d9bb7683f4979cccab7
 facts_sha256: 84b8cc6113554154dd2f6aefdb0d9913f653d319bc6241716326be62e8e2b5e2
 ---
 

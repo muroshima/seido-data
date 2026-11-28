@@ -1,0 +1,18 @@
+---
+title: 令和７年度アートプロジェクト支援事業助成金（１次募集）について
+lg_code: '180009'
+lg_name: 福井県
+support: null
+url: https://www.pref.fukui.lg.jp/doc/bunshin/artproject2025.html
+source: fukui-pref-d2
+source_id: artproject2025-4be2feda
+source_updated: null
+license: 不明
+attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
+content_sha256: 50fdfd05e66276d48b66e449a1425fd7934ba7b2b14c60d2e28fa035b81f3964
+facts_sha256: null
+---
+
+# 令和７年度アートプロジェクト支援事業助成金（１次募集）について
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

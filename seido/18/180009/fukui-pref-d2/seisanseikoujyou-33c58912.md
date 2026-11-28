@@ -1,0 +1,18 @@
+---
+title: 丁張設置などの測量作業の効率化を図るためのＩＣＴ機器の購入を支援します！
+lg_code: '180009'
+lg_name: 福井県
+support: null
+url: https://www.pref.fukui.lg.jp/doc/dobokubu/seisanseikoujyou.html
+source: fukui-pref-d2
+source_id: seisanseikoujyou-33c58912
+source_updated: null
+license: 不明
+attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
+content_sha256: 9d22395de72b36e5abadb5dbec652add1962e208a7bc4f7a59dff798aeadc38c
+facts_sha256: null
+---
+
+# 丁張設置などの測量作業の効率化を図るためのＩＣＴ機器の購入を支援します！
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

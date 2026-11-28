@@ -1,5 +1,5 @@
 ---
-title: 支える人も大切に〜養護者の支援〜関連ページ
+title: 支える人も大切に〜養護者の支援〜
 lg_code: '253847'
 lg_name: 竜王町
 support: null
@@ -9,10 +9,10 @@ source_id: koureisha_yougosha_shien-36d7216e
 source_updated: null
 license: 無断使用・転載・二次利用を禁止
 attribution: 竜王町「竜王町 高齢・介護」を加工して作成
-content_sha256: 67e25f9f2683e7b8be65f94b48405a6ad38606f23cca44cf006a519faa47bcad
+content_sha256: 85dd1703cdc5e5ef8692eddd3ae0d8ae518c14476d28d47471d695d73ddd91dd
 facts_sha256: null
 ---
 
-# 支える人も大切に〜養護者の支援〜関連ページ
+# 支える人も大切に〜養護者の支援〜
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

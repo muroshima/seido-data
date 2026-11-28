@@ -1,0 +1,18 @@
+---
+title: 児童扶養手当
+lg_code: '462039'
+lg_name: 鹿屋市
+support: null
+url: https://www.city.kanoya.lg.jp/jidou/kyoiku/kosodate/teate/jidofuyoteate.html
+source: kanoya-d1
+source_id: jidofuyoteate-9a2eae38
+source_updated: null
+license: 不明
+attribution: 鹿屋市「鹿屋市 手当・助成・届出」を加工して作成
+content_sha256: 856c908b3956767db25e49954ec028f1990119e153a9695dc4780200e3f00864
+facts_sha256: null
+---
+
+# 児童扶養手当
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

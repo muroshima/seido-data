@@ -1,0 +1,18 @@
+---
+title: 販路拡大支援事業補助金について
+lg_code: '464686'
+lg_name: 大崎町
+support: null
+url: https://www.town.kagoshima-osaki.lg.jp/sy_syoko/hanrokakudai.html
+source: kagoshima-osaki-d1
+source_id: hanrokakudai-18ed9d82
+source_updated: null
+license: 不明
+attribution: 大崎町「大崎町 助成・手当」を加工して作成
+content_sha256: b70cfce18abee548cac8b43741deb985fb94647ebb591aaa5c7289182e334dbe
+facts_sha256: null
+---
+
+# 販路拡大支援事業補助金について
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

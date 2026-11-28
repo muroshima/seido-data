@@ -1,0 +1,18 @@
+---
+title: 大崎町中小企業資金保証料補助金について
+lg_code: '464686'
+lg_name: 大崎町
+support: null
+url: https://www.town.kagoshima-osaki.lg.jp/sy_syoko/sinyouhosyouryou.html
+source: kagoshima-osaki-d1
+source_id: sinyouhosyouryou-3618ff6c
+source_updated: null
+license: 不明
+attribution: 大崎町「大崎町 助成・手当」を加工して作成
+content_sha256: 08199aa8a42cd41a14663e4b52a481f4e2d4b95bc3406cfb4fc69a14808dd750
+facts_sha256: null
+---
+
+# 大崎町中小企業資金保証料補助金について
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

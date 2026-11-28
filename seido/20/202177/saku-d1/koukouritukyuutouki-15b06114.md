@@ -1,0 +1,18 @@
+---
+title: 【高効率給湯機器設置支援事業】佐久市物価高騰対応地球温暖化対策支援事業補助金
+lg_code: '202177'
+lg_name: 佐久市
+support: null
+url: https://www.city.saku.nagano.jp/kankyo_shizen/kankyo_kogai/ondankataisaku/hojo/koukouritukyuutouki.html
+source: saku-d1
+source_id: koukouritukyuutouki-15b06114
+source_updated: null
+license: 不明
+attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
+content_sha256: bcf5f6293933ce2b83cb806974e1fcc4393efefb1bc4ce5aacd020c70cc8dd4e
+facts_sha256: null
+---
+
+# 【高効率給湯機器設置支援事業】佐久市物価高騰対応地球温暖化対策支援事業補助金
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

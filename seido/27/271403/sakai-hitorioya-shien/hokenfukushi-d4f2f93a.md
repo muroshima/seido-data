@@ -9,7 +9,7 @@ source_id: hokenfukushi-d4f2f93a
 source_updated: null
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: 9c893163082940cdf11330b8e5fb6b769c8451939c3898a438cd1298d0e243d6
+content_sha256: 71bc9e756cd0e3e4c13c198815ea381abdb12f8a5eb8c0095ba7e0f6047567a5
 facts_sha256: null
 ---
 

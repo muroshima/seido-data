@@ -9,7 +9,7 @@ source_id: marusyou-44b73b86
 source_updated: null
 license: 無断転載を禁止
 attribution: 町田市「障がい者の医療費助成」を加工して作成
-content_sha256: 6227aa0db4a5daddcc7cc901e67fbb9f5eafb582de70832775bead10d7a6cb3b
+content_sha256: 5ccf70a4f14bd56e6908cca1ada5cf9827cb94c0dd610dbddefe46f65cc22e5c
 facts_sha256: 6227aa0db4a5daddcc7cc901e67fbb9f5eafb582de70832775bead10d7a6cb3b
 ---
 

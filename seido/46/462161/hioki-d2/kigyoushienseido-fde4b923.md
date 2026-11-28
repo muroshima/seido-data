@@ -1,0 +1,18 @@
+---
+title: 企業支援制度
+lg_code: '462161'
+lg_name: 日置市
+support: null
+url: https://www.city.hioki.kagoshima.jp/emergency/coronavirus/kigyoushienseido.html
+source: hioki-d2
+source_id: kigyoushienseido-fde4b923
+source_updated: null
+license: 不明
+attribution: 日置市「日置市 企業支援制度」を加工して作成
+content_sha256: d0949a391f3cc0e584823767ec509d24137ab416ae5f5150ea4aff181ca079ba
+facts_sha256: null
+---
+
+# 企業支援制度
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

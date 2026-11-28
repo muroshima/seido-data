@@ -1,0 +1,18 @@
+---
+title: 骨髄バンクドナー支援事業
+lg_code: '202096'
+lg_name: 伊那市
+support: null
+url: https://www.inacity.jp/iryo_kenko_fukushi/josei/kotuduibank.html
+source: inacity-d2
+source_id: kotuduibank-6ad2f8ff
+source_updated: null
+license: 不明
+attribution: 伊那市「伊那市 助成」を加工して作成
+content_sha256: 74b92c7005b66756ae9d79d84bbef642f52b04c636ca0e3fde2070fd1211597c
+facts_sha256: null
+---
+
+# 骨髄バンクドナー支援事業
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

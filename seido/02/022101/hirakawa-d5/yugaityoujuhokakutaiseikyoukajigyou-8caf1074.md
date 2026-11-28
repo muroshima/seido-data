@@ -1,0 +1,18 @@
+---
+title: 青森県有害鳥獣捕獲体制強化事業費補助金について
+lg_code: '022101'
+lg_name: 平川市
+support: null
+url: https://www.city.hirakawa.lg.jp/shigoto/nourin/nougyou/yugaityoujuhokakutaiseikyoukajigyou.html
+source: hirakawa-d5
+source_id: yugaityoujuhokakutaiseikyoukajigyou-8caf1074
+source_updated: null
+license: 不明
+attribution: 平川市「平川市 各種事業・補助事業」を加工して作成
+content_sha256: 344b0268ce1453cf91f3e092731bdce4e2b66221316f45f9b6e41534846a04bf
+facts_sha256: null
+---
+
+# 青森県有害鳥獣捕獲体制強化事業費補助金について
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

@@ -1,0 +1,18 @@
+---
+title: ほほえみ号（リフト付き福祉バス）の運行
+lg_code: '152021'
+lg_name: 長岡市
+support: null
+url: https://www.city.nagaoka.niigata.jp/fukushi/cate03/teate/hohoemi.html
+source: nagaoka-d2
+source_id: hohoemi-34aa2453
+source_updated: null
+license: 不明
+attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
+content_sha256: 427e42e2e052f130e55816aeed4386b3d29aed3f6d778c36e0e4380ccdd55e78
+facts_sha256: null
+---
+
+# ほほえみ号（リフト付き福祉バス）の運行
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

@@ -1,0 +1,18 @@
+---
+title: 骨髄移植ドナー等への助成
+lg_code: '442143'
+lg_name: 国東市
+support: null
+url: https://www.city.kunisaki.oita.jp/soshiki/shimin-kenko/kotuzuibanku.html
+source: kunisaki-d1
+source_id: kotuzuibanku-562cf6b5
+source_updated: null
+license: 不明
+attribution: 国東市「国東市 医療費助成」を加工して作成
+content_sha256: 01fe7ae080285cdbd6e0f0a938a74075f093baedc5aa355157cfcb5089b3fe4f
+facts_sha256: null
+---
+
+# 骨髄移植ドナー等への助成
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

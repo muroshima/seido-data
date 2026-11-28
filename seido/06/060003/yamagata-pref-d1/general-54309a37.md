@@ -1,0 +1,18 @@
+---
+title: 庄内空港利用拡大助成事業【一般の方向け】
+lg_code: '060003'
+lg_name: 山形県
+support: null
+url: https://www.pref.yamagata.jp/337001/kurashi/kendo/kuukou/shounaikuukou/general.html
+source: yamagata-pref-d1
+source_id: general-54309a37
+source_updated: null
+license: 不明
+attribution: 山形県「山形県 助成・支援制度」を加工して作成
+content_sha256: bbc13f6392b88a4a511d3f6774cee92782d3ec1172322f80eedc1a1d2ddbe0d2
+facts_sha256: null
+---
+
+# 庄内空港利用拡大助成事業【一般の方向け】
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

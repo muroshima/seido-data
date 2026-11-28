@@ -1,0 +1,18 @@
+---
+title: 国民健康保険税の軽減について
+lg_code: '016314'
+lg_name: 音更町
+support: null
+url: https://www.town.otofuke.hokkaido.jp/kurashi/kokuho/kokuho/kokuho-keigen.html
+source: otofuke-d2
+source_id: kokuho-keigen-d7f62d40
+source_updated: null
+license: 不明
+attribution: 音更町「音更町 補助・減免制度」を加工して作成
+content_sha256: e00df4935cee46433f46c8340d993b59031e9b3fe149cd459a2889c3edd49ffb
+facts_sha256: null
+---
+
+# 国民健康保険税の軽減について
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

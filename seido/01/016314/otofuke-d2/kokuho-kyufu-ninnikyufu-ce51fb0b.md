@@ -1,0 +1,18 @@
+---
+title: 国民健康保険の給付制度について（出産育児一時金・葬祭費）
+lg_code: '016314'
+lg_name: 音更町
+support: null
+url: https://www.town.otofuke.hokkaido.jp/kurashi/kokuho/josei/kokuho-kyufu-ninnikyufu.html
+source: otofuke-d2
+source_id: kokuho-kyufu-ninnikyufu-ce51fb0b
+source_updated: null
+license: 不明
+attribution: 音更町「音更町 補助・減免制度」を加工して作成
+content_sha256: e6d0619f8ff622cc3b86f58ed2e9b47d07e84e376a776fa028a4090c05234eb4
+facts_sha256: null
+---
+
+# 国民健康保険の給付制度について（出産育児一時金・葬祭費）
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

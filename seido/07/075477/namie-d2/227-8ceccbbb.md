@@ -1,0 +1,18 @@
+---
+title: 自立支援医療（精神通院医療・更生医療）
+lg_code: '075477'
+lg_name: 浪江町
+support: null
+url: https://www.town.namie.fukushima.jp/soshiki/20/227.html
+source: namie-d2
+source_id: 227-8ceccbbb
+source_updated: null
+license: 不明
+attribution: 浪江町「浪江町 医療費助成制度」を加工して作成
+content_sha256: da7e8eb18478bb45ee87391cb93f2d8edf7a6633d297ecf7e48fa6316010251b
+facts_sha256: null
+---
+
+# 自立支援医療（精神通院医療・更生医療）
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

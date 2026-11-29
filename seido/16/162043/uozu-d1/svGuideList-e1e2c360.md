@@ -10,9 +10,17 @@ source_updated: null
 license: 不明
 attribution: 魚津市「魚津市 魚津市補助制度・補助金一覧」を加工して作成
 content_sha256: cf9e7e8689b114dadcbf98e6922c67ac80f447514fd46616995ffa88480d0fba
-facts_sha256: null
+facts_sha256: cf9e7e8689b114dadcbf98e6922c67ac80f447514fd46616995ffa88480d0fba
 ---
 
 # 魚津市補助制度・補助金一覧
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 対象者
+
+医療・福祉職
+
+## 支援内容
+
+移住支援金

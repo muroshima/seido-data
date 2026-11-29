@@ -10,7 +10,7 @@ source_updated: null
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 手当・補助（子育て）」を加工して作成
 content_sha256: 17ecf34ee5896a817b9115f5954d390d9fb933740c544296b9fdf240f35380d7
-facts_sha256: c8a43d8dac431c39519ae541bc7a3da5b05727ed45f5e7b4d1f152dcb1075f11
+facts_sha256: 17ecf34ee5896a817b9115f5954d390d9fb933740c544296b9fdf240f35380d7
 ---
 
 # ひとり親家庭等医療費の助成

@@ -10,7 +10,7 @@ source_updated: null
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 手当・補助（子育て）」を加工して作成
 content_sha256: cb3839055b4c1d48e2b9b36cef3d6aefdfed1488e02c872ddb5116304f871f10
-facts_sha256: 53b8d2a250c6e308b21a8e063e9fa002f067ee2daa4e56e6bb86afab40135841
+facts_sha256: cb3839055b4c1d48e2b9b36cef3d6aefdfed1488e02c872ddb5116304f871f10
 ---
 
 # 小児医療費助成事業（こども医療証）
@@ -19,7 +19,7 @@ facts_sha256: 53b8d2a250c6e308b21a8e063e9fa002f067ee2daa4e56e6bb86afab40135841
 
 ## 対象者
 
-南足柄市に住む児童（0歳～15歳）
+南足柄市に住む児童（0歳～18歳）
 
 ## 支援内容
 
@@ -27,11 +27,11 @@ facts_sha256: 53b8d2a250c6e308b21a8e063e9fa002f067ee2daa4e56e6bb86afab40135841
 
 ## 期間
 
-1年間
+出生から18歳の間
 
 ## 利用方法
 
-市が指定する医療機関で受診
+市が発行する「こども医療証」を医療機関で提示
 
 ## 問い合わせ
 

@@ -10,9 +10,21 @@ source_updated: null
 license: 不明
 attribution: 山梨県「山梨県 給付・助成制度」を加工して作成
 content_sha256: dc82b5cc81c3a9ee28f5cfb61eebf538b508599229460ca9d4b016e53eeda3dd
-facts_sha256: null
+facts_sha256: dc82b5cc81c3a9ee28f5cfb61eebf538b508599229460ca9d4b016e53eeda3dd
 ---
 
 # ひとり親世帯臨時特別給付金（市町村窓口一覧）
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 対象者
+
+ひとり親世帯
+
+## 支援内容
+
+臨時特別給付金
+
+## 利用方法
+
+市町村窓口

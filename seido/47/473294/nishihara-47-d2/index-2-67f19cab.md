@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 西原町「西原町 補助・助成」を加工して作成
 content_sha256: cabd74f30002fa00e70668eafd26f146f38a77e06881f35790555ca91081339e
-facts_sha256: null
+facts_sha256: cabd74f30002fa00e70668eafd26f146f38a77e06881f35790555ca91081339e
 ---
 
 # 助成・手当

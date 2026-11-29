@@ -10,9 +10,21 @@ source_updated: null
 license: 不明
 attribution: 龍郷町「龍郷町 両立支援等助成金」を加工して作成
 content_sha256: a066ccc5bb0e4295cf24a0fe5a5c4cd9b689c1bf280d40e2316d17a04841b708
-facts_sha256: null
+facts_sha256: a066ccc5bb0e4295cf24a0fe5a5c4cd9b689c1bf280d40e2316d17a04841b708
 ---
 
 # 両立支援等助成金
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 対象者
+
+中小企業事業主
+
+## 利用方法
+
+申請
+
+## 問い合わせ
+
+鹿児島労働局

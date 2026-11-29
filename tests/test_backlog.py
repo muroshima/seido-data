@@ -145,3 +145,27 @@ def test_from_end_takes_sources_in_reverse(repo, llm, monkeypatch):
         add_pending(repo, "chuo-kosodate-teate", "131024", "中央区")
     assert order[""] == [SID, "chuo-kosodate-teate"]
     assert order["--from-end"] == [SID, "chuo-kosodate-teate"][::-1]
+
+
+def test_sync_skips_source_filled_by_another_machine(repo, llm, monkeypatch):
+    """定期の取り込みで、ほかの機械が先に取り出した取得元は飛ばす。"""
+    add_pending(repo, "chuo-kosodate-teate", "131024", "中央区")
+    md = repo / "seido/13/131024/chuo-kosodate-teate/a.md"
+    synced = []
+
+    def other_machine_filled(root, prefer):
+        synced.append(prefer)
+        front = read_front(md)
+        md.write_text(
+            md.read_text().replace("facts_sha256: null", f"facts_sha256: {front['content_sha256']}")
+        )
+        return 0
+
+    monkeypatch.setattr(backlog.gitsync, "sync", other_machine_filled)
+    fetched = []
+    monkeypatch.setattr(backlog, "page_text", lambda url, fmt: fetched.append(url) or PAGE)
+    git(repo, "add", "--all")
+    git(repo, "commit", "-qm", "chuo")
+    assert cli.main(["--root", str(repo), "fill", "--commit", "--sync-every", "0"]) == 0
+    assert synced == ["upstream", "upstream"]  # fill 同士は先に push された方を残す
+    assert fetched == [f"https://example.invalid/{SID}.html"]

@@ -87,11 +87,10 @@ jobs:
             uv run seido update --daily --commit "${allow[@]}"
           fi
       # 一部の取得元が失敗して exit 2 でも、取れた分のコミットは積む。
-      # 実行中に main へ対応表やコードの変更が入っていたら、その上に載せ直してから push する
+      # 実行中に main へ入った変更の上に載せ直してから push する。Mac の fill が同じページの
+      # 取り出しを先に push していたら、巡回の方を残す（新しい本文の観測が正。取り出しはやり直せる）
       - if: ${{ !cancelled() }}
-        run: |
-          git pull --rebase origin main
-          git push origin HEAD:main
+        run: uv run seido sync --prefer mine
       - name: 取り込めなかった取得元を Issue で知らせる
         # 失敗が無ければ、seido update はファイルを書かず、スクリプトは何もしない
         if: ${{ !cancelled() }}

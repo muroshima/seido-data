@@ -27,7 +27,7 @@ from concurrent.futures import TimeoutError as FuturesTimeout
 from datetime import date
 from pathlib import Path
 
-from . import BUILDER_VERSION, backlog, discover, extract, http, registry, trial
+from . import BUILDER_VERSION, backlog, discover, extract, gitsync, http, registry, trial
 from . import map as map_
 from .model import SourceInfo
 from .sources import Fetched, loader_for, source_info, stopped_at
@@ -97,6 +97,19 @@ def main(argv: list[str] | None = None) -> int:
         action="store_true",
         help="待ちの取得元を後ろから回す（2 台目の機械で、1 台目と重ならないように）",
     )
+    fl.add_argument(
+        "--sync-every",
+        type=float,
+        metavar="SECONDS",
+        help="この秒数ごとに main を取り込んで push する（ほかの機械と取り出しを重ねないように）",
+    )
+    sy = sub.add_parser("sync", help="積んだコミットを main に載せ直して push する")
+    sy.add_argument(
+        "--prefer",
+        choices=gitsync.PREFER,
+        required=True,
+        help="データがぶつかったとき残す方（upstream: 先に push された方、mine: 自分の方）",
+    )
     tr = sub.add_parser("trial", help="取得元の候補を書き込まずに試し取りし、採否を出す")
     tr.add_argument("source_ids", nargs="*", help="sources.csv の source_id")
     tr.add_argument(
@@ -146,7 +159,18 @@ def main(argv: list[str] | None = None) -> int:
     if args.cmd == "fill":
         entities, sources = registry.load(args.root)
         budget = extract.EXTRACT_BUDGET or 3600
-        return backlog.run(args.root, sources, entities, budget, args.commit, args.from_end)
+        return backlog.run(
+            args.root, sources, entities, budget, args.commit, args.from_end, args.sync_every
+        )
+    if args.cmd == "sync":
+        try:
+            resolved = gitsync.sync(args.root, args.prefer)
+        except gitsync.SyncError as e:
+            print(e, file=sys.stderr)
+            return 1
+        if resolved:
+            print(f"ぶつかった {resolved} ファイルを {args.prefer} の側で解いた")
+        return 0
     return registry_command(args)
 
 

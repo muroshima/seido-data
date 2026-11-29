@@ -22,7 +22,7 @@ import time
 from datetime import date
 from pathlib import Path
 
-from . import BUILDER_VERSION, extract, webpage
+from . import BUILDER_VERSION, extract, gitsync, webpage
 from .model import Record, Seido, SourceInfo, check_publishable, render
 from .sources import source_info, stopped_at
 from .sources.webindex import PDF
@@ -134,6 +134,7 @@ def run(
     budget: float,
     do_commit: bool,
     from_end: bool = False,
+    sync_every: float | None = None,
 ) -> int:
     from .cli import git, uncommitted
 
@@ -148,6 +149,7 @@ def run(
         todo.reverse()
     print(f"取り出し待ち: {sum(len(p) for _, p in todo)} ページ / {len(todo)} 取得元")
     deadline = time.monotonic() + budget
+    synced = time.monotonic()
     total = 0
     failed = []
     extract.GPU_LOCK_WAIT = 0  # 空いていなければ待たない（Kaggle が優先）
@@ -161,6 +163,15 @@ def run(
                 break
             sid = row["source_id"]
             info = source_info(row, entities)
+            # 取り込みは、書いたページをコミットしてあるときだけ
+            if do_commit and sync_every is not None and time.monotonic() - synced > sync_every:
+                synced = time.monotonic()
+                try:
+                    # ほかの機械が同じ取得元を取り出していれば、ここで取り込んで飛ばす
+                    gitsync.sync(root, "upstream")
+                except gitsync.SyncError as e:
+                    print(f"取り込みと push に失敗した（あとでやり直す）: {e}", file=sys.stderr)
+                paths = pending(root, sid)
             # 1 取得元の途中でも CHUNK を過ぎたら譲れるよう、少しずつ回す
             for i in range(0, len(paths), 20):
                 client = llm()

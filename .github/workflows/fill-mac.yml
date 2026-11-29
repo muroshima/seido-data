@@ -3,9 +3,9 @@
 # 自宅 PC は待ちの前から、Mac は後ろから回す。5 分ごとに取り込み合い、先に取り出された取得元は飛ばす
 name: fill-mac
 
+# 起動は Mac の launchd から scripts/kick.sh fill-mac で行う（21:47・03:47 JST）。GitHub の定期実行は
+# 遅れて Mac を使う時間に始まることがあるので使わない（#145）
 on:
-  schedule:
-    - cron: "47 12,18 * * *" # 21:47・03:47 JST。Mac を使っていない時間
   workflow_dispatch:
 
 permissions:

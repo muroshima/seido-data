@@ -3,6 +3,8 @@
 # GitHub の定期実行は数時間遅れたり飛ばされたりするため。runner は 1 台なので、積んでも後ろに並ぶ。
 #   kick.sh update  12 時間以内に巡回が始まっていなければ起動する
 #   kick.sh fill    fill か update が待ち・実行中なら何もしない。GPU が空いているかは fill 自身が見る
+#   kick.sh fill-mac  21〜5 時台でなければ、または fill-mac が待ち・実行中なら何もしない。runner の
+#                     Mac から呼ぶ。眠っていた Mac が朝に目覚めて起動がずれ込んでも、使う時間に回さない
 # gh が認証済みであること
 set -u
 REPO=${SEIDO_REPO:-muroshima/seido}
@@ -32,8 +34,21 @@ case $1 in
       exit 0
     fi
     ;;
+  fill-mac)
+    hour=$(date +%H)
+    if (( 10#$hour >= 6 && 10#$hour < 21 )); then
+      echo "Mac を使う時間なので見送る"
+      exit 0
+    fi
+    busy=$(gh run list -R $REPO -w fill-mac.yml -L 5 --json status \
+      --jq '.[]|select(.status!="completed")|.status')
+    if [[ -n $busy ]]; then
+      echo "動いている回があるので見送る: $(echo $busy | tr '\n' ' ')"
+      exit 0
+    fi
+    ;;
   *)
-    echo "使い方: kick.sh update|fill" >&2
+    echo "使い方: kick.sh update|fill|fill-mac" >&2
     exit 1
     ;;
 esac

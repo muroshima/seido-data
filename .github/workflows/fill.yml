@@ -37,8 +37,15 @@ jobs:
         env:
           # 抽出は始めてから 120 分まで。残りは次の実行に回す
           SEIDO_EXTRACT_BUDGET: "7200"
-        # 5 分ごとに main を取り込んで push する。ほかの機械が先に取り出した取得元は飛ばす
-        run: uv run seido fill --commit --sync-every 300
+        # 5 分ごとに main を取り込んで push する。ほかの機械が先に取り出した取得元は飛ばす。
+        # 01:00〜03:29 JST に始まった回（遅れて始まった定期実行）は、03:23 の巡回に runner を譲る
+        run: |
+          hm=$(TZ=Asia/Tokyo date +%H%M)
+          if [ "$hm" -ge 0100 ] && [ "$hm" -lt 0330 ]; then
+            echo "$hm JST に始まったので、巡回に譲って見送る"
+            exit 0
+          fi
+          uv run seido fill --commit --sync-every 300
       # 同じページの取り出しがほかの機械とぶつかったら、先に push された方を残す
       - if: ${{ !cancelled() }}
         run: uv run seido sync --prefer upstream

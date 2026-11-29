@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止（私的使用・引用を除く。使用は許可申請制）
 attribution: 八千代市「八千代市 助成・手当て・支援 > 福祉」を加工して作成
 content_sha256: 14ee58b25a50aec402917ec2701ddb870b774710d59955bc147de06022d0c023
-facts_sha256: 7f37dbe882387719e6fc57d040c8e0151e39451b20ba83c0a5b67d5236f8232e
+facts_sha256: 14ee58b25a50aec402917ec2701ddb870b774710d59955bc147de06022d0c023
 ---
 
 # 八千代市障害者自立支援協議会

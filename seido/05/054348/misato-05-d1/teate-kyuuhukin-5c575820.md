@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 美郷町「美郷町 手当・給付金等」を加工して作成
 content_sha256: 1cc931c30507077de656e35a744635f6b6a9ee0ca9ce67b2f44dcb0f7a761f81
-facts_sha256: null
+facts_sha256: 1cc931c30507077de656e35a744635f6b6a9ee0ca9ce67b2f44dcb0f7a761f81
 ---
 
 # 手当・給付金等

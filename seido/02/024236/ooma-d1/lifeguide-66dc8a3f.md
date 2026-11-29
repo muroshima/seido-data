@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 大間町「大間町 子ども医療費の助成」を加工して作成
 content_sha256: ceb390616b8fee460d6e8609445573d0c807f0fe4d38d4c407b1854b446e0ca6
-facts_sha256: null
+facts_sha256: ceb390616b8fee460d6e8609445573d0c807f0fe4d38d4c407b1854b446e0ca6
 ---
 
 # 生活ガイド

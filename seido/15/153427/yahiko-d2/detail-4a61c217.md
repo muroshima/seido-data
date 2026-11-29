@@ -10,9 +10,21 @@ source_updated: null
 license: 不明
 attribution: 弥彦村「弥彦村 支援・手当」を加工して作成
 content_sha256: 360f723e231f6e323b7d718cb249a2da8c4fab47ce939a577e91f1962dcc6a13
-facts_sha256: null
+facts_sha256: 360f723e231f6e323b7d718cb249a2da8c4fab47ce939a577e91f1962dcc6a13
 ---
 
 # 児童手当を10月10日（金曜日）に支給します。
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 対象者
+
+児童
+
+## 支援内容
+
+児童手当
+
+## 期間
+
+令和7年8月～9月

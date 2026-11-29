@@ -10,9 +10,21 @@ source_updated: null
 license: 不明
 attribution: 弥彦村「弥彦村 支援・手当」を加工して作成
 content_sha256: 4f4954e7daae9ede31126341ebbe3de1c681a613f294b3541e0a8b750cafffb4
-facts_sha256: null
+facts_sha256: 4f4954e7daae9ede31126341ebbe3de1c681a613f294b3541e0a8b750cafffb4
 ---
 
 # すこやか弥彦っ子祝金（出産準備金・誕生祝金）
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 対象者
+
+弥彦村に住所あり
+
+## 支援内容
+
+出産準備金・誕生祝金
+
+## 期間
+
+令和6年4月1日から

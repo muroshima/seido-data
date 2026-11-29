@@ -10,9 +10,13 @@ source_updated: null
 license: 不明
 attribution: 美郷町「美郷町 障がい者支援制度」を加工して作成
 content_sha256: 4167ae17b4a8f8b3a189b1b2b855e1fcb43a9528f3c1193136e3386e090d67ca
-facts_sha256: null
+facts_sha256: 4167ae17b4a8f8b3a189b1b2b855e1fcb43a9528f3c1193136e3386e090d67ca
 ---
 
 # 障がい者支援制度
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 支援内容
+
+手当・割引・助成

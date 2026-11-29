@@ -10,9 +10,17 @@ source_updated: null
 license: 不明
 attribution: 士幌町「士幌町 医療費の助成」を加工して作成
 content_sha256: d348e717565792fb7a9bf16d37e36ce73457180f3de9ad9d5e2cfa58404f8cea
-facts_sha256: null
+facts_sha256: d348e717565792fb7a9bf16d37e36ce73457180f3de9ad9d5e2cfa58404f8cea
 ---
 
 # 高齢者の相談に関すること
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 対象者
+
+高齢者
+
+## 問い合わせ
+
+地域包括支援センター

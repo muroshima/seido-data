@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 士幌町「士幌町 医療費の助成」を加工して作成
 content_sha256: a094ee3bf5344a52ed946a9dfe7a5fd5bcbea690aa09e541663debaa5fcf85e1
-facts_sha256: null
+facts_sha256: a094ee3bf5344a52ed946a9dfe7a5fd5bcbea690aa09e541663debaa5fcf85e1
 ---
 
 # 外部サイト一覧

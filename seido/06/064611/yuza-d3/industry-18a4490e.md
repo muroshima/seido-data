@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 遊佐町「遊佐町 助成・支援」を加工して作成
 content_sha256: 698473bf0f85b936037096921cc2f285b0b004fbe742672b5a38d9ea50463ea4
-facts_sha256: null
+facts_sha256: 698473bf0f85b936037096921cc2f285b0b004fbe742672b5a38d9ea50463ea4
 ---
 
 # しごと・産業

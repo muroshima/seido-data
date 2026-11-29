@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 南幌町「南幌町 各種医療費助成」を加工して作成
 content_sha256: 594554bd5deb700680c17023b71c1eadfbdad75fc75a367572efd0aad8d9edcd
-facts_sha256: null
+facts_sha256: 594554bd5deb700680c17023b71c1eadfbdad75fc75a367572efd0aad8d9edcd
 ---
 
 # 南幌町

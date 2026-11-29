@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 丸森町「丸森町 助成・手当」を加工して作成
 content_sha256: 95edea8ba7332dab2b71b094d6071399a5ca1c27b12aafe9b8a32e012aee21e7
-facts_sha256: null
+facts_sha256: 95edea8ba7332dab2b71b094d6071399a5ca1c27b12aafe9b8a32e012aee21e7
 ---
 
 # 土偶

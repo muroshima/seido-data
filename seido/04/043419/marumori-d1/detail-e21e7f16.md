@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 丸森町「丸森町 助成・手当」を加工して作成
 content_sha256: a980e81d0d1f431541b9474dac10ecd7fd95d7db71cacf60c9b25e9e2eda4192
-facts_sha256: null
+facts_sha256: a980e81d0d1f431541b9474dac10ecd7fd95d7db71cacf60c9b25e9e2eda4192
 ---
 
 # 常設展示室について

@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 丸森町「丸森町 助成・手当」を加工して作成
 content_sha256: b3206c61af0dda336af9022f08500d061c6d7e3f68e38f8956f9fd52659dc7f4
-facts_sha256: null
+facts_sha256: b3206c61af0dda336af9022f08500d061c6d7e3f68e38f8956f9fd52659dc7f4
 ---
 
 # 伊達政宗書状

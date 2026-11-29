@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 丸森町「丸森町 助成・手当」を加工して作成
 content_sha256: 9e6ca76337ee68aa635c53cd22e99ac5c8e9b20423415d2a996e163ae1d4e3d6
-facts_sha256: null
+facts_sha256: 9e6ca76337ee68aa635c53cd22e99ac5c8e9b20423415d2a996e163ae1d4e3d6
 ---
 
 # 火縄銃

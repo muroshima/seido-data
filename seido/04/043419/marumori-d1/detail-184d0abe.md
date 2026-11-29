@@ -10,9 +10,17 @@ source_updated: null
 license: 不明
 attribution: 丸森町「丸森町 助成・手当」を加工して作成
 content_sha256: 3d8fedca20893c20a49e4d2657af10f199b3c7b2ae3098a5e2fa57b2b48cf264
-facts_sha256: null
+facts_sha256: 3d8fedca20893c20a49e4d2657af10f199b3c7b2ae3098a5e2fa57b2b48cf264
 ---
 
 # 令和８年度「丸森町生涯学習推進町民のつどい」を開催します。
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 支援内容
+
+各種検定費用を全額助成
+
+## 期間
+
+令和８年度

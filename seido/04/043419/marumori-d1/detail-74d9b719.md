@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 丸森町「丸森町 助成・手当」を加工して作成
 content_sha256: 753520ff95a9ba3f6214d233ab19897a1ab80112da0e59890c7b5e8ef9ef04c3
-facts_sha256: null
+facts_sha256: 753520ff95a9ba3f6214d233ab19897a1ab80112da0e59890c7b5e8ef9ef04c3
 ---
 
 # 第８回丸森町読書感想文を開催します。

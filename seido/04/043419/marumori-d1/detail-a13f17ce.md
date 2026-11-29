@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 丸森町「丸森町 助成・手当」を加工して作成
 content_sha256: 4822a2df475269839d94a4f275038a2b8eaf97039ecbcfc3a829c30871ceb92a
-facts_sha256: null
+facts_sha256: 4822a2df475269839d94a4f275038a2b8eaf97039ecbcfc3a829c30871ceb92a
 ---
 
 # 丸森町の文化財

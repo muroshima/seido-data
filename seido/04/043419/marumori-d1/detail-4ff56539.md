@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 丸森町「丸森町 助成・手当」を加工して作成
 content_sha256: 7577560757a6740cefabfda5ec042b28e50feba2576b75eedf2054903ab39bdb
-facts_sha256: null
+facts_sha256: 7577560757a6740cefabfda5ec042b28e50feba2576b75eedf2054903ab39bdb
 ---
 
 # 弥生土器

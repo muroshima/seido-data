@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 丸森町「丸森町 助成・手当」を加工して作成
 content_sha256: 232b6cce5874b627dd97fb8bc2681e849358cf4b1ed278906069c9cdd4305d0f
-facts_sha256: null
+facts_sha256: 232b6cce5874b627dd97fb8bc2681e849358cf4b1ed278906069c9cdd4305d0f
 ---
 
 # 仙台通宝

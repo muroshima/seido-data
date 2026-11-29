@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 丸森町「丸森町 助成・手当」を加工して作成
 content_sha256: 31c2cbfa38de4f1cee2f62ae94a3147f9c4489a4539888c9f535cffce9e59171
-facts_sha256: null
+facts_sha256: 31c2cbfa38de4f1cee2f62ae94a3147f9c4489a4539888c9f535cffce9e59171
 ---
 
 # 丸森のイチョウと庄吉観音の伝説

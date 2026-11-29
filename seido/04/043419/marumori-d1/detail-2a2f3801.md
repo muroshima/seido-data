@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 丸森町「丸森町 助成・手当」を加工して作成
 content_sha256: 80f43ac221a8586847c4fbdeab07ccb5428bfa339ae755f71ff0654199cc6c11
-facts_sha256: null
+facts_sha256: 80f43ac221a8586847c4fbdeab07ccb5428bfa339ae755f71ff0654199cc6c11
 ---
 
 # 丸森町の観光

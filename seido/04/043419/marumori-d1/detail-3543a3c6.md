@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 丸森町「丸森町 助成・手当」を加工して作成
 content_sha256: 2d8e8c116912abf16335553aa624eceee8228d0522d00571402b30e9900db65c
-facts_sha256: null
+facts_sha256: 2d8e8c116912abf16335553aa624eceee8228d0522d00571402b30e9900db65c
 ---
 
 # 検地帳

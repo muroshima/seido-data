@@ -10,9 +10,25 @@ source_updated: null
 license: 不明
 attribution: 中城村「中城村 助成金・給付金」を加工して作成
 content_sha256: 34c4e18ea59141ffc8b8fff0b9f67e55dfc292fcaccdeb56a95bce8fe51eb36f
-facts_sha256: null
+facts_sha256: 34c4e18ea59141ffc8b8fff0b9f67e55dfc292fcaccdeb56a95bce8fe51eb36f
 ---
 
 # 病児保育事業
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 対象者
+
+保育所入所児童で病中で回復期に至っていない者
+
+## 期間
+
+集団保育が困難な期間
+
+## 利用方法
+
+病院に申込書提出し、医師が利用可能と判断するまで
+
+## 問い合わせ
+
+こども課（電話098-895-2271）

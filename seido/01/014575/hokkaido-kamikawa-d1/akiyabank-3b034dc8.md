@@ -10,9 +10,13 @@ source_updated: null
 license: 不明
 attribution: 上川町「上川町 住宅・土地の助成制度」を加工して作成
 content_sha256: 15b77fb76e7caaf5bdaef9bce710106a37bb1cf28fbd56532054734b952d9054
-facts_sha256: null
+facts_sha256: 15b77fb76e7caaf5bdaef9bce710106a37bb1cf28fbd56532054734b952d9054
 ---
 
 # 上川町空き家・空き地バンク制度
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 利用方法
+
+登録事業者を通じて仲介

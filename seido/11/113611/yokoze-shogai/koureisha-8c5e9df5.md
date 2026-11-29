@@ -10,7 +10,7 @@ source_updated: null
 license: 無断使用・複製・転載・改変を禁止
 attribution: 横瀬町「横瀬町 障がい者福祉」を加工して作成
 content_sha256: c2fa8b1ecd64cce4bf7acc67fbb8e9d4b7cb365d6b52050fc742d7af39d7a1ac
-facts_sha256: a06204dc833717ba46695eea453263ad8ee760dcf7b6090b608aa5a3984c9660
+facts_sha256: c2fa8b1ecd64cce4bf7acc67fbb8e9d4b7cb365d6b52050fc742d7af39d7a1ac
 ---
 
 # 高齢者福祉
@@ -23,8 +23,4 @@ facts_sha256: a06204dc833717ba46695eea453263ad8ee760dcf7b6090b608aa5a3984c9660
 
 ## 支援内容
 
-予防接種
-
-## 期間
-
-令和8年度
+健康・医療・介護

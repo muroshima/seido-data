@@ -10,7 +10,7 @@ source_updated: null
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 各種助成・給付制度（障がい）」を加工して作成
 content_sha256: ef9e1dfac14fb9c186b61c98a37fa1123a540fff035da6375269743ddf34c388
-facts_sha256: 0dc17d6b61d216cf2cee21bcf63940b103052a549a24ce1281260153191143e1
+facts_sha256: ef9e1dfac14fb9c186b61c98a37fa1123a540fff035da6375269743ddf34c388
 ---
 
 # グループホーム等利用者助成金の支給

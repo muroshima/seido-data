@@ -10,7 +10,7 @@ source_updated: null
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 各種助成・給付制度（障がい）」を加工して作成
 content_sha256: 9a51c76c7300a84e5dee18362c3a20f00d95b3b710f57d17a0c6b6ffcdb5a616
-facts_sha256: 0b273c3ec19c76c46b17b91031cf0443346e1c91dd775bf11cdc62b473bcfecd
+facts_sha256: 9a51c76c7300a84e5dee18362c3a20f00d95b3b710f57d17a0c6b6ffcdb5a616
 ---
 
 # 自動車改造費の助成

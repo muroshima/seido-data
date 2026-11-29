@@ -10,7 +10,7 @@ source_updated: null
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 各種助成・給付制度（障がい）」を加工して作成
 content_sha256: dd201392ac0ab531ac4fb550d220b7c1c47df7bd2830166319e587627f14a36e
-facts_sha256: 903fd61630d1768e1874f3a233c6062bdf437be50ab07ffa9d12440d3f508e81
+facts_sha256: dd201392ac0ab531ac4fb550d220b7c1c47df7bd2830166319e587627f14a36e
 ---
 
 # 障がい者施設等通所者交通費の助成について

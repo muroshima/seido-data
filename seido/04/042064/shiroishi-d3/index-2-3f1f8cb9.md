@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 白石市「白石市 保険・年金・給付金」を加工して作成
 content_sha256: 88fc2788619fd195e5cd095d414d715a105f7a5c72053e953d5935e0cebcb989
-facts_sha256: null
+facts_sha256: 88fc2788619fd195e5cd095d414d715a105f7a5c72053e953d5935e0cebcb989
 ---
 
 # 保険・年金・給付金

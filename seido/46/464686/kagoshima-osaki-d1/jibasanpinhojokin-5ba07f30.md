@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 大崎町「大崎町 助成・手当」を加工して作成
 content_sha256: d60aa1556dba54cc5ba98411ffc9693c7194e6ed899d66cd0e5d3f7cbe931270
-facts_sha256: null
+facts_sha256: d60aa1556dba54cc5ba98411ffc9693c7194e6ed899d66cd0e5d3f7cbe931270
 ---
 
 # 地場産品創出等支援事業補助金

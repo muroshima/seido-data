@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 大崎町「大崎町 助成・手当」を加工して作成
 content_sha256: ba921e41601b45b5f305ce25ec5dc136e733bd44f69901f0cda0837bc7128036
-facts_sha256: null
+facts_sha256: ba921e41601b45b5f305ce25ec5dc136e733bd44f69901f0cda0837bc7128036
 ---
 
 # 大崎町人材育成補助金（産業育成）について

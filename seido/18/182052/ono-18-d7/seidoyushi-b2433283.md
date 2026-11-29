@@ -10,9 +10,25 @@ source_updated: null
 license: 不明
 attribution: 大野市「大野市 補助金・融資」を加工して作成
 content_sha256: 6f55703cb626987a4bf16daad46f21d9aefcb3b91cd34e001bb6e46f41ef6efe
-facts_sha256: null
+facts_sha256: 6f55703cb626987a4bf16daad46f21d9aefcb3b91cd34e001bb6e46f41ef6efe
 ---
 
 # 中小企業資金融資制度
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 対象者
+
+市内1年以上同一事業営む中小企業者
+
+## 期間
+
+7年以内（据置1年含む）
+
+## 利用方法
+
+市内金融機関に相談
+
+## 問い合わせ
+
+産業政策課（電話：0779-64-4816）

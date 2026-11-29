@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 湧別町「湧別町 補助･助成･支援」を加工して作成
 content_sha256: 6113e422044d7dab589db52818816a4872a428059349972420395887d30c76a4
-facts_sha256: null
+facts_sha256: 6113e422044d7dab589db52818816a4872a428059349972420395887d30c76a4
 ---
 
 # 町営住宅（湧別地区一覧）

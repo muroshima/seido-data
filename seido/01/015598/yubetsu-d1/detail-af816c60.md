@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 湧別町「湧別町 補助･助成･支援」を加工して作成
 content_sha256: e786a39bc7dd9a9099febdcfb93a033911ffecdbad8fd1214bb48297b54d9444
-facts_sha256: null
+facts_sha256: e786a39bc7dd9a9099febdcfb93a033911ffecdbad8fd1214bb48297b54d9444
 ---
 
 # 上湧別廃棄物処理場（燃やさないごみ・粗大ごみ）

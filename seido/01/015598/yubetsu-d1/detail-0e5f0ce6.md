@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 湧別町「湧別町 補助･助成･支援」を加工して作成
 content_sha256: 1ed1bd8562b60e805243f0fb8759b13ecffdec7b8bde42f817575bdad088dcf7
-facts_sha256: null
+facts_sha256: 1ed1bd8562b60e805243f0fb8759b13ecffdec7b8bde42f817575bdad088dcf7
 ---
 
 # 防災情報リンク集

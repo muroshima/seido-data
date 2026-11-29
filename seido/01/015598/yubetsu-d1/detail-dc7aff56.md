@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 湧別町「湧別町 補助･助成･支援」を加工して作成
 content_sha256: 4cb6ad2ef18d158e2b505f6154fd4046620a48884948876e3fc595858e07bf32
-facts_sha256: null
+facts_sha256: 4cb6ad2ef18d158e2b505f6154fd4046620a48884948876e3fc595858e07bf32
 ---
 
 # 津波

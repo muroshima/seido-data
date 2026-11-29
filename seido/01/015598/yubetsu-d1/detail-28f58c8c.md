@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 湧別町「湧別町 補助･助成･支援」を加工して作成
 content_sha256: 657b7f03fb8134106c33bbdae717cb4c3e8dae1281f9a8d60f05551aa0cc135c
-facts_sha256: null
+facts_sha256: 657b7f03fb8134106c33bbdae717cb4c3e8dae1281f9a8d60f05551aa0cc135c
 ---
 
 # ごみの分け方・出し方

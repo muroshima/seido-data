@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 湧別町「湧別町 補助･助成･支援」を加工して作成
 content_sha256: f9900fb9210994588e1379b194632efd6a55b6a294c9c9e0be0b7b46dd83e7ae
-facts_sha256: null
+facts_sha256: f9900fb9210994588e1379b194632efd6a55b6a294c9c9e0be0b7b46dd83e7ae
 ---
 
 # 防災計画・防災会議

@@ -10,9 +10,17 @@ source_updated: null
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 04352c6ca6cc03649d9d8f4e8422ff8f040bb0c89ccf3c2ca3f62dc52e78e54e
-facts_sha256: null
+facts_sha256: 04352c6ca6cc03649d9d8f4e8422ff8f040bb0c89ccf3c2ca3f62dc52e78e54e
 ---
 
 # メードインふくしまロボットカタログ「ふくロボ」（２０２６年度版）について
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 期間
+
+2026年度版
+
+## 問い合わせ
+
+福島県商工労働部次世代産業課

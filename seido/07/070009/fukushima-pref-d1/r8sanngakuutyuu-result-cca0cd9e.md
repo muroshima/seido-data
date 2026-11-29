@@ -10,9 +10,21 @@ source_updated: null
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: efae10ed46b18fdb6948723e798ef7922cd4f124bdbb6afc85e164433f19adba
-facts_sha256: null
+facts_sha256: efae10ed46b18fdb6948723e798ef7922cd4f124bdbb6afc85e164433f19adba
 ---
 
 # 令和８年度産学連携宇宙研究開発支援事業費補助金の採択状況について
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 支援内容
+
+月惑星探査運用技術の地上検証実験基盤構築
+
+## 期間
+
+令和８年度
+
+## 問い合わせ
+
+福島県商工労働部次世代産業課

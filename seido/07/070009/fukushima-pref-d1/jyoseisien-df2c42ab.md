@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 3cefc4656e65c93cc015bbcca65510eba3343a0a1d1271e12e43ba892089e47c
-facts_sha256: null
+facts_sha256: 3cefc4656e65c93cc015bbcca65510eba3343a0a1d1271e12e43ba892089e47c
 ---
 
 # 県民向け助成・支援制度一覧について

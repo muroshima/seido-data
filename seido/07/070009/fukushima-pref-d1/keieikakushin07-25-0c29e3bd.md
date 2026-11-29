@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: dc220a39d971be3b2fa923d28507067dc1e2101d2b9fea1e317b18372267bb16
-facts_sha256: null
+facts_sha256: dc220a39d971be3b2fa923d28507067dc1e2101d2b9fea1e317b18372267bb16
 ---
 
 # 経営革新計画平成２５年度承認企業

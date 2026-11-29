@@ -10,7 +10,7 @@ source_updated: null
 license: 無断転載を禁止
 attribution: 町田市「障がい者の医療費助成」を加工して作成
 content_sha256: 5ccf70a4f14bd56e6908cca1ada5cf9827cb94c0dd610dbddefe46f65cc22e5c
-facts_sha256: 6227aa0db4a5daddcc7cc901e67fbb9f5eafb582de70832775bead10d7a6cb3b
+facts_sha256: 5ccf70a4f14bd56e6908cca1ada5cf9827cb94c0dd610dbddefe46f65cc22e5c
 ---
 
 # 心身障害者（児）医療費助成制度（マル障）
@@ -23,12 +23,16 @@ facts_sha256: 6227aa0db4a5daddcc7cc901e67fbb9f5eafb582de70832775bead10d7a6cb3b
 
 ## 支援内容
 
-医療費の自己負担額を助成
+医療費（保険診療分）の自己負担額を一部または全額助成
 
 ## 期間
 
 毎年9月更新
 
+## 利用方法
+
+医療機関で受給者証提示または払戻し申請
+
 ## 問い合わせ
 
-障がい福祉課
+障がい福祉課（電話042-724-2148）

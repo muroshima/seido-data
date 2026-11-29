@@ -10,9 +10,17 @@ source_updated: null
 license: 不明
 attribution: '川内村「川内村 #補助金」を加工して作成'
 content_sha256: c91c28652f28d10ffbb0b282c0c755bd26c08aec4926f5bab7b9e5a156f6cf9a
-facts_sha256: null
+facts_sha256: c91c28652f28d10ffbb0b282c0c755bd26c08aec4926f5bab7b9e5a156f6cf9a
 ---
 
 # 「補助金」の検索結果
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 対象者
+
+高等学校1〜3年生
+
+## 期間
+
+3年間

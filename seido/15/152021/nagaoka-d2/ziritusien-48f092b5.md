@@ -10,9 +10,25 @@ source_updated: null
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 44fefb0f6fde2be4b0e7507b74f2196a4fcd0e6a37e117c4defb93d8c99cd3e3
-facts_sha256: null
+facts_sha256: 44fefb0f6fde2be4b0e7507b74f2196a4fcd0e6a37e117c4defb93d8c99cd3e3
 ---
 
 # 自立支援医療（精神通院）
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 対象者
+
+精神疾患の外来通院をしている者
+
+## 支援内容
+
+医療費の自己負担額が10％
+
+## 期間
+
+1年間
+
+## 問い合わせ
+
+福祉課医療費助成係

@@ -10,9 +10,17 @@ source_updated: null
 license: 不明
 attribution: 軽米町「軽米町 手続き助成」を加工して作成
 content_sha256: f091023e7d9f49447d9c58c2fd9ff5b28b90c9b6c7ff444dedf62f3b6d22e91f
-facts_sha256: null
+facts_sha256: f091023e7d9f49447d9c58c2fd9ff5b28b90c9b6c7ff444dedf62f3b6d22e91f
 ---
 
 # 児童手当認定請求書
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 支援内容
+
+児童手当の認定
+
+## 問い合わせ
+
+健康福祉課

@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 0b130d8d0270d9929b11ffb4c878da650dbcfc3c0e13db6294169d71ccb7d241
-facts_sha256: null
+facts_sha256: 0b130d8d0270d9929b11ffb4c878da650dbcfc3c0e13db6294169d71ccb7d241
 ---
 
 # 新着一覧

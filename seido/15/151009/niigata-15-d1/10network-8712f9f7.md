@@ -10,9 +10,17 @@ source_updated: null
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 2684e5942a75e5fadc9c4da965044221ba7a7ab21a38bd418a95ab69ffa5fee5
-facts_sha256: null
+facts_sha256: 2684e5942a75e5fadc9c4da965044221ba7a7ab21a38bd418a95ab69ffa5fee5
 ---
 
 # 10.ビジネスのネットワークを拡げたい
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 支援内容
+
+異業種連携事業への補助金
+
+## 問い合わせ
+
+食と花の推進課

@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 座間味村「座間味村 給付金等」を加工して作成
 content_sha256: c47104ba5d6da64e535a6d1c595fd0bffce794e1e861ba3b63ab27f9404a3f61
-facts_sha256: null
+facts_sha256: c47104ba5d6da64e535a6d1c595fd0bffce794e1e861ba3b63ab27f9404a3f61
 ---
 
 # 各種証明書交付

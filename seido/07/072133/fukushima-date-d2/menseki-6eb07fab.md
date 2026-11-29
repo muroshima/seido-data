@@ -10,9 +10,13 @@ source_updated: null
 license: 不明
 attribution: 伊達市「伊達市 各種給付・助成制度」を加工して作成
 content_sha256: 89e899cc4445ba53aa177d79019f6ee4db8d85de1ce40ae7998bd4fcaaebdf6a
-facts_sha256: null
+facts_sha256: 89e899cc4445ba53aa177d79019f6ee4db8d85de1ce40ae7998bd4fcaaebdf6a
 ---
 
 # 免責事項について
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 問い合わせ
+
+秘書広報課 広報広聴係（電話：024-575-1113）

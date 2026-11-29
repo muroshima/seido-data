@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 天栄村「天栄村 補助金・助成金・給付金等」を加工して作成
 content_sha256: 649358b3ad3f1c9fd2f796c5d6951fa61ed24f2a4c68304708eb25a08e6f605c
-facts_sha256: null
+facts_sha256: 649358b3ad3f1c9fd2f796c5d6951fa61ed24f2a4c68304708eb25a08e6f605c
 ---
 
 # サイトマップ

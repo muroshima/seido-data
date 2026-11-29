@@ -10,9 +10,21 @@ source_updated: null
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: e379411e329dbc12df7441254e0fb392b0f19c0aefdcf2b6aaff209eef9a56d6
-facts_sha256: null
+facts_sha256: e379411e329dbc12df7441254e0fb392b0f19c0aefdcf2b6aaff209eef9a56d6
 ---
 
 # 長岡市子ども・子育て会議 開催状況（平成28年度）
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 支援内容
+
+子育て支援施策の検討
+
+## 期間
+
+平成28年度
+
+## 問い合わせ
+
+子ども政策課

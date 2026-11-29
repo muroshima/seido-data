@@ -10,9 +10,17 @@ source_updated: null
 license: 不明
 attribution: 長岡市「長岡市 医療費給付」を加工して作成
 content_sha256: 1e233c3965e1c5f8d45bdec0513147ee13e3fbfe586fcf9181567a0930fdc25a
-facts_sha256: null
+facts_sha256: 1e233c3965e1c5f8d45bdec0513147ee13e3fbfe586fcf9181567a0930fdc25a
 ---
 
 # 出産育児一時金
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 支援内容
+
+出産時に50万円支給（特定条件で48万8千円）
+
+## 期間
+
+出生届出時（出産後2年以内）

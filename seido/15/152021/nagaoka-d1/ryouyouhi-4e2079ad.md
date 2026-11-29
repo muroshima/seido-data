@@ -10,9 +10,21 @@ source_updated: null
 license: 不明
 attribution: 長岡市「長岡市 医療費給付」を加工して作成
 content_sha256: a14e320fa31db78fc714d2fb9e04d18b37849cb982fe2e98ac001db1f2858c40
-facts_sha256: null
+facts_sha256: a14e320fa31db78fc714d2fb9e04d18b37849cb982fe2e98ac001db1f2858c40
 ---
 
 # 療養費
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 対象者
+
+国民健康保険加入者
+
+## 期間
+
+治療費支払日から2年以内
+
+## 問い合わせ
+
+アオーレ長岡健康保険窓口または各支所

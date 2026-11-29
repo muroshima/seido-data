@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 岐阜県「岐阜県 補助金・優遇制度情報」を加工して作成
 content_sha256: a1db70e473a79de9767ed351298b8c84859ae4ec3bd9753673ff3db44694b58a
-facts_sha256: null
+facts_sha256: a1db70e473a79de9767ed351298b8c84859ae4ec3bd9753673ff3db44694b58a
 ---
 
 # 補助金・優遇制度

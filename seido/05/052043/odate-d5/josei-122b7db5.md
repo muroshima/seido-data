@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 大館市「大館市 任意予防接種費用の一部を助成します」を加工して作成
 content_sha256: 07c17a36d2f9fad8e9a61a981cfa97daf1c83aca22a58896047b6de1c27c99d3
-facts_sha256: null
+facts_sha256: 07c17a36d2f9fad8e9a61a981cfa97daf1c83aca22a58896047b6de1c27c99d3
 ---
 
 # 任意予防接種費用の一部を助成します

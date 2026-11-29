@@ -10,9 +10,13 @@ source_updated: null
 license: 不明
 attribution: 上越市「上越市 医療費助成」を加工して作成
 content_sha256: 0a8b48b6a5bcba9002cb34c804a3492cea8ded563e4b2a5379229756fcd295c1
-facts_sha256: null
+facts_sha256: 0a8b48b6a5bcba9002cb34c804a3492cea8ded563e4b2a5379229756fcd295c1
 ---
 
 # 庁舎案内
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 問い合わせ
+
+各総合事務所に電話またはフォームで問い合わせ可能

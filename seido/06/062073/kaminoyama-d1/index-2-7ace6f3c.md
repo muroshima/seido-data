@@ -10,9 +10,17 @@ source_updated: null
 license: 不明
 attribution: 上山市「上山市 補助金」を加工して作成
 content_sha256: 915e33421b5d40369c55aacd55ddc9aca05b5b66ec3b8611070eab8a23f4d2ca
-facts_sha256: null
+facts_sha256: 915e33421b5d40369c55aacd55ddc9aca05b5b66ec3b8611070eab8a23f4d2ca
 ---
 
 # 事業者のみなさまへ
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 対象者
+
+事業者
+
+## 期間
+
+2026年11月

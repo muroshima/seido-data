@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 蓬田村「蓬田村 サービスの利用料・減免制度について」を加工して作成
 content_sha256: 762f7873d6011bbe88550ffc8d71e3cdf1b2a9c746d9816c89721251534dd666
-facts_sha256: null
+facts_sha256: 762f7873d6011bbe88550ffc8d71e3cdf1b2a9c746d9816c89721251534dd666
 ---
 
 # サイトマップ

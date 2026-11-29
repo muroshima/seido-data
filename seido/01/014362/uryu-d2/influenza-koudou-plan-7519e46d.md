@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 雨竜町「雨竜町 医療 救急医療費助成検診・予防接種感染症・特定疾患医療機関情報」を加工して作成
 content_sha256: 353a9c02cda7553de58b2f48a48bfce7f3dea583b8dc76cf60a0bd9d54715191
-facts_sha256: null
+facts_sha256: 353a9c02cda7553de58b2f48a48bfce7f3dea583b8dc76cf60a0bd9d54715191
 ---
 
 # 雨竜町新型インフルエンザ等対策行動計画

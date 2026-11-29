@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 伊達市「伊達市 助成・補助」を加工して作成
 content_sha256: bd8c5869b44bbd94e28c20178ad7c228b5c94aa15f4f1f9a53fb5f10b7fc651e
-facts_sha256: null
+facts_sha256: bd8c5869b44bbd94e28c20178ad7c228b5c94aa15f4f1f9a53fb5f10b7fc651e
 ---
 
 # このホームページについて

@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 亘理町「亘理町 助成・手当」を加工して作成
 content_sha256: 87afa7b45adbd3404b792da989e9f1a4fda78d2e81a7afa490a83febba0333f2
-facts_sha256: null
+facts_sha256: 87afa7b45adbd3404b792da989e9f1a4fda78d2e81a7afa490a83febba0333f2
 ---
 
 # 亘理町内の感染状況

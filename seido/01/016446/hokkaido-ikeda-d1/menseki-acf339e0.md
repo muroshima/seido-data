@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 池田町「池田町 児童手当・こどものための助成」を加工して作成
 content_sha256: 6c4a46c5fd0f4735e078a59e5844427f88bffd20d47c4107f87146dc0ab3fa1b
-facts_sha256: null
+facts_sha256: 6c4a46c5fd0f4735e078a59e5844427f88bffd20d47c4107f87146dc0ab3fa1b
 ---
 
 # 池田町役場 免責事項

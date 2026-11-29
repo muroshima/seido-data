@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 本宮市「本宮市 手当・助成」を加工して作成
 content_sha256: a11870f6d64002c221b3be9f6b3a5d97f61eee1792bb1e8faba0b44d05ebd113
-facts_sha256: null
+facts_sha256: a11870f6d64002c221b3be9f6b3a5d97f61eee1792bb1e8faba0b44d05ebd113
 ---
 
 # 本宮市工業等団地のご案内について

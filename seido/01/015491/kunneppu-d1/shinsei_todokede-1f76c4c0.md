@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 訓子府町「訓子府町 助成金・補助金・制度・手当 子どもの支援」を加工して作成
 content_sha256: 21ac8d76c48f4d9779a9ed113ed47ab8d598d28c7cc3b9d4b639d571df7b6ab6
-facts_sha256: null
+facts_sha256: 21ac8d76c48f4d9779a9ed113ed47ab8d598d28c7cc3b9d4b639d571df7b6ab6
 ---
 
 # 申請・届出

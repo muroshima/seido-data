@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 訓子府町「訓子府町 助成金・補助金・制度・手当 子どもの支援」を加工して作成
 content_sha256: 48a16e4e6ec6bf55403ab3cbc80e56b991b2fb5dd6e38b7e0924c70305efe75e
-facts_sha256: null
+facts_sha256: 48a16e4e6ec6bf55403ab3cbc80e56b991b2fb5dd6e38b7e0924c70305efe75e
 ---
 
 # 引越し・住まい

@@ -10,9 +10,21 @@ source_updated: null
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: c97aee267831409a585173b53dbde26c7fe79bfcf9f36743b217365cfbf1b3f4
-facts_sha256: null
+facts_sha256: c97aee267831409a585173b53dbde26c7fe79bfcf9f36743b217365cfbf1b3f4
 ---
 
 # 妊婦歯科健康診査
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 対象者
+
+妊娠32週までの中経過の妊婦
+
+## 期間
+
+妊娠中
+
+## 利用方法
+
+母子手帳交付時に受診券を交付

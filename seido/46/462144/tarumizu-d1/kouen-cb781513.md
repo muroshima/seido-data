@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 2db6888e7fa2b68111db7eaf1dc802d25f9c3237bc19aada750682bbc8c710c6
-facts_sha256: null
+facts_sha256: 2db6888e7fa2b68111db7eaf1dc802d25f9c3237bc19aada750682bbc8c710c6
 ---
 
 # 今村総合病院講演会

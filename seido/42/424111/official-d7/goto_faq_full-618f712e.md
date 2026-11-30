@@ -9,7 +9,7 @@ source_id: goto_faq_full-618f712e
 source_updated: null
 license: 不明
 attribution: 新上五島町「新上五島町 町税の減免について」を加工して作成
-content_sha256: 8100ecb1a3789dc9f9049bc7b859e0832a3a7790ab658e049fa6302d68e56290
+content_sha256: f8fa23b7732956048f40d9f25d2e1ed5d45a4a0cab11be90258c4abdbbd712a1
 facts_sha256: null
 ---
 

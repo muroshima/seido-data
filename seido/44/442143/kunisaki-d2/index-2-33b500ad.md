@@ -10,9 +10,17 @@ source_updated: null
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: a20aaf4f2b83a6d40d505e2cd9820f35a2ac9cb9087f53baf289d53c3be8c09e
-facts_sha256: null
+facts_sha256: a20aaf4f2b83a6d40d505e2cd9820f35a2ac9cb9087f53baf289d53c3be8c09e
 ---
 
 # 補助金・助成金
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 支援内容
+
+設備投資に対する税制優遇
+
+## 期間
+
+2026年11月16日更新

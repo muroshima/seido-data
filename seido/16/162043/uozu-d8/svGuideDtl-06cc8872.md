@@ -9,7 +9,7 @@ source_id: svGuideDtl-06cc8872
 source_updated: null
 license: 不明
 attribution: 魚津市「魚津市 骨髄バンクドナー支援助成事業のご案内」を加工して作成
-content_sha256: dbf8ca263969dbd0f434984823d04339c16311876074c816c3283d473b7c674c
+content_sha256: 825c6639ef5aea9416359a0296ad9b694c7be1437da3bbdc479112acec011575
 facts_sha256: dbf8ca263969dbd0f434984823d04339c16311876074c816c3283d473b7c674c
 ---
 

@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 香川県「香川県 医療費適正化」を加工して作成
 content_sha256: 569373272ebeeab3bd7870d397ec86294439f2ce307177f043f123500ff582e1
-facts_sha256: null
+facts_sha256: 569373272ebeeab3bd7870d397ec86294439f2ce307177f043f123500ff582e1
 ---
 
 # 医療費適正化

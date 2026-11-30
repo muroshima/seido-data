@@ -9,7 +9,7 @@ source_id: r1uneikyougikai01-d9506925
 source_updated: null
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 高齢者福祉・介護保険」を加工して作成
-content_sha256: 9026ebcace529dab9d8d38d33cf2d33d141939800912af0546f28c072b9d5c20
+content_sha256: 340c2032e68ec890fb2615d9013a151d66302e4964190f713302ed5729d61a4f
 facts_sha256: 9026ebcace529dab9d8d38d33cf2d33d141939800912af0546f28c072b9d5c20
 ---
 

@@ -9,7 +9,7 @@ source_id: kinkyutsuho-814e84cb
 source_updated: null
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 高齢者生活支援」を加工して作成
-content_sha256: 73bfd42d63db234f72092d94f49bcfa347cccb23570f7b0fe2f4886398f7265f
+content_sha256: c8f6d8e2bc7c80d6eae94ef633e338db5ac08741c0fe1d8c8d50039bbc759df9
 facts_sha256: 73bfd42d63db234f72092d94f49bcfa347cccb23570f7b0fe2f4886398f7265f
 ---
 

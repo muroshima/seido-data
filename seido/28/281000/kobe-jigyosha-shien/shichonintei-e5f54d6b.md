@@ -9,7 +9,7 @@ source_id: shichonintei-e5f54d6b
 source_updated: null
 license: 政府標準利用規約（第2.0版）準拠（CC BY 4.0互換）
 attribution: 神戸市「神戸市 事業者向け支援」を加工して作成
-content_sha256: ab7483ae8b8cc9c4a8e9ccec0c3dcf2702ca16cb25f4d7f20fae2dcdad704303
+content_sha256: f7e39b56fb34d7f3703f776ff6353ae4d4b2915bbc103b77f1b39fd52e8e6683
 facts_sha256: ab7483ae8b8cc9c4a8e9ccec0c3dcf2702ca16cb25f4d7f20fae2dcdad704303
 ---
 

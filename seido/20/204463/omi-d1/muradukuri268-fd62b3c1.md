@@ -10,9 +10,13 @@ source_updated: null
 license: 不明
 attribution: 麻績村「麻績村 手当・補助金」を加工して作成
 content_sha256: f74565bd237b88772aeaf8f3c306ced17f4165624adef28f89793a0480defc67
-facts_sha256: null
+facts_sha256: f74565bd237b88772aeaf8f3c306ced17f4165624adef28f89793a0480defc67
 ---
 
 # 麻績村補助事業情報
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 利用方法
+
+各担当課までお問い合わせ

@@ -9,7 +9,7 @@ source_id: ryokuka_hojyo_seido-c6ea70d7
 source_updated: null
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 商工業・企業情報」を加工して作成
-content_sha256: 8219184ff584e3614d93f16d40b4ab4889fb369b24b9582522edcf77644376c0
+content_sha256: c01f086865216855165b4077decf75021bffcb34856ba998bde806bbf1fc20bf
 facts_sha256: 8219184ff584e3614d93f16d40b4ab4889fb369b24b9582522edcf77644376c0
 ---
 

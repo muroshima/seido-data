@@ -10,9 +10,17 @@ source_updated: null
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: da3037aa2fa72ccbf22d0629c1ec664f6849823b75d8e68dc2bdbc8827d3e763
-facts_sha256: null
+facts_sha256: da3037aa2fa72ccbf22d0629c1ec664f6849823b75d8e68dc2bdbc8827d3e763
 ---
 
 # 令和8年度（2026年度）松山市こども食堂支援事業補助金
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 対象者
+
+こども食堂運営団体
+
+## 期間
+
+2026年4月1日～2027年3月31日

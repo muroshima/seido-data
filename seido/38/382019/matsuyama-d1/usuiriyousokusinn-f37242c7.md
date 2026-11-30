@@ -10,9 +10,25 @@ source_updated: null
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: f2dab9f8bc1b684fc470d2e70870dd735b668f4e17e33f91bc132dba8a56214d
-facts_sha256: null
+facts_sha256: f2dab9f8bc1b684fc470d2e70870dd735b668f4e17e33f91bc132dba8a56214d
 ---
 
 # 雨水利用促進助成制度
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 対象者
+
+一般
+
+## 期間
+
+2026年度終了
+
+## 利用方法
+
+小規模・中大規模で手続き異なる
+
+## 問い合わせ
+
+水資源対策課

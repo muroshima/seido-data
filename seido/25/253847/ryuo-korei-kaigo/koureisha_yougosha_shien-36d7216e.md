@@ -9,7 +9,7 @@ source_id: koureisha_yougosha_shien-36d7216e
 source_updated: null
 license: 無断使用・転載・二次利用を禁止
 attribution: 竜王町「竜王町 高齢・介護」を加工して作成
-content_sha256: 85dd1703cdc5e5ef8692eddd3ae0d8ae518c14476d28d47471d695d73ddd91dd
+content_sha256: b587da99a175998d04b58ee9aa6318d23e7e47c6f6e8008858e087c25abc751d
 facts_sha256: 85dd1703cdc5e5ef8692eddd3ae0d8ae518c14476d28d47471d695d73ddd91dd
 ---
 

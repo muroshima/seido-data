@@ -9,7 +9,7 @@ source_id: koureisha_songen_keihatsu-55a5a1ff
 source_updated: null
 license: 無断使用・転載・二次利用を禁止
 attribution: 竜王町「竜王町 高齢・介護」を加工して作成
-content_sha256: 172bfc607edc206f12013d004eac00c8e7f3799eaf011480d13efd0bee2e8b7f
+content_sha256: 5bfc2aff738d9dc10b5d77e0af58ed3eae334fbe95449f756902e4e82a86d9ec
 facts_sha256: 172bfc607edc206f12013d004eac00c8e7f3799eaf011480d13efd0bee2e8b7f
 ---
 

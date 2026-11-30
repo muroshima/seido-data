@@ -9,7 +9,7 @@ source_id: nyuin-shokuji-3d33835f
 source_updated: null
 license: 不明
 attribution: 長岡市「長岡市 医療費給付」を加工して作成
-content_sha256: 0b0fdf3d1330564e265ba8c4e9caa89dec2d6473955b7a7dccc314537aed0aef
+content_sha256: 7ddb2dac948a85abace9a492eb60e6727176ab93ba01cea2cc4b1ce8a7efba6d
 facts_sha256: 0b0fdf3d1330564e265ba8c4e9caa89dec2d6473955b7a7dccc314537aed0aef
 ---
 

@@ -9,7 +9,7 @@ source_id: isouhi-cbcd7f12
 source_updated: null
 license: 不明
 attribution: 長岡市「長岡市 医療費給付」を加工して作成
-content_sha256: 38328b60b63023353710d68e08d523474fae196f7bdf3eac815a5300d9676864
+content_sha256: 8050513a45b7ce170fde23884b0f36bc21442c891ef7ac84e59079fa315e1adb
 facts_sha256: 38328b60b63023353710d68e08d523474fae196f7bdf3eac815a5300d9676864
 ---
 

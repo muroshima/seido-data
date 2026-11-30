@@ -9,7 +9,7 @@ source_id: ichijikin-c093bb88
 source_updated: null
 license: 不明
 attribution: 長岡市「長岡市 医療費給付」を加工して作成
-content_sha256: 1e233c3965e1c5f8d45bdec0513147ee13e3fbfe586fcf9181567a0930fdc25a
+content_sha256: 23a124ae7800374b9098c397ae31c2b6e6a53247683d40b0869041672c6e5fe3
 facts_sha256: 1e233c3965e1c5f8d45bdec0513147ee13e3fbfe586fcf9181567a0930fdc25a
 ---
 

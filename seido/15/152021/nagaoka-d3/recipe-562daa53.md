@@ -9,7 +9,7 @@ source_id: recipe-562daa53
 source_updated: null
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
-content_sha256: 505b750291c60dd7d03c0397fca60ebd1938b0bbf58567319ecabeac8b65e9f7
+content_sha256: f58048e350d7d66cc60ccf8c749089da8197fe2430b00abe2d9bc80a5aa657f3
 facts_sha256: 505b750291c60dd7d03c0397fca60ebd1938b0bbf58567319ecabeac8b65e9f7
 ---
 

@@ -9,7 +9,7 @@ source_id: h29riyou-e7ff252e
 source_updated: null
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
-content_sha256: 3923975739d17693c516036530b756a3d65f78b97a04d1038b9f530a8d37d1b7
+content_sha256: 762c2cd3a1c050c3f2828b2eebae3cf23553ea878ae2b4e8392802e92941e8af
 facts_sha256: 3923975739d17693c516036530b756a3d65f78b97a04d1038b9f530a8d37d1b7
 ---
 

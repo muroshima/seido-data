@@ -9,7 +9,7 @@ source_id: hitorioya-d2de116d
 source_updated: null
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
-content_sha256: e04a39b5c603d2528580ff6aa916e0fc1ee673e6f56355281c59a4e0148e027c
+content_sha256: baf018b49286a46762fe68b35a6e6190d2c98facd4c4836b4c37220337e9b134
 facts_sha256: e04a39b5c603d2528580ff6aa916e0fc1ee673e6f56355281c59a4e0148e027c
 ---
 

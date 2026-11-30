@@ -9,7 +9,7 @@ source_id: kigyoushien_portal-d2f24415
 source_updated: null
 license: 無断転載を禁止（転載は担当課の承認が必要）
 attribution: 埼玉県「埼玉県 中小企業支援」を加工して作成
-content_sha256: 7ef710f4d379fb16d7e4ab29249340b688a2cb8812ce28caf3c6ed4de67edf5d
+content_sha256: 4c4397e9ff1b79ce0a8c7326ea5104192956126abbf0a43b8f0cb8ad6a302642
 facts_sha256: 7ef710f4d379fb16d7e4ab29249340b688a2cb8812ce28caf3c6ed4de67edf5d
 ---
 

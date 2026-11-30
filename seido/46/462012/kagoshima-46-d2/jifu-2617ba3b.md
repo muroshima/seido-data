@@ -10,9 +10,13 @@ source_updated: null
 license: 不明
 attribution: 鹿児島市「鹿児島市 子育て支援の手当・助成」を加工して作成
 content_sha256: 22c1b36e3e4e03ea6b6503be559c47775cacad204bf31b88aede807beb7db001
-facts_sha256: null
+facts_sha256: 22c1b36e3e4e03ea6b6503be559c47775cacad204bf31b88aede807beb7db001
 ---
 
 # 児童扶養手当の制度改正について【令和6年11月分から（令和7年1月支払い）】
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 期間
+
+令和6年11月分から適用

@@ -10,9 +10,25 @@ source_updated: null
 license: 不明
 attribution: 鹿児島市「鹿児島市 子育て支援の手当・助成」を加工して作成
 content_sha256: 54cb76d995efdec0ab4e1a1dfac3ab7db351286dc528a1fcf3178c3dc6f8202d
-facts_sha256: null
+facts_sha256: 54cb76d995efdec0ab4e1a1dfac3ab7db351286dc528a1fcf3178c3dc6f8202d
 ---
 
 # 妊娠高血圧症候群（妊娠中毒症）等療養援護費に関する申請書
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 対象者
+
+妊娠高血圧症候群等の療養者
+
+## 支援内容
+
+療養援護費の支給
+
+## 期間
+
+随時
+
+## 問い合わせ
+
+鹿児島市こども未来局母子保健課

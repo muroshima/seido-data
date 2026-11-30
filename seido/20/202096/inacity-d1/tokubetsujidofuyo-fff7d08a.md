@@ -9,7 +9,7 @@ source_id: tokubetsujidofuyo-fff7d08a
 source_updated: null
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
-content_sha256: 82a7ed86f98b00fbdcdc3ac6d7d14ee41472e529455e32c8459317c8d8a04814
+content_sha256: af55d4eb72d92b456a73ec062752a434ba33886b925d953e9f241f9010a0afc7
 facts_sha256: 82a7ed86f98b00fbdcdc3ac6d7d14ee41472e529455e32c8459317c8d8a04814
 ---
 

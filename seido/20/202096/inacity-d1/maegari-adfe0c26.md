@@ -9,7 +9,7 @@ source_id: maegari-adfe0c26
 source_updated: null
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
-content_sha256: e9e80ba0d4bc9db092e3b276669ced9b469f233f70c2657dfcc066f4f039d1b5
+content_sha256: cfe836a5adeae0eb790ef785d63671e43f5e9409dd46012078c199a1fc120c2e
 facts_sha256: e9e80ba0d4bc9db092e3b276669ced9b469f233f70c2657dfcc066f4f039d1b5
 ---
 

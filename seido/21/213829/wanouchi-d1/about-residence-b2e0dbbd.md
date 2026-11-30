@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 輪之内町「輪之内町 助成・手当」を加工して作成
 content_sha256: 982d755852c716a72f7699923912423a8c777de0a7600d22f60545ceec2bffd1
-facts_sha256: null
+facts_sha256: 982d755852c716a72f7699923912423a8c777de0a7600d22f60545ceec2bffd1
 ---
 
 # 住宅に関する助成・手当

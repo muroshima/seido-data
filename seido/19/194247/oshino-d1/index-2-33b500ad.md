@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 忍野村「忍野村 助成・支援」を加工して作成
 content_sha256: 12db27a21d24a05b6d96daf091d829fb0b7707b2ded5f10cd70892d1bd9c7d19
-facts_sha256: null
+facts_sha256: 12db27a21d24a05b6d96daf091d829fb0b7707b2ded5f10cd70892d1bd9c7d19
 ---
 
 # 支援・助成

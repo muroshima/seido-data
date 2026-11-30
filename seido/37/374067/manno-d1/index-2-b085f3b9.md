@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: まんのう町「まんのう町 補助・助成」を加工して作成
 content_sha256: 10f619209b7057e4e4deb120831fb58fdeb56abd438333d0c08107b52a494595
-facts_sha256: null
+facts_sha256: 10f619209b7057e4e4deb120831fb58fdeb56abd438333d0c08107b52a494595
 ---
 
 # くらし・住まいの助成

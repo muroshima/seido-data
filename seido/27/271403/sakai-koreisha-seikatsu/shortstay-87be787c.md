@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 高齢者生活支援」を加工して作成
 content_sha256: f30fa40f9b04aec75d8f3951ab83c815fcc7ed4e50a02c7232dc89d1a80e8e20
-facts_sha256: 807c4da5394a56c78981e321a825176a5514bc7e2aa4b0e060ea4d8ff8ac6e02
+facts_sha256: f30fa40f9b04aec75d8f3951ab83c815fcc7ed4e50a02c7232dc89d1a80e8e20
 ---
 
 # 高齢者生活管理指導短期入所（ショートステイ）事業
@@ -27,4 +27,4 @@ facts_sha256: 807c4da5394a56c78981e321a825176a5514bc7e2aa4b0e060ea4d8ff8ac6e02
 
 ## 期間
 
-年間7日程度（ダブルケア時は30日程度）
+年間7日程度（ダブルケアの場合は30日程度）

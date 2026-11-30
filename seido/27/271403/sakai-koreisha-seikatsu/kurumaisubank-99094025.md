@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 高齢者生活支援」を加工して作成
 content_sha256: 88aa34a19a26ec70b742c1ed573617944357809235b4e5de0ca89a34ce27accc
-facts_sha256: ebfcabb34bcec815dfe890ea84d5210f34f389cb39e42d814402eb4e817e84ad
+facts_sha256: 88aa34a19a26ec70b742c1ed573617944357809235b4e5de0ca89a34ce27accc
 ---
 
 # 車いすバンク事業

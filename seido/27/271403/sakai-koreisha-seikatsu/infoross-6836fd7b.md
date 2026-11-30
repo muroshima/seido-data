@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 高齢者生活支援」を加工して作成
 content_sha256: 8bd7ecf9575aac2b66ec5f82ace697a611fe7592c3ab91975e0fa622f1b43976
-facts_sha256: 3c4911754776a302a8264ab992e7bee067ecd734cfa038830bc2e38d71a0370c
+facts_sha256: 8bd7ecf9575aac2b66ec5f82ace697a611fe7592c3ab91975e0fa622f1b43976
 ---
 
 # 情報がみつからないときは

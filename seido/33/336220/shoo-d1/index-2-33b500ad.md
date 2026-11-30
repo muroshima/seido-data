@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 勝央町「勝央町 補助・助成」を加工して作成
 content_sha256: c1a8c0a7b384bd3fac4ae221cdbc9f6132a75f9e8d6fea31889dca400206b926
-facts_sha256: null
+facts_sha256: c1a8c0a7b384bd3fac4ae221cdbc9f6132a75f9e8d6fea31889dca400206b926
 ---
 
 # 助成・支援

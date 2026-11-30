@@ -9,7 +9,7 @@ source_id: made-in-fukushima-robo-catalog8-9210bf9e
 source_updated: null
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
-content_sha256: 04352c6ca6cc03649d9d8f4e8422ff8f040bb0c89ccf3c2ca3f62dc52e78e54e
+content_sha256: f4da492b2346752b151b3f3d6cf4a4d0ce2bbd024ee06ecf15f62bb169e45c00
 facts_sha256: 04352c6ca6cc03649d9d8f4e8422ff8f040bb0c89ccf3c2ca3f62dc52e78e54e
 ---
 

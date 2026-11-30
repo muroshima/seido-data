@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 湧別町「湧別町 補助･助成･支援」を加工して作成
 content_sha256: fde9dd79e731e666b45624980726abeda684ea4d0f998f143628ad8832cfc9ff
-facts_sha256: 010b803a961860397896d910bbbf33a1457d41b35040f0c1728a2b9e56e53dcc
+facts_sha256: fde9dd79e731e666b45624980726abeda684ea4d0f998f143628ad8832cfc9ff
 ---
 
 # 定期の予防接種

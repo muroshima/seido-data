@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 湧別町「湧別町 補助･助成･支援」を加工して作成
 content_sha256: 006c8a8df2ea01845d27cc4f5f914914a519d46c4e11a838020675f96ff5b925
-facts_sha256: a255d4e3f021284977a929f2b790db8cce044f7364ff32979af87183bd30364a
+facts_sha256: 006c8a8df2ea01845d27cc4f5f914914a519d46c4e11a838020675f96ff5b925
 ---
 
 # 令和6年10月分からの児童手当の制度改正について
@@ -35,4 +35,4 @@ facts_sha256: a255d4e3f021284977a929f2b790db8cce044f7364ff32979af87183bd30364a
 
 ## 問い合わせ
 
-健康こども課児童支援グループ
+湧別庁舎健康こども課

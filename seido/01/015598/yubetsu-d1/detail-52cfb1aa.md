@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 湧別町「湧別町 補助･助成･支援」を加工して作成
 content_sha256: 1927054d9f28da8a83f996aeeffc3b35dc4b4422139ccc1f2f6f387819b67a7e
-facts_sha256: 0fde9d35187d999981f01da057947dda02b64d84e2473c8e068df1e18268b44d
+facts_sha256: 1927054d9f28da8a83f996aeeffc3b35dc4b4422139ccc1f2f6f387819b67a7e
 ---
 
 # 予防接種の助成
@@ -19,7 +19,7 @@ facts_sha256: 0fde9d35187d999981f01da057947dda02b64d84e2473c8e068df1e18268b44d
 
 ## 対象者
 
-里帰り出産などで長期滞在する場合、入院や施設入所など
+里帰り出産などで長期滞在する者、入院や施設入所など
 
 ## 期間
 

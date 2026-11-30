@@ -10,9 +10,17 @@ source_updated: null
 license: 不明
 attribution: 国東市「国東市 手当・助成制度」を加工して作成
 content_sha256: caec34d03561d5ea9762d3269dac4e14426c2fff515d714297fa24aad8d8af67
-facts_sha256: null
+facts_sha256: caec34d03561d5ea9762d3269dac4e14426c2fff515d714297fa24aad8d8af67
 ---
 
 # 子ども医療の申請がオンラインでできます！
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 支援内容
+
+医療費助成
+
+## 問い合わせ
+
+国東市役所子育て支援課

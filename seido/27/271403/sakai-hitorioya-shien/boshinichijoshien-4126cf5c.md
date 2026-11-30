@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: f40532096fb434fb972683674dbbbea353e5b7090d67b6ae3247823bdd78ef7e
-facts_sha256: 7868fd62f2c7b90869cd3ff819643f9fd6351d562fbe765e409bda785aa0e782
+facts_sha256: f40532096fb434fb972683674dbbbea353e5b7090d67b6ae3247823bdd78ef7e
 ---
 
 # ひとり親家庭等日常生活支援事業
@@ -23,7 +23,7 @@ facts_sha256: 7868fd62f2c7b90869cd3ff819643f9fd6351d562fbe765e409bda785aa0e782
 
 ## 支援内容
 
-家庭生活支援員による生活援助（食事・掃除・買い物など）
+家庭生活支援員による生活援助
 
 ## 期間
 
@@ -35,4 +35,4 @@ facts_sha256: 7868fd62f2c7b90869cd3ff819643f9fd6351d562fbe765e409bda785aa0e782
 
 ## 問い合わせ
 
-電話072-228-7331
+電話番号072-228-7331

@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: 34db4b36cc32d1ad0f89818d0c7b1d55ab171ff9c9a160399375701e05dbd5b1
-facts_sha256: db33e6e17b7ae5faa960f90dab3261844b48563ac95966f7ef8ec0f0f554b1b6
+facts_sha256: 34db4b36cc32d1ad0f89818d0c7b1d55ab171ff9c9a160399375701e05dbd5b1
 ---
 
 # 母子家庭等就業・自立支援センター
@@ -23,11 +23,15 @@ facts_sha256: db33e6e17b7ae5faa960f90dab3261844b48563ac95966f7ef8ec0f0f554b1b6
 
 ## 支援内容
 
-法律相談・就労支援・講習会・生活相談
+法律相談、就業支援、講習会開催
 
 ## 期間
 
-毎月第1火曜日・第2水曜日・第3木曜日・第4金曜日
+毎月第1火曜日～第4金曜日
+
+## 利用方法
+
+電話予約が必要
 
 ## 問い合わせ
 

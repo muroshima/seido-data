@@ -9,7 +9,7 @@ source_id: fukushi-center-1c556786
 source_updated: null
 license: 不明
 attribution: 長岡市「長岡市 助成金・サービス」を加工して作成
-content_sha256: 8a5c622c1702b3ed4a0dbd23b272f2300079c725de0b0751849d98a218b2113b
+content_sha256: b564af60a85829e631a9d79ceb83f6612a5f814175676bb9f2c4c336ff921a60
 facts_sha256: 8a5c622c1702b3ed4a0dbd23b272f2300079c725de0b0751849d98a218b2113b
 ---
 

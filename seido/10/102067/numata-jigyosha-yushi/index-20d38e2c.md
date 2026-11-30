@@ -10,7 +10,7 @@ source_updated: null
 license: 無断転載を禁止
 attribution: 沼田市「沼田市 融資・補助金（中小企業振興）」を加工して作成
 content_sha256: 955b61a7d0387e5e0eca3bdb2a30aa633e5521e2a3eee198ff9ccec9f16e4bfb
-facts_sha256: 2da7f8e2c6b8b50ff0321a7435f222077761ca51bb8f416301f34e82b6382dfa
+facts_sha256: 955b61a7d0387e5e0eca3bdb2a30aa633e5521e2a3eee198ff9ccec9f16e4bfb
 ---
 
 # 沼田市電子地域通貨「tengoo」（てんぐー）”未来の沼田をつくる新しいおカネ”
@@ -19,7 +19,7 @@ facts_sha256: 2da7f8e2c6b8b50ff0321a7435f222077761ca51bb8f416301f34e82b6382dfa
 
 ## 対象者
 
-令和8年8月1日時点の沼田市住民基本台帳登録者
+令和8年8月1日時点の沼田市住民
 
 ## 支援内容
 
@@ -27,7 +27,7 @@ facts_sha256: 2da7f8e2c6b8b50ff0321a7435f222077761ca51bb8f416301f34e82b6382dfa
 
 ## 期間
 
-令和8年10月から順次配布
+令和8年10月から配布
 
 ## 利用方法
 

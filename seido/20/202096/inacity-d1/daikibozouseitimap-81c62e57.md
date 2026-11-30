@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: a1f62409950a01e483543c3c337f8c5915409939c3027bfa59f42f685f2e338f
-facts_sha256: null
+facts_sha256: a1f62409950a01e483543c3c337f8c5915409939c3027bfa59f42f685f2e338f
 ---
 
 # 大規模盛土造成地マップ（宅地耐震化推進事業）

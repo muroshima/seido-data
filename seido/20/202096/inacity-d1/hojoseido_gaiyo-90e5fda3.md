@@ -10,9 +10,17 @@ source_updated: null
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 7ff16dcade1650918ace31db3d6702234b74ab59b6d5a0b2c10d92dbc7611ea3
-facts_sha256: null
+facts_sha256: 7ff16dcade1650918ace31db3d6702234b74ab59b6d5a0b2c10d92dbc7611ea3
 ---
 
 # 伊那市補助制度概要（区などへの補助）
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 支援内容
+
+市が補助する事業および地元負担を得て行う事業
+
+## 利用方法
+
+担当部課などへの問い合わせ

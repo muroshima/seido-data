@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 390c15f69daa1aace051a609d09820fe414e8cfd8d224265551072d9140f4f26
-facts_sha256: null
+facts_sha256: 390c15f69daa1aace051a609d09820fe414e8cfd8d224265551072d9140f4f26
 ---
 
 # 木造住宅の耐震改修工事に対する補助

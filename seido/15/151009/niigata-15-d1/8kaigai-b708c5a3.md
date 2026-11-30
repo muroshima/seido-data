@@ -9,7 +9,7 @@ source_id: 8kaigai-b708c5a3
 source_updated: null
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
-content_sha256: 247bb680f90ac7d99cf62f85443563d645835d74eb356a523a6844e73eb99efb
+content_sha256: e55d47cab62f0d320f7ee3e9a9ca05a678158473a8c64b914220365a72b0d990
 facts_sha256: 247bb680f90ac7d99cf62f85443563d645835d74eb356a523a6844e73eb99efb
 ---
 

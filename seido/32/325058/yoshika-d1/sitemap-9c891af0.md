@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 吉賀町「吉賀町 助成制度一覧（町民）」を加工して作成
 content_sha256: b6629c43ca6b32990de9940948e0892ce0fab9dc67d097d642f825e19bfb9458
-facts_sha256: null
+facts_sha256: b6629c43ca6b32990de9940948e0892ce0fab9dc67d097d642f825e19bfb9458
 ---
 
 # サイトマップ

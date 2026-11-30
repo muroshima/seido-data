@@ -9,7 +9,7 @@ source_id: innfuruennza-ee11cb96
 source_updated: null
 license: 不明
 attribution: 高梁市「高梁市 医療費助成」を加工して作成
-content_sha256: 0da3cfce0a2704b65a7c7b3f967551b2763f915ea6646862df0e7d1b8addc833
+content_sha256: 9462741346fe6c9e99d1feeb40c6f12d4e8f02f43341f1dfddc52e2ad2249168
 facts_sha256: null
 ---
 

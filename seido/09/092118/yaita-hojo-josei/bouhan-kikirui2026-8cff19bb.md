@@ -1,5 +1,5 @@
 ---
-title: 矢板市家庭用防犯機器類設置費補助金
+title: 【受付終了】矢板市家庭用防犯機器類設置費補助金
 lg_code: 092118
 lg_name: 矢板市
 support: null
@@ -9,11 +9,11 @@ source_id: bouhan-kikirui2026-8cff19bb
 source_updated: null
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
-content_sha256: 2d9f90c2ef5e3fe3f4f56fc3547ed4b86247a4b4172e4c158a81ab25ddc099db
+content_sha256: 8f61696247afbd58e662fbcecd7cd8e6c1e4b04d234d93d4d718696d9c95e51d
 facts_sha256: 2d9f90c2ef5e3fe3f4f56fc3547ed4b86247a4b4172e4c158a81ab25ddc099db
 ---
 
-# 矢板市家庭用防犯機器類設置費補助金
+# 【受付終了】矢板市家庭用防犯機器類設置費補助金
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
 

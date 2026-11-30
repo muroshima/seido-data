@@ -1,5 +1,5 @@
 ---
-title: 矢板市省エネエアコン購入費補助金
+title: 【受付終了】矢板市省エネエアコン購入費補助金
 lg_code: 092118
 lg_name: 矢板市
 support: null
@@ -9,11 +9,11 @@ source_id: syouene-eakon-7acec86e
 source_updated: null
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
-content_sha256: 16e36290519383923f81758652d616f375b90869468c96b9f61d6631593cf308
+content_sha256: eeaa7d04041a5b9d05cbface222c8326700a93e911fddf35dcb5fa69b2fea0c1
 facts_sha256: 16e36290519383923f81758652d616f375b90869468c96b9f61d6631593cf308
 ---
 
-# 矢板市省エネエアコン購入費補助金
+# 【受付終了】矢板市省エネエアコン購入費補助金
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
 

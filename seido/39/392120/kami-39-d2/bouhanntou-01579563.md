@@ -10,9 +10,21 @@ source_updated: null
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: d07c4ad1e55d331ac8dfbc452bdab52d416c060d02e659f342e42c8de75fc1a8
-facts_sha256: null
+facts_sha256: d07c4ad1e55d331ac8dfbc452bdab52d416c060d02e659f342e42c8de75fc1a8
 ---
 
 # 防犯灯補助
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 対象者
+
+自治会
+
+## 支援内容
+
+防犯灯の修繕費・電気料補助
+
+## 問い合わせ
+
+防災対策課防災係

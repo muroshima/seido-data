@@ -9,7 +9,7 @@ source_id: jiritusien-3d972711
 source_updated: null
 license: 不明
 attribution: 新潟市「新潟市 障がい者への医療費助成」を加工して作成
-content_sha256: b7f32eb377b628dcd25aae377a4fd23f5ce4f04579bef95696ad2656c27045b2
+content_sha256: df529513022b4c70b7d97f069b15ac47b357db8f6719441eea257bc3bf56137f
 facts_sha256: b7f32eb377b628dcd25aae377a4fd23f5ce4f04579bef95696ad2656c27045b2
 ---
 

@@ -10,9 +10,13 @@ source_updated: null
 license: 不明
 attribution: 清水町「清水町 障がいのある方への補助・助成」を加工して作成
 content_sha256: e60614dc5c631380c325fea3fc09ec0ebfb3f150c3c1c7c5f084b8835987d54d
-facts_sha256: null
+facts_sha256: e60614dc5c631380c325fea3fc09ec0ebfb3f150c3c1c7c5f084b8835987d54d
 ---
 
 # 障がいのある方への補助・助成
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 支援内容
+
+補助・助成

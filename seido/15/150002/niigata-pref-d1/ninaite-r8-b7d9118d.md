@@ -9,7 +9,7 @@ source_id: ninaite-r8-b7d9118d
 source_updated: null
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
-content_sha256: c8a682d36343f5283e90a37518f6788c0eea035f138bcfeab75aeea3ccf7b0b3
+content_sha256: f41658718de857d5a5cf7a589fa14d87b7d0298027128af64f92f5f777a90e31
 facts_sha256: c8a682d36343f5283e90a37518f6788c0eea035f138bcfeab75aeea3ccf7b0b3
 ---
 

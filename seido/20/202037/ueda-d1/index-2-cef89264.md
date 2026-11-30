@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 上田市「上田市 手当・助成・補助金のアイコン手当・助成・補助金」を加工して作成
 content_sha256: 765b29182deaa1080604bebb568f7707ae8284af1d20348b5025933981ab590d
-facts_sha256: null
+facts_sha256: 765b29182deaa1080604bebb568f7707ae8284af1d20348b5025933981ab590d
 ---
 
 # まちづくり・コミュニティ・協働

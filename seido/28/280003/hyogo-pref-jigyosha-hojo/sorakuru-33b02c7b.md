@@ -9,7 +9,7 @@ source_id: sorakuru-33b02c7b
 source_updated: null
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 兵庫県「兵庫県 補助・融資（しごと・産業）」を加工して作成
-content_sha256: 58bb645ba36e25cfaa120a7487d7edbe7f671a767c05c8558e2b11fff03d3249
+content_sha256: abd0c8e8d77a4c705320b06e5d31f9bb9c462f2a239378f9dd6d176ef57e6e0f
 facts_sha256: 58bb645ba36e25cfaa120a7487d7edbe7f671a767c05c8558e2b11fff03d3249
 ---
 

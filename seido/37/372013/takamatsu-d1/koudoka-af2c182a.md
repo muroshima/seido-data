@@ -10,9 +10,17 @@ source_updated: null
 license: 不明
 attribution: 高松市「高松市 各種支援・助成」を加工して作成
 content_sha256: cf21bdea752b0796153a81d6e6ea045a60a2e714d57d674d9fd89295f7abac3e
-facts_sha256: null
+facts_sha256: cf21bdea752b0796153a81d6e6ea045a60a2e714d57d674d9fd89295f7abac3e
 ---
 
 # 高松市事業高度化等支援補助金
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 期間
+
+令和8年4月10日～12月25日
+
+## 利用方法
+
+事前申請後、メニュー変更不可

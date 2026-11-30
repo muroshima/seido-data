@@ -10,9 +10,17 @@ source_updated: null
 license: 不明
 attribution: 高梁市「高梁市 融資・助成」を加工して作成
 content_sha256: a6b68f24ee7bd5f997ce8a66641b4aa0e8ab4c5c691108853729c74affe855a0
-facts_sha256: null
+facts_sha256: a6b68f24ee7bd5f997ce8a66641b4aa0e8ab4c5c691108853729c74affe855a0
 ---
 
 # 「JAPAN RED 備中吹屋ブランド」認定商品にかかる開発を支援します
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 支援内容
+
+日本遺産関連商品・サービス開発、デザイン制作経費
+
+## 期間
+
+補助金受け取り年度の1月末まで

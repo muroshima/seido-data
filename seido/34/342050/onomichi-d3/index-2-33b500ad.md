@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 尾道市「尾道市 支援・助成・手当」を加工して作成
 content_sha256: 1f44cf450443b97df05b003cbf24c7401383cdb06bcdab6530244308761d6976
-facts_sha256: null
+facts_sha256: 1f44cf450443b97df05b003cbf24c7401383cdb06bcdab6530244308761d6976
 ---
 
 # 支援・助成・手当

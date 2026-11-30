@@ -10,9 +10,17 @@ source_updated: null
 license: 不明
 attribution: 鹿児島市「鹿児島市 こども医療費助成制度」を加工して作成
 content_sha256: 599c1789df060edf736dfad5a11e829891f3f9ccc474eefdad12d35e346095df
-facts_sha256: null
+facts_sha256: 599c1789df060edf736dfad5a11e829891f3f9ccc474eefdad12d35e346095df
 ---
 
 # こども医療費申請書
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 支援内容
+
+医療費助成
+
+## 問い合わせ
+
+市役所

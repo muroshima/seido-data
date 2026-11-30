@@ -10,9 +10,17 @@ source_updated: null
 license: 不明
 attribution: 佐久穂町「佐久穂町 手当・助成・支援」を加工して作成
 content_sha256: 0b0dafb054d822e9d4f7a7484a55c61b89e6587897ff47591bfc755a1dbf113e
-facts_sha256: null
+facts_sha256: 0b0dafb054d822e9d4f7a7484a55c61b89e6587897ff47591bfc755a1dbf113e
 ---
 
 # 手当・助成・支援
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 対象者
+
+子育て家庭
+
+## 支援内容
+
+学童クラブ・児童館運営

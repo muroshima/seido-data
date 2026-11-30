@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 茅野市「茅野市 補助金・助成金」を加工して作成
 content_sha256: 2b25636176d7179956f69fa36409e03d7fee49c092ba86425c7c6826ab196801
-facts_sha256: null
+facts_sha256: 2b25636176d7179956f69fa36409e03d7fee49c092ba86425c7c6826ab196801
 ---
 
 # 補助金・助成金

@@ -10,9 +10,17 @@ source_updated: null
 license: 不明
 attribution: 西条市「西条市 手当・助成」を加工して作成
 content_sha256: b43a44be040fa506284a57fee2724d2c049a0bca6a0f77aec0c2af8d0b2d3052
-facts_sha256: null
+facts_sha256: b43a44be040fa506284a57fee2724d2c049a0bca6a0f77aec0c2af8d0b2d3052
 ---
 
 # 障がい福祉サービスが利用できます
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 利用方法
+
+支給決定が必要
+
+## 問い合わせ
+
+地域福祉課障がい支援係

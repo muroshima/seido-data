@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 川辺町「川辺町 助成・手当」を加工して作成
 content_sha256: 9a2ae823c54e18b2d47d8b110874b5952a7bab1d18112a8a6ff9580d89c96d27
-facts_sha256: null
+facts_sha256: 9a2ae823c54e18b2d47d8b110874b5952a7bab1d18112a8a6ff9580d89c96d27
 ---
 
 # 川辺町 助成・手当

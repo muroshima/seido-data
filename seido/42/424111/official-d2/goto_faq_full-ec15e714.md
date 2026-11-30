@@ -9,7 +9,7 @@ source_id: goto_faq_full-ec15e714
 source_updated: null
 license: 不明
 attribution: 新上五島町「新上五島町 こどもの医療費助成制度」を加工して作成
-content_sha256: 8b7aa218c497bf25e5b75728bbd5508793f988f0f2be900a8e8b1fe8719e88f9
+content_sha256: 21314b77c68140803f31b77294819fb0e75f8e6b133ecef3e414cd159de03a82
 facts_sha256: null
 ---
 

@@ -10,9 +10,13 @@ source_updated: null
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: 9a747d8d10dc6f7861f84285a39176169284b1a26ba3b1db1ab49ec450d6884c
-facts_sha256: null
+facts_sha256: 9a747d8d10dc6f7861f84285a39176169284b1a26ba3b1db1ab49ec450d6884c
 ---
 
 # 第2回西条市廃棄物減量等推進審議会が開催されました
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 問い合わせ
+
+衛生課・衛生施設課

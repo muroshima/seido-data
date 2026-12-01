@@ -10,7 +10,7 @@ source_updated: null
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 兵庫県「兵庫県 補助・融資（しごと・産業）」を加工して作成
 content_sha256: abd0c8e8d77a4c705320b06e5d31f9bb9c462f2a239378f9dd6d176ef57e6e0f
-facts_sha256: 58bb645ba36e25cfaa120a7487d7edbe7f671a767c05c8558e2b11fff03d3249
+facts_sha256: abd0c8e8d77a4c705320b06e5d31f9bb9c462f2a239378f9dd6d176ef57e6e0f
 ---
 
 # 空飛ぶクルマの社会実装に向けた取組み
@@ -23,7 +23,7 @@ facts_sha256: 58bb645ba36e25cfaa120a7487d7edbe7f671a767c05c8558e2b11fff03d3249
 
 ## 支援内容
 
-飛行実証・ビジネスモデル検証・離着陸場設置準備等の支援
+飛行実証、ビジネスモデル検証、離着陸場設置準備を支援
 
 ## 期間
 
@@ -31,7 +31,7 @@ facts_sha256: 58bb645ba36e25cfaa120a7487d7edbe7f671a767c05c8558e2b11fff03d3249
 
 ## 利用方法
 
-申請書・計画書等を郵送またはデータで提出
+申請書・計画書を提出し、審査通過後補助金交付
 
 ## 問い合わせ
 

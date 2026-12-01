@@ -10,9 +10,13 @@ source_updated: null
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 3ea9f569b47db8488ddfe9ebb0bb76c05323acf9ac44ab5808523b91deb5941d
-facts_sha256: null
+facts_sha256: 3ea9f569b47db8488ddfe9ebb0bb76c05323acf9ac44ab5808523b91deb5941d
 ---
 
 # 情報が見つからない時は
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 利用方法
+
+サイト内検索機能を使用。右上にある検索窓でキーワードで探す。複数キーワードはスペースをあける。

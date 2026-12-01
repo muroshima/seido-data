@@ -10,9 +10,21 @@ source_updated: null
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 2390417c4a5c56408b03bf87b65585ab60cd9c0bd91b8f100e4d8bd64fda4a6f
-facts_sha256: null
+facts_sha256: 2390417c4a5c56408b03bf87b65585ab60cd9c0bd91b8f100e4d8bd64fda4a6f
 ---
 
 # 企業立地ガイド
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 対象者
+
+企業
+
+## 期間
+
+2010年〜2026年
+
+## 問い合わせ
+
+松山市産業経済部企業立地・産業創出課

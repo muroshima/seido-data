@@ -21,6 +21,7 @@ import subprocess
 import sys
 import time
 import traceback
+import urllib.error
 import urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 from concurrent.futures import TimeoutError as FuturesTimeout
@@ -30,7 +31,8 @@ from pathlib import Path
 from . import BUILDER_VERSION, backlog, discover, extract, gitsync, http, registry, trial
 from . import map as map_
 from .model import SourceInfo
-from .sources import Fetched, loader_for, source_info, stopped_at
+from .sources import Fetched, loader_for, source_info, stopped_at, today
+from .sources.webindex import GONE, LG, PDF, SINGLE_PAGE
 from .store import Stats, write_index, write_units
 
 # 同時に取りに行く取得元の数。同じホストへの間隔は http が守るので、増やしても 1 つのサイトへの
@@ -44,6 +46,41 @@ FAILED_FILE = os.environ.get("SEIDO_FAILED_FILE")
 
 class SharpDrop(Exception):
     """前回より制度ページが大きく減った。サイトの作り替えで一覧が空になったときなど。"""
+
+
+class PageGone(Exception):
+    """制度ページそのものを登録した行（html-page・pdf）のページが 404・410 を返した。"""
+
+
+# 制度ページが続けて見つからなかったら、制度が終わったとみなしてファイルを削除するまでの日数
+GONE_DAYS = 3
+
+
+def page_gone(root: Path, row: dict[str, str], code: int, do_commit: bool, info) -> Fetched:
+    """制度ページそのものを登録した行のページが消えたときの取り込み結果。
+
+    見つからなかった最初の日を raw/<source_id>/gone.json に残す。GONE_DAYS 日続くまでは失敗として
+    知らせ（URL が変わっただけなら対応表を直す）、続いたら制度が終わったとみなして空の結果を返す。
+    """
+    sid, observed = row["source_id"], today()
+    marker = root / "raw" / sid / "gone.json"
+    if marker.exists():
+        since = date.fromisoformat(json.loads(marker.read_text(encoding="utf-8"))["since"])
+    else:
+        since = observed
+        marker.parent.mkdir(parents=True, exist_ok=True)
+        marker.write_text(
+            json.dumps({"url": row["url"], "since": since.isoformat()}, ensure_ascii=False) + "\n",
+            encoding="utf-8",
+        )
+        if do_commit:
+            commit(root, info, Fetched(observed, {}), f"制度ページが見つからない（HTTP {code}）")
+    if (observed - since).days + 1 < GONE_DAYS:
+        raise PageGone(
+            f"制度ページが HTTP {code}（{since} から）。{GONE_DAYS} 日続いたら制度が終わったと"
+            "みなして削除する。URL が変わっただけなら対応表を直す"
+        )
+    return Fetched(observed, {LG.match(row["covers"]).group(1): []})
 
 
 def sharp_drop(before: int, after: int) -> bool:
@@ -326,11 +363,22 @@ def update(
             continue
         try:
             wait = None if run_deadline is None else max(0.0, run_deadline - time.monotonic())
+            gone = root / "raw" / sid / "gone.json"
+            restored = False
             try:
                 fetched: Fetched = futures[sid].result(timeout=wait)
             except FuturesTimeout:
                 skipped.append(sid)
                 continue
+            except urllib.error.HTTPError as e:
+                if e.code not in GONE or row["format"] not in (SINGLE_PAGE, PDF):
+                    raise
+                fetched = page_gone(root, row, e.code, do_commit, info)
+                allow_drop = allow_drop | {sid}  # 続けて見つからなかったので削除してよい
+            else:
+                if gone.exists():
+                    gone.unlink()  # ページが戻った
+                    restored = True
             # 更新が止まった取得元は、止まった時点の内容としてコミットする
             fetched.observed = stopped_at(row) or fetched.observed
             outside = {f"lg:{lg}" for lg in fetched.units} - registry.expand(
@@ -378,8 +426,8 @@ def update(
             write_index(root)  # 一覧も同じコミットに入れる
         summary = describe(seido_stats if not seido_stats.empty else raw_stats)
         print(f"{sid}: 自治体 {len(fetched.units)} / {summary or '変化なし'}")
-        if do_commit and not (raw_stats.empty and seido_stats.empty):
-            commit(root, info, fetched, summary)
+        if do_commit and (restored or not (raw_stats.empty and seido_stats.empty)):
+            commit(root, info, fetched, summary or "制度ページが戻った")
     if skipped:
         # 取りかけの取得元は http が次のリクエストで止める。まだ始まっていないものは取り消す
         http.STOP.set()

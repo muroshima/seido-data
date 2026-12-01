@@ -1,7 +1,9 @@
 """seido update: 対応表の取得元を回し、書き出してコミットする流れ。"""
 
+import json
 import shutil
 import subprocess
+import urllib.error
 from datetime import date
 from pathlib import Path
 from types import SimpleNamespace
@@ -314,3 +316,82 @@ def test_daily_order_rotates_by_day():
     assert sorted(cli.rotate(ids, day1)) == sorted(ids)
     assert cli.rotate(ids, day1) == cli.rotate(ids, day1)
     assert set(cli.rotate(ids, day1)[-10:]) != set(cli.rotate(ids, day2)[-10:])
+
+
+def test_single_page_gone_for_days_is_removed(repo, monkeypatch, tmp_path_factory):
+    """制度ページそのものを登録した行は、ページが 3 日続けて見つからなければ削除する。"""
+    root, run = repo
+    sid = "ojiya-d5"  # format が html-page の行
+    # 事実だけを置く行なので、raw は題名だけ・節は空にする
+    seido = Seido(title="p", support="金銭", url=None, source_updated=None, sections={})
+    record = Record(lg_code="152081", lg_name="", record_id="p", raw={"title": "p"}, seido=seido)
+    page = Fetched(date(2026, 1, 1), {"152081": [record]})
+
+    def gone(row):
+        raise urllib.error.HTTPError(row["url"], 404, "Not Found", {}, None)
+
+    fetch = SimpleNamespace(fetch=lambda row: page)
+    monkeypatch.setattr(cli, "loader_for", lambda row: fetch)
+    failed_file = tmp_path_factory.mktemp("out") / "failed.tsv"
+    monkeypatch.setattr(cli, "FAILED_FILE", str(failed_file))
+    args = ["--root", str(root), "update", sid, "--commit"]
+    md = root / "seido/15/152081" / sid / "p.md"
+    marker = root / "raw" / sid / "gone.json"
+
+    assert cli.main(args) == 0 and md.exists()
+    fetch.fetch = gone
+    for day in (1, 2):
+        monkeypatch.setattr(cli, "today", lambda day=day: date(2026, 1, day))
+        assert cli.main(args) == 2
+        assert md.exists()
+        assert "PageGone: 制度ページが HTTP 404（2026-01-01 から）" in failed_file.read_text()
+    assert json.loads(marker.read_text())["since"] == "2026-01-01"
+    monkeypatch.setattr(cli, "today", lambda: date(2026, 1, 3))
+    assert cli.main(args) == 0
+    assert not md.exists()
+    assert cli.main(args) == 0  # 削除したあとは失敗として知らせない
+    assert not run("status", "--porcelain").stdout
+
+    # ページが戻ったら取り込み直し、印を消す
+    fetch.fetch = lambda row: page
+    assert cli.main(args) == 0
+    assert md.exists() and not marker.exists()
+    assert not run("status", "--porcelain").stdout
+
+
+def test_listing_404_is_still_a_failure(repo, monkeypatch):
+    """一覧ページ（html）の 404 は URL の変更とみなし、削除しない。"""
+    root, run = repo
+    sid = "tokyo-ods-support-132101"
+
+    def gone(row):
+        raise urllib.error.HTTPError(row["url"], 404, "Not Found", {}, None)
+
+    monkeypatch.setattr(cli, "loader_for", lambda row: SimpleNamespace(fetch=gone))
+    monkeypatch.setattr(cli, "today", lambda: date(2026, 1, 9))
+    assert cli.main(["--root", str(root), "update", sid, "--commit"]) == 2
+    assert not (root / "raw" / sid / "gone.json").exists()
+
+
+def test_page_back_before_removal_clears_marker(repo, monkeypatch):
+    """削除する前にページが戻ったら、本文が同じでも見つからなかった印を消してコミットする。"""
+    root, run = repo
+    sid = "ojiya-d5"
+    seido = Seido(title="p", support="金銭", url=None, source_updated=None, sections={})
+    record = Record(lg_code="152081", lg_name="", record_id="p", raw={"title": "p"}, seido=seido)
+    page = Fetched(date(2026, 1, 1), {"152081": [record]})
+
+    def gone(row):
+        raise urllib.error.HTTPError(row["url"], 404, "Not Found", {}, None)
+
+    fetch = SimpleNamespace(fetch=lambda row: page)
+    monkeypatch.setattr(cli, "loader_for", lambda row: fetch)
+    monkeypatch.setattr(cli, "today", lambda: date(2026, 1, 2))
+    args = ["--root", str(root), "update", sid, "--commit"]
+    assert cli.main(args) == 0
+    fetch.fetch = gone
+    assert cli.main(args) == 2
+    fetch.fetch = lambda row: page
+    assert cli.main(args) == 0
+    assert not (root / "raw" / sid / "gone.json").exists()
+    assert not run("status", "--porcelain").stdout

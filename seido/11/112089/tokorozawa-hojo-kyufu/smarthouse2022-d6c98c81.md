@@ -10,7 +10,7 @@ source_updated: null
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 補助・給付・貸付（かんたんあれこれ検索）」を加工して作成
 content_sha256: 91dd402b3630b27fbe77b1939fe16ebfbf2d3979c8d32e0aa4afd36ca4f5ed22
-facts_sha256: e04726010b6e80385500c263d0ce5a43fae0ebe29c2dbbe5d0f9bce416592102
+facts_sha256: 91dd402b3630b27fbe77b1939fe16ebfbf2d3979c8d32e0aa4afd36ca4f5ed22
 ---
 
 # （まもなく終了）令和8年度【家庭用】エコリフォーム「所沢市スマートハウス化推進補助金」のご案内

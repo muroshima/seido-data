@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 上士幌町「上士幌町 補助金・助成金・給付金等一覧の画像」を加工して作成
 content_sha256: 35a1a0d59e509ac5039240304b7af6ef37414f6f9735c08e5cf7066cb52bdbb7
-facts_sha256: f7702ee0e166957f7a3e3f8523cc93d95753671ffba87e98263c68eaee24864c
+facts_sha256: 35a1a0d59e509ac5039240304b7af6ef37414f6f9735c08e5cf7066cb52bdbb7
 ---
 
 # 補助金・助成金・給付金等一覧
@@ -24,3 +24,7 @@ facts_sha256: f7702ee0e166957f7a3e3f8523cc93d95753671ffba87e98263c68eaee24864c
 ## 支援内容
 
 住宅の快適・省エネ化
+
+## 問い合わせ
+
+各課

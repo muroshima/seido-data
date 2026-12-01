@@ -6,9 +6,14 @@
 - URL の日本語（山添村の `/life/身体障害者手帳`）はパーセントエンコードしてから送る
 - 中間証明書を送らないサーバ（多可町）のために、certs/intermediates.pem の中間証明書を足して
   検証する。足すのは中間証明書だけで、ルートまでの検証は今までどおり OS の証明書で行う
+- 取りに行く先（リダイレクト先を含む）は、インターネット上の http/https に限る。改ざんされた
+  サイトや取り直されたドメインから、巡回する機械の LAN やローカルのサービスへ向けられないように
+- 応答は MAX_BYTES までしか読まない
 """
 
+import ipaddress
 import json
+import socket
 import ssl
 import threading
 import time
@@ -20,6 +25,8 @@ from pathlib import Path
 USER_AGENT = "seido-builder/0.1 (+https://github.com/muroshima/seido-data)"
 MIN_INTERVAL = 1.0
 TIMEOUT = 120
+# 1 つの応答の上限。制度の PDF でも数十 MB に届かない
+MAX_BYTES = 64 * 1024 * 1024
 
 _last_request: dict[str, float] = {}
 _host_locks: dict[str, threading.Lock] = {}
@@ -42,6 +49,44 @@ def _context() -> ssl.SSLContext:
     return ctx
 
 
+class Blocked(ValueError):
+    """取りに行かない先（インターネットの外、http/https 以外、大きすぎる応答）。"""
+
+
+def check_destination(url: str) -> None:
+    parts = urllib.parse.urlsplit(url)
+    if parts.scheme not in ("http", "https") or not parts.hostname:
+        raise Blocked(f"http/https 以外へは取りに行かない: {url}")
+    try:
+        infos = socket.getaddrinfo(parts.hostname, parts.port or 443, proto=socket.IPPROTO_TCP)
+    except socket.gaierror:
+        return  # 名前が引けなければ、接続のときに失敗する
+    for info in infos:
+        address = ipaddress.ip_address(info[4][0].split("%")[0])
+        if not address.is_global:
+            raise Blocked(f"インターネットの外のアドレスへは取りに行かない: {url} → {address}")
+
+
+class _Redirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        check_destination(newurl)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+@cache
+def _opener() -> urllib.request.OpenerDirector:
+    return urllib.request.build_opener(urllib.request.HTTPSHandler(context=_context()), _Redirect())
+
+
+def _open(req: urllib.request.Request) -> bytes:
+    check_destination(req.full_url)
+    with _opener().open(req, timeout=TIMEOUT) as res:
+        body = res.read(MAX_BYTES + 1)
+    if len(body) > MAX_BYTES:
+        raise Blocked(f"応答が {MAX_BYTES} バイトを超える: {req.full_url}")
+    return body
+
+
 def _lock(host: str) -> threading.Lock:
     with _guard:
         return _host_locks.setdefault(host, threading.Lock())
@@ -61,8 +106,7 @@ def get(url: str, params: dict[str, str] | None = None, retries: int = 3) -> byt
                 time.sleep(wait)
             req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
             try:
-                with urllib.request.urlopen(req, timeout=TIMEOUT, context=_context()) as res:
-                    return res.read()
+                return _open(req)
             except OSError:
                 if attempt == retries - 1:
                     raise

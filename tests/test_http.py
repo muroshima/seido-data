@@ -2,7 +2,8 @@
 
 import threading
 import time
-from contextlib import contextmanager
+
+import pytest
 
 from builder import http
 
@@ -12,14 +13,13 @@ def test_same_host_is_serialized_and_other_hosts_run_in_parallel(monkeypatch):
     monkeypatch.setattr(http, "_last_request", {})
     calls: list[tuple[str, float, float]] = []
 
-    @contextmanager
-    def fake_urlopen(req, timeout, context=None):
+    def fake_open(req):
         start = time.monotonic()
         time.sleep(0.05)
         calls.append((req.full_url.split("/")[2], start, time.monotonic()))
-        yield type("R", (), {"read": lambda self: b"ok"})()
+        return b"ok"
 
-    monkeypatch.setattr(http.urllib.request, "urlopen", fake_urlopen)
+    monkeypatch.setattr(http, "_open", fake_open)
     urls = [f"https://a.example/{i}" for i in range(3)] + [
         f"https://b.example/{i}" for i in range(3)
     ]
@@ -44,15 +44,57 @@ def test_non_ascii_path_is_percent_encoded(monkeypatch):
     monkeypatch.setattr(http, "MIN_INTERVAL", 0)
     sent = []
 
-    @contextmanager
-    def fake_urlopen(req, timeout, context=None):
+    def fake_open(req):
         sent.append(req.full_url)
-        yield type("R", (), {"read": lambda self: b"ok"})()
+        return b"ok"
 
-    monkeypatch.setattr(http.urllib.request, "urlopen", fake_urlopen)
+    monkeypatch.setattr(http, "_open", fake_open)
     http.get("https://example.jp/life/手帳?q=a&b=%E6")
     assert sent == ["https://example.jp/life/%E6%89%8B%E5%B8%B3?q=a&b=%E6"]
 
 
 def test_bundled_intermediates_are_loadable():
     assert http._context().cert_store_stats()["x509"] >= 1
+
+
+@pytest.mark.parametrize(
+    "url",
+    [
+        "http://127.0.0.1:11435/api/generate",  # fill 中の Ollama
+        "http://192.168.2.1/",
+        "http://[::1]/",
+        "http://localhost/",
+        "ftp://example.jp/a.pdf",
+        "file:///etc/passwd",
+    ],
+)
+def test_destinations_outside_the_internet_are_blocked(url):
+    with pytest.raises(http.Blocked):
+        http.check_destination(url)
+
+
+def test_redirect_to_local_network_is_blocked():
+    """改ざんされた自治体サイトが 302 で LAN の機器へ向けても、そこへは取りに行かない。"""
+    req = http.urllib.request.Request("https://example.jp/")
+    with pytest.raises(http.Blocked):
+        http._Redirect().redirect_request(req, None, 302, "Found", {}, "http://192.168.2.143/")
+
+
+def test_response_larger_than_limit_is_rejected(monkeypatch):
+    class Res:
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *a):
+            return False
+
+        def read(self, n):
+            return b"x" * n
+
+    monkeypatch.setattr(http, "check_destination", lambda url: None)
+    monkeypatch.setattr(
+        http, "_opener", lambda: type("O", (), {"open": lambda s, r, timeout: Res()})()
+    )
+    monkeypatch.setattr(http, "MAX_BYTES", 10)
+    with pytest.raises(http.Blocked):
+        http._open(http.urllib.request.Request("https://example.jp/"))

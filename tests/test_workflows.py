@@ -79,3 +79,20 @@ def test_check_rejects_non_github_hosted(runs_on):
 def test_check_allows_github_hosted_and_trusted():
     assert check({True: ["pull_request"], "jobs": {"j": {"runs-on": "ubuntu-latest"}}}) == []
     assert check({True: {"schedule": []}, "jobs": {"j": {"runs-on": ["seido"]}}}) == []
+
+
+PINNED = re.compile(r"^[^@\s]+@[0-9a-f]{40}$")
+
+
+@pytest.mark.parametrize("path", sorted(WORKFLOWS.glob("*.y*ml")), ids=lambda p: p.name)
+def test_actions_are_pinned_to_commit(path):
+    """外部の action はコミットの SHA で固定する。タグは付け替えられ、self-hosted runner の上で
+    書き換えられたコードが動きうる。上げるときは、タグの指す SHA を確かめて書き換える。"""
+    workflow = yaml.safe_load(path.read_text(encoding="utf-8"))
+    uses = [
+        step["uses"]
+        for job in (workflow.get("jobs") or {}).values()
+        for step in job.get("steps") or []
+        if "uses" in step and not step["uses"].startswith("./")
+    ]
+    assert [u for u in uses if not PINNED.match(u)] == []

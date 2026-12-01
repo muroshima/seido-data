@@ -10,7 +10,7 @@ source_updated: null
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 まつどDE子育て 各種給付・助成」を加工して作成
 content_sha256: 7718e2220852b35c5a4d74ccf169a7f70651ee5337833c75a5d0141704e443bd
-facts_sha256: 0bb95b0bdd9e77a7f5b589faa66e8fbe9441f996e06caf83f3ce29bf5d108cde
+facts_sha256: 7718e2220852b35c5a4d74ccf169a7f70651ee5337833c75a5d0141704e443bd
 ---
 
 # チャイルドシートのレンタル料金を助成します
@@ -31,7 +31,7 @@ facts_sha256: 0bb95b0bdd9e77a7f5b589faa66e8fbe9441f996e06caf83f3ce29bf5d108cde
 
 ## 利用方法
 
-指定業者に事前に申請し、配送時に現金で支払う
+指定業者へ事前に申請し、配送時に現金で支払い
 
 ## 問い合わせ
 

@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: 3470180362a43269b080fee817cd541e958f66f4b39cb3094c71834360d324a5
-facts_sha256: 72cfc936f1a74dd253c8801f748525bac32878f885d9ee62ac8adf301ac44bdb
+facts_sha256: 3470180362a43269b080fee817cd541e958f66f4b39cb3094c71834360d324a5
 ---
 
 # 遺族基礎年金

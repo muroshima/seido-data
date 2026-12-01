@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: 637ff625d274e9ccb169c9707008258f9804dc82ea6bf695dca5aebb9814f8c9
-facts_sha256: 9a75c89b46e89b00e685c445d59db398ce3f36dc3a720291f652c7ed18ea6919
+facts_sha256: 637ff625d274e9ccb169c9707008258f9804dc82ea6bf695dca5aebb9814f8c9
 ---
 
 # 区役所（子育て支援課）
@@ -19,7 +19,7 @@ facts_sha256: 9a75c89b46e89b00e685c445d59db398ce3f36dc3a720291f652c7ed18ea6919
 
 ## 対象者
 
-女性
+女性・ひとり親
 
 ## 支援内容
 
@@ -35,4 +35,4 @@ facts_sha256: 9a75c89b46e89b00e685c445d59db398ce3f36dc3a720291f652c7ed18ea6919
 
 ## 問い合わせ
 
-072-280-2526
+072-228-7331

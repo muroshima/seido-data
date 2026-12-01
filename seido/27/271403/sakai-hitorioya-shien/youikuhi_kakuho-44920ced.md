@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: fbf235427a3ccc92d50483c6677320cbba1341c916c3f9e0e36bb330293b2254
-facts_sha256: dd15723074851563487ba2c11874dccf297b7c84e49470120760f03f24def0d0
+facts_sha256: fbf235427a3ccc92d50483c6677320cbba1341c916c3f9e0e36bb330293b2254
 ---
 
 # 養育費確保支援事業

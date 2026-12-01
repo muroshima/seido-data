@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: 7deb7928da33f735913236dadb5a22ba22989ec1fd965945dcbbf6536aa4c60c
-facts_sha256: ca86ff23c75cc371f15047a3600b76502d658fda3d27c8843a80d4d962c70631
+facts_sha256: 7deb7928da33f735913236dadb5a22ba22989ec1fd965945dcbbf6536aa4c60c
 ---
 
 # ひとり親家庭 家計相談事業
@@ -19,7 +19,7 @@ facts_sha256: ca86ff23c75cc371f15047a3600b76502d658fda3d27c8843a80d4d962c70631
 
 ## 支援内容
 
-進学資金、生活費、収支バランス、預貯金、家賃・ローン、老後資金、保険、借金、投資など
+進学資金、生活費、収支バランス、預貯金、家賃・ローン、老後資金、生命保険、借金、投資など
 
 ## 期間
 

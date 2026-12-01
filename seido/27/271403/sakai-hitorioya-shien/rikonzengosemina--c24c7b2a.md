@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: 360b5123fc78d4d61c19d3da7d1cbf11d654315e0bcadd7e6f8a5761311bba63
-facts_sha256: c2f6e20fff10f6aecaf66aadd19adab48128d0d9c7e1d76cc7100979e37ed0b3
+facts_sha256: 360b5123fc78d4d61c19d3da7d1cbf11d654315e0bcadd7e6f8a5761311bba63
 ---
 
 # 離婚前後の方向けオンラインセミナー
@@ -23,7 +23,7 @@ facts_sha256: c2f6e20fff10f6aecaf66aadd19adab48128d0d9c7e1d76cc7100979e37ed0b3
 
 ## 支援内容
 
-養育費、親子交流、親権、こどもの気持ち、説明方法、メンタルケア
+離婚条件、メンタルケア、堺市支援について説明
 
 ## 期間
 
@@ -31,8 +31,8 @@ facts_sha256: c2f6e20fff10f6aecaf66aadd19adab48128d0d9c7e1d76cc7100979e37ed0b3
 
 ## 利用方法
 
-電子申請で申込み、開催日時にURLをクリック
+電子申請で無料参加可能
 
 ## 問い合わせ
 
-堺市こども家庭課 072-228-7331
+堺市こども家庭課（電話072-228-7331）

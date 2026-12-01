@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: dab3d5311369b69d4e38453d9ac69267f62ddab7b236d9aaafbe1b0412b8a933
-facts_sha256: 825e66107a502420f83b5a229d04659f68e2fc8edf9783f49961b3faa7eca0b9
+facts_sha256: dab3d5311369b69d4e38453d9ac69267f62ddab7b236d9aaafbe1b0412b8a933
 ---
 
 # 交通遺児手当
@@ -23,11 +23,11 @@ facts_sha256: 825e66107a502420f83b5a229d04659f68e2fc8edf9783f49961b3faa7eca0b9
 
 ## 支援内容
 
-遺児1人につき月額8,000円
+遺児1人あたり月額8,000円
 
 ## 期間
 
-児童が18歳となった最初の3月31日まで
+児童が18歳になる最初の3月31日まで
 
 ## 利用方法
 

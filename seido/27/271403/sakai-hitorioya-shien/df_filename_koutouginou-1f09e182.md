@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: fd6a7c6e85ade1da572b0631274f7a4838daf3ffbea7150a1fd6d39d4f4f1c1c
-facts_sha256: 3ad7cbb0a1eb3a87515f7214978808e4462d366c4aa8e373429d8a291cf3f18f
+facts_sha256: fd6a7c6e85ade1da572b0631274f7a4838daf3ffbea7150a1fd6d39d4f4f1c1c
 ---
 
 # 堺市高等職業訓練促進給付金等事業

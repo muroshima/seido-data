@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 松阪市「松阪市 医療費助成・制度」を加工して作成
 content_sha256: e79e4cbe29260c75b3fc4cae8cc6e98a410cab7ddd6a01ec120cec098d27473b
-facts_sha256: 796bd997a782ad0cf8c170c76a55f805bb55460a758d92724f2993109f87a5fc
+facts_sha256: e79e4cbe29260c75b3fc4cae8cc6e98a410cab7ddd6a01ec120cec098d27473b
 ---
 
 # 福祉医療費助成制度 各種オンライン申請

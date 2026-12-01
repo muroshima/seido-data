@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: 614b20cd6765131d3074dfafc9e9423f179becebef789ac9634b3b3331ed8d22
-facts_sha256: 656bfdde9da786347b6e29bc19fc1d03242e4b92906885e11ddd7a5d6aa0cd83
+facts_sha256: 614b20cd6765131d3074dfafc9e9423f179becebef789ac9634b3b3331ed8d22
 ---
 
 # 2026年12月分の朝霞市障害福祉施設自主製作品展示販売会
@@ -27,11 +27,11 @@ facts_sha256: 656bfdde9da786347b6e29bc19fc1d03242e4b92906885e11ddd7a5d6aa0cd83
 
 ## 期間
 
-2026年11月
+2026年12月
 
 ## 利用方法
 
-施設での販売
+販売会に参加
 
 ## 問い合わせ
 

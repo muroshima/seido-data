@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: cfe836a5adeae0eb790ef785d63671e43f5e9409dd46012078c199a1fc120c2e
-facts_sha256: e9e80ba0d4bc9db092e3b276669ced9b469f233f70c2657dfcc066f4f039d1b5
+facts_sha256: cfe836a5adeae0eb790ef785d63671e43f5e9409dd46012078c199a1fc120c2e
 ---
 
 # 伊那市ひとり親家庭生活資金貸付
@@ -27,12 +27,12 @@ facts_sha256: e9e80ba0d4bc9db092e3b276669ced9b469f233f70c2657dfcc066f4f039d1b5
 
 ## 期間
 
-貸付日から次回支給日まで
+貸付日から次回支給日までの間
 
 ## 利用方法
 
-母子・父子自立支援員に相談
+母子・父子自立支援員に相談し、保健センター内子育てサポート課で申請
 
 ## 問い合わせ
 
-伊那市役所こども部子育てサポート課 こども相談係
+伊那市役所こども部子育てサポート課こども相談係

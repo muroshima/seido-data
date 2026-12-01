@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 6904db39457842d0db2d3fb87a2e3b5a6c7c1aa7ae8347568b2b7a3767fa114a
-facts_sha256: dc2eab29de0eb4584408ffc9112cce1c7eba98a76b48e3a89338add3e686f17d
+facts_sha256: 6904db39457842d0db2d3fb87a2e3b5a6c7c1aa7ae8347568b2b7a3767fa114a
 ---
 
 # ひとり親家庭日常生活支援事業
@@ -23,7 +23,7 @@ facts_sha256: dc2eab29de0eb4584408ffc9112cce1c7eba98a76b48e3a89338add3e686f17d
 
 ## 支援内容
 
-生活援助・保育サービス
+家庭生活支援員の派遣
 
 ## 期間
 

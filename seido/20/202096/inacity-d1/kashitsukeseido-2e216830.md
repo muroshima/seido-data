@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 1f39d2c652f7d15b7e0a557b6ce8f58073c9100f21591f02f47eec60fac61c0f
-facts_sha256: 78afcc7ec3ac12615aefb27788e95548634f797ff1ca4ef49e882573359adf79
+facts_sha256: 1f39d2c652f7d15b7e0a557b6ce8f58073c9100f21591f02f47eec60fac61c0f
 ---
 
 # 母子父子寡婦福祉金の貸付

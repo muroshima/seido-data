@@ -395,3 +395,30 @@ def test_page_back_before_removal_clears_marker(repo, monkeypatch):
     assert cli.main(args) == 0
     assert not (root / "raw" / sid / "gone.json").exists()
     assert not run("status", "--porcelain").stdout
+
+
+def test_failed_source_leaves_no_changes(repo, monkeypatch):
+    """失敗した取得元は作業ツリーに何も残さず、ほかの取得元のコミットにも混ざらない。"""
+    root, run = repo
+    sid = "ojiya-d5"
+    seido = Seido(title="p", support="金銭", url=None, source_updated=None, sections={})
+    record = Record(lg_code="152081", lg_name="", record_id="p", raw={"title": "p"}, seido=seido)
+    page = Fetched(date(2026, 1, 1), {"152081": [record]})
+    outside = Fetched(date(2026, 1, 2), {"131016": [record]})  # covers の範囲外の自治体
+
+    def gone(row):
+        raise urllib.error.HTTPError(row["url"], 404, "Not Found", {}, None)
+
+    fetch = SimpleNamespace(fetch=lambda row: page)
+    monkeypatch.setattr(cli, "loader_for", lambda row: fetch)
+    monkeypatch.setattr(cli, "today", lambda: date(2026, 1, 2))
+    args = ["--root", str(root), "update", sid, "--commit"]
+    assert cli.main(args) == 0
+    fetch.fetch = gone
+    assert cli.main(args) == 2  # 見つからなかった印をコミットする
+    head = run("rev-parse", "HEAD").stdout
+    fetch.fetch = lambda row: outside  # ページは戻ったが、取り込みは失敗する
+    assert cli.main(args) == 2
+    assert (root / "raw" / sid / "gone.json").exists()
+    assert not run("status", "--porcelain").stdout
+    assert run("rev-parse", "HEAD").stdout == head

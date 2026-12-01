@@ -421,6 +421,10 @@ def update(
                 file=sys.stderr,
             )
             failed.append((sid, f"{type(e).__name__}: {e}"))
+            if do_commit:
+                # 途中まで書き換えたもの（戻ったページの gone.json の削除など）を戻す。残すと
+                # 次の取得元のコミットに混ざるか、汚れた作業ツリーで同期が止まる
+                discard(root, sid)
             continue
         if not seido_stats.empty:
             write_index(root)  # 一覧も同じコミットに入れる
@@ -492,6 +496,40 @@ def uncommitted(root: Path) -> str:
     return (staged + data).strip()
 
 
+def source_paths(sid: str) -> list[str]:
+    """1 つの取得元が書き換える raw/ と seido/ の場所（git の pathspec）。"""
+    return [f"raw/{sid}", f":(glob)seido/*/*/{sid}/**"]
+
+
+def changes(root: Path, *specs: str) -> list[tuple[str, str]]:
+    """specs の中の、コミットしていない変更の (状態, パス)。何も一致しなくても失敗しない。"""
+    out = git(root, "status", "--porcelain", "-z", "--untracked-files=all", "--", *specs)
+    return [(e[:2], e[3:]) for e in out.split("\0") if e]
+
+
+def discard(root: Path, sid: str) -> None:
+    """取得元 sid の、コミットしていない書き換えを最後のコミットの状態に戻す。"""
+    tracked, untracked = [], []
+    for status, path in changes(root, *source_paths(sid)):
+        (untracked if status == "??" else tracked).append(path)
+    if tracked:
+        git_paths(root, tracked, "restore", "--source=HEAD", "--staged", "--worktree")
+    for path in untracked:
+        (root / path).unlink()
+
+
+def git_paths(root: Path, paths: list[str], *args: str) -> None:
+    """パスを標準入力で渡して git を動かす（数千件でもコマンドラインの長さを超えない）。"""
+    subprocess.run(
+        ["git", *args, "--pathspec-from-file=-", "--pathspec-file-nul"],
+        cwd=root,
+        input="\0".join(paths),
+        check=True,
+        capture_output=True,
+        text=True,
+    )
+
+
 def git(root: Path, *args: str) -> str:
     return subprocess.run(
         ["git", *args], cwd=root, check=True, capture_output=True, text=True
@@ -512,10 +550,13 @@ def commit(root: Path, info: SourceInfo, fetched: Fetched, summary: str) -> None
     )
     when = f"{observed}T00:00:00+09:00"
     env = {**os.environ, "GIT_AUTHOR_DATE": when, "GIT_COMMITTER_DATE": when}
-    # 1 つの取得元の書き換えは raw/ と seido/ の中に閉じる。それ以外は uncommitted() で弾いている
-    git(root, "add", "--all", "--", "raw", "seido")
+    # コミットにはこの取得元の書き換えと一覧だけを入れる（始める前の未コミットの変更は
+    # uncommitted() で弾いている）
+    paths = [p for _, p in changes(root, *source_paths(info.name), ":(glob)seido/*/index.csv")]
+    if paths:
+        git_paths(root, paths, "add", "--all")
     subprocess.run(
-        ["git", "commit", "--quiet", "-m", message, "--", "raw", "seido"],
+        ["git", "commit", "--quiet", "-m", message],
         cwd=root,
         env=env,
         check=True,

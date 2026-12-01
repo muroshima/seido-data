@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 高齢者生活支援」を加工して作成
 content_sha256: c8f6d8e2bc7c80d6eae94ef633e338db5ac08741c0fe1d8c8d50039bbc759df9
-facts_sha256: 73bfd42d63db234f72092d94f49bcfa347cccb23570f7b0fe2f4886398f7265f
+facts_sha256: c8f6d8e2bc7c80d6eae94ef633e338db5ac08741c0fe1d8c8d50039bbc759df9
 ---
 
 # 高齢者緊急通報システム事業
@@ -19,8 +19,12 @@ facts_sha256: 73bfd42d63db234f72092d94f49bcfa347cccb23570f7b0fe2f4886398f7265f
 
 ## 対象者
 
-ひとり暮らし高齢者、病弱高齢者、昼間または夜間に独居となる高齢者
+ひとり暮らし高齢者、病弱高齢者。昼間または夜間に独居となる者も対象。
+
+## 支援内容
+
+緊急時、消防局や委託業者に通報する装置を設置。
 
 ## 利用方法
 
-区役所地域福祉課に申請
+区役所地域福祉課に申請書類を提出。

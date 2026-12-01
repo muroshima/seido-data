@@ -19,12 +19,11 @@ import os
 import subprocess
 import sys
 import time
-from datetime import date
 from pathlib import Path
 
 from . import BUILDER_VERSION, extract, gitsync, webpage
 from .model import Record, Seido, SourceInfo, check_publishable, render
-from .sources import source_info, stopped_at
+from .sources import source_info, stopped_at, today
 from .sources.webindex import PDF
 from .store import read_front, read_sections, seido_dir
 
@@ -220,7 +219,7 @@ def commit(root: Path, info: SourceInfo) -> None:
             "",
             f"Source: {info.name}",
             f"Source-Url: {info.url}",
-            f"Extracted: {date.today().isoformat()}",
+            f"Extracted: {today().isoformat()}",
             f"Builder-Version: {BUILDER_VERSION}",
         ]
     )

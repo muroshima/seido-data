@@ -9,6 +9,7 @@ import json
 import os
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
@@ -64,7 +65,7 @@ def main(path: str) -> None:
     except urllib.error.HTTPError as e:
         if e.code != 422:  # 422 は既にある
             raise
-    label = urllib.request.quote(LABEL)
+    label = urllib.parse.quote(LABEL)
     issues = api("GET", f"/issues?state=open&labels={label}&per_page=1")
     if issues:
         api("POST", f"/issues/{issues[0]['number']}/comments", {"body": text})

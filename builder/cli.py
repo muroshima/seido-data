@@ -263,7 +263,7 @@ def run_trial(root: Path, source_ids: list[str], add: Path | None, do_apply: boo
     results = trial.trial(tried)
     trial.report(tried, results)
     if do_apply:
-        trial.write_rows(path, trial.apply(rows, tried, results, date.today()))
+        trial.write_rows(path, trial.apply(rows, tried, results, today()))
         entities, sources = registry.load(root)
         if errors := registry.validate(entities, sources):
             print("\n".join(errors), file=sys.stderr)
@@ -274,7 +274,7 @@ def run_trial(root: Path, source_ids: list[str], add: Path | None, do_apply: boo
 
 def run_discover(root: Path, prefs: list[str], out: Path) -> int:
     entities, sources = registry.load(root)
-    rows, missing = discover.discover(entities, sources, prefs, date.today())
+    rows, missing = discover.discover(entities, sources, prefs, today())
     with open(root / "registry" / "sources.csv", encoding="utf-8", newline="") as f:
         fields = next(csv.reader(f))
     with open(out, "w", encoding="utf-8", newline="") as f:
@@ -328,7 +328,7 @@ def update(
         return 1
     by_id = {s["source_id"]: s for s in sources}
     if daily:
-        source_ids = rotate(daily_sources(sources), date.today())
+        source_ids = rotate(daily_sources(sources), today())
     unknown = [i for i in source_ids if i not in by_id or not loader_for(by_id[i])]
     if unknown or not source_ids:
         print(f"取り込めない取得元: {unknown or '指定なし'}", file=sys.stderr)

@@ -464,3 +464,34 @@ def test_error_outside_a_source_stops_remaining_fetches(repo, monkeypatch):
         cli.http.STOP.clear()
     time.sleep(0.2)
     assert called == []
+
+
+def test_pages_turning_blank_do_not_remove_seido_files(repo, monkeypatch):
+    """ページ数は同じでも、本文がほとんど無くなって制度ファイルがまとめて消えるなら止める。"""
+    root, _ = repo
+    sid = "chiyoda-teate-josei"
+    text = {"value": "制度の案内。" * 50}
+
+    def page(rid):
+        r = rec("131016", rid)
+        r.raw = {"url": "u", "title": rid, "content_sha256": "0", "content_length": 2}
+        r.seido.sections = {}
+        r.source_text = text["value"]
+        return r
+
+    monkeypatch.setattr(
+        cli,
+        "loader_for",
+        lambda row: SimpleNamespace(
+            fetch=lambda _: Fetched(date(2026, 1, 1), {"131016": [page(c) for c in "abcdef"]})
+        ),
+    )
+    args = ["--root", str(root), "update", sid]
+    assert cli.main(args) == 0
+    files = root / "seido/13/131016" / sid
+    assert len(list(files.glob("*.md"))) == 6
+    text["value"] = "ただいまメンテナンス中です"
+    assert cli.main(args) == 2
+    assert len(list(files.glob("*.md"))) == 6
+    assert cli.main([*args, "--allow-drop", sid]) == 0
+    assert not list(files.glob("*.md"))

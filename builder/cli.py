@@ -33,7 +33,7 @@ from . import map as map_
 from .model import SourceInfo
 from .sources import Fetched, loader_for, source_info, stopped_at, today
 from .sources.webindex import GONE, LG, PDF, SINGLE_PAGE
-from .store import Stats, write_index, write_units
+from .store import Stats, seido_dir, write_index, write_units
 
 # 同時に取りに行く取得元の数。同じホストへの間隔は http が守るので、増やしても 1 つのサイトへの
 # 負荷は変わらない
@@ -421,6 +421,20 @@ def update(
                             n = extract.fill(root, sid, records, None)
                         if n:
                             print(f"{sid}: {n} ページから制度の情報を取り出した")
+                # 本文がほとんど無いページ（保守中の案内など）は制度ファイルを置かないので、
+                # ページ数が変わらなくても制度ファイルだけがまとめて消えうる。同じ基準で止める
+                lgs = {d.name for d in (root / "raw" / sid).glob("*") if d.is_dir()}
+                before = sum(
+                    len(list(seido_dir(root, sid, lg).glob("*.md")))
+                    for lg in lgs | set(fetched.units)
+                )
+                after = sum(r.seido is not None for rs in fetched.units.values() for r in rs)
+                if sharp_drop(before, after) and sid not in allow_drop:
+                    raise SharpDrop(
+                        f"制度ファイルが前回 {before} 件から {after} 件に減る。ページの本文が"
+                        "取れているか（保守中の案内などに変わっていないか）確かめる"
+                        f"（意図した減少なら --allow-drop {sid}）"
+                    )
                 raw_stats, seido_stats = write_units(root, info, fetched.units)
             except Exception as e:  # noqa: BLE001 1 つの取得元の失敗で、ほかを止めない
                 print(

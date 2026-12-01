@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 鯖江市「鯖江市 支援制度」を加工して作成
 content_sha256: e54745a0df7d4cce9b43d2f8d2b8d7f983905ca5e4622a1f992a6b38d5b5faab
-facts_sha256: d7569d3ff659799491e13220024cf26c7f128e12cc0cb762021bcd65b2236f64
+facts_sha256: e54745a0df7d4cce9b43d2f8d2b8d7f983905ca5e4622a1f992a6b38d5b5faab
 ---
 
 # 鯖江市奨学資金貸与制度について（概要）
@@ -19,11 +19,11 @@ facts_sha256: d7569d3ff659799491e13220024cf26c7f128e12cc0cb762021bcd65b2236f64
 
 ## 対象者
 
-鯖江市在住者の子で、人物・学業ともに優れた者
+鯖江市在住者の子で人物・学業とも優れた者
 
 ## 支援内容
 
-学費支弁が困難な高校・専門学校・大学等の学生
+学費支弁困難者を対象に無利子で貸与
 
 ## 期間
 

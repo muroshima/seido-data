@@ -10,7 +10,7 @@ source_updated: null
 license: 無断使用・転載・二次利用を禁止
 attribution: 竜王町「竜王町 高齢・介護」を加工して作成
 content_sha256: 72244f7c44ebdd006797403de2e6eeb054a661cbdb1930d2931cd048c02b82e6
-facts_sha256: 5032c7d00bce00c35392909abbbb527b28b1e46e1cb202f21daa90e8105bc68f
+facts_sha256: 72244f7c44ebdd006797403de2e6eeb054a661cbdb1930d2931cd048c02b82e6
 ---
 
 # 成年後見制度日常生活自立支援事業(地域福祉権利擁護事業)
@@ -19,7 +19,7 @@ facts_sha256: 5032c7d00bce00c35392909abbbb527b28b1e46e1cb202f21daa90e8105bc68f
 
 ## 対象者
 
-認知症や知的・精神障がいのある判断能力に不安がある人
+認知症や知的・精神障がいのある判断力に不安がある人
 
 ## 利用方法
 

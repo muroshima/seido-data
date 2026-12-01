@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 長岡市「長岡市 助成金・サービス」を加工して作成
 content_sha256: 10bfbae7ee3155d724886d00da49e83a007f8fec8d13e2d00f5580b10acd8a38
-facts_sha256: 7c50303a9d4488fbacc2705f3d099ec5ea6b108d1fb99f32aae39ea6ed4f682f
+facts_sha256: 10bfbae7ee3155d724886d00da49e83a007f8fec8d13e2d00f5580b10acd8a38
 ---
 
 # 平成25年生活扶助基準改定に関する最高裁判決を踏まえた保護費等の追加給付について
@@ -31,4 +31,8 @@ facts_sha256: 7c50303a9d4488fbacc2705f3d099ec5ea6b108d1fb99f32aae39ea6ed4f682f
 
 ## 利用方法
 
-保護受給中は自動給付、過去受給者は申出が必要
+保護受給中は自動給付、受給終了後は申出が必要
+
+## 問い合わせ
+
+生活支援課（電話：0258-39-2338）

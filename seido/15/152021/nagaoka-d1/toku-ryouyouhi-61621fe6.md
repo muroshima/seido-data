@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 長岡市「長岡市 医療費給付」を加工して作成
 content_sha256: f255369cf277ab5e3c9bd5895503ab689a4f2977c3d1868a7c3ad760a2f80e92
-facts_sha256: 4da620d42166a23821348c7843379c1a61f927e08cd8878306211fa0636e6a78
+facts_sha256: f255369cf277ab5e3c9bd5895503ab689a4f2977c3d1868a7c3ad760a2f80e92
 ---
 
 # 特別療養費
@@ -24,3 +24,7 @@ facts_sha256: 4da620d42166a23821348c7843379c1a61f927e08cd8878306211fa0636e6a78
 ## 利用方法
 
 申請により払い戻し
+
+## 問い合わせ
+
+アオーレ長岡健康保険・年金窓口

@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 長岡市「長岡市 医療費給付」を加工して作成
 content_sha256: 8050513a45b7ce170fde23884b0f36bc21442c891ef7ac84e59079fa315e1adb
-facts_sha256: 38328b60b63023353710d68e08d523474fae196f7bdf3eac815a5300d9676864
+facts_sha256: 8050513a45b7ce170fde23884b0f36bc21442c891ef7ac84e59079fa315e1adb
 ---
 
 # 移送費
@@ -23,7 +23,7 @@ facts_sha256: 38328b60b63023353710d68e08d523474fae196f7bdf3eac815a5300d9676864
 
 ## 支援内容
 
-医師の指示で入院・通院が必要な場合の移送費を支給
+医師の指示で入院・通院が必要な場合の経費を補助
 
 ## 期間
 

@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 長岡市「長岡市 医療費給付」を加工して作成
 content_sha256: 4f8b42d3a4f059dfd6bf458a813ae86d5e31735b2ba32bbdada342f515efd7e9
-facts_sha256: a14e320fa31db78fc714d2fb9e04d18b37849cb982fe2e98ac001db1f2858c40
+facts_sha256: 4f8b42d3a4f059dfd6bf458a813ae86d5e31735b2ba32bbdada342f515efd7e9
 ---
 
 # 療養費
@@ -27,4 +27,4 @@ facts_sha256: a14e320fa31db78fc714d2fb9e04d18b37849cb982fe2e98ac001db1f2858c40
 
 ## 問い合わせ
 
-アオーレ長岡健康保険窓口または各支所
+健康保険・年金窓口または各支所

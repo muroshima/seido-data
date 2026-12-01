@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 長岡市「長岡市 医療費給付」を加工して作成
 content_sha256: 20b08f4c72adc26a45d15d31703a7d92d6d880a494ade5d22f711deea1df5736
-facts_sha256: d98af711541295cce7107b7ad731f1ccbe0c61253e2a3e493de54023025ddb3c
+facts_sha256: 20b08f4c72adc26a45d15d31703a7d92d6d880a494ade5d22f711deea1df5736
 ---
 
 # 葬祭費
@@ -23,7 +23,7 @@ facts_sha256: d98af711541295cce7107b7ad731f1ccbe0c61253e2a3e493de54023025ddb3c
 
 ## 支援内容
 
-葬祭を行った人に5万円が支給される
+葬祭費5万円
 
 ## 期間
 
@@ -31,7 +31,7 @@ facts_sha256: d98af711541295cce7107b7ad731f1ccbe0c61253e2a3e493de54023025ddb3c
 
 ## 利用方法
 
-申請書を提出し、審査後支給
+申請により支給
 
 ## 問い合わせ
 

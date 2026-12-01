@@ -49,6 +49,9 @@ CONTENT_IDS = (
 )
 # id が無く class でしか見分けられない本文領域
 CONTENT_CLASSES = (
+    # 舞鶴市の一覧ページは、本当の一覧（main_naka_cat）の前に「特にお知らせしたいこと」の
+    # main_naka を置く。先に main_naka を見ると、その 1 件しか拾わない
+    "main_naka_cat",
     "main_naka",  # 羽村市の一覧ページ
     "main_area",  # 小平市
     "main",  # 三鷹市（id="contents" は本文への目印の <p class="skip">）

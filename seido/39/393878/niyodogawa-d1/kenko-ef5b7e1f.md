@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 仁淀川町「仁淀川町 医療費助成」を加工して作成
 content_sha256: 6dedb0dd2c062ff6a61a82f193ba71acf6dcc5c5bb59005f2c80fee3ad2d666b
-facts_sha256: null
+facts_sha256: 6dedb0dd2c062ff6a61a82f193ba71acf6dcc5c5bb59005f2c80fee3ad2d666b
 ---
 
 # 健康・福祉

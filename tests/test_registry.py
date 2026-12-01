@@ -158,3 +158,10 @@ def test_northern_territories_villages_are_excluded():
     codes = {e["lg_code"] for e in entities}
     assert not codes & r.NO_ADMINISTRATION
     assert sum(e["kind"] == "市区町村" for e in entities) == 1741
+
+
+def test_pick_website_prefers_jp_domain():
+    """Wikidata に自治体と無関係な短いドメインが並んでいても、.jp のサイトを選ぶ（御浜町）。"""
+    urls = ["https://tiktocoins.info/", "https://www.town.mihama.mie.jp/"]
+    assert r.pick_website(urls) == "https://www.town.mihama.mie.jp/"
+    assert r.pick_website(["https://www.kuromatsunai.com/"]) == "https://www.kuromatsunai.com/"

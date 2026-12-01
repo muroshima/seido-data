@@ -398,10 +398,17 @@ def lg_entities(pref: str) -> list[dict[str, str]]:
 
 
 def pick_website(urls: list[str]) -> str:
-    """英語版を除き、https の最短 URL を選ぶ。"""
+    """英語版を除き、.jp のドメインを優先して、https の最短 URL を選ぶ。
+
+    Wikidata は誰でも編集できるので、自治体と無関係なドメインが並ぶことがある（御浜町に
+    短い .info のドメインが入っていた）。自治体のサイトはほとんどが .jp なので、まずそれを選ぶ。
+    """
     ja = [u for u in urls if not re.search(r"english|/en(/|$)|/e/|://en\.", u)] or urls
     ja = [u.replace("http://", "https://", 1) for u in ja]
-    return min(ja, key=len) if ja else ""
+    return min(ja, key=lambda u: (not JP_HOST.search(u), len(u))) if ja else ""
+
+
+JP_HOST = re.compile(r"^https://[^/]+\.jp(/|$)")
 
 
 def sparql(query: str) -> list[dict[str, str]]:

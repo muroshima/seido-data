@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 8ba3e5b4f8f1abbeda0f85ddd449fed525c84b701c08eed5a5eca89e0e3f46d1
-facts_sha256: 1ee80cc8982492fa8d6c8693088bee15342ddc5b08017cc69cf50a2bb10278e8
+facts_sha256: 8ba3e5b4f8f1abbeda0f85ddd449fed525c84b701c08eed5a5eca89e0e3f46d1
 ---
 
 # 子どもの医療費助成
@@ -19,7 +19,7 @@ facts_sha256: 1ee80cc8982492fa8d6c8693088bee15342ddc5b08017cc69cf50a2bb10278e8
 
 ## 対象者
 
-長岡市に居住する子ども（高校卒業まで）
+長岡市に住む子ども（高校卒業まで）
 
 ## 支援内容
 
@@ -31,4 +31,4 @@ facts_sha256: 1ee80cc8982492fa8d6c8693088bee15342ddc5b08017cc69cf50a2bb10278e8
 
 ## 問い合わせ
 
-福祉課 医療費助成係 TEL：0258-39-2319
+福祉課 医療費助成係 TEL 0258-39-2319

@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 512e84c150570939845af388bde41b2cf5003a5e3aed2b4a0db9d7a9c1762273
-facts_sha256: ee276b8e00b77c2afdb49e8091e8b3e36b63320624eee1d4493830b1e3f9122e
+facts_sha256: 512e84c150570939845af388bde41b2cf5003a5e3aed2b4a0db9d7a9c1762273
 ---
 
 # 特定疾患医療の給付
@@ -27,7 +27,7 @@ facts_sha256: ee276b8e00b77c2afdb49e8091e8b3e36b63320624eee1d4493830b1e3f9122e
 
 ## 期間
 
-1か月
+1か月単位
 
 ## 利用方法
 

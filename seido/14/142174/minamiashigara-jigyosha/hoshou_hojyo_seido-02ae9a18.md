@@ -10,7 +10,7 @@ source_updated: null
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 商工業・企業情報」を加工して作成
 content_sha256: 54803b8c3a5094afc3742258b70a4e1c6e062a1928e542c4d44289f5d3897a59
-facts_sha256: 41db40231ae4ad2671c113affd152d6ad0c5f912b23304dc3195dfa54cd7cb73
+facts_sha256: 54803b8c3a5094afc3742258b70a4e1c6e062a1928e542c4d44289f5d3897a59
 ---
 
 # 信用保証料補助制度
@@ -31,4 +31,4 @@ facts_sha256: 41db40231ae4ad2671c113affd152d6ad0c5f912b23304dc3195dfa54cd7cb73
 
 ## 問い合わせ
 
-融資取扱金融機関または商工観光課
+商工観光課

@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: 7c2cd3bd6c4aba1f5e0f9b13d4823202b7eed2ba462d91dd16ec2cf5ab2863f1
-facts_sha256: null
+facts_sha256: 7c2cd3bd6c4aba1f5e0f9b13d4823202b7eed2ba462d91dd16ec2cf5ab2863f1
 ---
 
 # 食肉等流通構造高度化・輸出拡大事業交付金実績

@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 住宅の補助・助成」を加工して作成
 content_sha256: 56c78dd2bb075407cced06fd4b5a8b276d8eee6f3b2717bb6ac3efa345916eea
-facts_sha256: 58d6de9d485919b8913a4ca00496afd8f37a532c2a27dff5f2bead84f0f2a1f7
+facts_sha256: 56c78dd2bb075407cced06fd4b5a8b276d8eee6f3b2717bb6ac3efa345916eea
 ---
 
 # 【受付終了】令和8年度不良空家除却事業補助金の交付について
@@ -23,7 +23,7 @@ facts_sha256: 58d6de9d485919b8913a4ca00496afd8f37a532c2a27dff5f2bead84f0f2a1f7
 
 ## 期間
 
-令和8年5月7日から11月30日
+令和8年5月7日～11月30日
 
 ## 利用方法
 
@@ -31,4 +31,4 @@ facts_sha256: 58d6de9d485919b8913a4ca00496afd8f37a532c2a27dff5f2bead84f0f2a1f7
 
 ## 問い合わせ
 
-岸和田市役所まちづくり推進部住宅政策課
+まちづくり推進部住宅政策課

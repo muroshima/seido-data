@@ -23,16 +23,16 @@ English summary is [below](#english).
 
 ## 収録範囲
 
-2026-11-28 時点。
+2026-12-02 時点。
 
 | | |
 |---|---|
-| 制度 | 35,093 件（39 都道府県内の、都道府県 14 と市区町村 702） |
-| 取得元 | 4,692 件が取込中（[registry/sources.csv](registry/sources.csv)）。全国 47 都道府県と、1,741 市区町村のうち 1,324 に取得元がある |
+| 制度 | 52,800 件（47 都道府県内の、都道府県 37 と市区町村 1,291） |
+| 取得元 | 4,695 件が取込中（[registry/sources.csv](registry/sources.csv)）。1,741 市区町村のうち 1,324 に取込中・取込予定の取得元がある |
 | 観測の開始 | 2026-11-13（東京都の子育て支援制度レジストリだけは、更新が止まった 2025-08-20 の 1 コミット） |
 | 国の府省庁 | まだ無い。脱炭素の補助事業などを調べている |
 
-35,093 件のうち 6,205 件は、東京都の「子育て支援制度レジストリ」（0〜6 歳、CC BY）です。このデータは 2025-08-20 で更新が止まっているので、履歴は増えません。毎日変化を追っているのは、残りの約 29,000 件（自治体の標準オープンデータと、市区町村のサイトの制度ページ）です。
+52,800 件のうち 6,205 件は、東京都の「子育て支援制度レジストリ」（0〜6 歳、CC BY）です。このデータは 2025-08-20 で更新が止まっているので、履歴は増えません。毎日変化を追っているのは、残りの約 46,600 件（自治体の標準オープンデータと、市区町村のサイトの制度ページ）です。
 
 どの団体がどの取得元で取れているかは [registry/COVERAGE.md](registry/COVERAGE.md)（都道府県ごとの表へのリンク付き）にあります。東京から始め、関東、関西と広げ、2026-11-28 に全地方の取得元を足しました。北海道・東北、中部、中国・四国、九州・沖縄の取得元は足したばかりで、制度は巡回が回るにつれて増えます。
 
@@ -68,7 +68,7 @@ git show "$(git rev-list -1 --before=2026-11-19T00:00:00+09:00 main)":seido/13/1
 
 一覧は 2026-11-21 から置いています（2026-11-28 までは `seido/index.csv`）。それより前の時点の一覧は、その時点の `seido/` を読んで作ってください（`git checkout <コミット> && uv run seido index`）。
 
-`--filter=blob:none` で clone すると、最初は履歴だけを取り、ファイルの中身は必要になったときに取ります。全部取ると約 30 MB です。
+`--filter=blob:none` で clone すると、最初は履歴だけを取り、ファイルの中身は必要になったときに取ります。全部取ると約 130 MB です（2026-12-02）。
 
 ## ファイルの構成
 
@@ -105,11 +105,11 @@ Builder-Version: 0.1.0
 ## 制限
 
 - **履歴は観測を始めた日（2026-11-13）からです。** それより前の改正は分かりません。
-- **転載を禁止している取得元（1,737 件）は、本文を置いていません。** 制度名・URL・本文のハッシュと、ページから取り出した制度の情報（対象者・支援内容・期間・利用方法・問い合わせ）だけを、項目ごとに短く置いています。
-- **その制度の情報は、ローカル LLM（Ollama の qwen3:8b）で取り出しています。** 誤りや取りこぼしがあります。項目が埋まっている割合は、対象者 89%、支援内容 87%、期間 71%、利用方法 79%、問い合わせ 86% です（2026-11-21、1,737 件）。原文と 30 文字以上続けて一致した項目は、書き写しとみなして空にします。
+- **制度の 87%（45,888 件）は本文を置いていません。** 転載を禁止しているか、利用規約を確かめていない取得元のページです。 制度名・URL・本文のハッシュと、ページから取り出した制度の情報（対象者・支援内容・期間・利用方法・問い合わせ）だけを、項目ごとに短く置いています。
+- **その制度の情報は、ローカル LLM（Ollama の qwen3:8b）で取り出しています。** 誤りや取りこぼしがあります。項目が埋まっている割合は、対象者 86%、支援内容 85%、期間 71%、利用方法 75%、問い合わせ 82% です（2026-12-02、45,888 件）。ただし項目は短い要約で、元のページと照らすと金額や対象者の条件が違う・欠けることがあります。原文と 30 文字以上続けて一致した項目は、書き写しとみなして空にします。
 - **ページの本文が変わると、同じ内容でも言い回しの違う項目が出ることがあります。** LLM で取り出し直すためです。本文が同じなら前回の項目を引き継ぐので、本文が変わらない限り揺れません。
 - **取得に失敗した取得元は、その回は 1 件も書き換えません。** 失敗を全件廃止と取り違えないためです。制度ページや制度ファイルが前回より大きく減ったとき（0 件になった、6 件以上が半分未満になった）も、確かめるまで書き換えません。
-- **`support`（金銭・現物）は取得元が区別しているときだけ入ります。** 2,234 件は空です。
+- **`support`（金銭・現物）は取得元が区別しているときだけ入ります。** 46,595 件は空です。
 - **ID 列の無い取得元は、制度名や URL から ID を作ります。** 名前や URL が変わると、削除と追加の 2 件に見えます。
 - 内容の正確さは取得元に従います。申請の前には必ず `url` のページで確かめてください。
 
@@ -145,6 +145,6 @@ uv run pytest
 
 - `seido/<prefecture code>/index.csv`: one row per program in that prefecture (path, municipality code and name, title, monetary/in-kind, source, URL, license, attribution). See [docs/schema.md](docs/schema.md).
 - `seido/<pref>/<municipality>/<source>/<id>.md`: one program, YAML frontmatter plus sections in Japanese.
-- Coverage (2026-11-28): 35,093 programs from 702 municipalities and 14 prefectural governments. Sources are registered for all 47 prefectures and 1,324 of 1,741 municipalities; programs for newly added regions appear as the daily crawl reaches them. History starts on 2026-11-13.
-- For sources that forbid redistribution, only short facts extracted by a local LLM are kept, not the original text.
+- Coverage (2026-12-02): 52,800 programs from 1,291 municipalities and 37 prefectural governments. Sources are registered for 1,324 of 1,741 municipalities; programs for newly added regions appear as the daily crawl reaches them. History starts on 2026-11-13.
+- For 87% of programs (sources that forbid redistribution or whose terms are unchecked), only short facts extracted by a local LLM are kept, not the original text. The facts can be wrong or incomplete; check the `url` page.
 - Data: CC BY 4.0 (also credit the original source in `attribution`). Code: MIT. No warranty.

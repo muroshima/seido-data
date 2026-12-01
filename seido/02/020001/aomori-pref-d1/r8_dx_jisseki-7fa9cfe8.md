@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 青森県「青森県 補助金・助成金」を加工して作成
 content_sha256: 0d2bc1a5bba891e4ce6a64399c23744705c39f1189201d674e9f46b94a113479
-facts_sha256: 8dff3b18893b858fd77ea8c858ec17e51784eabad866c2aa9e9aabc637824f5a
+facts_sha256: 0d2bc1a5bba891e4ce6a64399c23744705c39f1189201d674e9f46b94a113479
 ---
 
 # 【企業等のDXやデジタル人材の確保を支援します】令和8年度「産業DX推進事業」一覧
@@ -35,4 +35,4 @@ DXプロジェクトの設計・推進・定着を支援するPMスキル研修
 
 ## 問い合わせ
 
-DX推進課
+DX推進課 産業・しごとDXグループ

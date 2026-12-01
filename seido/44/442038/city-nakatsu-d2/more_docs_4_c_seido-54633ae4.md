@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 中津市「中津市 障がい福祉・助成」を加工して作成
 content_sha256: ae273542520d6ed349ef523523fefcc7b942f8ea4b37eeb1eed3dc4cbc846c39
-facts_sha256: null
+facts_sha256: ae273542520d6ed349ef523523fefcc7b942f8ea4b37eeb1eed3dc4cbc846c39
 ---
 
 # 障がい福祉・助成

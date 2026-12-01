@@ -10,9 +10,21 @@ source_updated: null
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: f9dc5a84485d7ed27f7fd06eeea0589e492c8dd2935379269aaa8c6dec0ade68
-facts_sha256: null
+facts_sha256: f9dc5a84485d7ed27f7fd06eeea0589e492c8dd2935379269aaa8c6dec0ade68
 ---
 
 # 栄養士と学ぼう‐離乳食‐
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 支援内容
+
+離乳食のレシピと作り方
+
+## 期間
+
+4～11か月頃
+
+## 問い合わせ
+
+子ども未来部こども子育てサポートセンター

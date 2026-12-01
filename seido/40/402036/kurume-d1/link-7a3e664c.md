@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 5cf1ff0aabfb5624a211454155bf0337d5ed05d6f3e513982b930f29d48ba87f
-facts_sha256: null
+facts_sha256: 5cf1ff0aabfb5624a211454155bf0337d5ed05d6f3e513982b930f29d48ba87f
 ---
 
 # 子ども・子育て支援 リンク集

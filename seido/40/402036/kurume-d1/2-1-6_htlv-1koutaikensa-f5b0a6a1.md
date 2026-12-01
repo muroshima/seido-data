@@ -10,9 +10,25 @@ source_updated: null
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: eb9025ac92cf6bbf3968eea2b56e3b16b96b87f1b7732d7c91766ed254c412ea
-facts_sha256: null
+facts_sha256: eb9025ac92cf6bbf3968eea2b56e3b16b96b87f1b7732d7c91766ed254c412ea
 ---
 
 # 「HTLV-1」抗体検査を受けましょう
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 対象者
+
+妊婦
+
+## 支援内容
+
+HTLV-1抗体検査
+
+## 利用方法
+
+血液検査
+
+## 問い合わせ
+
+産科または小児科の主治医

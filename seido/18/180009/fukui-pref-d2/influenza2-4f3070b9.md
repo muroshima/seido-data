@@ -10,12 +10,16 @@ source_updated: null
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: 47ddd2c7a1febda6726636e8abec31658dfb143625b21bef00e54df23c7fbce4
-facts_sha256: 9c4de575f621ebcf047700026f72db81b0d3134dc448a79605aa20014066b116
+facts_sha256: 47ddd2c7a1febda6726636e8abec31658dfb143625b21bef00e54df23c7fbce4
 ---
 
 # 福井県インフルエンザ関連情報
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 対象者
+
+県民
 
 ## 期間
 

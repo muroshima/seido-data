@@ -10,7 +10,7 @@ source_updated: null
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 高齢者福祉・介護保険」を加工して作成
 content_sha256: a433908d3ce18c9e15e4c8443abc49023b06c07ee18b63d6e5fb2696308d8f5f
-facts_sha256: f3769b033566787ff7f83a0ec0e7829f0eed800e4374db730b025abbe4d22db7
+facts_sha256: a433908d3ce18c9e15e4c8443abc49023b06c07ee18b63d6e5fb2696308d8f5f
 ---
 
 # 鎌倉市高齢者保健福祉計画
@@ -19,7 +19,7 @@ facts_sha256: f3769b033566787ff7f83a0ec0e7829f0eed800e4374db730b025abbe4d22db7
 
 ## 対象者
 
-すべての高齢者
+高齢者
 
 ## 支援内容
 

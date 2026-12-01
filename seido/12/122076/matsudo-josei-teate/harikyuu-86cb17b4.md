@@ -10,7 +10,7 @@ source_updated: null
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 くらしの目的別 助成・手当」を加工して作成
 content_sha256: bf562ce71fc9fbd5ab97623b8531a1037cd557b47fe8788d9829e1194ccb4e48
-facts_sha256: a45bfa50e7febc150d66f29db561fd1aa7d5d3e90059e63d4df6aa6323560947
+facts_sha256: bf562ce71fc9fbd5ab97623b8531a1037cd557b47fe8788d9829e1194ccb4e48
 ---
 
 # はり、きゅう、あん摩・マッサージ等助成券の交付について

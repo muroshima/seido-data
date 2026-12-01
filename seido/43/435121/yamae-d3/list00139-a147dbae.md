@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 山江村「山江村 減免・控除」を加工して作成
 content_sha256: 7ca2d9439c6c6b4cb574bcdde1362a12118738ecba46fc375dfbec5280f87b22
-facts_sha256: null
+facts_sha256: 7ca2d9439c6c6b4cb574bcdde1362a12118738ecba46fc375dfbec5280f87b22
 ---
 
 # くらし・手続き 子育て・教育 健康・福祉 産業・観光 村政 行政トップページへ 減免・控除

@@ -10,7 +10,7 @@ source_updated: null
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: 7bb93f431c9e69dc29f89f58834b45ca2c7430d020ff47173da83ab4232fbd92
-facts_sha256: c2e463330a9f2b1f3ddae16018a189e47e71d8f7009999f4549c51c6df83f2a3
+facts_sha256: 7bb93f431c9e69dc29f89f58834b45ca2c7430d020ff47173da83ab4232fbd92
 ---
 
 # 林業経営体に関する情報について
@@ -27,7 +27,7 @@ facts_sha256: c2e463330a9f2b1f3ddae16018a189e47e71d8f7009999f4549c51c6df83f2a3
 
 ## 期間
 
-令和8年4月1日現在
+令和8年12月1日現在
 
 ## 利用方法
 

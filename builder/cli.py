@@ -347,6 +347,7 @@ def update(
     # 抽出（GPU）・書き出し・コミットは、取得元の順に 1 つずつ行う
     # 対応表は同じ団体の取得元が続けて並ぶので、そのまま投げると同時に動く取得元が同じホストを
     # 待ち合う。ホストごとに 1 つずつ順に投げて、同時に動く取得元のホストを散らす
+    http.STOP.clear()
     pool = ThreadPoolExecutor(FETCH_WORKERS)
     run_deadline = started + RUN_BUDGET if RUN_BUDGET else None
     futures = {
@@ -354,91 +355,102 @@ def update(
         for sid in by_host_round_robin(source_ids, by_id)
     }
     skipped = []
-    for sid in source_ids:
-        row = by_id[sid]
-        info = source_info(row, entities)
-        if run_deadline is not None and time.monotonic() > run_deadline:
-            # 書き出しとコミットにも 1 件十数秒かかるので、取れている取得元も次の実行に回す
-            skipped.append(sid)
-            continue
-        try:
-            wait = None if run_deadline is None else max(0.0, run_deadline - time.monotonic())
-            gone = root / "raw" / sid / "gone.json"
-            restored = False
-            try:
-                fetched: Fetched = futures[sid].result(timeout=wait)
-            except FuturesTimeout:
+    try:
+        for sid in source_ids:
+            row = by_id[sid]
+            info = source_info(row, entities)
+            if run_deadline is not None and time.monotonic() > run_deadline:
+                # 書き出しとコミットにも 1 件十数秒かかるので、取れている取得元も次の実行に回す
                 skipped.append(sid)
                 continue
-            except urllib.error.HTTPError as e:
-                if e.code not in GONE or row["format"] not in (SINGLE_PAGE, PDF):
-                    raise
-                fetched = page_gone(root, row, e.code, do_commit, info)
-                allow_drop = allow_drop | {sid}  # 続けて見つからなかったので削除してよい
-            else:
-                if gone.exists():
-                    gone.unlink()  # ページが戻った
-                    restored = True
-            # 更新が止まった取得元は、止まった時点の内容としてコミットする
-            fetched.observed = stopped_at(row) or fetched.observed
-            outside = {f"lg:{lg}" for lg in fetched.units} - registry.expand(
-                row["covers"], entities
-            )
-            if outside:
-                raise ValueError(f"covers の範囲外の自治体: {sorted(outside)[:5]}")
-            before = len(list((root / "raw" / sid).glob("*/*.json")))
-            after = sum(len(records) for records in fetched.units.values())
-            if sharp_drop(before, after) and sid not in allow_drop:
-                raise SharpDrop(
-                    f"制度ページが前回 {before} 件から {after} 件に減った。"
-                    "一覧の URL や作りが変わっていないか確かめる"
-                    f"（意図した減少なら --allow-drop {sid}）"
+            try:
+                wait = None if run_deadline is None else max(0.0, run_deadline - time.monotonic())
+                gone = root / "raw" / sid / "gone.json"
+                restored = False
+                try:
+                    fetched: Fetched = futures[sid].result(timeout=wait)
+                except FuturesTimeout:
+                    skipped.append(sid)
+                    continue
+                except urllib.error.HTTPError as e:
+                    if e.code not in GONE or row["format"] not in (SINGLE_PAGE, PDF):
+                        raise
+                    fetched = page_gone(root, row, e.code, do_commit, info)
+                    allow_drop = allow_drop | {sid}  # 続けて見つからなかったので削除してよい
+                else:
+                    if gone.exists():
+                        gone.unlink()  # ページが戻った
+                        restored = True
+                # 更新が止まった取得元は、止まった時点の内容としてコミットする
+                fetched.observed = stopped_at(row) or fetched.observed
+                outside = {f"lg:{lg}" for lg in fetched.units} - registry.expand(
+                    row["covers"], entities
                 )
-            for records in fetched.units.values():
-                for r in records:
-                    r.lg_name = names.get(r.lg_code, r.lg_name)
-            # 巡回で本文を取った取得元（Web の一覧ページ）は、publish にかかわらず事実を取り出す。
-            # 本文を持たない取り込み（標準形式の CSV など）は対象にしない
-            if any(r.source_text is not None for rs in fetched.units.values() for r in rs):
+                if outside:
+                    raise ValueError(f"covers の範囲外の自治体: {sorted(outside)[:5]}")
+                before = len(list((root / "raw" / sid).glob("*/*.json")))
+                after = sum(len(records) for records in fetched.units.values())
+                if sharp_drop(before, after) and sid not in allow_drop:
+                    raise SharpDrop(
+                        f"制度ページが前回 {before} 件から {after} 件に減った。"
+                        "一覧の URL や作りが変わっていないか確かめる"
+                        f"（意図した減少なら --allow-drop {sid}）"
+                    )
                 for records in fetched.units.values():
-                    over = deadline is not None and time.monotonic() > deadline
-                    llm_session = extract.session if do_extract and not (gpu_busy or over) else None
-                    try:
-                        n = extract.fill(root, sid, records, llm_session, deadline)
-                    except extract.GPUBusy as e:
-                        # GPU が空かない日は巡回の結果だけを書く。前回の項目は残り、
-                        # 新しいページや本文が変わったページは次に GPU が空いたときに取り出す。
-                        # この実行のほかの取得元でも、もう GPU を待たない
-                        print(f"{sid}: 抽出を見送り、巡回の結果だけを書く（{e}）", file=sys.stderr)
-                        gpu_busy = True
-                        n = extract.fill(root, sid, records, None)
-                    if n:
-                        print(f"{sid}: {n} ページから制度の情報を取り出した")
-            raw_stats, seido_stats = write_units(root, info, fetched.units)
-        except Exception as e:  # noqa: BLE001 1 つの取得元の失敗で、ほかを止めない
+                    for r in records:
+                        r.lg_name = names.get(r.lg_code, r.lg_name)
+                # 巡回で本文を取った取得元（Web の一覧ページ）は、publish にかかわらず
+                # 事実を取り出す。
+                # 本文を持たない取り込み（標準形式の CSV など）は対象にしない
+                if any(r.source_text is not None for rs in fetched.units.values() for r in rs):
+                    for records in fetched.units.values():
+                        over = deadline is not None and time.monotonic() > deadline
+                        llm_session = (
+                            extract.session if do_extract and not (gpu_busy or over) else None
+                        )
+                        try:
+                            n = extract.fill(root, sid, records, llm_session, deadline)
+                        except extract.GPUBusy as e:
+                            # GPU が空かない日は巡回の結果だけを書く。前回の項目は残り、
+                            # 新しいページや本文が変わったページは次に GPU が空いたときに取り出す。
+                            # この実行のほかの取得元でも、もう GPU を待たない
+                            print(
+                                f"{sid}: 抽出を見送り、巡回の結果だけを書く（{e}）", file=sys.stderr
+                            )
+                            gpu_busy = True
+                            n = extract.fill(root, sid, records, None)
+                        if n:
+                            print(f"{sid}: {n} ページから制度の情報を取り出した")
+                raw_stats, seido_stats = write_units(root, info, fetched.units)
+            except Exception as e:  # noqa: BLE001 1 つの取得元の失敗で、ほかを止めない
+                print(
+                    f"{sid}: 取り込み失敗（何も書き換えない）\n{traceback.format_exc()}",
+                    file=sys.stderr,
+                )
+                failed.append((sid, f"{type(e).__name__}: {e}"))
+                if do_commit:
+                    # 途中まで書き換えたもの（戻ったページの gone.json の削除など）を戻す。残すと
+                    # 次の取得元のコミットに混ざるか、汚れた作業ツリーで同期が止まる
+                    discard(root, sid)
+                continue
+            if not seido_stats.empty:
+                write_index(root)  # 一覧も同じコミットに入れる
+            summary = describe(seido_stats if not seido_stats.empty else raw_stats)
+            print(f"{sid}: 自治体 {len(fetched.units)} / {summary or '変化なし'}")
+            if do_commit and (restored or not (raw_stats.empty and seido_stats.empty)):
+                commit(root, info, fetched, summary or "制度ページが戻った")
+        if skipped:
+            # 取りかけの取得元は http が次のリクエストで止める。まだ始まっていないものは取り消す
+            http.STOP.set()
             print(
-                f"{sid}: 取り込み失敗（何も書き換えない）\n{traceback.format_exc()}",
+                f"時間切れで次の実行に回した取得元: {len(skipped)} 件 {skipped[:10]}",
                 file=sys.stderr,
             )
-            failed.append((sid, f"{type(e).__name__}: {e}"))
-            if do_commit:
-                # 途中まで書き換えたもの（戻ったページの gone.json の削除など）を戻す。残すと
-                # 次の取得元のコミットに混ざるか、汚れた作業ツリーで同期が止まる
-                discard(root, sid)
-            continue
-        if not seido_stats.empty:
-            write_index(root)  # 一覧も同じコミットに入れる
-        summary = describe(seido_stats if not seido_stats.empty else raw_stats)
-        print(f"{sid}: 自治体 {len(fetched.units)} / {summary or '変化なし'}")
-        if do_commit and (restored or not (raw_stats.empty and seido_stats.empty)):
-            commit(root, info, fetched, summary or "制度ページが戻った")
-    if skipped:
-        # 取りかけの取得元は http が次のリクエストで止める。まだ始まっていないものは取り消す
+    finally:
+        # 例外で抜けたときも、取りかけ・まだ始まっていない取得元を止める。止めないと
+        # プロセスがキューに残った取得元を全部取り終えるまで終わらない
         http.STOP.set()
-        print(
-            f"時間切れで次の実行に回した取得元: {len(skipped)} 件 {skipped[:10]}", file=sys.stderr
-        )
-    pool.shutdown(cancel_futures=True)
+        pool.shutdown(cancel_futures=True)
     if FAILED_FILE and failed:
         with open(FAILED_FILE, "w", encoding="utf-8") as f:
             for sid, reason in failed:

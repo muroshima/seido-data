@@ -422,3 +422,45 @@ def test_failed_source_leaves_no_changes(repo, monkeypatch):
     assert (root / "raw" / sid / "gone.json").exists()
     assert not run("status", "--porcelain").stdout
     assert run("rev-parse", "HEAD").stdout == head
+
+
+def test_error_outside_a_source_stops_remaining_fetches(repo, monkeypatch):
+    """コミットの失敗などで update が例外で抜けたら、まだ始まっていない取得元は取りに行かない。"""
+    import threading
+    import time
+
+    root, run = repo
+    release = threading.Event()
+    called = []
+
+    def quick(row):
+        return Fetched(date(2026, 1, 1), {"132101": [rec("132101", "a")]})
+
+    def slow(row):
+        release.wait(5)
+        return Fetched(date(2026, 1, 1), {"132136": [rec("132136", "s")]})
+
+    def late(row):
+        called.append(row["source_id"])
+        return Fetched(date(2026, 1, 1), {"131148": [rec("131148", "b")]})
+
+    def broken_commit(*args):
+        raise subprocess.CalledProcessError(1, "git commit")
+
+    loaders = {
+        "tokyo-ods-support-132101": SimpleNamespace(fetch=quick),
+        "tokyo-ods-support-132136": SimpleNamespace(fetch=slow),
+        "tokyo-ods-support-131148": SimpleNamespace(fetch=late),
+    }
+    monkeypatch.setattr(cli, "loader_for", lambda row: loaders.get(row["source_id"]))
+    monkeypatch.setattr(cli, "FETCH_WORKERS", 1)
+    monkeypatch.setattr(cli, "commit", broken_commit)
+    try:
+        with pytest.raises(subprocess.CalledProcessError):
+            cli.main(["--root", str(root), "update", *loaders, "--commit"])
+        assert cli.http.STOP.is_set()
+    finally:
+        release.set()
+        cli.http.STOP.clear()
+    time.sleep(0.2)
+    assert called == []

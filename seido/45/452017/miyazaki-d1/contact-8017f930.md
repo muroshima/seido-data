@@ -10,9 +10,25 @@ source_updated: null
 license: 不明
 attribution: 宮崎市「宮崎市 医療費の助成・補助」を加工して作成
 content_sha256: f984b20be482ced4e143ebe9cf61965c097bb69f4727fa41e132bed0163eede1
-facts_sha256: null
+facts_sha256: f984b20be482ced4e143ebe9cf61965c097bb69f4727fa41e132bed0163eede1
 ---
 
 # ご意見・お問い合わせ
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 対象者
+
+市民
+
+## 支援内容
+
+制度・手続き・施設案内等の問い合わせ
+
+## 利用方法
+
+電話・FAX
+
+## 問い合わせ
+
+宮崎市コールセンター

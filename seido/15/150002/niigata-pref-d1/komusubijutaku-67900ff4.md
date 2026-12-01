@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 391ace0ab5c2acbc0dea8bffbfaa5fa30a8686e7f2462f754a76a3c4e893ad4a
-facts_sha256: a5a67b180d673614586d9f8b61ce6c6769554aca687e2d542ff27d739ccf4d1e
+facts_sha256: 391ace0ab5c2acbc0dea8bffbfaa5fa30a8686e7f2462f754a76a3c4e893ad4a
 ---
 
 # にいがた安心こむすび住宅
@@ -31,4 +31,4 @@ facts_sha256: a5a67b180d673614586d9f8b61ce6c6769554aca687e2d542ff27d739ccf4d1e
 
 ## 利用方法
 
-事業者登録が必要
+事業者登録後、交付申請

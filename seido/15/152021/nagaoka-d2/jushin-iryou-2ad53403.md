@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: bb3e4c7c7e55fdb799f35e7e89c3c8951de6eab2e5c51049e810b3ed394f489a
-facts_sha256: 7c9312c71352a5fe2dab4163f465455fd3be4248deaf9c25fe87da04f5b28a07
+facts_sha256: bb3e4c7c7e55fdb799f35e7e89c3c8951de6eab2e5c51049e810b3ed394f489a
 ---
 
 # 重度障害者医療費助成
@@ -19,7 +19,7 @@ facts_sha256: 7c9312c71352a5fe2dab4163f465455fd3be4248deaf9c25fe87da04f5b28a07
 
 ## 対象者
 
-身体障害者手帳1～3級、療育手帳A、精神障害者保健福祉手帳1級の交付者
+身体障害者手帳1～3級、療育手帳Aまたは精神障害者保健福祉手帳1級の交付を受けた者
 
 ## 支援内容
 
@@ -31,4 +31,4 @@ facts_sha256: 7c9312c71352a5fe2dab4163f465455fd3be4248deaf9c25fe87da04f5b28a07
 
 ## 問い合わせ
 
-福祉課医療費助成係（TEL：0258-39-2319）
+福祉課医療費助成係 TEL 0258-39-2319

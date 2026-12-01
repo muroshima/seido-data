@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: eeeb85b233fbf640c914ae548b97cf4bc4c0d14c86dc252114d653e53f5247f8
-facts_sha256: 9ea59fd15cd656180d841a11c0597bc271c52ba02d36c8908222cd9f97ceeaa1
+facts_sha256: eeeb85b233fbf640c914ae548b97cf4bc4c0d14c86dc252114d653e53f5247f8
 ---
 
 # 精神障害者医療費助成
@@ -19,7 +19,7 @@ facts_sha256: 9ea59fd15cd656180d841a11c0597bc271c52ba02d36c8908222cd9f97ceeaa1
 
 ## 対象者
 
-精神疾患を有する者（自立支援医療費該当病名）
+精神疾患を有する者（自立支援医療費該当の病名）
 
 ## 支援内容
 

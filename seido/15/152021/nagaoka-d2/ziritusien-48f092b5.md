@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 07176d943aebe0382ff642440cbfe8b1939e54a657c55f6f9fb2926e004af6e7
-facts_sha256: 44fefb0f6fde2be4b0e7507b74f2196a4fcd0e6a37e117c4defb93d8c99cd3e3
+facts_sha256: 07176d943aebe0382ff642440cbfe8b1939e54a657c55f6f9fb2926e004af6e7
 ---
 
 # 自立支援医療（精神通院）

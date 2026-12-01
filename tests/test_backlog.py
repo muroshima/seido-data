@@ -169,3 +169,37 @@ def test_sync_skips_source_filled_by_another_machine(repo, llm, monkeypatch):
     assert cli.main(["--root", str(repo), "fill", "--commit", "--sync-every", "0"]) == 0
     assert synced == ["upstream", "upstream"]  # fill 同士は先に push された方を残す
     assert fetched == [f"https://example.invalid/{SID}.html"]
+
+
+def test_failing_page_does_not_block_the_rest(repo, llm, monkeypatch):
+    """毎回失敗するページがあっても、同じ取得元の後ろのページは取り出す。"""
+    entities, sources = registry.load(repo)
+    row = next(s for s in sources if s["source_id"] == SID)
+    records = []
+    for rid in ("a", "b"):
+        raw = {
+            "url": f"https://example.invalid/{rid}.html",
+            "title": rid,
+            "content_sha256": hashlib.sha256(PAGE.encode()).hexdigest(),
+            "content_length": len(PAGE),
+        }
+        seido = Seido(title=rid, support=None, url=raw["url"], source_updated=None)
+        records.append(Record("131016", "千代田区", rid, raw, seido))
+    write_units(repo, source_info(row, entities), {"131016": records})
+    git(repo, "add", "--all")
+    git(repo, "commit", "-qm", "b")
+    real = extract.extract
+
+    def broken_on_a(llm_, title, text):
+        if title == "a":
+            raise ValueError("JSON として読めない")
+        return real(llm_, title, text)
+
+    monkeypatch.setattr(backlog, "page_text", lambda url, fmt: PAGE)
+    monkeypatch.setattr(extract, "extract", broken_on_a)
+    for _ in range(2):
+        assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
+    assert backlog.pending(repo, SID) == [repo / MD]
+    b = read_front(repo / f"seido/13/131016/{SID}/b.md")
+    assert b["facts_sha256"] == b["content_sha256"]
+    assert git(repo, "status", "--porcelain") == ""

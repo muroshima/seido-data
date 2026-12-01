@@ -32,6 +32,8 @@ from .store import read_front, read_sections, seido_dir
 CHUNK = int(os.environ.get("SEIDO_FILL_CHUNK") or 600)
 # 手放してから取り直すまでの秒数。ロックを待っているジョブが先に取れるように空ける
 YIELD_SECONDS = 15
+# 1 つの取得元で続けてこの数のページが失敗したら、LLM の不調とみてその取得元をやめる
+MAX_PAGE_FAILURES = 3
 
 
 def pending(root: Path, source_id: str) -> list[Path]:
@@ -77,7 +79,7 @@ def fill_source(
     root: Path, info: SourceInfo, fmt: str, paths: list[Path], llm, deadline: float
 ) -> tuple[int, int]:
     """1 つの取得元の待ちページを取り出す。(取り出した数, 本文が変わったか取れずに見送った数)。"""
-    done = changed = 0
+    done = changed = failures = 0
     for path in paths:
         if time.monotonic() > deadline:
             break
@@ -92,9 +94,19 @@ def fill_source(
             continue
         record.source_text = text
         assert record.seido is not None
-        record.seido.sections = extract.extract(llm, record.raw["title"], text).sections
-        record.seido.facts_sha256 = record.raw["content_sha256"]
-        check_publishable(record, info)
+        try:
+            record.seido.sections = extract.extract(llm, record.raw["title"], text).sections
+            record.seido.facts_sha256 = record.raw["content_sha256"]
+            check_publishable(record, info)
+        except Exception as e:  # noqa: BLE001 1 ページの失敗で、同じ取得元の残りを止めない
+            # 毎回同じページで失敗しても、後ろのページには進む。続けて失敗するなら LLM の
+            # 側の不調とみて、この取得元をやめる
+            failures += 1
+            print(f"{info.name}: {path.name} の取り出し失敗（{e}）", file=sys.stderr)
+            if failures >= MAX_PAGE_FAILURES:
+                raise
+            continue
+        failures = 0
         target = seido_dir(root, info.name, record.lg_code) / path.name
         target.write_text(render(record, info), encoding="utf-8")
         done += 1

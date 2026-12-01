@@ -10,7 +10,7 @@ source_updated: null
 license: 無断転載を禁止（転載は担当課の承認が必要）
 attribution: 埼玉県「埼玉県 中小企業支援」を加工して作成
 content_sha256: cfefdd0108e55292ba39dff0236fcdba2431501f4d587f5266f12fad82732c37
-facts_sha256: 50e81391ec9e4a1b019bed203f897062fd12c83ef56e28a4b2c859cc240c02ec
+facts_sha256: cfefdd0108e55292ba39dff0236fcdba2431501f4d587f5266f12fad82732c37
 ---
 
 # 国の重点支援地方交付金を活用した令和8年度の産業労働施策について
@@ -23,7 +23,7 @@ facts_sha256: 50e81391ec9e4a1b019bed203f897062fd12c83ef56e28a4b2c859cc240c02ec
 
 ## 支援内容
 
-省力化への助言及び支援カルテ作成
+省力化支援
 
 ## 期間
 
@@ -31,4 +31,4 @@ facts_sha256: 50e81391ec9e4a1b019bed203f897062fd12c83ef56e28a4b2c859cc240c02ec
 
 ## 利用方法
 
-専門家派遣
+申請

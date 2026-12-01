@@ -10,7 +10,7 @@ source_updated: null
 license: 無断転載を禁止（転載は担当課の承認が必要）
 attribution: 埼玉県「埼玉県 中小企業支援」を加工して作成
 content_sha256: 801da50c7455effa33620edc37e1a174f03e2c47fef1ee8e9ad6597be3dcd595
-facts_sha256: bc401e65a18270568260549dd17afe99de1db92fcca10411ca38088c4acf3047
+facts_sha256: 801da50c7455effa33620edc37e1a174f03e2c47fef1ee8e9ad6597be3dcd595
 ---
 
 # イラン情勢への対応（県内事業者向け）
@@ -23,8 +23,8 @@ facts_sha256: bc401e65a18270568260549dd17afe99de1db92fcca10411ca38088c4acf3047
 
 ## 支援内容
 
-イラン情勢影響受けた中小企業向け資金繰り支援
+イラン情勢影響受けた企業向け資金繰り支援
 
 ## 期間
 
-売上げ減少見込み時
+売上げ減少見込み企業

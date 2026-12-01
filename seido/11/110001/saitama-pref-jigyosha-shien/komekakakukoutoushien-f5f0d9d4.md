@@ -10,7 +10,7 @@ source_updated: null
 license: 無断転載を禁止（転載は担当課の承認が必要）
 attribution: 埼玉県「埼玉県 中小企業支援」を加工して作成
 content_sha256: bd53d87270cc12d0f3367eb569bba1c44d0bc2983635d3093ada76e53eff8eea
-facts_sha256: c63093bc43b956d46e0398bd65c8da663e03daf2b2aae2d847f48b3757ed0680
+facts_sha256: bd53d87270cc12d0f3367eb569bba1c44d0bc2983635d3093ada76e53eff8eea
 ---
 
 # 【申請受付終了】埼玉県加工用米等価格高騰対策支援金について
@@ -19,7 +19,7 @@ facts_sha256: c63093bc43b956d46e0398bd65c8da663e03daf2b2aae2d847f48b3757ed0680
 
 ## 対象者
 
-県内中小企業者で、加工用米・酒造好適米を原料とする製造業者
+県内中小企業者（加工用米・酒造好適米を原料とする製造業）
 
 ## 支援内容
 

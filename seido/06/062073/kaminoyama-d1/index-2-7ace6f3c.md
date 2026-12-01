@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 上山市「上山市 補助金」を加工して作成
 content_sha256: 0257c09a55f281ab733dd9b0a4cfb4dbd8f21d3cbea43936e4d25ab28405b091
-facts_sha256: 915e33421b5d40369c55aacd55ddc9aca05b5b66ec3b8611070eab8a23f4d2ca
+facts_sha256: 0257c09a55f281ab733dd9b0a4cfb4dbd8f21d3cbea43936e4d25ab28405b091
 ---
 
 # 事業者のみなさまへ
@@ -23,4 +23,4 @@ facts_sha256: 915e33421b5d40369c55aacd55ddc9aca05b5b66ec3b8611070eab8a23f4d2ca
 
 ## 期間
 
-2026年11月
+2026年4月1日～2026年11月30日

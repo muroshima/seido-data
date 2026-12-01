@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 大村市「大村市 障がいに関する手続き・各種助成」を加工して作成
 content_sha256: 17f0899d9ff0471da98c29185c279ec35333788a52c2a42db556e329b34300c7
-facts_sha256: null
+facts_sha256: 17f0899d9ff0471da98c29185c279ec35333788a52c2a42db556e329b34300c7
 ---
 
 # 大村市内の介護保険サービス事業所・施設一覧

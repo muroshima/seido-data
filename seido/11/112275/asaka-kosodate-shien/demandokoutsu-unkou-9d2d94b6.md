@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: bcd667fadd0b90318723aff4ae217c4d96c15e1299142d6a72cef5460d406ceb
-facts_sha256: c0c1927f1ee7c34bb5e38d695e32c5c28d64e39fc63373b7eebc8d4e9972408c
+facts_sha256: bcd667fadd0b90318723aff4ae217c4d96c15e1299142d6a72cef5460d406ceb
 ---
 
 # 朝霞市デマンド交通（タクシー補助制度）の運行
@@ -23,7 +23,7 @@ facts_sha256: c0c1927f1ee7c34bb5e38d695e32c5c28d64e39fc63373b7eebc8d4e9972408c
 
 ## 支援内容
 
-タクシー料金の半額（上限700円）
+タクシー料金の半額補助（上限700円）
 
 ## 期間
 
@@ -31,8 +31,8 @@ facts_sha256: c0c1927f1ee7c34bb5e38d695e32c5c28d64e39fc63373b7eebc8d4e9972408c
 
 ## 利用方法
 
-利用登録後、指定タクシー事業者に電話で予約
+利用登録後、タクシー事業者に電話で予約
 
 ## 問い合わせ
 
-朝霞市都市建設部まちづくり推進課交通政策係
+朝霞市都市建設部まちづくり推進課

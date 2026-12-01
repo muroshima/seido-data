@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 6e598ea3d9f4775ada73cc6cd3e3a90149ba4874690984aae36665427df158b6
-facts_sha256: null
+facts_sha256: 6e598ea3d9f4775ada73cc6cd3e3a90149ba4874690984aae36665427df158b6
 ---
 
 # 木造住宅の耐震改修

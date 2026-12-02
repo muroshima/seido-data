@@ -10,7 +10,7 @@ source_updated: null
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 エコに関する助成」を加工して作成
 content_sha256: bcc6ccbadcb05cc976b1c121f9f1822b4f0a1980f1eff77635a9fb16a9e1b66c
-facts_sha256: 87dba2cff2c65d5b46ff9203c07468543db2e5d158fed5e61d28091f21e16932
+facts_sha256: bcc6ccbadcb05cc976b1c121f9f1822b4f0a1980f1eff77635a9fb16a9e1b66c
 ---
 
 # 【予算残高16万円】2026年度狭山市クリーンエネルギー推進補助制度

@@ -1,0 +1,18 @@
+name: 取り出した内容の誤り
+description: 制度ファイルの項目（対象者・支援内容など）が取得元のページと違う
+title: "[誤り] "
+body:
+  - type: input
+    id: path
+    attributes:
+      label: 制度ファイルのパス
+      placeholder: seido/13/131016/xxx/yyy.md
+    validations:
+      required: true
+  - type: textarea
+    id: diff
+    attributes:
+      label: どこが違うか
+      description: 取得元のページの記載と、制度ファイルの記載を書いてください。ファイルを手で直すことはせず、取り出し方を直して作り直します
+    validations:
+      required: true

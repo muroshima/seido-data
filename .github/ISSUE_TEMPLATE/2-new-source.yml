@@ -1,0 +1,21 @@
+name: 取得元の追加
+description: 制度の一覧ページを取得元に足してほしい
+title: "[取得元] "
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 団体名
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 制度の一覧ページの URL
+    validations:
+      required: true
+  - type: input
+    id: terms
+    attributes:
+      label: サイトの利用規約（著作権・リンクのページ）の URL
+      description: わかれば

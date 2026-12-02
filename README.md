@@ -125,6 +125,10 @@ Builder-Version: 0.1.0
 
 引用するときは [CITATION.cff](CITATION.cff) を使ってください（GitHub の「Cite this repository」からも取れます）。
 
+### 掲載の停止・訂正
+
+取得元のサイトを運営する団体などから、掲載をやめる・内容を直すよう求められたときは従います。[Issue](https://github.com/muroshima/seido-data/issues/new/choose) の「掲載の停止・訂正の依頼」から知らせてください。掲載をやめるときは、その取得元の取り込みを止め、ファイルを削除します。それより前のコミットの履歴には残ります。Issue は公開されるので、個人の情報に関わる依頼では、その情報を書かずにファイルのパスだけを書いてください。脆弱性の報告は [SECURITY.md](SECURITY.md) を見てください。
+
 ## 開発と貢献
 
 取得元の追加の提案、取り出し方の誤りの報告は [Issue](https://github.com/muroshima/seido-data/issues) へどうぞ。手順は [CONTRIBUTING.md](CONTRIBUTING.md) にあります。
@@ -148,3 +152,4 @@ uv run pytest
 - Coverage (2026-12-02): 52,800 programs from 1,291 municipalities and 37 prefectural governments. Sources are registered for 1,324 of 1,741 municipalities; programs for newly added regions appear as the daily crawl reaches them. History starts on 2026-11-13.
 - For 87% of programs (sources that forbid redistribution or whose terms are unchecked), only short facts extracted by a local LLM are kept, not the original text. The facts can be wrong or incomplete; check the `url` page.
 - Data: CC BY 4.0 (also credit the original source in `attribution`). Code: MIT. No warranty.
+- Takedown or correction requests from source owners are honored; open an issue with the "掲載の停止・訂正の依頼" template. Security reports: see [SECURITY.md](SECURITY.md).

@@ -1,0 +1,32 @@
+name: 掲載の停止・訂正の依頼
+description: 取得元のサイトを運営する団体などから、掲載をやめる・直すよう求める
+title: "[停止・訂正] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        この Issue は公開されます。個人の情報に関わる依頼では、その情報をここに書かず、該当するファイルのパスだけを書いてください。
+  - type: input
+    id: target
+    attributes:
+      label: 対象
+      description: 取得元の ID（registry/sources.csv の source_id）、制度ファイルのパス、または取得元のサイトの URL
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 依頼の種類
+      options:
+        - 掲載をやめてほしい
+        - 内容を直してほしい
+        - 利用規約の扱いが違う
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: 理由
+      description: 利用規約の該当箇所や、正しい内容など
+    validations:
+      required: true

@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 青森県「青森県 補助金・助成金」を加工して作成
 content_sha256: b8d6a44ac15a3ccac876ab6b47c49471c1673a807f71b3731810858dfb1fbfce
-facts_sha256: 345b04df55f51cfb89112ce7eb30f3e56ee55f3aa70add1b06386c809576381f
+facts_sha256: b8d6a44ac15a3ccac876ab6b47c49471c1673a807f71b3731810858dfb1fbfce
 ---
 
 # 青森県特別保証融資制度のご案内・金融円滑化の取組
@@ -23,15 +23,15 @@ facts_sha256: 345b04df55f51cfb89112ce7eb30f3e56ee55f3aa70add1b06386c809576381f
 
 ## 支援内容
 
-金融支援
+金融の円滑化
 
 ## 期間
 
-令和8年4月～令和8年12月
+令和8年12月
 
 ## 利用方法
 
-金融機関等に相談し、必要に応じて県特別保証融資制度「経営安定化サポート資金」を活用
+県内各金融機関等への要請に基づく対応
 
 ## 問い合わせ
 

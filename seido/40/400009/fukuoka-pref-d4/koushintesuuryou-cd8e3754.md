@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 福岡県「福岡県 各種届出・申請（事業者指定・加算・補助金等）【事業者の皆さま向け】」を加工して作成
 content_sha256: 145f0af51b3cde6739b430f75f6da1144f30f2cb1c1d54661e19ca424094ba5b
-facts_sha256: a29fdc363e0a728ce1586e6c8381f8716fa4b8f4e3542468c286f8428c89f611
+facts_sha256: 145f0af51b3cde6739b430f75f6da1144f30f2cb1c1d54661e19ca424094ba5b
 ---
 
 # 介護サービス事業者指定申請等手数料のお知らせ
@@ -23,7 +23,7 @@ facts_sha256: a29fdc363e0a728ce1586e6c8381f8716fa4b8f4e3542468c286f8428c89f611
 
 ## 支援内容
 
-指定申請等の手数料徴収
+指定申請等に手数料を徴収
 
 ## 期間
 

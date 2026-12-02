@@ -9,7 +9,7 @@ source_id: index0142-d7cfc2a6
 source_updated: null
 license: 出所を明示すれば引用・転載可（営利目的の使用は不可）
 attribution: 銚子市「銚子市 障害者福祉」を加工して作成
-content_sha256: a489ce39453e8d736920a47a9ebfc1674016eebbc1c49cced6d829671cf9ba43
+content_sha256: 72e37384556fd21adff857ce2fd9e613676866b7b623f1142c2acff8151e26ba
 facts_sha256: a489ce39453e8d736920a47a9ebfc1674016eebbc1c49cced6d829671cf9ba43
 ---
 

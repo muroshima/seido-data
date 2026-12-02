@@ -5,6 +5,8 @@ publish が「事実」の取得元で使う。取り出した項目が原文の
 
 LLM は自宅 PC の Ollama。GPU は Kaggle のジョブと共有なので、GPU のロック
 （/tmp/kaggle-gpu.lock）を取ってからサーバーを起動し、終わったら止める。
+SEIDO_OLLAMA_BIN を空にすると、起動も停止もせず SEIDO_OLLAMA_HOST で動いている Ollama に繋ぐ
+（Mac の取り出しはコンテナの中で動き、Ollama は GPU を持つ Mac 側で動く）。
 """
 
 import contextlib
@@ -136,7 +138,14 @@ def verbatim_fields(answer: dict, text: str) -> list[str]:
 
 @contextlib.contextmanager
 def session():
-    """GPU のロックを取り、Ollama を起動して Ollama クライアントを渡す。抜けるときに止める。"""
+    """GPU のロックを取り、Ollama を起動して Ollama クライアントを渡す。抜けるときに止める。
+
+    OLLAMA_BIN が空なら、外で動いている Ollama に繋ぐだけにする。ロックも取らない。
+    """
+    if not OLLAMA_BIN:
+        wait_ready(f"http://{OLLAMA_HOST}/api/version")
+        yield Ollama()
+        return
     with open(GPU_LOCK, "a") as lock:
         deadline = time.monotonic() + GPU_LOCK_WAIT
         while True:

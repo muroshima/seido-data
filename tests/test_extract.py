@@ -143,6 +143,28 @@ def test_session_times_out_when_gpu_is_busy(tmp_path, monkeypatch):
                 pass
 
 
+def test_session_uses_running_server_without_starting_one(tmp_path, monkeypatch):
+    """OLLAMA_BIN が空なら、サーバーを起動せず、GPU のロックも取らずに繋ぐ。"""
+    import fcntl
+
+    lock = tmp_path / "gpu.lock"
+    monkeypatch.setattr(extract, "GPU_LOCK", str(lock))
+    monkeypatch.setattr(extract, "GPU_LOCK_WAIT", 0)
+    monkeypatch.setattr(extract, "OLLAMA_BIN", "")
+    ready = []
+    monkeypatch.setattr(extract, "wait_ready", ready.append)
+
+    def no_start(*a, **k):
+        raise AssertionError("サーバーを起動した")
+
+    monkeypatch.setattr(extract.subprocess, "Popen", no_start)
+    with open(lock, "a") as held:
+        fcntl.flock(held, fcntl.LOCK_EX)
+        with extract.session() as llm:
+            assert isinstance(llm, extract.Ollama)
+    assert ready == [f"http://{extract.OLLAMA_HOST}/api/version"]
+
+
 def test_short_pages_are_not_sent_to_llm(tmp_path):
     """外部へのリンクを置いただけの短いページは LLM に回さず、seido/ に出さない。"""
     r = record(text="日本政策金融公庫の教育ローンのページへ移動します。")

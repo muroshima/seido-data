@@ -1,6 +1,6 @@
 # 運用
 
-日次の取り込みは、非公開の開発リポジトリの GitHub Actions が、国内に置いた self-hosted runner（ラベル `seido`）で動かしています。自治体のサイトには、海外の IP から繋がらないものがあるためです。巡回と取り出しは自宅 PC の runner 1 台で動くので、同時には動かず、後ろに並びます。取り出しだけは Mac の runner（ラベル `seido-mac`）でも回します。
+日次の取り込みは、非公開の開発リポジトリの GitHub Actions が、国内に置いた self-hosted runner（ラベル `seido`）で動かしています。自治体のサイトには、海外の IP から繋がらないものがあるためです。巡回と取り出しは自宅 PC の runner 1 台で動くので、同時には動かず、後ろに並びます。取り出しだけは Mac でも回します。Mac の runner（ラベル `seido-mac`）は常駐させず、回すたびに Docker の使い捨てコンテナで立て、1 ジョブで消します（`scripts/mac_runner.sh`）。
 
 ## ワークフロー
 
@@ -20,7 +20,7 @@ GitHub の定期実行（`schedule`）は、数時間遅れたり飛ばされた
 
 - `kick.sh update`: 12 時間以内に巡回が始まっていなければ起動する
 - `kick.sh fill`: fill か update が待ち・実行中なら何もしない。GPU が空いているかは fill 自身が見る
-- `kick.sh fill-mac`: runner の Mac 自身から呼ぶ。21〜5 時台でなければ、または fill-mac が待ち・実行中なら何もしない。眠っていた Mac が朝に目覚めて launchd の起動がずれ込んでも、Mac を使う時間に取り出しを回さないため
+- `kick.sh fill-mac`: Mac 自身から呼び、`mac_runner.sh` でコンテナに runner を立ててから起動する。21〜5 時台でなければ、または fill-mac が待ち・実行中なら何もしない。眠っていた Mac が朝に目覚めて launchd の起動がずれ込んでも、Mac を使う時間に取り出しを回さないため
 
 `fill-mac.yml` は GitHub の定期実行を使いません。2026-11-29 は 21:47 の回が起動されず、03:47 の回は 05:57 に始まって 08:09 まで Mac を使いました。
 
@@ -52,6 +52,8 @@ macOS の launchd で起動する例です（`gh` が認証済みであること
 
 - update は GPU を使わない。取り出しは fill に任せる（2026-11-28 の巡回は、新しい取得元の初回の取り出しに時間を使い、約 4,000 件のうち 464 件しか回れなかった）
 - Mac の取り出し（fill-mac）は Mac の GPU を使う。Ollama は Homebrew で入れ、モデル（`qwen3:8b-q4_K_M`）を先に pull しておく
+- Mac の runner はコンテナの中で動く。コンテナには Mac のファイルも gh の認証も渡さず、runner の登録は 1 ジョブ限り（JIT）。Ollama だけは GPU を使うため `mac_runner.sh` が Mac の 127.0.0.1:11435 で起動し、コンテナは `host.docker.internal` から繋ぐ。Docker が止まっていれば起動し、終わったら止める
+- Mac に置くもの: Docker、Ollama、`kick.sh` と `mac_runner.sh` と `mac-runner/` を同じディレクトリに置き、launchd から `kick.sh fill-mac` を呼ぶ
 - fill はロックを待たない。取れたら 10 分ごとに手放し、その間にほかのジョブが取っていればそこでやめる
 
 ## push がぶつかったとき

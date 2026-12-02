@@ -3,10 +3,13 @@
 # GitHub の定期実行は数時間遅れたり飛ばされたりするため。runner は 1 台なので、積んでも後ろに並ぶ。
 #   kick.sh update  12 時間以内に巡回が始まっていなければ起動する
 #   kick.sh fill    fill か update が待ち・実行中なら何もしない。GPU が空いているかは fill 自身が見る
-#   kick.sh fill-mac  21〜5 時台でなければ、または fill-mac が待ち・実行中なら何もしない。runner の
-#                     Mac から呼ぶ。眠っていた Mac が朝に目覚めて起動がずれ込んでも、使う時間に回さない
+#   kick.sh fill-mac  21〜5 時台でなければ、または fill-mac が待ち・実行中なら何もしない。Mac から
+#                     呼び、使い捨てのコンテナで runner を立てる（mac_runner.sh）。眠っていた Mac が
+#                     朝に目覚めて起動がずれ込んでも、使う時間に回さない
 # gh が認証済みであること
 set -u
+# launchd から呼ぶと PATH が短いので、Homebrew の gh と Docker を足す
+export PATH=/opt/homebrew/bin:/usr/local/bin:$PATH
 REPO=${SEIDO_REPO:-muroshima/seido}
 echo "== $(date '+%F %T') $1"
 case $1 in
@@ -46,6 +49,8 @@ case $1 in
       echo "動いている回があるので見送る: $(echo $busy | tr '\n' ' ')"
       exit 0
     fi
+    # 使い捨てのコンテナに runner を立ててから起動する（#172）
+    exec ${0:A:h}/mac_runner.sh
     ;;
   *)
     echo "使い方: kick.sh update|fill|fill-mac" >&2

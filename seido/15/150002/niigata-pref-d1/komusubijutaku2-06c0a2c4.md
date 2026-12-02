@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: f3b06419b408193c72fe635015f28f11982b7fa9237b3c9c6c9ca7e2d65dbebc
-facts_sha256: 611f40aeeb6ff57a1f4d9b9202743883fe0dc5d8db015f8f4cf7fc52e22d4301
+facts_sha256: f3b06419b408193c72fe635015f28f11982b7fa9237b3c9c6c9ca7e2d65dbebc
 ---
 
 # こむすび住宅を買いたい

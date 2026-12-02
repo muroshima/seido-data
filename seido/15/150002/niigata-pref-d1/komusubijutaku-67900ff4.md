@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 8d6d9b2e5b22961d4f7d93b9b692e1c374d0fa303d06703089c189034e193375
-facts_sha256: 391ace0ab5c2acbc0dea8bffbfaa5fa30a8686e7f2462f754a76a3c4e893ad4a
+facts_sha256: 8d6d9b2e5b22961d4f7d93b9b692e1c374d0fa303d06703089c189034e193375
 ---
 
 # にいがた安心こむすび住宅
@@ -19,7 +19,7 @@ facts_sha256: 391ace0ab5c2acbc0dea8bffbfaa5fa30a8686e7f2462f754a76a3c4e893ad4a
 
 ## 対象者
 
-子育て世帯等
+子育て世帯
 
 ## 支援内容
 
@@ -27,8 +27,8 @@ facts_sha256: 391ace0ab5c2acbc0dea8bffbfaa5fa30a8686e7f2462f754a76a3c4e893ad4a
 
 ## 期間
 
-令和8年8月から実施
+令和8年8月26日から更新
 
 ## 利用方法
 
-事業者登録後、交付申請
+事業者登録が必要

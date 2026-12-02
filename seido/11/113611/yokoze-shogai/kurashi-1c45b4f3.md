@@ -9,7 +9,7 @@ source_id: kurashi-1c45b4f3
 source_updated: null
 license: 無断使用・複製・転載・改変を禁止
 attribution: 横瀬町「横瀬町 障がい者福祉」を加工して作成
-content_sha256: 19829723a7dc21de3d92a48d0fa96d5dcf78a294930a4a97b02e1cd7f1156a78
+content_sha256: a015b39dc454589f46b36f0dbfaf7332aa215ac36e58b90e8f430bb7b44d2f4e
 facts_sha256: 19829723a7dc21de3d92a48d0fa96d5dcf78a294930a4a97b02e1cd7f1156a78
 ---
 

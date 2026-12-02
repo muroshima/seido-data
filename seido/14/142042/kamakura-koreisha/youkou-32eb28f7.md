@@ -9,7 +9,7 @@ source_id: youkou-32eb28f7
 source_updated: null
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 高齢者福祉・介護保険」を加工して作成
-content_sha256: adb032c32e1259e42fcf0521a0a67c47bb11d3adf8b6e28be1e1b8aee98fa85c
+content_sha256: eb93901410ec779420eba48c0515a04a332f8e0ca64eaa1d3aa43241d57dbd81
 facts_sha256: adb032c32e1259e42fcf0521a0a67c47bb11d3adf8b6e28be1e1b8aee98fa85c
 ---
 

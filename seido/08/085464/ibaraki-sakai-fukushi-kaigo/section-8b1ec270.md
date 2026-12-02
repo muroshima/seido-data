@@ -10,7 +10,7 @@ source_updated: null
 license: 許可なく使用・複製・転載を禁止（私的利用等を除く）
 attribution: 境町「境町 福祉・介護・障がい」を加工して作成
 content_sha256: a4c2f4bf106213e41d7007f264e16d0db7aa44b90dfddcdcc9ef26471ad8423f
-facts_sha256: 377804797ab5e3ab557211b9fedf5d402b7a85baccac7b33fc737095f39fa89c
+facts_sha256: a4c2f4bf106213e41d7007f264e16d0db7aa44b90dfddcdcc9ef26471ad8423f
 ---
 
 # 社会福祉課
@@ -20,10 +20,6 @@ facts_sha256: 377804797ab5e3ab557211b9fedf5d402b7a85baccac7b33fc737095f39fa89c
 ## 対象者
 
 非課税世帯
-
-## 支援内容
-
-物価高騰対応重点支援給付金
 
 ## 期間
 

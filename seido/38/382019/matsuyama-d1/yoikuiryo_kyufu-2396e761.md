@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 1784c60966702e0feadf134b838c909aa5751fac6527d2c7d5748db661c978a7
-facts_sha256: f9e4c205e28b4154b6a81cfb961df482997aac04507dc5d2132787da2c795f3c
+facts_sha256: 1784c60966702e0feadf134b838c909aa5751fac6527d2c7d5748db661c978a7
 ---
 
 # 子どもの医療費助成制度（養育医療）
@@ -27,7 +27,7 @@ facts_sha256: f9e4c205e28b4154b6a81cfb961df482997aac04507dc5d2132787da2c795f3c
 
 ## 期間
 
-出生日または入院日から退院日まで、満1歳の誕生日の前々日まで
+出生日または入院日から退院日まで、最長満1歳の誕生日の前々日まで
 
 ## 利用方法
 

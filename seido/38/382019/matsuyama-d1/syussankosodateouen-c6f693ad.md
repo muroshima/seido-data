@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 60c65feb1a3d243eaef54ec3fab447dbabc2ff85b3c3fff7c23d4a72a44e30af
-facts_sha256: fdd01cd129126d62e24e561da9f9c97084f859b33342b7635f93cb9d559fec1c
+facts_sha256: 60c65feb1a3d243eaef54ec3fab447dbabc2ff85b3c3fff7c23d4a72a44e30af
 ---
 
 # 妊婦支援給付金（旧：松山市出産・子育て応援金）について
@@ -19,11 +19,11 @@ facts_sha256: fdd01cd129126d62e24e561da9f9c97084f859b33342b7635f93cb9d559fec1c
 
 ## 対象者
 
-妊婦・産婦
+妊婦給付認定者（妊婦）・産婦
 
 ## 支援内容
 
-妊娠期から出産・子育て期に相談支援と経済的支援を実施
+妊婦1人5万円、胎児数×5万円
 
 ## 期間
 
@@ -31,8 +31,8 @@ facts_sha256: fdd01cd129126d62e24e561da9f9c97084f859b33342b7635f93cb9d559fec1c
 
 ## 利用方法
 
-妊娠届出時の面談やこんにちは赤ちゃん訪問で申請案内
+妊娠届出時面談・こんにちは赤ちゃん訪問で申請案内
 
 ## 問い合わせ
 
-すくすく支援課・保健センター分室へ電話連絡
+すくすく支援課（電話089-911-1852）

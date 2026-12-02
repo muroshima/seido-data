@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 1dcc8acca1d396335ca041bbd1dee98d9be8dad5034b018de7391175cf4bd04e
-facts_sha256: 0bbf7a90fb84ef16b12ee7d79e62b0998fd2f030936f4b94cd00794777675acc
+facts_sha256: 1dcc8acca1d396335ca041bbd1dee98d9be8dad5034b018de7391175cf4bd04e
 ---
 
 # 小児慢性特定疾病医療・育成医療交通費補助事業（愛媛県との連携事業）
@@ -19,7 +19,7 @@ facts_sha256: 0bbf7a90fb84ef16b12ee7d79e62b0998fd2f030936f4b94cd00794777675acc
 
 ## 対象者
 
-小児慢性特定疾病または育成医療を受ける20歳未満の児童等
+小児慢性特定疾病または育成医療を受ける20歳未満の児童・成人患者
 
 ## 支援内容
 
@@ -31,7 +31,7 @@ facts_sha256: 0bbf7a90fb84ef16b12ee7d79e62b0998fd2f030936f4b94cd00794777675acc
 
 ## 利用方法
 
-電子申請で必要書類を添付
+電子申請（必要書類添付）
 
 ## 問い合わせ
 

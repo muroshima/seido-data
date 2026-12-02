@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: d22caf06a568277cdebeb145f67314e468404129f8dacafdd5834f476baf43f2
-facts_sha256: a4e761a7e5a574c73866871e49fd3d5a05e1d926382dfb83776bb7897af1d215
+facts_sha256: d22caf06a568277cdebeb145f67314e468404129f8dacafdd5834f476baf43f2
 ---
 
 # 防犯灯の助成制度
@@ -23,7 +23,7 @@ facts_sha256: a4e761a7e5a574c73866871e49fd3d5a05e1d926382dfb83776bb7897af1d215
 
 ## 支援内容
 
-防犯灯の設置・更新（LED器具）
+防犯灯の設置・交換（LED器具）
 
 ## 期間
 

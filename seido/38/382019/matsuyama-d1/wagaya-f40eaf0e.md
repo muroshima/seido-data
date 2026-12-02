@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 85de7dbfd853ea5efc4842303a2adaf85adc6989c5533ca6220f7cc6c144e9ad
-facts_sha256: 17e3c7b7ae0d35e866ab7764e18825e2ac5fe91d9e2f166516d6510baa5b0531
+facts_sha256: 85de7dbfd853ea5efc4842303a2adaf85adc6989c5533ca6220f7cc6c144e9ad
 ---
 
 # 令和8年度(2026年度) わが家のリフォーム応援事業
@@ -19,7 +19,7 @@ facts_sha256: 17e3c7b7ae0d35e866ab7764e18825e2ac5fe91d9e2f166516d6510baa5b0531
 
 ## 対象者
 
-令和8年度（2026年度）に松山市内でリフォームを行うご家庭
+令和8年度（2026年度）に松山市内でリフォームを行う住民
 
 ## 支援内容
 

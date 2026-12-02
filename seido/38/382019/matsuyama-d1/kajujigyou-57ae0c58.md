@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: bc49ae6d1363950d94e26c28a903f38e4876b51a014228215209dff5964ae567
-facts_sha256: d04834ffc486012f4e960a80fb76cde1fec7a1daf594c91a574e282deff9d6a2
+facts_sha256: bc49ae6d1363950d94e26c28a903f38e4876b51a014228215209dff5964ae567
 ---
 
 # 果樹農家が活用できる事業
@@ -31,7 +31,7 @@ facts_sha256: d04834ffc486012f4e960a80fb76cde1fec7a1daf594c91a574e282deff9d6a2
 
 ## 利用方法
 
-JAが窓口
+JA窓口
 
 ## 問い合わせ
 

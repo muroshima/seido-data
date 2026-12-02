@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 00fcff31ee9d0c21896aa165e666aa7e1ab01386bef161d81388f0ec4a6f4ee6
-facts_sha256: 475762e740a6c2e37453a295cffdc79219034b9d0bcb28a8b830db5b9e5c5ce2
+facts_sha256: 00fcff31ee9d0c21896aa165e666aa7e1ab01386bef161d81388f0ec4a6f4ee6
 ---
 
 # 松山市猫不妊・去勢手術補助事業
@@ -31,7 +31,7 @@ facts_sha256: 475762e740a6c2e37453a295cffdc79219034b9d0bcb28a8b830db5b9e5c5ce2
 
 ## 利用方法
 
-手術後、動物病院で申請書を取得し、はぴまるの丘または支所に提出
+手術後、動物病院で証明を取得し、申請書を提出
 
 ## 問い合わせ
 

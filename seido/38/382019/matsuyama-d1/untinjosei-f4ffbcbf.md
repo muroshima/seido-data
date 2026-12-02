@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 8189899f015f49ac0f70e02ea3e28e00aa3750fdd4982d2aa6f237b8308eab38
-facts_sha256: 080a258f42460cdde28d4d870d5c3ba68e6ce49773c1f280dda4f0c8f740ecc3
+facts_sha256: 8189899f015f49ac0f70e02ea3e28e00aa3750fdd4982d2aa6f237b8308eab38
 ---
 
 # 母子保健事業等の汽船旅客運賃助成（離島にお住まいの方）
@@ -31,8 +31,8 @@ facts_sha256: 080a258f42460cdde28d4d870d5c3ba68e6ce49773c1f280dda4f0c8f740ecc3
 
 ## 利用方法
 
-利用券提示で助成
+妊婦健診等の利用券交付申請はこども家庭センターで受付
 
 ## 問い合わせ
 
-すくすく支援課
+こども家庭センターすくすく支援課

@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 0d94ed14c94ce9f2f740b2cf1d1985d245e72bfb8db2ec011a301b91c076f519
-facts_sha256: 6ff01286d5cce4139ebf943e6e103d0d3af59ce8637f41f6035600849add0d4b
+facts_sha256: 0d94ed14c94ce9f2f740b2cf1d1985d245e72bfb8db2ec011a301b91c076f519
 ---
 
 # 特定健康診査
@@ -19,7 +19,7 @@ facts_sha256: 6ff01286d5cce4139ebf943e6e103d0d3af59ce8637f41f6035600849add0d4b
 
 ## 対象者
 
-松山市国保加入者で40歳～74歳
+松山市国保に加入し40歳～74歳
 
 ## 期間
 
@@ -31,4 +31,4 @@ facts_sha256: 6ff01286d5cce4139ebf943e6e103d0d3af59ce8637f41f6035600849add0d4b
 
 ## 問い合わせ
 
-松山市保健所健康づくり推進課 健診担当
+松山市保健所健康づくり推進課 健診担当 TEL 089-911-1819

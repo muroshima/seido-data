@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: a3baf18967c2dc6dd418a492e2ac38e75a98131b7317abe9e8dec047ae4f540a
-facts_sha256: e34c22163c2728c934b524d421fd45903c928e6dfd5de715b8c8975c31402c96
+facts_sha256: a3baf18967c2dc6dd418a492e2ac38e75a98131b7317abe9e8dec047ae4f540a
 ---
 
 # 松山市多胎妊産婦等サポート事業
@@ -35,4 +35,4 @@ facts_sha256: e34c22163c2728c934b524d421fd45903c928e6dfd5de715b8c8975c31402c96
 
 ## 問い合わせ
 
-すくすく・サポート各窓口またはすくすく支援課
+すくすく・サポート各保健所・市役所

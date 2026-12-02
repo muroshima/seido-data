@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 52bb3deb1bc62bbaa64325f2582ed59d7b22260d0babed13b693f9faca865f94
-facts_sha256: 88ef87ad90a86482cb5f22b4b54a65b073b4076ffadbe5958b27572266da0241
+facts_sha256: 52bb3deb1bc62bbaa64325f2582ed59d7b22260d0babed13b693f9faca865f94
 ---
 
 # 出産育児一時金
@@ -19,7 +19,7 @@ facts_sha256: 88ef87ad90a86482cb5f22b4b54a65b073b4076ffadbe5958b27572266da0241
 
 ## 対象者
 
-国民健康保険に加入し、妊娠85日以上で出産した方（死産・流産含む）
+国民健康保険に加入し、妊娠85日以上で出産（死産・流産含む）した方
 
 ## 支援内容
 
@@ -31,7 +31,7 @@ facts_sha256: 88ef87ad90a86482cb5f22b4b54a65b073b4076ffadbe5958b27572266da0241
 
 ## 利用方法
 
-世帯主が申請し、出産費用の明細書や母子健康手帳などを提出
+世帯主が申請し、出産費用明細書・母子健康手帳等を提出
 
 ## 問い合わせ
 

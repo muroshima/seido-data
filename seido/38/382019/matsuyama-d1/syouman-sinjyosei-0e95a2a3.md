@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 1e8ceee2cbfc7a8cc3c80116684cb2854e076c8aea9f354a90d4ddfbdadf8b80
-facts_sha256: 74e3bd6bd60d95bb84f1d10a1b029351c24110c2e73b60c6105a1a7baeae3b33
+facts_sha256: 1e8ceee2cbfc7a8cc3c80116684cb2854e076c8aea9f354a90d4ddfbdadf8b80
 ---
 
 # 子どもの医療費助成制度（小児慢性特定疾病）
@@ -19,11 +19,11 @@ facts_sha256: 74e3bd6bd60d95bb84f1d10a1b029351c24110c2e73b60c6105a1a7baeae3b33
 
 ## 対象者
 
-小児慢性特定疾病児童等
+慢性特定疾病の医療費助成を受けている方（申請中も含む）
 
 ## 支援内容
 
-医療費助成・登録者証の申請・変更・再交付
+小児慢性特定疾病医療費支給認定変更申請書の提出
 
 ## 期間
 
@@ -31,7 +31,7 @@ facts_sha256: 74e3bd6bd60d95bb84f1d10a1b029351c24110c2e73b60c6105a1a7baeae3b33
 
 ## 利用方法
 
-申請書類を「すくすく支援課」に提出
+申請書類をすくすく支援課に提出
 
 ## 問い合わせ
 

@@ -32,6 +32,18 @@ def test_rerun_is_noop(tmp_path):
     assert raw.empty and seido.empty
 
 
+def test_api_keys_are_masked_in_written_files(tmp_path):
+    """ページに埋め込まれた Google の API キーは raw/ にも seido/ にも書き出さない。"""
+    key = "AIza" + "x" * 35
+    units = {"131016": [rec("131016", "a", f"地図 key={key}&q=1")]}
+    write_units(tmp_path, INFO, units)
+    written = [p.read_text(encoding="utf-8") for p in tmp_path.rglob("*.*")]
+    assert len(written) == 2
+    assert all(key not in w and "AIza（伏せた）&q=1" in w for w in written)
+    raw, seido = write_units(tmp_path, INFO, units)
+    assert raw.empty and seido.empty
+
+
 def test_missing_unit_is_untouched(tmp_path):
     """取得に失敗した自治体（units に無い）は削除扱いにしない。"""
     write_units(tmp_path, INFO, {"131016": [rec("131016", "a")], "131024": [rec("131024", "x")]})

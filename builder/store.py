@@ -7,6 +7,7 @@
 import csv
 import io
 import json
+import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -148,7 +149,18 @@ def write_units(
     return raw_stats, seido_stats
 
 
+# 取得元のページに埋め込まれた Google の API キー。公開データには書き出さない（#174）。
+# 変化の検出は取得した本文の content_sha256 で行うので、伏せても毎回の変化にはならない
+API_KEY = re.compile(r"AIza[0-9A-Za-z_-]{35}")
+API_KEY_MASK = "AIza（伏せた）"
+
+
+def mask_secrets(text: str) -> str:
+    return API_KEY.sub(API_KEY_MASK, text)
+
+
 def _sync(directory: Path, files: dict[str, str], stats: Stats, root: Path) -> None:
+    files = {name: mask_secrets(content) for name, content in files.items()}
     existing = {p.name for p in directory.glob("*")} if directory.exists() else set()
     directory.mkdir(parents=True, exist_ok=True)
     for name, content in files.items():

@@ -10,9 +10,17 @@ source_updated: null
 license: 無断使用・複製・転載・改変を禁止
 attribution: 横瀬町「横瀬町 障がい者福祉」を加工して作成
 content_sha256: a015b39dc454589f46b36f0dbfaf7332aa215ac36e58b90e8f430bb7b44d2f4e
-facts_sha256: 19829723a7dc21de3d92a48d0fa96d5dcf78a294930a4a97b02e1cd7f1156a78
+facts_sha256: a015b39dc454589f46b36f0dbfaf7332aa215ac36e58b90e8f430bb7b44d2f4e
 ---
 
 # 暮らし・手続き・健康・福祉
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 対象者
+
+高齢者
+
+## 期間
+
+2026.11.27

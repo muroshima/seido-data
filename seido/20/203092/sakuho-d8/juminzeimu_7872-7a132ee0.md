@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 佐久穂町「佐久穂町 生ごみ処理機等の購入を補助します」を加工して作成
 content_sha256: ddc1d8a24a3cf5214efa8c3b99d16460eff528a716b977233a262d325d4677b4
-facts_sha256: 85c629cf1d374f45bc21d11abacfec27dc0814c6792975e65e6a17d570fbb27f
+facts_sha256: ddc1d8a24a3cf5214efa8c3b99d16460eff528a716b977233a262d325d4677b4
 ---
 
 # 生ごみ処理機等の購入を補助します
@@ -23,7 +23,7 @@ facts_sha256: 85c629cf1d374f45bc21d11abacfec27dc0814c6792975e65e6a17d570fbb27f
 
 ## 支援内容
 
-生ごみ処理機やコンポストの購入費用を半分補助
+生ごみ処理機またはコンポストの購入費用を半分補助
 
 ## 期間
 
@@ -35,4 +35,4 @@ facts_sha256: 85c629cf1d374f45bc21d11abacfec27dc0814c6792975e65e6a17d570fbb27f
 
 ## 問い合わせ
 
-住民税務課 生活環境係
+住民税務課生活環境係

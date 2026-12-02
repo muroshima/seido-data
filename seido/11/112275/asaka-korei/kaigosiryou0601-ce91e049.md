@@ -9,7 +9,7 @@ source_id: kaigosiryou0601-ce91e049
 source_updated: null
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
-content_sha256: e1d41113803876d1d752e4a9a1d295d7c2c6ccb9e204074965ae9cc5ff02b734
+content_sha256: f4ea46108e782b98d878d274401cad00534cd519cca729bc6373d297ed9f3074
 facts_sha256: e1d41113803876d1d752e4a9a1d295d7c2c6ccb9e204074965ae9cc5ff02b734
 ---
 

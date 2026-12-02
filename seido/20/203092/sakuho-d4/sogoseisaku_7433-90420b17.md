@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 佐久穂町「佐久穂町 佐久穂町空き家対策事業補助金」を加工して作成
 content_sha256: a73f1eb74d19589d7acb16865788a4aa687676d491fc452233ec11c912b0b3b2
-facts_sha256: 0313c40dd8e06fffc7be2e3dd3faef35419716ea6107639fdcadf8db15e11835
+facts_sha256: a73f1eb74d19589d7acb16865788a4aa687676d491fc452233ec11c912b0b3b2
 ---
 
 # 佐久穂町空き家対策事業補助金

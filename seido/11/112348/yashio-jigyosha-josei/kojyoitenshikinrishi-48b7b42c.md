@@ -10,7 +10,7 @@ source_updated: null
 license: 無断使用・複製・転載・改変を禁止
 attribution: 八潮市「八潮市 助成制度（事業者）」を加工して作成
 content_sha256: 0f08652e160723e42ef35c1252e7e57fc13f63eae19784b3e485242727c6c58f
-facts_sha256: fd875b0b37ab4be7bd91ba4e7244d49fda51521cdd4366576a9dc2ae28e7d2ca
+facts_sha256: 0f08652e160723e42ef35c1252e7e57fc13f63eae19784b3e485242727c6c58f
 ---
 
 # 八潮市工場移転資金利子補給制度のご案内
@@ -31,4 +31,4 @@ facts_sha256: fd875b0b37ab4be7bd91ba4e7244d49fda51521cdd4366576a9dc2ae28e7d2ca
 
 ## 利用方法
 
-申請書等を提出し、令和9年1月22日までに申請
+申請書等を提出し、令和9年1月25日までに申請

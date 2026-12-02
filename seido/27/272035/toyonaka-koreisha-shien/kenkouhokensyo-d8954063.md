@@ -9,7 +9,7 @@ source_id: kenkouhokensyo-d8954063
 source_updated: null
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 高齢者の生活を支援するサービス」を加工して作成
-content_sha256: c38b8bb4ba61023999a84419d1f2e9728723c62cf225bc8198aef82001ee6b30
+content_sha256: 23d4a59ccdb5f4fd4cdb96a0653e2d6386aef9231180375dc24ff90be5d614a1
 facts_sha256: c38b8bb4ba61023999a84419d1f2e9728723c62cf225bc8198aef82001ee6b30
 ---
 

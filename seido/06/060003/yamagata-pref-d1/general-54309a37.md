@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 山形県「山形県 助成・支援制度」を加工して作成
 content_sha256: 6085cf9c3c33cedf6b2a43696fa5fd6cf3f3d8c3722085d3daa0736d06e3d416
-facts_sha256: bbc13f6392b88a4a511d3f6774cee92782d3ec1172322f80eedc1a1d2ddbe0d2
+facts_sha256: 6085cf9c3c33cedf6b2a43696fa5fd6cf3f3d8c3722085d3daa0736d06e3d416
 ---
 
 # 庄内空港利用拡大助成事業【一般の方向け】
@@ -31,7 +31,7 @@ QUOカードPayのプレゼント
 
 ## 利用方法
 
-庄内空港発着便を利用し、指定の区間でレンタカーを借りて返却
+庄内空港発着便を利用し、指定の区間でレンタカーを借りて返却した方
 
 ## 問い合わせ
 

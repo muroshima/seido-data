@@ -9,7 +9,7 @@ source_id: page008614-c2b8cfbc
 source_updated: null
 license: 個人的・非営利の利用に限り複製可（それ以外の無断転載・改変禁止）
 attribution: 桜川市「桜川市 高齢者福祉」を加工して作成
-content_sha256: 3c012a0c8a679ec0277fe2805d9d050a1e7fe3542bb626a79fb513933ef839c7
+content_sha256: fa53c26f6a60bf7312125a265e259da42f40288a518f0ac8dc3b3ed391de41a5
 facts_sha256: 3c012a0c8a679ec0277fe2805d9d050a1e7fe3542bb626a79fb513933ef839c7
 ---
 

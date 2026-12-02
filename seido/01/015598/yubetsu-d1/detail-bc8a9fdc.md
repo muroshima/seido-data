@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 湧別町「湧別町 補助･助成･支援」を加工して作成
 content_sha256: ee6d88bfb855547d8860359c455a3286584d5db051eac6f2951065518d79035a
-facts_sha256: 1cc4fb1df31f7191ba2d43e52f77afea17790beaacd9b2164bbbac426cac769b
+facts_sha256: ee6d88bfb855547d8860359c455a3286584d5db051eac6f2951065518d79035a
 ---
 
 # 湧別町町民海外研修事業
@@ -19,7 +19,11 @@ facts_sha256: 1cc4fb1df31f7191ba2d43e52f77afea17790beaacd9b2164bbbac426cac769b
 
 ## 対象者
 
-湧別町民で18歳以上、心身健全、地域活動に成果を発揮できる者
+湧別町民で18歳以上、健康で長期旅行に耐えられ、成果を地域活動に活かせる者
+
+## 支援内容
+
+海外研修費用の半分を上限20万円で助成
 
 ## 期間
 

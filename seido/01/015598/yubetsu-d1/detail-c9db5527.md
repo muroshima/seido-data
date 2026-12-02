@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 湧別町「湧別町 補助･助成･支援」を加工して作成
 content_sha256: 97504281fb89c2c5cc8c1cd431b7a2204bb88773900c70534ea6627ecc7512af
-facts_sha256: f839ee508f605e8e87f298d928cd567051a10e71219089246874c377447bf083
+facts_sha256: 97504281fb89c2c5cc8c1cd431b7a2204bb88773900c70534ea6627ecc7512af
 ---
 
 # 税に関する証明書
@@ -20,3 +20,7 @@ facts_sha256: f839ee508f605e8e87f298d928cd567051a10e71219089246874c377447bf083
 ## 利用方法
 
 本人確認が必要。身分証明書持参。
+
+## 問い合わせ
+
+住民税務課税務グループ

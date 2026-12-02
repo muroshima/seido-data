@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 湧別町「湧別町 補助･助成･支援」を加工して作成
 content_sha256: 617e919d4aac534dfd389505fc6f3771dc34230da1d0dfa8f4910a6fb8e2ef8d
-facts_sha256: 460150c227b2b53d86c2e9a8c0f961adb595cdb941ddf44a8f4901b7a06028f8
+facts_sha256: 617e919d4aac534dfd389505fc6f3771dc34230da1d0dfa8f4910a6fb8e2ef8d
 ---
 
 # スポーツや文化団体の合宿を歓迎しています
@@ -27,7 +27,7 @@ facts_sha256: 460150c227b2b53d86c2e9a8c0f961adb595cdb941ddf44a8f4901b7a06028f8
 
 ## 期間
 
-2泊3日以上6泊7日以内（小学生等）・3泊4日以上6泊7日以内（大学生等）
+小学生・中学生・高校生は2泊3日以上6泊7日以内
 
 ## 利用方法
 

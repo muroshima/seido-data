@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 湧別町「湧別町 補助･助成･支援」を加工して作成
 content_sha256: 61d4cd5137ae9902b75bc8b39ed3ba7eacc6ff69571ceb2f3488ed1ef1a616e0
-facts_sha256: fdf2b655cabc0b573bd4697e7ff7568d75d66706ba0fa518b9f70c5a37f289ac
+facts_sha256: 61d4cd5137ae9902b75bc8b39ed3ba7eacc6ff69571ceb2f3488ed1ef1a616e0
 ---
 
 # 固定資産税
@@ -23,7 +23,7 @@ facts_sha256: fdf2b655cabc0b573bd4697e7ff7568d75d66706ba0fa518b9f70c5a37f289ac
 
 ## 支援内容
 
-固定資産の所在する市町村に納める税金
+固定資産の所在する市町村に税金を納める
 
 ## 期間
 

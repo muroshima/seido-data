@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 湧別町「湧別町 補助･助成･支援」を加工して作成
 content_sha256: c4ad3508dc8d6288fe2bdd11fca5a4d8d09bc4264cc3af33dd28a8f3a94551a6
-facts_sha256: 08b4573a72830147de58d0955554845264b3b59514a775eafdeb03361d073ee7
+facts_sha256: c4ad3508dc8d6288fe2bdd11fca5a4d8d09bc4264cc3af33dd28a8f3a94551a6
 ---
 
 # スポーツ安全保険

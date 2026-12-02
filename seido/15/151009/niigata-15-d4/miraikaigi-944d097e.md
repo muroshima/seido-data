@@ -9,7 +9,7 @@ source_id: miraikaigi-944d097e
 source_updated: null
 license: 不明
 attribution: 新潟市「新潟市 学校教育の助成・補助金」を加工して作成
-content_sha256: 0ac7a9a979de2fc75762cac12ef53b5b2740e196cc64ad1e329beb2a17619f5b
+content_sha256: 7ddc86212bbdae73057b38e3405a8db0b1f17d84b90c10373f9a450d7a17483e
 facts_sha256: 0ac7a9a979de2fc75762cac12ef53b5b2740e196cc64ad1e329beb2a17619f5b
 ---
 

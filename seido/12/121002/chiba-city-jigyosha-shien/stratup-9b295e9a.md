@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 経営・起業の支援」を加工して作成
 content_sha256: 1899bdc407a408029c697e75a5003da88147d43acefb1632bfe62ba498973979
-facts_sha256: cc67b6e244bf37c0d9f1a19a4b6525ce13f72c89f4ed01f4ed8eaebf66becf76
+facts_sha256: 1899bdc407a408029c697e75a5003da88147d43acefb1632bfe62ba498973979
 ---
 
 # スタートアップ支援室
@@ -19,15 +19,11 @@ facts_sha256: cc67b6e244bf37c0d9f1a19a4b6525ce13f72c89f4ed01f4ed8eaebf66becf76
 
 ## 対象者
 
-創業者・新事業者
+起業を目指す者
 
 ## 支援内容
 
 創業・事業成長支援
-
-## 期間
-
-5か月
 
 ## 問い合わせ
 

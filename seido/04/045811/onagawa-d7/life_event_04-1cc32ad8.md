@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 女川町「女川町 定住促進事業補助金」を加工して作成
 content_sha256: e982f3ecfa5732ec8af7a50dde464f3f50ee34f4830daecb77b4733752fc5ad4
-facts_sha256: 004740c99a3b502738ed91c4a53cab13cf4d02e2194d987be72f5a9b3cfdb080
+facts_sha256: e982f3ecfa5732ec8af7a50dde464f3f50ee34f4830daecb77b4733752fc5ad4
 ---
 
 # 住まい
@@ -19,20 +19,20 @@ facts_sha256: 004740c99a3b502738ed91c4a53cab13cf4d02e2194d987be72f5a9b3cfdb080
 
 ## 対象者
 
-住民
+住宅の被災者
 
 ## 支援内容
 
-住宅の新築・購入・補修支援
+被災住宅の補修・新築・購入で居住する場合、復興給付金を支給
 
 ## 期間
 
-令和5年度から
+引上げ後の消費税率適用時期
 
 ## 利用方法
 
-各項目ページで確認
+ホームページまたはコールセンターで申請書類確認
 
 ## 問い合わせ
 
-窓口
+住まいの復興給付金事務局

@@ -9,7 +9,7 @@ source_id: jigyousyaitiran-8adf0d97
 source_updated: null
 license: 政府標準利用規約（第2.0版）準拠（CC BY 4.0互換）
 attribution: 神戸市「神戸市 障害者（児）が利用できる制度」を加工して作成
-content_sha256: 32fe8ad531b481bd7e0f1e4d64f11109eedfb00cac93488d11391930aa007b25
+content_sha256: f3ac5be1a4e231addcde1d13678f6960fc38fa5aa0b328a804610a14d4493ef1
 facts_sha256: 32fe8ad531b481bd7e0f1e4d64f11109eedfb00cac93488d11391930aa007b25
 ---
 

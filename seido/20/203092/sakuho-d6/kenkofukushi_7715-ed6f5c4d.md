@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 佐久穂町「佐久穂町 特別障害者手当・障害児福祉手当」を加工して作成
 content_sha256: 3a4285a36650740474ff0c86974d089fafa36dfe4590ba49ab0cbfca32ecdfe9
-facts_sha256: 39b31dcb5606f1ffba064b344fa44bc7563320db71d626fa50c487e7f2f02283
+facts_sha256: 3a4285a36650740474ff0c86974d089fafa36dfe4590ba49ab0cbfca32ecdfe9
 ---
 
 # 特別障害者手当・障害児福祉手当
@@ -25,10 +25,6 @@ facts_sha256: 39b31dcb5606f1ffba064b344fa44bc7563320db71d626fa50c487e7f2f02283
 
 障害児福祉手当・特別障害者手当として、月額で支給
 
-## 利用方法
-
-認定請求書、所得状況届、診断書、戸籍謄本、マイナンバー、口座通帳を提出
-
 ## 問い合わせ
 
-健康福祉課 福祉係（電話：0267-86-2528）
+健康福祉課福祉係（電話0267-86-2528）

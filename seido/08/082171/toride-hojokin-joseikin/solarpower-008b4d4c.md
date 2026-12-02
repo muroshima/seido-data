@@ -10,7 +10,7 @@ source_updated: null
 license: 無断転載・複製・改変を禁止（私的使用・引用を除く）
 attribution: 取手市「取手市 補助金・助成金・給付金」を加工して作成
 content_sha256: aedb297eeb1480d264d45d4224be67b81626ecb39f376808f090eb9921c7dafd
-facts_sha256: 44218bbf6263a4d34e4de7900d7dc8e1d6bc12630882a8a1894e350c66f0b0fa
+facts_sha256: aedb297eeb1480d264d45d4224be67b81626ecb39f376808f090eb9921c7dafd
 ---
 
 # 【受付終了】令和8年度取手市住宅用太陽光発電システム補助金

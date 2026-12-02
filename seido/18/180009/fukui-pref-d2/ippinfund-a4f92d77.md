@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: dbce9253cae2a54ee9c4aa4299ae977b6df1bcac155dd6c777126f3de4527125
-facts_sha256: e6f70cc661ff9a02b66730bd52adc5206832c4db06010d2b20ebb3e08a31dd14
+facts_sha256: dbce9253cae2a54ee9c4aa4299ae977b6df1bcac155dd6c777126f3de4527125
 ---
 
 # ふくいの逸品創造ファンド事業について
@@ -27,8 +27,12 @@ facts_sha256: e6f70cc661ff9a02b66730bd52adc5206832c4db06010d2b20ebb3e08a31dd14
 
 ## 期間
 
-2年以内または1年以内
+令和8年8月10日～9月30日、12月1日～令和9年1月29日
 
 ## 利用方法
 
-申請により助成
+申請書提出
+
+## 問い合わせ
+
+公益財団法人ふくい産業支援センター

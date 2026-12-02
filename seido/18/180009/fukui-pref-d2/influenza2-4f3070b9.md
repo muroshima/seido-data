@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: 2b3cbee470d8009d1f76182cf67eab55e38c6816a8dc5bdf3f68eb0764095f4a
-facts_sha256: 47ddd2c7a1febda6726636e8abec31658dfb143625b21bef00e54df23c7fbce4
+facts_sha256: 2b3cbee470d8009d1f76182cf67eab55e38c6816a8dc5bdf3f68eb0764095f4a
 ---
 
 # 福井県インフルエンザ関連情報
@@ -27,7 +27,7 @@ facts_sha256: 47ddd2c7a1febda6726636e8abec31658dfb143625b21bef00e54df23c7fbce4
 
 ## 利用方法
 
-定点医療機関の感染者数を週1回公表
+定点医療機関からの感染者数を週1回公表
 
 ## 問い合わせ
 

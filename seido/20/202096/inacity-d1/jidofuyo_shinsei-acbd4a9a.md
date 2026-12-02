@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 0528d45c73671bc5fbf17495668c860c332da332efc2abbdd498b1b0aaa5480e
-facts_sha256: 3a9ccb16109cfe29f025690c86ce2eb432d74c8e022b1acb79e0620882025bc6
+facts_sha256: 0528d45c73671bc5fbf17495668c860c332da332efc2abbdd498b1b0aaa5480e
 ---
 
 # 児童扶養手当
@@ -19,7 +19,11 @@ facts_sha256: 3a9ccb16109cfe29f025690c86ce2eb432d74c8e022b1acb79e0620882025bc6
 
 ## 対象者
 
-父母離婚・死亡・障がい・DV・遺棄・里親等の児童を養育するひとり親家庭等
+父母離婚・死亡・障がい・DV・遺棄・里親等の児童を養育するひとり親家庭
+
+## 支援内容
+
+生活安定と自立促進、児童福祉の増進
 
 ## 期間
 

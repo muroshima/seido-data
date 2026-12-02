@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 17612274231cfff388c5174338c1f79020b8b411d3b641cc102fc8f2d2812aa3
-facts_sha256: 7ff16dcade1650918ace31db3d6702234b74ab59b6d5a0b2c10d92dbc7611ea3
+facts_sha256: 17612274231cfff388c5174338c1f79020b8b411d3b641cc102fc8f2d2812aa3
 ---
 
 # 伊那市補助制度概要（区などへの補助）
@@ -19,8 +19,12 @@ facts_sha256: 7ff16dcade1650918ace31db3d6702234b74ab59b6d5a0b2c10d92dbc7611ea3
 
 ## 支援内容
 
-市が補助する事業および地元負担を得て行う事業
+市が補助する事業および市が地元負担を得て行う事業
 
 ## 利用方法
 
 担当部課などへの問い合わせ
+
+## 問い合わせ
+
+伊那市役所 企画部 地域創造課 地域振興係

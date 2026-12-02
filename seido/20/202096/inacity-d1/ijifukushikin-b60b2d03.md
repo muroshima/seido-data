@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 8c5dbd7ae58555f999a713e1f907ba05ad88de376b9b84f4b8256891755930d3
-facts_sha256: 36d5cea0435b512e1c871db6c65388da50b198c62d5753c88b05046008754535
+facts_sha256: 8c5dbd7ae58555f999a713e1f907ba05ad88de376b9b84f4b8256891755930d3
 ---
 
 # 遺児等福祉金とは

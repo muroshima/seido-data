@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 我孫子市「我孫子市 住まいに関わる助成・補助など」を加工して作成
 content_sha256: ac7fafb9c700d95e94081729882baec69ad5430147fcb646e9672c3f31dc15a4
-facts_sha256: 99d99f1beadec296170493b8c2ef5623b5461b6c738bb05da8a33f2ebec2982c
+facts_sha256: ac7fafb9c700d95e94081729882baec69ad5430147fcb646e9672c3f31dc15a4
 ---
 
 # 令和8年度我孫子市住宅用設備等脱炭素化促進事業補助金

@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 中城村「中城村 助成金・給付金」を加工して作成
 content_sha256: 9b571374a525e997714194eddf35dd6934a64754a40280ff052d37248caaf329
-facts_sha256: 0a458d0e3975c9fec4412d5ab52691f24bfdcb3f2267924bc113cce2ccd0a46d
+facts_sha256: 9b571374a525e997714194eddf35dd6934a64754a40280ff052d37248caaf329
 ---
 
 # 小学校・中学校

@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 中城村「中城村 助成金・給付金」を加工して作成
 content_sha256: b00c5a4bf35875307df2a0bddd9416ec39b74951a15ed0211e187fa2b95bacbb
-facts_sha256: b018445ce36a067957623a487959ae8654c3accd0d0a2b285d0ad6c21f92c9fa
+facts_sha256: b00c5a4bf35875307df2a0bddd9416ec39b74951a15ed0211e187fa2b95bacbb
 ---
 
 # 小学校・中学校の指定通学区域

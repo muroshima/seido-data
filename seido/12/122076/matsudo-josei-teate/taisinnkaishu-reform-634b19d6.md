@@ -10,7 +10,7 @@ source_updated: null
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 くらしの目的別 助成・手当」を加工して作成
 content_sha256: 25914f156fe4e421fde6bfe060785fba02958b6d4817764a34f7a733a3860f9a
-facts_sha256: 837df6c6e6a6fea176e549d0879c4b302b74791bb818072f519aa77faa212581
+facts_sha256: 25914f156fe4e421fde6bfe060785fba02958b6d4817764a34f7a733a3860f9a
 ---
 
 # 松戸市木造住宅の耐震改修に伴うリフォーム事業費助成のご案内（令和8年度の受付は終了しました。）

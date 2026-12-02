@@ -10,7 +10,7 @@ source_updated: null
 license: 著作権法上の行為を除き無断使用・転載・二次利用禁止
 attribution: 江東区「各種補助金（中小企業）」を加工して作成
 content_sha256: 9007ca46607c0fb45a840bd8b1b799e6715c31a6984e04cf95d16845ae13d1cb
-facts_sha256: a77848464f67cc99eea341ea77cde65ffdc0dcd441d40173af38a2bb0243c2fe
+facts_sha256: 9007ca46607c0fb45a840bd8b1b799e6715c31a6984e04cf95d16845ae13d1cb
 ---
 
 # 小規模な産学連携共同研究費補助金
@@ -32,3 +32,7 @@ facts_sha256: a77848464f67cc99eea341ea77cde65ffdc0dcd441d40173af38a2bb0243c2fe
 ## 利用方法
 
 申請書類を区役所に提出
+
+## 問い合わせ
+
+江東区地域振興部経済課産業振興係

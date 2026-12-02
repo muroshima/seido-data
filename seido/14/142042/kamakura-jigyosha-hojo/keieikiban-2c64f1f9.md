@@ -10,7 +10,7 @@ source_updated: null
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 創業・企業支援」を加工して作成
 content_sha256: f4bd422a99f53087a005848aca3a199b8c1db249d301b13464b1647219923454
-facts_sha256: 945c852a1f811d521a218aeaccdf75bcdac4e5aff3cf86c6fcc3abe156cf27d1
+facts_sha256: f4bd422a99f53087a005848aca3a199b8c1db249d301b13464b1647219923454
 ---
 
 # 経営基盤を強化する事業を行う中小企業を支援します （鎌倉市中小企業経営基盤強化事業費補助金のご案内）
@@ -27,8 +27,8 @@ facts_sha256: 945c852a1f811d521a218aeaccdf75bcdac4e5aff3cf86c6fcc3abe156cf27d1
 
 ## 期間
 
-2024年4月1日～2025年3月31日
+2025年4月1日から2026年3月31日
 
 ## 利用方法
 
-申請書類を提出し、審査を経て交付決定通知を受ける
+申請

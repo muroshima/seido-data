@@ -10,7 +10,7 @@ source_updated: null
 license: 無断で複製・転用を禁止（著作権法上認められた場合を除く）
 attribution: 奈良市「奈良市 医療費の助成、支援など」を加工して作成
 content_sha256: df6160ff39dfd9bf89784b79e0b74a622015da32badcc36d407fd413cef7df03
-facts_sha256: b3143404f3d898486b3c15735972234b2b83710fc8a4ce4b96537b5e73fe7325
+facts_sha256: df6160ff39dfd9bf89784b79e0b74a622015da32badcc36d407fd413cef7df03
 ---
 
 # 医療費の助成、支援など

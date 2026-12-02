@@ -9,7 +9,7 @@ source_id: ikusei-cc6cfe8e
 source_updated: null
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
-content_sha256: 6ed95f6560f5c0119d18d23ab27b1f0e2d91f8764fff1af51705b34f3ffdbe87
+content_sha256: 4bbf103e809df4a37eb1f9ed1fdc42184a7089f1cbf9a61933e859f079242329
 facts_sha256: 746c2b9df043c00f83e33e17ff96eb9ba2b3596cd450bbeac5f5be2179c9ad2b
 ---
 

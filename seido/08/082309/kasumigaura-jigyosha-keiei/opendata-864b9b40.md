@@ -10,7 +10,7 @@ source_updated: null
 license: 無断転載を禁止
 attribution: かすみがうら市「かすみがうら市 経営者支援」を加工して作成
 content_sha256: 2c4aa6297a4642145bb66c0daf088d4125ebb483c7c1625ce32019b862635985
-facts_sha256: 4a1655da512d8c1488e5003d2c043b11db7e2f2ec347f666a898d0874eaa1dd3
+facts_sha256: 2c4aa6297a4642145bb66c0daf088d4125ebb483c7c1625ce32019b862635985
 ---
 
 # オープンデータ
@@ -24,7 +24,3 @@ facts_sha256: 4a1655da512d8c1488e5003d2c043b11db7e2f2ec347f666a898d0874eaa1dd3
 ## 利用方法
 
 インターネット経由で利用可能
-
-## 問い合わせ
-
-自治体に問い合わせる

@@ -10,7 +10,7 @@ source_updated: null
 license: 無断転載を禁止
 attribution: かすみがうら市「かすみがうら市 経営者支援」を加工して作成
 content_sha256: 6f8a13ecc003096fb8fba5a966250946f002e0a645738f0ab7ef0f3dfd35d40b
-facts_sha256: 97cd82bca29fde15244736cfdb262ca56d50fd25689b100b372793a306fa0cad
+facts_sha256: 6f8a13ecc003096fb8fba5a966250946f002e0a645738f0ab7ef0f3dfd35d40b
 ---
 
 # 商工観光課

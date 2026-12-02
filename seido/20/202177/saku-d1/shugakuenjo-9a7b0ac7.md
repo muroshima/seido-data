@@ -1,0 +1,18 @@
+---
+title: 要保護・準要保護児童生徒就学援助制度について
+lg_code: '202177'
+lg_name: 佐久市
+support: null
+url: https://www.city.saku.nagano.jp/kyoiku/kyoiku/shochugakko/shugakuenjo.html
+source: saku-d1
+source_id: shugakuenjo-9a7b0ac7
+source_updated: null
+license: 不明
+attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
+content_sha256: 883bb32a80e2d486cd9af6c601d65454c3132bf42dad7eeb864c285ad39bf780
+facts_sha256: null
+---
+
+# 要保護・準要保護児童生徒就学援助制度について
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

@@ -9,7 +9,7 @@ source_id: kosodate-sien-fa72b4d5
 source_updated: null
 license: 無断の複製・転載・改変を禁止
 attribution: 東秩父村「東秩父村 福祉・子育て」を加工して作成
-content_sha256: aa29ec04fdc88410f7485217cec94267c0fd401c19d7410ddf9de0d60cd5633c
+content_sha256: 0420634a6997b553a046e3f46ff5399a711df62587b74d05be2bdbad5f8e9f73
 facts_sha256: aa29ec04fdc88410f7485217cec94267c0fd401c19d7410ddf9de0d60cd5633c
 ---
 

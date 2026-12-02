@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 四万十町「四万十町 移住者向け家賃補助制度について」を加工して作成
 content_sha256: fa67b6867a6956eaa1707dde3d1afc3c45ac6cf00d945490f855861d419bc9c1
-facts_sha256: 7da319395426905166dd93adf7bfa3107a4976d81e3597044d8648d0c70ec24a
+facts_sha256: fa67b6867a6956eaa1707dde3d1afc3c45ac6cf00d945490f855861d419bc9c1
 ---
 
 # 移住者向け家賃補助制度について
@@ -31,8 +31,8 @@ facts_sha256: 7da319395426905166dd93adf7bfa3107a4976d81e3597044d8648d0c70ec24a
 
 ## 利用方法
 
-申請が必要
+申請期間内に窓口で手続き
 
 ## 問い合わせ
 
-にぎわい創出課
+四万十町役場 にぎわい創出課

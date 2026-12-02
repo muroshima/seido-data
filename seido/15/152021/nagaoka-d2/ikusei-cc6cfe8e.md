@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 4bbf103e809df4a37eb1f9ed1fdc42184a7089f1cbf9a61933e859f079242329
-facts_sha256: 746c2b9df043c00f83e33e17ff96eb9ba2b3596cd450bbeac5f5be2179c9ad2b
+facts_sha256: 4bbf103e809df4a37eb1f9ed1fdc42184a7089f1cbf9a61933e859f079242329
 ---
 
 # 自立支援医療（育成医療）
@@ -27,7 +27,7 @@ facts_sha256: 746c2b9df043c00f83e33e17ff96eb9ba2b3596cd450bbeac5f5be2179c9ad2b
 
 ## 期間
 
-最長1年（継続希望時は継続申請が必要）
+最長1年間（継続希望時は継続申請が必要）
 
 ## 利用方法
 

@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 丸森町「丸森町 助成・手当」を加工して作成
 content_sha256: 442252b22ca616001b3a78b622dc6f4dcf86336728234b3047627a8e4103ece4
-facts_sha256: 3d8fedca20893c20a49e4d2657af10f199b3c7b2ae3098a5e2fa57b2b48cf264
+facts_sha256: 442252b22ca616001b3a78b622dc6f4dcf86336728234b3047627a8e4103ece4
 ---
 
 # 令和８年度「丸森町生涯学習推進町民のつどい」を開催します。
@@ -24,3 +24,7 @@ facts_sha256: 3d8fedca20893c20a49e4d2657af10f199b3c7b2ae3098a5e2fa57b2b48cf264
 ## 期間
 
 令和８年度
+
+## 利用方法
+
+申し込みが必要

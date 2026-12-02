@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: c551bd520ba3786cdb76d7fac7cd2c9c5b9210a84a1dcb9f4299219ff5c627df
-facts_sha256: fbf235427a3ccc92d50483c6677320cbba1341c916c3f9e0e36bb330293b2254
+facts_sha256: c551bd520ba3786cdb76d7fac7cd2c9c5b9210a84a1dcb9f4299219ff5c627df
 ---
 
 # 養育費確保支援事業
@@ -20,6 +20,10 @@ facts_sha256: fbf235427a3ccc92d50483c6677320cbba1341c916c3f9e0e36bb330293b2254
 ## 対象者
 
 児童扶養手当を受給または同等所得の者、養育費債務名義を有する者、おこさまを現に養育する者、証書費用を支払った者、同内容給付金を受け取っていない者
+
+## 支援内容
+
+公正証書等作成費用の一部を補助
 
 ## 期間
 

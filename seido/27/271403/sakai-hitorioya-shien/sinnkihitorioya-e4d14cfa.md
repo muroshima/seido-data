@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: 4b5fe090af8ed34e5edbf5b3a9c329ce68e7ef66538009ccb98dde11b628b681
-facts_sha256: a461a86402476ff8c52910e888652ec9a3e72fe7120a57bb6143f083757870b9
+facts_sha256: 4b5fe090af8ed34e5edbf5b3a9c329ce68e7ef66538009ccb98dde11b628b681
 ---
 
 # 新たにひとり親になられた方へ（まずはこちらの情報をご覧ください）
@@ -19,11 +19,11 @@ facts_sha256: a461a86402476ff8c52910e888652ec9a3e72fe7120a57bb6143f083757870b9
 
 ## 支援内容
 
-自立や生活安定を応援
+新生活アンケートで支援情報提供
 
 ## 期間
 
-3年以内
+ひとり親になって3年以内
 
 ## 問い合わせ
 

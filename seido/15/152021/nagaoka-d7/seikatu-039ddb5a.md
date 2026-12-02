@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 長岡市「長岡市 助成金・サービス」を加工して作成
 content_sha256: ddb5b4b21e6050d11264123b061f4fe0876c1e810219e41f63a02f2ca88ebb5e
-facts_sha256: 523bef55f7c2c8c66bc49caac3010cafc2fdec9c61dbb26aac5642ee787d00f3
+facts_sha256: ddb5b4b21e6050d11264123b061f4fe0876c1e810219e41f63a02f2ca88ebb5e
 ---
 
 # 生活保護制度について

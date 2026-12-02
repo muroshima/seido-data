@@ -10,7 +10,7 @@ source_updated: null
 license: 無断使用・複製・転載・改変を禁止
 attribution: 横瀬町「横瀬町 手当・助成」を加工して作成
 content_sha256: 4d085f32cb616670e578032dbf28be026e90571801317f05bd3fea8a7484c36f
-facts_sha256: 40a57099da177473940f7e7bf66ff859aa39a4837dba15722713fe15df3a7a74
+facts_sha256: 4d085f32cb616670e578032dbf28be026e90571801317f05bd3fea8a7484c36f
 ---
 
 # #お金等の支援 の検索結果（ 108 件）
@@ -19,4 +19,4 @@ facts_sha256: 40a57099da177473940f7e7bf66ff859aa39a4837dba15722713fe15df3a7a74
 
 ## 支援内容
 
-家賃補助
+福祉サービス

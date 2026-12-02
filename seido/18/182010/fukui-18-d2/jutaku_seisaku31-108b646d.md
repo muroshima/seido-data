@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: ca0ce150b2e0473fb65f04adabfd450b623dadf38867c401266a44647a0ab234
-facts_sha256: d3d8ddd52be01d64fe8f5161f2f193dd1a598d5456322435bb08779bfce45f5b
+facts_sha256: ca0ce150b2e0473fb65f04adabfd450b623dadf38867c401266a44647a0ab234
 ---
 
 # 令和8年度 ふくいの住まい支援事業・空き家対策事業
@@ -23,7 +23,7 @@ facts_sha256: d3d8ddd52be01d64fe8f5161f2f193dd1a598d5456322435bb08779bfce45f5b
 
 ## 支援内容
 
-住宅購入・リフォーム・引越し費用支援
+中古住宅購入・リフォーム・引越し費用支援
 
 ## 期間
 
@@ -35,4 +35,4 @@ facts_sha256: d3d8ddd52be01d64fe8f5161f2f193dd1a598d5456322435bb08779bfce45f5b
 
 ## 問い合わせ
 
-都市計画課（0776-20-5450）
+住宅政策課（0776-20-5571）

@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 沼津市「沼津市 住宅に関する補助制度一覧」を加工して作成
 content_sha256: f3e9460009b9b98f1cd6a999121c22d1f559f3b3d50d2f76c140970209b6c8cb
-facts_sha256: 7cdf030b1839eee295a428846a0d28fda37ef4f05c0ba49805a40c1f87363522
+facts_sha256: f3e9460009b9b98f1cd6a999121c22d1f559f3b3d50d2f76c140970209b6c8cb
 ---
 
 # 新エネ・省エネ機器を設置される方及び省エネリフォームを実施される方に補助金を交付します
@@ -23,7 +23,7 @@ facts_sha256: 7cdf030b1839eee295a428846a0d28fda37ef4f05c0ba49805a40c1f87363522
 
 ## 期間
 
-令和8年4月1日～令和9年3月12日
+令和8年4月1日～令応9年3月12日
 
 ## 利用方法
 

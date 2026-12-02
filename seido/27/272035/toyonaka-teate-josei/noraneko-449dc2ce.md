@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当・助成等（分野横断）」を加工して作成
 content_sha256: 3f468ddf08705ea1e6e4763276f6000688bc66f2516eacbb98317a4d4169808d
-facts_sha256: 5a114a6a442341dfa6c8ab0b0b8ff8be39a88e0a4caba3d120aacfa97af51975
+facts_sha256: 3f468ddf08705ea1e6e4763276f6000688bc66f2516eacbb98317a4d4169808d
 ---
 
 # のら猫の避妊去勢手術料金の一部を助成します
@@ -27,7 +27,7 @@ facts_sha256: 5a114a6a442341dfa6c8ab0b0b8ff8be39a88e0a4caba3d120aacfa97af51975
 
 ## 期間
 
-令和8年1月1日～12月31日
+令和8年1月1日から12月31日
 
 ## 利用方法
 
@@ -35,4 +35,4 @@ facts_sha256: 5a114a6a442341dfa6c8ab0b0b8ff8be39a88e0a4caba3d120aacfa97af51975
 
 ## 問い合わせ
 
-健康医療部 保健安全課 TEL 06-6152-7321
+保健所（電話06-6152-7321）

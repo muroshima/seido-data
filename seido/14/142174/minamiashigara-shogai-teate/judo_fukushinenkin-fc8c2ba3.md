@@ -10,7 +10,7 @@ source_updated: null
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 障害者への手当・年金」を加工して作成
 content_sha256: 4cb9326965a3bfe55d2d9f7d9278c523ac6358dc3516fb3633c36ea4d2dfeed0
-facts_sha256: bf21f0554fcc01fedeac7fd45ae4d262ad71968e6f211d0b6f165a66a8242b9d
+facts_sha256: 4cb9326965a3bfe55d2d9f7d9278c523ac6358dc3516fb3633c36ea4d2dfeed0
 ---
 
 # 市重度障害者等福祉年金
@@ -27,11 +27,11 @@ facts_sha256: bf21f0554fcc01fedeac7fd45ae4d262ad71968e6f211d0b6f165a66a8242b9d
 
 ## 期間
 
-毎年8月1日をもって支給
+毎年8月1日
 
 ## 利用方法
 
-県手当の現況届提出時に同時申請
+県手当申請時同時に申請
 
 ## 問い合わせ
 

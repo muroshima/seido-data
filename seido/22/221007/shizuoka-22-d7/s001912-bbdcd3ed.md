@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 静岡市「静岡市 妊婦のための支援給付」を加工して作成
 content_sha256: 1101276f35e65cbc6021b750196efa20ab07dfa32c1a503f92f41f1461ebd659
-facts_sha256: 9430a5cc8afff260fbbc684b362183ba7cfd7cabd41b38540f9c10a2957b6932
+facts_sha256: 1101276f35e65cbc6021b750196efa20ab07dfa32c1a503f92f41f1461ebd659
 ---
 
 # 妊婦のための支援給付
@@ -31,8 +31,8 @@ facts_sha256: 9430a5cc8afff260fbbc684b362183ba7cfd7cabd41b38540f9c10a2957b6932
 
 ## 利用方法
 
-妊娠届出時・産後訪問時に申請手続き
+妊娠届出時または産後訪問時に申請手続き
 
 ## 問い合わせ
 
-こども家庭福祉課母子保健係
+各区役所健康支援課またはこども家庭福祉課

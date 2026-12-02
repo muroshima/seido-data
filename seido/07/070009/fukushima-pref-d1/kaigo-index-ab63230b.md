@@ -9,7 +9,7 @@ source_id: kaigo-index-ab63230b
 source_updated: null
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
-content_sha256: 9d1380f60ca009e7911bce7896e370aa19e7fbb23e5c929a295f7f3dfeb85345
+content_sha256: b2993cf49f7757a56546c9d38e42b2788dfaf6b5d5fb04f06300aa78cef2c24a
 facts_sha256: 9d1380f60ca009e7911bce7896e370aa19e7fbb23e5c929a295f7f3dfeb85345
 ---
 

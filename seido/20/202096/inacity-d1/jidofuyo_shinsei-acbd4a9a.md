@@ -9,7 +9,7 @@ source_id: jidofuyo_shinsei-acbd4a9a
 source_updated: null
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
-content_sha256: 3a9ccb16109cfe29f025690c86ce2eb432d74c8e022b1acb79e0620882025bc6
+content_sha256: 0528d45c73671bc5fbf17495668c860c332da332efc2abbdd498b1b0aaa5480e
 facts_sha256: 3a9ccb16109cfe29f025690c86ce2eb432d74c8e022b1acb79e0620882025bc6
 ---
 

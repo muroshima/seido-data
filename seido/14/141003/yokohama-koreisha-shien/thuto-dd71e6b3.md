@@ -9,7 +9,7 @@ source_id: thuto-dd71e6b3
 source_updated: null
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 在宅の要援護高齢者への支援」を加工して作成
-content_sha256: f6895cbf8069f633e62e5fed5b32bafe5838b00365b6f820737bca948bbec7ec
+content_sha256: bc6e15a268986a02400f3151244f7476567476eaef19e551e012bde114f485c8
 facts_sha256: f6895cbf8069f633e62e5fed5b32bafe5838b00365b6f820737bca948bbec7ec
 ---
 

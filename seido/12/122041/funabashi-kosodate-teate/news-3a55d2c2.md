@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 船橋市「船橋市 子育てに関する手当・助成」を加工して作成
 content_sha256: fda08ec1272ea66a77bb526383aacd6f50e8fc92eba38d5d9d5a5cb868d05816
-facts_sha256: 20d33dae3462c75b7cb6a98261880cf53bf2bf9db79b3ef3e9d2b78cb6c4ef00
+facts_sha256: fda08ec1272ea66a77bb526383aacd6f50e8fc92eba38d5d9d5a5cb868d05816
 ---
 
 # ひとり親家庭等への支援
@@ -21,10 +21,10 @@ facts_sha256: 20d33dae3462c75b7cb6a98261880cf53bf2bf9db79b3ef3e9d2b78cb6c4ef00
 
 ひとり親家庭等
 
+## 支援内容
+
+児童扶養手当
+
 ## 期間
 
-令和8年10月～11月
-
-## 利用方法
-
-各イベントの申込または問い合わせ
+令和8年11月27日

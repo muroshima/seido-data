@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 38cda39a145ee9b98e0dfecf4672c93e84c2490a0d74b02bce666c4a46248f86
-facts_sha256: 2b52937627ca53b37c6a93d71494eda583b2773e660abc45e733a11b8e630e3b
+facts_sha256: 38cda39a145ee9b98e0dfecf4672c93e84c2490a0d74b02bce666c4a46248f86
 ---
 
 # 妊婦歯科健康診査

@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 大野市「大野市 手当・助成・年金」を加工して作成
 content_sha256: 00090599cf6d86d5ab7c15b597b7e721fdb4e80e587f1de42a116752053217c8
-facts_sha256: 1d0144f04aef523630a6ad5c57b971932a7218e89460a644ba42d2e8d9dc5501
+facts_sha256: 00090599cf6d86d5ab7c15b597b7e721fdb4e80e587f1de42a116752053217c8
 ---
 
 # 雪下ろし等の支払いに利用できる助成券を交付します（高齢者等雪下ろし支援事業）
@@ -35,4 +35,4 @@ facts_sha256: 1d0144f04aef523630a6ad5c57b971932a7218e89460a644ba42d2e8d9dc5501
 
 ## 問い合わせ
 
-防災防犯課（0779-64-4800）
+健康長寿課（0779-65-7333）

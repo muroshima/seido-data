@@ -10,7 +10,7 @@ source_updated: null
 license: 著作権法上の例外を除き無断転用不可
 attribution: 茨城県「茨城県 助成・支援金」を加工して作成
 content_sha256: 3062c862ba3623081d160595fac585af0d1edfdadb83aa0946416dfaa2708d46
-facts_sha256: 5f11d2d1eea294c37bf56aa42177e6f9d5720170037c0f57fe6dbc1e009bc044
+facts_sha256: 3062c862ba3623081d160595fac585af0d1edfdadb83aa0946416dfaa2708d46
 ---
 
 # 茨城県特別高圧受電施設等電気料金支援事業
@@ -31,7 +31,7 @@ facts_sha256: 5f11d2d1eea294c37bf56aa42177e6f9d5720170037c0f57fe6dbc1e009bc044
 
 ## 利用方法
 
-申請書を提出し、添付書類を備える
+申請書を提出し、添付書類を添えて電子申請
 
 ## 問い合わせ
 

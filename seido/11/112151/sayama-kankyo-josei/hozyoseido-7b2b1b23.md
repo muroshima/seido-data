@@ -1,5 +1,5 @@
 ---
-title: 【予算残高16万円】2026年度狭山市クリーンエネルギー推進補助制度
+title: 【終了しました】2026年度狭山市クリーンエネルギー推進補助制度
 lg_code: '112151'
 lg_name: 狭山市
 support: null
@@ -9,11 +9,11 @@ source_id: hozyoseido-7b2b1b23
 source_updated: null
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 エコに関する助成」を加工して作成
-content_sha256: bcc6ccbadcb05cc976b1c121f9f1822b4f0a1980f1eff77635a9fb16a9e1b66c
+content_sha256: dc11149da4c5b941c11c2c0c4cc47b9568352b9deb1e81cbbeff85b46e2eff91
 facts_sha256: bcc6ccbadcb05cc976b1c121f9f1822b4f0a1980f1eff77635a9fb16a9e1b66c
 ---
 
-# 【予算残高16万円】2026年度狭山市クリーンエネルギー推進補助制度
+# 【終了しました】2026年度狭山市クリーンエネルギー推進補助制度
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
 

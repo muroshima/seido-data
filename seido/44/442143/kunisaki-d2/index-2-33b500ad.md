@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: ffc781142e44f0e4b4a93b23a17dcb8acff0a2f314a7c701edaf40afda484c50
-facts_sha256: a20aaf4f2b83a6d40d505e2cd9820f35a2ac9cb9087f53baf289d53c3be8c09e
+facts_sha256: ffc781142e44f0e4b4a93b23a17dcb8acff0a2f314a7c701edaf40afda484c50
 ---
 
 # 補助金・助成金
@@ -19,8 +19,8 @@ facts_sha256: a20aaf4f2b83a6d40d505e2cd9820f35a2ac9cb9087f53baf289d53c3be8c09e
 
 ## 支援内容
 
-設備投資に対する税制優遇
+家電製品購入費補助
 
 ## 期間
 
-2026年11月16日更新
+2026年12月1日

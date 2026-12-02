@@ -9,7 +9,7 @@ source_id: syogaiji-service-e9d2ea71
 source_updated: null
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
-content_sha256: 250b6c60d51a31daf38b5dc35478584265fb8a7a1196ad361952e8f124cc2c60
+content_sha256: 21369b49cacaf9e4ff9c09f75bcb392663092e3a5775f8394a2a28c69e0a7219
 facts_sha256: 250b6c60d51a31daf38b5dc35478584265fb8a7a1196ad361952e8f124cc2c60
 ---
 

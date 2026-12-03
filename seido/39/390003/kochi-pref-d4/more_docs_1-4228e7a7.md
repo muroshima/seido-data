@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 高知県「高知県 申請（電子申請を含む）・届出・補助金等」を加工して作成
 content_sha256: 2f195b8b19853a0f4f0efe10ae91e18a7f25675b1f2cb94ad461a8db22615fee
-facts_sha256: e50f95fb717a80a6b25ffec16b32c745222fbd8ddf3bd240b2d0ac9c11b85f92
+facts_sha256: 2f195b8b19853a0f4f0efe10ae91e18a7f25675b1f2cb94ad461a8db22615fee
 ---
 
 # 申請（電子申請を含む）・届出・補助金等
@@ -19,16 +19,8 @@ facts_sha256: e50f95fb717a80a6b25ffec16b32c745222fbd8ddf3bd240b2d0ac9c11b85f92
 
 ## 対象者
 
-高知県
-
-## 支援内容
-
-補助金・交付金・税制優遇・制度改正等
+高知県の事業者・市民・関係機関
 
 ## 期間
 
-2026年1月〜2026年11月
-
-## 利用方法
-
-申請・届出・手続き・公募プロポーザル等
+2026年3月〜2026年11月

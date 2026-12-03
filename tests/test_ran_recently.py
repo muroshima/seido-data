@@ -13,8 +13,8 @@ spec.loader.exec_module(ran_recently)
 NOW = datetime(2026, 11, 27, 18, 30, tzinfo=UTC)  # 03:30 JST
 
 
-def run(id, created_at, conclusion=None):
-    return {"id": id, "created_at": created_at, "conclusion": conclusion}
+def run(id, created_at, conclusion=None, title="update"):
+    return {"id": id, "created_at": created_at, "conclusion": conclusion, "display_title": title}
 
 
 def test_skips_when_kicked_run_started_today():
@@ -47,3 +47,9 @@ def test_only_runs_whose_update_job_ran_count():
     assert not ran_recently.crawled(
         [{"name": "guard", "conclusion": "success"}, {"name": "update", "conclusion": "skipped"}]
     )
+
+
+def test_run_for_some_sources_does_not_count():
+    # 日中に数件だけ取り直しても、その夜の全件の巡回は回す
+    runs = [run(2, "2026-11-27T18:23:00Z"), run(1, "2026-11-27T10:00:00Z", "success", "update a b")]
+    assert ran_recently.recent(runs, 2, NOW) == []

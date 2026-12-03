@@ -14,11 +14,11 @@ REPO=${SEIDO_REPO:-muroshima/seido}
 echo "== $(date '+%F %T') $1"
 case $1 in
   update)
-    # 12 時間以内に始まった実行のうち、update ジョブが実際に動いたもの（guard で見送った予備の
-    # 定期実行は数えない）
+    # 12 時間以内に始まった全件の実行のうち、update ジョブが実際に動いたもの（guard で見送った予備の
+    # 定期実行と、取得元を指定した実行は数えない）
     recent=0
-    for id in $(gh run list -R $REPO -w update.yml -L 10 --json databaseId,createdAt,conclusion \
-      --jq '.[]|select(.conclusion!="cancelled")|select((.createdAt|fromdateiso8601) > now-12*3600)|.databaseId'); do
+    for id in $(gh run list -R $REPO -w update.yml -L 10 --json databaseId,createdAt,conclusion,displayTitle \
+      --jq '.[]|select(.conclusion!="cancelled")|select(.displayTitle=="update")|select((.createdAt|fromdateiso8601) > now-12*3600)|.databaseId'); do
       ran=$(gh run view $id -R $REPO --json jobs \
         --jq '[.jobs[]|select(.name=="update")|select(.conclusion!="skipped" and .conclusion!="cancelled")]|length')
       (( recent += ran ))

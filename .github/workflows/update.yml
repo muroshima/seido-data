@@ -1,6 +1,8 @@
 # 対応表（registry/sources.csv）の取得元を見に行き、変化があればデータのコミットを main に積む。
 # コードと対応表の変更は PR で入れる。このワークフローが main に直接積むのは raw/ と seido/ だけ。
 name: update
+# 取得元を指定した回は名前に入れる。日次の巡回が済んだかを見るときに数えない（kick.sh・ran_recently.py）
+run-name: ${{ inputs.source_ids && format('update {0}', inputs.source_ids) || 'update' }}
 
 on:
   schedule:

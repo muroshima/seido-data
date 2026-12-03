@@ -10,7 +10,7 @@ source_updated: null
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 高齢者福祉・介護保険」を加工して作成
 content_sha256: eaff0f1c3af269d953c5211ccdeb4a725123f853e7d4c59dd5431906612d37fd
-facts_sha256: d5a99cba227e1634d272d9b21f34416c1080462fefa21d07d435a37586a5df12
+facts_sha256: eaff0f1c3af269d953c5211ccdeb4a725123f853e7d4c59dd5431906612d37fd
 ---
 
 # 鎌倉市シニアのための健康講座
@@ -23,11 +23,11 @@ facts_sha256: d5a99cba227e1634d272d9b21f34416c1080462fefa21d07d435a37586a5df12
 
 ## 支援内容
 
-健康づくり講座・運動トレーニング・専門家アドバイス
+健康づくり講座・運動トレーニング・パーソナルアドバイス
 
 ## 期間
 
-令和8年度
+11月～3月
 
 ## 利用方法
 

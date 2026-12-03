@@ -10,7 +10,7 @@ source_updated: null
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 育児の手当・助成・給付金など」を加工して作成
 content_sha256: df264af46c87989dc86edbdd9fcdbbded934232a73ae1a3b03882a272751b989
-facts_sha256: b19cbb128d26d76fc207d5ebcd14f124c4bd03ed9da25563e66928fbff078f89
+facts_sha256: df264af46c87989dc86edbdd9fcdbbded934232a73ae1a3b03882a272751b989
 ---
 
 # 高等職業訓練促進給付金・修了支援給付金
@@ -23,11 +23,11 @@ facts_sha256: b19cbb128d26d76fc207d5ebcd14f124c4bd03ed9da25563e66928fbff078f89
 
 ## 支援内容
 
-資格取得訓練と修了後の支援給付金
+訓練促進給付金と修了支援給付金を支給
 
 ## 期間
 
-訓練48か月以内
+48か月以内（進学の場合は60か月）
 
 ## 利用方法
 

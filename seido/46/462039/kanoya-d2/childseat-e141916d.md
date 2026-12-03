@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 鹿屋市「鹿屋市 支援制度」を加工して作成
 content_sha256: 02fd4a4b376ccf8f6780904b84698006f9c5f8144914a9c9056814ff97eb3bb4
-facts_sha256: 50ede9a9100d337d2b4df08360099d60ffe6629fba784356d447eecc4f87458c
+facts_sha256: 02fd4a4b376ccf8f6780904b84698006f9c5f8144914a9c9056814ff97eb3bb4
 ---
 
 # チャイルドシートの無料貸出

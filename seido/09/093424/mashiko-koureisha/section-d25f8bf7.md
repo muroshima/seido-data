@@ -10,7 +10,7 @@ source_updated: null
 license: 許可なく引用・転載・加工することを禁止
 attribution: 益子町「益子町 高齢者福祉」を加工して作成
 content_sha256: 5a436d7e1a8201ffb9ed60cec88cfda4976aa76c66451574ac90916ec4daa94b
-facts_sha256: 82c6345f69270571dbc812361010fdcd2f387562705f07bbda1e78a0515d5608
+facts_sha256: 5a436d7e1a8201ffb9ed60cec88cfda4976aa76c66451574ac90916ec4daa94b
 ---
 
 # 高齢者支援課

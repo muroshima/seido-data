@@ -10,9 +10,25 @@ source_updated: null
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 34877f9a24fbcf63965b116570f805fe6cefe2b928cb595e0d9a03b2beb90a88
-facts_sha256: 1ac63edfd1a9467e7669bb648275bc6fae862e608746f65643b3cdcc65b62dfb
+facts_sha256: 34877f9a24fbcf63965b116570f805fe6cefe2b928cb595e0d9a03b2beb90a88
 ---
 
 # 助成金・補助金
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 支援内容
+
+設備投資等支援
+
+## 期間
+
+2026年12月3日更新
+
+## 利用方法
+
+申請
+
+## 問い合わせ
+
+福島県

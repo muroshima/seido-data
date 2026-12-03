@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 四万十町「四万十町 移住者向け家賃補助制度について」を加工して作成
 content_sha256: 3799e1774cd35c3e188f91d853a564a01d5197b606fd32b15e9f2f74e2314505
-facts_sha256: fa67b6867a6956eaa1707dde3d1afc3c45ac6cf00d945490f855861d419bc9c1
+facts_sha256: 3799e1774cd35c3e188f91d853a564a01d5197b606fd32b15e9f2f74e2314505
 ---
 
 # 移住者向け家賃補助制度について
@@ -27,11 +27,11 @@ facts_sha256: fa67b6867a6956eaa1707dde3d1afc3c45ac6cf00d945490f855861d419bc9c1
 
 ## 期間
 
-12か月以内
+1年以内に初回申請が必要
 
 ## 利用方法
 
-申請期間内に窓口で手続き
+申請書類を提出し、窓口で手続き
 
 ## 問い合わせ
 

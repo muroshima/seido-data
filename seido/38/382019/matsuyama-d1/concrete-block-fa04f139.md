@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 93fcc57c194ae11daca619456f70788e5a6b6e6de97e09db6f3e8b165f9475f8
-facts_sha256: 6dac04e41a9ce562a222c37705af4bada7b4adaec31374a2f71aad524b23305b
+facts_sha256: 93fcc57c194ae11daca619456f70788e5a6b6e6de97e09db6f3e8b165f9475f8
 ---
 
 # ブロック塀等安全対策補助事業
@@ -19,7 +19,7 @@ facts_sha256: 6dac04e41a9ce562a222c37705af4bada7b4adaec31374a2f71aad524b23305b
 
 ## 対象者
 
-避難路・通学路に面した危険ブロック塀の所有者で市税を滞納していない者
+避難路・通学路に面した危険ブロック塀の所有者で、市税を滞納していない者
 
 ## 支援内容
 
@@ -31,4 +31,8 @@ facts_sha256: 6dac04e41a9ce562a222c37705af4bada7b4adaec31374a2f71aad524b23305b
 
 ## 利用方法
 
-申請書類を提出し、審査を経て補助金交付決定後工事
+申請書類を提出し、審査を経て補助金交付決定後、工事を実施
+
+## 問い合わせ
+
+松山市建築指導課 監察・防災担当

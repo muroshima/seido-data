@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 8903d6c538cb898d7691bb5763d70001249f68fc92a50337378ca4f9df45599f
-facts_sha256: 13c92bbab9393c4afe22734940bdd4f0e66689cd956f1feb9b58d98736fcc004
+facts_sha256: 8903d6c538cb898d7691bb5763d70001249f68fc92a50337378ca4f9df45599f
 ---
 
 # 18歳からの健診
@@ -23,7 +23,7 @@ facts_sha256: 13c92bbab9393c4afe22734940bdd4f0e66689cd956f1feb9b58d98736fcc004
 
 ## 支援内容
 
-問診・検査等を受ける
+問診・検査等を含む健康診断
 
 ## 期間
 
@@ -31,7 +31,7 @@ facts_sha256: 13c92bbab9393c4afe22734940bdd4f0e66689cd956f1feb9b58d98736fcc004
 
 ## 利用方法
 
-医師会健診センターで予約受診
+医師会健診センターで予約制
 
 ## 問い合わせ
 

@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 4553fbe8e0ea27c0a6e1597d585de615b2b5dc93d2990bb420937170446ce889
-facts_sha256: c18ae3616f35ef3bffd8bd490c05a13dfe55c8dc3dfc5176e911667a23634f96
+facts_sha256: 4553fbe8e0ea27c0a6e1597d585de615b2b5dc93d2990bb420937170446ce889
 ---
 
 # 松山市体育大会出場激励金
@@ -19,7 +19,7 @@ facts_sha256: c18ae3616f35ef3bffd8bd490c05a13dfe55c8dc3dfc5176e911667a23634f96
 
 ## 対象者
 
-松山市に住民登録がある小・中学生
+松山市に住民登録がある小・中学生で、全国大会等に出場する者
 
 ## 期間
 
@@ -27,4 +27,4 @@ facts_sha256: c18ae3616f35ef3bffd8bd490c05a13dfe55c8dc3dfc5176e911667a23634f96
 
 ## 問い合わせ
 
-電話089-948-6889
+電話 089-948-6889

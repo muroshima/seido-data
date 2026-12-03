@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 682fc224e9d913d5cf99b4db9cbe0aeefea660b20b43a975766f359f9d42f672
-facts_sha256: 18b4c0dc2e5daca788653844d42f5bfb4a1d73c1108eae06d002bbf72ec2d6cc
+facts_sha256: 682fc224e9d913d5cf99b4db9cbe0aeefea660b20b43a975766f359f9d42f672
 ---
 
 # 【県市連携事業】出産世帯応援事業について
@@ -25,6 +25,10 @@ facts_sha256: 18b4c0dc2e5daca788653844d42f5bfb4a1d73c1108eae06d002bbf72ec2d6cc
 
 育児用品・時短・省エネ家電購入経費の一部助成
 
+## 利用方法
+
+オンライン・郵送・窓口申請可
+
 ## 問い合わせ
 
-松山市子育て支援課 089-948-6016
+松山市子育て支援課 出産世帯応援事業担当 089-948-6016

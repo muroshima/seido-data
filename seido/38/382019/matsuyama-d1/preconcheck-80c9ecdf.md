@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 16a218d9da1f5b9de5063d973afccd2bc40438320245dc652030addfb2f16cd6
-facts_sha256: 8aae3429d68c3fa59f65135a7da0a061528f2b4afbaad07e59fb363bb26ab25a
+facts_sha256: 16a218d9da1f5b9de5063d973afccd2bc40438320245dc652030addfb2f16cd6
 ---
 
 # プレコンセプションケア費用助成事業
@@ -19,7 +19,7 @@ facts_sha256: 8aae3429d68c3fa59f65135a7da0a061528f2b4afbaad07e59fb363bb26ab25a
 
 ## 対象者
 
-産婦人科などでプレコンチェックを受け、18～29歳の女性で住民登録あり、健診機関利用していない者
+産婦人科でプレコンチェックを受けた18～29歳女性で、健診機関利用していない者
 
 ## 支援内容
 

@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: dbb521c2a628e519a62fa78e2da910bf28135b17be41fb6f5a4c89b09eaf8471
-facts_sha256: 3b1f8109a6f3166713974253ab890c40f619b4051e3a4ffe5278976a5ee73151
+facts_sha256: dbb521c2a628e519a62fa78e2da910bf28135b17be41fb6f5a4c89b09eaf8471
 ---
 
 # 松山市木造住宅耐震診断事業
@@ -31,7 +31,7 @@ facts_sha256: 3b1f8109a6f3166713974253ab890c40f619b4051e3a4ffe5278976a5ee73151
 
 ## 利用方法
 
-派遣制度と補助制度の2種類
+派遣制度または補助制度から選ぶ
 
 ## 問い合わせ
 

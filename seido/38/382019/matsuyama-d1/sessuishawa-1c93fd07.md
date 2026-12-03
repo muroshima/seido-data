@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 65fb6fd32306562817937fcb9862b6b6896ea7021340fc4e10b74cdb4cdcd4c3
-facts_sha256: feab09340894b999cf1f3b65abcbd46a7139a8ab71013826ef83a044a0d4c6cc
+facts_sha256: 65fb6fd32306562817937fcb9862b6b6896ea7021340fc4e10b74cdb4cdcd4c3
 ---
 
 # 節水シャワーヘッド購入助成制度
@@ -31,7 +31,7 @@ facts_sha256: feab09340894b999cf1f3b65abcbd46a7139a8ab71013826ef83a044a0d4c6cc
 
 ## 利用方法
 
-電子申請・郵送・窓口申請
+電子申請・郵送・窓口
 
 ## 問い合わせ
 

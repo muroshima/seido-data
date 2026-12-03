@@ -10,16 +10,20 @@ source_updated: null
 license: 不明
 attribution: 青森県「青森県 補助金・助成金」を加工して作成
 content_sha256: 5e1f34cd21f56ba819c3602bce1ddd037206823d33cf2afbe56b84fde8041f15
-facts_sha256: 7d07d256e08b689c0badea26058733e501f3ba60715f88efeac1f575c37a2821
+facts_sha256: 5e1f34cd21f56ba819c3602bce1ddd037206823d33cf2afbe56b84fde8041f15
 ---
 
 # 補助金・助成金
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
 
+## 対象者
+
+青森県の介護事業者
+
 ## 支援内容
 
-物価高騰対策
+介護人材獲得・研修支援
 
 ## 期間
 
@@ -27,8 +31,8 @@ facts_sha256: 7d07d256e08b689c0badea26058733e501f3ba60715f88efeac1f575c37a2821
 
 ## 利用方法
 
-申請
+申請が必要
 
 ## 問い合わせ
 
-経済産業政策課
+高齢福祉保険課

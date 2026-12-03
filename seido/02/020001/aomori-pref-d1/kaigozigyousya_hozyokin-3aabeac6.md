@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 青森県「青森県 補助金・助成金」を加工して作成
 content_sha256: 326cb247adc3d8c3044c2f839e90f1b04fe809b366167159d87279abca6c8b3e
-facts_sha256: f787e7b020acf4f6d1e29ae8d0ed39b71eeb0f8a696e071d2efc869cf7e64df7
+facts_sha256: 326cb247adc3d8c3044c2f839e90f1b04fe809b366167159d87279abca6c8b3e
 ---
 
 # 青森県介護事業者向け補助金情報
@@ -23,7 +23,7 @@ facts_sha256: f787e7b020acf4f6d1e29ae8d0ed39b71eeb0f8a696e071d2efc869cf7e64df7
 
 ## 期間
 
-2026年8月〜10月
+2026年8月〜12月
 
 ## 利用方法
 

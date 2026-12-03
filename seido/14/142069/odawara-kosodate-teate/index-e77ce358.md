@@ -10,7 +10,7 @@ source_updated: null
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 届出・手当・給付金」を加工して作成
 content_sha256: afb5c131a4bd13beb8f1768a5ca3cc203f8b308b6f070284a16042dc9ce19470
-facts_sha256: 166943caf1af0473124693000dd331051e659966f15b31818817b31cfd710f96
+facts_sha256: afb5c131a4bd13beb8f1768a5ca3cc203f8b308b6f070284a16042dc9ce19470
 ---
 
 # 一覧を見る
@@ -28,6 +28,10 @@ facts_sha256: 166943caf1af0473124693000dd331051e659966f15b31818817b31cfd710f96
 ## 期間
 
 0歳から18歳まで
+
+## 利用方法
+
+健康保険加入者証明書が必要
 
 ## 問い合わせ
 

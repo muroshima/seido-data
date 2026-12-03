@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 高知市「高知市 各補助金の受付状況」を加工して作成
 content_sha256: e1280b48082936c76997c25bd6fe8ff580272d76257c4d0b0e9a414562d1c457
-facts_sha256: 4527a3ca7751894f9bfa182fd3c5a7918de04ec5a419a31ba79aeeba46299aa0
+facts_sha256: e1280b48082936c76997c25bd6fe8ff580272d76257c4d0b0e9a414562d1c457
 ---
 
 # 各補助金の受付状況

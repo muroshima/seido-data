@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: 56cfd86735a60e474dffc35ab2eacf25d1dab6dc08292c9336f32ad07d63ff04
-facts_sha256: 604f31327bc0ed48660b657146673cfd97e4940d04f35f65699a3f25d0790b44
+facts_sha256: 56cfd86735a60e474dffc35ab2eacf25d1dab6dc08292c9336f32ad07d63ff04
 ---
 
 # 富山県被災事業者事業継続支援補助金（令和8年8月27日からの大雨被害の復旧支援）
@@ -27,7 +27,7 @@ facts_sha256: 604f31327bc0ed48660b657146673cfd97e4940d04f35f65699a3f25d0790b44
 
 ## 期間
 
-令和8年10月8日～10月29日、11月16日～12月4日
+令和8年10月8日～12月25日
 
 ## 利用方法
 

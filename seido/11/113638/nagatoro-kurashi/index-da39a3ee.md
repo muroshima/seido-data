@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 長瀞町「長瀞町 くらし・健康・福祉」を加工して作成
 content_sha256: 813829aee359d8df50d9399884d189dd7f414565dc50ccebcbd2298e9499f8bd
-facts_sha256: 3d1bf5d1b13cd593a5da10db3d3daa69fe6f810bb030925ca590541a1dec2c68
+facts_sha256: 813829aee359d8df50d9399884d189dd7f414565dc50ccebcbd2298e9499f8bd
 ---
 
 # はつらつ長瀞ホームページ

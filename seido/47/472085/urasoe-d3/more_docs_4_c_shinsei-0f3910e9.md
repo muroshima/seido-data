@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 浦添市「浦添市 子育て各種助成」を加工して作成
 content_sha256: 11556467933c57ca59e5141b231377e4d94e2972526836b93c5cc990b8aa246b
-facts_sha256: 2813ef235dc79bef902171ba902210ca98516b34a0a7e9419965e5d6994512f0
+facts_sha256: 11556467933c57ca59e5141b231377e4d94e2972526836b93c5cc990b8aa246b
 ---
 
 # ひとり親家庭助成
@@ -23,8 +23,4 @@ facts_sha256: 2813ef235dc79bef902171ba902210ca98516b34a0a7e9419965e5d6994512f0
 
 ## 支援内容
 
-給食費支援
-
-## 期間
-
-令和８年度
+医療費助成

@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 浦添市「浦添市 子育て各種助成」を加工して作成
 content_sha256: e70f16c39c354df5bd81765abe6fe5bbfbf23e052f4f37c3d0f9b77d37bb0fbd
-facts_sha256: 3ee24fc883090c787ced6bd99ad37e2c71243076d135a762889311b04e182a83
+facts_sha256: e70f16c39c354df5bd81765abe6fe5bbfbf23e052f4f37c3d0f9b77d37bb0fbd
 ---
 
 # ひとり親家庭助成
@@ -27,4 +27,4 @@ facts_sha256: 3ee24fc883090c787ced6bd99ad37e2c71243076d135a762889311b04e182a83
 
 ## 期間
 
-2026年06月30日
+2026年06月29日

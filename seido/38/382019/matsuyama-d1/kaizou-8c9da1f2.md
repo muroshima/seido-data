@@ -27,7 +27,7 @@ facts_sha256: bbd844fa1c00a6d06823edb48cdcbe198fc329de3e86d0c7fce37db0240cb34a
 
 ## 利用方法
 
-松山市への申請
+申請が必要
 
 ## 問い合わせ
 

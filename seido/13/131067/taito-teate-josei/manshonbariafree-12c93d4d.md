@@ -10,7 +10,7 @@ source_updated: null
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 0e4c47fc8c468ec1723aa34c4fb860ef758af0800d42a74cab178660953becd3
-facts_sha256: f9c64bc06bd477b3e4c2e466308fd354c7a18d0293c12b145e8b22c8653f6db7
+facts_sha256: 0e4c47fc8c468ec1723aa34c4fb860ef758af0800d42a74cab178660953becd3
 ---
 
 # マンション共用部分バリアフリー化支援助成制度
@@ -28,7 +28,3 @@ facts_sha256: f9c64bc06bd477b3e4c2e466308fd354c7a18d0293c12b145e8b22c8653f6db7
 ## 期間
 
 工事着手前
-
-## 利用方法
-
-事前相談・申請

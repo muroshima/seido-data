@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 丸森町「丸森町 助成・手当」を加工して作成
 content_sha256: d2ff993ba15c90dbd0ded50ff97475de0c4cb2cac09e62d85d5319453e716a48
-facts_sha256: 2d86ab6bac99c070f90bd24dc9d4991ded02382df39be7ad9fa3d10eaaa46bd4
+facts_sha256: d2ff993ba15c90dbd0ded50ff97475de0c4cb2cac09e62d85d5319453e716a48
 ---
 
 # 保育所・幼稚園・認定こども園の入所（園）手続き
@@ -19,7 +19,7 @@ facts_sha256: 2d86ab6bac99c070f90bd24dc9d4991ded02382df39be7ad9fa3d10eaaa46bd4
 
 ## 対象者
 
-就労中・妊娠中・疾病・介護・災害復旧・求職活動中・就学中・虐待・DVの恐れがある者
+就労中・妊娠中・疾病・介護・災害復旧・求職中・就学中・虐待・その他
 
 ## 支援内容
 
@@ -27,4 +27,8 @@ facts_sha256: 2d86ab6bac99c070f90bd24dc9d4991ded02382df39be7ad9fa3d10eaaa46bd4
 
 ## 期間
 
-令和8年11月9日～19日（一斉申込）
+年度当初・年度途中
+
+## 問い合わせ
+
+子育て定住推進課 保育支援班

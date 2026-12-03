@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 三春町「三春町 子どもの医療・助成・手当」を加工して作成
 content_sha256: ef6005b15e01e9fb19b7ec49d802ab211f92804940faa426736fa672e430c9ca
-facts_sha256: 3713ebf1e36468b6744536b9155111664c1f8649baba1f9c53633388cfeaf11a
+facts_sha256: ef6005b15e01e9fb19b7ec49d802ab211f92804940faa426736fa672e430c9ca
 ---
 
 # ホーム

@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: eea095c4102436fc97c28a61f00f5cc33b72ad23b4eb50cfae46de108ee66834
-facts_sha256: 7726750a8c0c2b809e3eec0145cf46016f513ef3bd32b440465f88052a3753bf
+facts_sha256: eea095c4102436fc97c28a61f00f5cc33b72ad23b4eb50cfae46de108ee66834
 ---
 
 # 福岡県６次産業化発展事業補助金 ご案内
@@ -19,7 +19,7 @@ facts_sha256: 7726750a8c0c2b809e3eec0145cf46016f513ef3bd32b440465f88052a3753bf
 
 ## 対象者
 
-福岡県内農林漁業事業体・認定農業者（食品の場合食品衛生責任者が必要）
+県内農林漁業事業体・認定農業者（食品の場合、食品衛生責任者が必要）
 
 ## 支援内容
 
@@ -27,8 +27,8 @@ facts_sha256: 7726750a8c0c2b809e3eec0145cf46016f513ef3bd32b440465f88052a3753bf
 
 ## 利用方法
 
-福岡県に問い合わせる
+申請が必要
 
 ## 問い合わせ
 
-電話：092-643-3489／メール：6jika@pref.fukuoka.lg.jp
+電話・FAX・メール可能

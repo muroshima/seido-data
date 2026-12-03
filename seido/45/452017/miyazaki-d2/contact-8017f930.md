@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 宮崎市「宮崎市 手当・助成」を加工して作成
 content_sha256: f8868e7bb8b497946ca076bc9d9190a4162489d1c6cb7e38457abb95e5563c92
-facts_sha256: f984b20be482ced4e143ebe9cf61965c097bb69f4727fa41e132bed0163eede1
+facts_sha256: f8868e7bb8b497946ca076bc9d9190a4162489d1c6cb7e38457abb95e5563c92
 ---
 
 # ご意見・お問い合わせ

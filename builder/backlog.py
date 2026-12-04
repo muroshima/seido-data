@@ -31,6 +31,8 @@ from .store import read_front, read_sections, seido_dir
 CHUNK = int(os.environ.get("SEIDO_FILL_CHUNK") or 600)
 # 手放してから取り直すまでの秒数。ロックを待っているジョブが先に取れるように空ける
 YIELD_SECONDS = 15
+# LLM を取り直す（CHUNK を過ぎていれば譲る）までに回すページ数
+PAGES_PER_STEP = 20
 # 1 つの取得元で続けてこの数のページが失敗したら、LLM の不調とみてその取得元をやめる
 MAX_PAGE_FAILURES = 3
 
@@ -165,7 +167,7 @@ def run(
     failed = []
     extract.GPU_LOCK_WAIT = 0  # 空いていなければ待たない（Kaggle が優先）
     with chunked_session() as llm:
-        for row, paths in todo:
+        for row, _ in todo:
             if time.monotonic() > deadline:
                 break
             client = llm()
@@ -174,37 +176,49 @@ def run(
                 break
             sid = row["source_id"]
             info = source_info(row, entities)
-            # 取り込みは、書いたページをコミットしてあるときだけ
-            if do_commit and sync_every is not None and time.monotonic() - synced > sync_every:
-                synced = time.monotonic()
-                try:
-                    # ほかの機械が同じ取得元を取り出していれば、ここで取り込んで飛ばす
-                    gitsync.sync(root, "upstream")
-                except gitsync.SyncError as e:
-                    print(f"取り込みと push に失敗した（あとでやり直す）: {e}", file=sys.stderr)
+            try:
+                # 取り込みは、書いたページをコミットしてあるときだけ
+                if do_commit and sync_every is not None and time.monotonic() - synced > sync_every:
+                    synced = time.monotonic()
+                    try:
+                        # ほかの機械が同じ取得元を取り出していれば、ここで取り込んで飛ばす
+                        gitsync.sync(root, "upstream")
+                    except gitsync.SyncError as e:
+                        print(f"取り込みと push に失敗した（あとでやり直す）: {e}", file=sys.stderr)
+                # 起動時に作った待ちは古くなっている（ほかの機械が先に取り出した分など）ので、
+                # 取得元ごとに取り直す（#198）
                 paths = pending(root, sid)
-            # 1 取得元の途中でも CHUNK を過ぎたら譲れるよう、少しずつ回す
-            for i in range(0, len(paths), 20):
-                client = llm()
-                if client is None or time.monotonic() > deadline:
-                    break
-                try:
-                    done, changed = fill_source(
-                        root, info, row["format"], paths[i : i + 20], client, deadline
-                    )
-                except Exception as e:  # noqa: BLE001 1 つの取得元の失敗で、ほかを止めない
-                    print(f"{sid}: 取り出し失敗（{e}）", file=sys.stderr)
-                    failed.append(sid)
-                    break  # 取り出し済みのページは書いたまま（1 ページずつ検査してから書いている）
-                total += done
-                if done:
-                    print(f"{sid}: {done} ページから制度の情報を取り出した")
-                if changed:
-                    print(
-                        f"{sid}: {changed} ページは本文が変わったか取れなかったので次の巡回に回す"
-                    )
-            if do_commit and git(root, "status", "--porcelain", "--", "seido").strip():
-                commit(root, info)
+                # 1 取得元の途中でも CHUNK を過ぎたら譲れるよう、少しずつ回す
+                for i in range(0, len(paths), PAGES_PER_STEP):
+                    client = llm()
+                    if client is None or time.monotonic() > deadline:
+                        break
+                    try:
+                        done, changed = fill_source(
+                            root,
+                            info,
+                            row["format"],
+                            paths[i : i + PAGES_PER_STEP],
+                            client,
+                            deadline,
+                        )
+                    except Exception as e:  # noqa: BLE001 1 つの取得元の失敗で、ほかを止めない
+                        print(f"{sid}: 取り出し失敗（{e}）", file=sys.stderr)
+                        failed.append(sid)
+                        # 取り出し済みのページは書いたまま（1 ページずつ検査してから書いている）
+                        break
+                    total += done
+                    if done:
+                        print(f"{sid}: {done} ページから制度の情報を取り出した")
+                    if changed:
+                        print(
+                            f"{sid}: {changed} ページは本文が変わったか取れなかったので"
+                            "次の巡回に回す"
+                        )
+            finally:
+                # LLM の起動に失敗して抜けるときも、書いたページはコミットしておく（#198）
+                if do_commit and git(root, "status", "--porcelain", "--", "seido").strip():
+                    commit(root, info)
             if client is None:
                 print("GPU が使われているので、ここでやめる")
                 break

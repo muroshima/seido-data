@@ -203,3 +203,64 @@ def test_failing_page_does_not_block_the_rest(repo, llm, monkeypatch):
     b = read_front(repo / f"seido/13/131016/{SID}/b.md")
     assert b["facts_sha256"] == b["content_sha256"]
     assert git(repo, "status", "--porcelain") == ""
+
+
+def test_pending_is_taken_again_for_each_source(repo, llm, monkeypatch):
+    """起動したあとにほかの機械が取り出した取得元は、同期を待たずに飛ばす。"""
+    add_pending(repo, "chuo-kosodate-teate", "131024", "中央区")
+    md = repo / "seido/13/131024/chuo-kosodate-teate/a.md"
+    fetched = []
+
+    def page(url, fmt):
+        fetched.append(url)
+        if "facts_sha256: null" in md.read_text():  # 1 件目を取っている間に、ほかの機械が取り出した
+            front = read_front(md)
+            md.write_text(
+                md.read_text().replace(
+                    "facts_sha256: null", f"facts_sha256: {front['content_sha256']}"
+                )
+            )
+        return PAGE
+
+    monkeypatch.setattr(backlog, "page_text", page)
+    assert cli.main(["--root", str(repo), "fill"]) == 0
+    assert fetched == [f"https://example.invalid/{SID}.html"]
+
+
+def test_written_pages_are_committed_when_llm_fails_to_start(repo, monkeypatch):
+    """取得元の途中で LLM の起動に失敗しても、それまでに書いたページはコミットしてから抜ける。"""
+    entities, sources = registry.load(repo)
+    row = next(s for s in sources if s["source_id"] == SID)
+    records = []
+    for rid in ("a", "b"):
+        raw = {
+            "url": f"https://example.invalid/{rid}.html",
+            "title": rid,
+            "content_sha256": hashlib.sha256(PAGE.encode()).hexdigest(),
+            "content_length": len(PAGE),
+        }
+        seido = Seido(title=rid, support=None, url=raw["url"], source_updated=None)
+        records.append(Record("131016", "千代田区", rid, raw, seido))
+    write_units(repo, source_info(row, entities), {"131016": records})
+    git(repo, "add", "--all")
+    git(repo, "commit", "-qm", "b")
+    entered = []
+
+    @contextlib.contextmanager
+    def session():
+        if len(entered) == 2:  # 取得元の始めと 1 ページ目は動き、2 ページ目の前で落ちる
+            raise TimeoutError("Ollama が起動しない")
+        entered.append(1)
+        yield FakeLLM(GOOD)
+
+    monkeypatch.setattr(extract, "session", session)
+    monkeypatch.setattr(backlog, "CHUNK", 0)
+    monkeypatch.setattr(backlog, "YIELD_SECONDS", 0)
+    monkeypatch.setattr(backlog, "PAGES_PER_STEP", 1)
+    monkeypatch.setattr(backlog, "page_text", lambda url, fmt: PAGE)
+    with pytest.raises(TimeoutError):
+        cli.main(["--root", str(repo), "fill", "--commit"])
+    assert not git(repo, "status", "--porcelain", "--", "seido").strip()
+    assert "前回の巡回で取った本文から" in git(repo, "log", "-1", "--format=%s")
+    a = read_front(repo / f"seido/13/131016/{SID}/a.md")
+    assert a["facts_sha256"] == a["content_sha256"]

@@ -426,6 +426,7 @@ def update(
                     raise ValueError(f"covers の範囲外の自治体: {sorted(outside)[:5]}")
                 before = len(list((root / "raw" / sid).glob("*/*.json")))
                 after = sum(len(records) for records in fetched.units.values())
+                dropped = sharp_drop(before, after)  # 許可されて書く急減か（削除の理由に使う）
                 if sharp_drop(before, after) and sid not in allow_drop:
                     raise SharpDrop(
                         f"制度ページが前回 {before} 件から {after} 件に減った。"
@@ -465,6 +466,7 @@ def update(
                     for lg in lgs | set(fetched.units)
                 )
                 after = sum(r.seido is not None for rs in fetched.units.values() for r in rs)
+                dropped = dropped or sharp_drop(before, after)
                 if sharp_drop(before, after) and sid not in allow_drop:
                     raise SharpDrop(
                         f"制度ファイルが前回 {before} 件から {after} 件に減る。ページの本文が"
@@ -472,6 +474,21 @@ def update(
                         f"（意図した減少なら --allow-drop {sid}）"
                     )
                 raw_stats, seido_stats = write_units(root, info, fetched.units)
+                if seido_stats.removed:
+                    append_removed(
+                        root,
+                        fetched.observed.isoformat(),
+                        sid,
+                        removal_reasons(
+                            seido_stats.removed,
+                            fetched,
+                            page_was_gone,
+                            sid in asked_drop and dropped,
+                        ),
+                        seido_stats.removed_front,
+                    )
+                if not seido_stats.empty:
+                    write_index(root)  # 一覧も同じコミットに入れる
             except Exception as e:  # noqa: BLE001 1 つの取得元の失敗で、ほかを止めない
                 print(
                     f"{sid}: 取り込み失敗（何も書き換えない）\n{traceback.format_exc()}",
@@ -483,18 +500,9 @@ def update(
                     # 次の取得元のコミットに混ざるか、汚れた作業ツリーで同期が止まる
                     discard(root, sid)
                 continue
-            if seido_stats.removed:
-                append_removed(
-                    root,
-                    fetched.observed.isoformat(),
-                    sid,
-                    removal_reasons(seido_stats.removed, fetched, page_was_gone, sid in asked_drop),
-                    seido_stats.removed_front,
-                )
-            if not seido_stats.empty:
-                write_index(root)  # 一覧も同じコミットに入れる
             summary = describe(seido_stats if not seido_stats.empty else raw_stats)
             print(f"{sid}: 自治体 {len(fetched.units)} / {summary or '変化なし'}")
+            # コミットの失敗は取得元によらない（ディスクや git の不調）ので、ここで止める
             if do_commit and (restored or not (raw_stats.empty and seido_stats.empty)):
                 commit(root, info, fetched, summary or "制度ページが戻った")
         if skipped:
@@ -566,6 +574,10 @@ def uncommitted(root: Path) -> str:
     return (staged + data).strip()
 
 
+# 取得元のコミットに一緒に入れる、都道府県ごとの一覧と削除の記録
+LISTS = (":(glob)seido/*/index.csv", ":(glob)seido/*/removed.csv")
+
+
 def source_paths(sid: str) -> list[str]:
     """1 つの取得元が書き換える raw/ と seido/ の場所（git の pathspec）。"""
     return [f"raw/{sid}", f":(glob)seido/*/*/{sid}/**"]
@@ -578,9 +590,13 @@ def changes(root: Path, *specs: str) -> list[tuple[str, str]]:
 
 
 def discard(root: Path, sid: str) -> None:
-    """取得元 sid の、コミットしていない書き換えを最後のコミットの状態に戻す。"""
+    """取得元 sid の、コミットしていない書き換えを最後のコミットの状態に戻す。
+
+    書き出したあとに失敗したときのため、一覧と削除の記録も戻す（ほかの取得元の分はコミット
+    済みなので、戻しても失われない）。
+    """
     tracked, untracked = [], []
-    for status, path in changes(root, *source_paths(sid)):
+    for status, path in changes(root, *source_paths(sid), *LISTS):
         (untracked if status == "??" else tracked).append(path)
     if tracked:
         git_paths(root, tracked, "restore", "--source=HEAD", "--staged", "--worktree")
@@ -622,12 +638,7 @@ def commit(root: Path, info: SourceInfo, fetched: Fetched, summary: str) -> None
     env = {**os.environ, "GIT_AUTHOR_DATE": when, "GIT_COMMITTER_DATE": when}
     # コミットにはこの取得元の書き換えと一覧だけを入れる（始める前の未コミットの変更は
     # uncommitted() で弾いている）
-    paths = [
-        p
-        for _, p in changes(
-            root, *source_paths(info.name), ":(glob)seido/*/index.csv", ":(glob)seido/*/removed.csv"
-        )
-    ]
+    paths = [p for _, p in changes(root, *source_paths(info.name), *LISTS)]
     if paths:
         git_paths(root, paths, "add", "--all")
     subprocess.run(

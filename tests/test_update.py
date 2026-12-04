@@ -243,7 +243,8 @@ def test_removed_files_are_logged_with_reason(repo, monkeypatch):
     args = ["--root", str(root), "update", sid, "--commit"]
     assert cli.main(args) == 0
     assert not (root / "seido/13/removed.csv").exists()
-    assert cli.main(args) == 0
+    # 急減でない削除は、--allow-drop を付けた回でも一覧から消えたものとして残す
+    assert cli.main([*args, "--allow-drop", sid]) == 0
     lines = (root / "seido/13/removed.csv").read_text(encoding="utf-8").splitlines()
     assert lines == [
         "removed_on,path,lg_code,lg_name,title,source,reason",
@@ -591,3 +592,34 @@ def test_pages_turning_blank_do_not_remove_seido_files(repo, monkeypatch):
     assert not list(files.glob("*.md"))
     removed = (root / "seido/13/removed.csv").read_text(encoding="utf-8").splitlines()
     assert len(removed) == 7 and all(r.endswith(f",{sid},not-support") for r in removed[1:])
+
+
+def test_failure_after_writing_is_a_source_failure(repo, monkeypatch):
+    """書き出したあとで失敗しても、その取得元の失敗にとどめ、書き換えと一覧を戻して次へ進む。"""
+    root, run = repo
+    ids = ["tokyo-ods-support-132101", "chiyoda-teate-josei"]
+    lgs = {"tokyo-ods-support-132101": "132101", "chiyoda-teate-josei": "131016"}
+    monkeypatch.setattr(
+        cli,
+        "loader_for",
+        lambda row: SimpleNamespace(
+            fetch=lambda r: Fetched(
+                date(2026, 1, 1), {lgs[r["source_id"]]: [rec(lgs[r["source_id"]], "a")]}
+            )
+        ),
+    )
+    real = cli.write_index
+    calls = []
+
+    def broken_once(root_):
+        calls.append(1)
+        real(root_)  # 一覧を書いたあとで失敗する
+        if len(calls) == 2:  # 最後の取得元（あとに書き直す取得元が無い）
+            raise ValueError("壊れた frontmatter")
+
+    monkeypatch.setattr(cli, "write_index", broken_once)
+    assert cli.main(["--root", str(root), "update", *ids, "--commit"]) == 2
+    assert not run("status", "--porcelain").stdout
+    assert len(calls) == 2
+    committed = run("log", "--format=%s").stdout.decode()
+    assert committed.count("観測") == 1

@@ -1,0 +1,18 @@
+---
+title: 養育費等支援事業
+lg_code: '131075'
+lg_name: 墨田区
+support: null
+url: https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/teate_jyosei_shien/hitori_oya/yoikuhi.html
+source: sumida-kosodate-teate
+source_id: yoikuhi-7e73251f
+source_updated: null
+license: 著作権法上の行為を除き無断使用・転載禁止
+attribution: 墨田区「手当・助成・支援（子育て応援サイト）」を加工して作成
+content_sha256: f217e04c9850d76fbc8cd4b4f9b2c4778fc9e2281d4bb17af3599ad3272c994a
+facts_sha256: null
+---
+
+# 養育費等支援事業
+
+取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

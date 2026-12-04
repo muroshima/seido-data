@@ -36,6 +36,9 @@ def rebase(root: Path, prefer: str, remote: str = "origin", branch: str = "main"
     """remote の branch の上に載せ直す。データのぶつかりを解いた数を返す。"""
     # rebase の途中では、ours が取り込み先（先に push された方）、theirs が載せ直す自分のコミット
     side = "--ours" if prefer == "upstream" else "--theirs"
+    if rebasing(root):
+        # 前のジョブが載せ直しの途中で止まり、作業ディレクトリに残した（自宅 PC の runner・#209）
+        run(root, "rebase", "--abort")
     result = run(root, "pull", "--rebase", remote, branch)
     resolved = 0
     while result.returncode != 0:

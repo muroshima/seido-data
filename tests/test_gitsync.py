@@ -114,3 +114,18 @@ def test_rebase_stopped_without_conflict_is_aborted(clones, monkeypatch):
     with pytest.raises(gitsync.SyncError, match="ぶつかり以外"):
         gitsync.sync(pc, "mine")
     assert not gitsync.rebasing(pc)
+
+
+def test_rebase_left_by_a_previous_job_is_cleared(clones):
+    """前のジョブが載せ直しの途中で止まっても、次の sync は片付けてから載せ直す。"""
+    pc, mac = clones
+    commit(mac, "seido/a.md", "Mac", "mac")
+    gitsync.sync(mac, "upstream")
+    commit(pc, "seido/a.md", "PC", "pc")
+    subprocess.run(["git", "pull", "-q", "--rebase", "origin", "main"], cwd=pc, capture_output=True)
+    assert gitsync.rebasing(pc)
+    write(pc, "seido/a.md", "PC")
+    git(pc, "add", "seido/a.md")  # ぶつかりは解いたが、続ける前にジョブが止まった
+    assert gitsync.sync(pc, "mine") == 1
+    assert remote_file(pc, "seido/a.md") == "PC"
+    assert not gitsync.rebasing(pc)

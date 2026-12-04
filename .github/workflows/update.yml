@@ -100,3 +100,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: uv run python scripts/report_failures.py "$RUNNER_TEMP/failed.tsv"
+      # push できなかったコミットを、次の実行の checkout（Mac はコンテナ）と一緒に消さない（#200）
+      - name: push できなかったコミットを退避する
+        if: ${{ failure() || cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WORKFLOW: ${{ github.workflow }}
+          RUN_ID: ${{ github.run_id }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: uv run python scripts/rescue_commits.py

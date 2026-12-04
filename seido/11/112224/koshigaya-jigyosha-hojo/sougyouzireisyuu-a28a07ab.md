@@ -9,7 +9,7 @@ source_id: sougyouzireisyuu-a28a07ab
 source_updated: null
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 補助金のご案内（事業者）」を加工して作成
-content_sha256: b5ff4b34f30ddeaa629db5e8b13493df2f6b693f3773c605120b01b3ac213ab7
+content_sha256: 0133212e3ec1c1a6575333ce6daa1a89f5ec3a544c652ef9c4b10ee14a4bdbcc
 facts_sha256: b5ff4b34f30ddeaa629db5e8b13493df2f6b693f3773c605120b01b3ac213ab7
 ---
 

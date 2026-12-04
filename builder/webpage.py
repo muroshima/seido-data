@@ -8,8 +8,8 @@
 混ぜないため。
 選んだ領域に文字が無ければ（id が中身の無い目印の要素に付いているなど）、次の候補に移る。
 
-文字コードは UTF-8 として読めればそれを使い、読めなければ meta の charset、それも無ければ
-Shift_JIS（cp932）とみなす（古座川町・佐用町）。
+文字コードは UTF-8 として読めればそれを使い（壊れたバイトが少しだけなら置き換えて読む）、
+読めなければ meta の charset、それも無ければ Shift_JIS（cp932）とみなす（古座川町・佐用町）。
 """
 
 import io
@@ -23,6 +23,8 @@ from pypdf import PdfReader
 
 from . import http
 
+# UTF-8 として読めなかった文字が、ASCII 以外の文字のこの割合までなら UTF-8 のページとみなす
+UTF8_BROKEN_RATIO = 0.01
 META_CHARSET = re.compile(rb'<meta[^>]+charset=["\']?([\w-]+)', re.IGNORECASE)
 # href の `&section_id=` を、HTML の解釈で `§ion_id=` と読まないよう `&amp;` に直す（佐用町）。
 # `;` の無い名前付き文字参照を、HTML の仕様どおりに文字へ変えてしまうため
@@ -242,6 +244,12 @@ def decode(data: bytes) -> str:
         return data.decode("utf-8")
     except UnicodeDecodeError:
         pass
+    # ほとんどが UTF-8 として読めるなら、壊れたバイトだけを置き換える。Shift_JIS のページを
+    # UTF-8 として読むと、ASCII 以外の文字の大半が置換文字になる（#194）
+    text = data.decode("utf-8", errors="replace")
+    non_ascii = sum(ord(c) > 0x7F for c in text)
+    if text.count("\ufffd") <= non_ascii * UTF8_BROKEN_RATIO:
+        return text
     m = META_CHARSET.search(data[:4096])
     charset = m.group(1).decode().lower() if m else ""
     if charset.replace("-", "").replace("_", "") in ("", "utf8", "shiftjis", "sjis", "windows31j"):

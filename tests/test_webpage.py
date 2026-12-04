@@ -189,6 +189,13 @@ def test_decode_falls_back_to_shift_jis_when_meta_says_utf8():
     assert "子育て支援券" in webpage.decode(html)
 
 
+def test_decode_keeps_utf8_with_a_few_broken_bytes():
+    """UTF-8 のページに壊れたバイトが 1 つ混ざっても、ページ全体を Shift_JIS で読まない。"""
+    body = "児童手当の支給について。" * 20
+    html = f'<meta charset="utf-8"><main><p>{body}</p></main>'.encode() + b"\xff"
+    assert body in webpage.decode(html)
+
+
 def test_decode_keeps_utf8():
     html = '<meta charset="Shift_JIS"><p>手当</p>'.encode()
     assert webpage.decode(html) == '<meta charset="Shift_JIS"><p>手当</p>'

@@ -14,6 +14,7 @@ on:
 
 permissions:
   contents: read
+  pull-requests: read # main のコードが PR を通ったものか確かめる（#204）
 
 concurrency:
   group: mirror
@@ -28,6 +29,29 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
+      # データ（raw/・seido/）以外のファイルが、直近にマージした PR のどれかと同じであること。
+      # PR を通らないコードを公開用のリポジトリへ送らない（#204）。
+      # ワークフローのファイルはジョブのトークンでは書き換えられないので、検査はここに直接書く
+      - name: main のコードが PR を通ったものか確かめる
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess, sys, urllib.request
+          url = (f"{os.environ['GITHUB_API_URL']}/repos/{os.environ['GITHUB_REPOSITORY']}"
+                 "/pulls?state=closed&sort=updated&direction=desc&per_page=30")
+          req = urllib.request.Request(url, headers={"Authorization": f"Bearer {os.environ['GH_TOKEN']}"})
+          pulls = json.load(urllib.request.urlopen(req, timeout=30))
+          merged = sorted((p for p in pulls if p["merged_at"]), key=lambda p: p["merged_at"], reverse=True)
+          for p in merged[:5]:
+              sha = p["merge_commit_sha"]
+              subprocess.run(["git", "fetch", "-q", "--depth=1", "origin", sha], check=True)
+              diff = ["git", "diff", "--quiet", sha, "HEAD", "--", ".", ":!raw", ":!seido"]
+              if subprocess.run(diff).returncode == 0:
+                  print(f"コードは #{p['number']} のマージと同じ")
+                  sys.exit(0)
+          sys.exit("データ以外のファイルが、直近にマージした PR のどれとも違う（PR を通らない変更が main にある）")
+          PY
       - name: 公開用のリポジトリへ送る
         env:
           # 送り先だけに書き込める deploy key
@@ -40,6 +64,13 @@ jobs:
           echo "github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl" > ~/.ssh/known_hosts
           GIT_SSH_COMMAND="ssh -i ~/.ssh/seido_data -o IdentitiesOnly=yes" \
             git push git@github.com:muroshima/seido-data.git HEAD:refs/heads/main
-          # 形式の版のタグ（docs/schema.md）も送る。すでに送ったものは変わらない
-          GIT_SSH_COMMAND="ssh -i ~/.ssh/seido_data -o IdentitiesOnly=yes" \
-            git push git@github.com:muroshima/seido-data.git 'refs/tags/schema-v*:refs/tags/schema-v*'
+          # 形式の版のタグ（docs/schema.md）も送る。main にあるコミットのタグだけ（#204）。
+          # すでに送ったものは変わらない
+          tags=()
+          for t in $(git tag -l 'schema-v*'); do
+            if git merge-base --is-ancestor "$t" HEAD; then tags+=("refs/tags/$t:refs/tags/$t"); fi
+          done
+          if [ ${#tags[@]} -gt 0 ]; then
+            GIT_SSH_COMMAND="ssh -i ~/.ssh/seido_data -o IdentitiesOnly=yes" \
+              git push git@github.com:muroshima/seido-data.git "${tags[@]}"
+          fi

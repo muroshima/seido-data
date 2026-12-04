@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  pull-requests: read # main のコードが PR を通ったものか確かめる（#204）
   issues: write # push できなかったコミットを退避したことを知らせる
 
 concurrency:
@@ -28,6 +29,29 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           ref: main
+      # データ（raw/・seido/）以外のファイルが、直近にマージした PR のどれかと同じであること。
+      # ジョブのトークンで書き換えたコードが main に積まれても、ここで止める（#204）。
+      # ワークフローのファイルはジョブのトークンでは書き換えられないので、検査はここに直接書く
+      - name: main のコードが PR を通ったものか確かめる
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess, sys, urllib.request
+          url = (f"{os.environ['GITHUB_API_URL']}/repos/{os.environ['GITHUB_REPOSITORY']}"
+                 "/pulls?state=closed&sort=updated&direction=desc&per_page=30")
+          req = urllib.request.Request(url, headers={"Authorization": f"Bearer {os.environ['GH_TOKEN']}"})
+          pulls = json.load(urllib.request.urlopen(req, timeout=30))
+          merged = sorted((p for p in pulls if p["merged_at"]), key=lambda p: p["merged_at"], reverse=True)
+          for p in merged[:5]:
+              sha = p["merge_commit_sha"]
+              subprocess.run(["git", "fetch", "-q", "--depth=1", "origin", sha], check=True)
+              diff = ["git", "diff", "--quiet", sha, "HEAD", "--", ".", ":!raw", ":!seido"]
+              if subprocess.run(diff).returncode == 0:
+                  print(f"コードは #{p['number']} のマージと同じ")
+                  sys.exit(0)
+          sys.exit("データ以外のファイルが、直近にマージした PR のどれとも違う（PR を通らない変更が main にある）")
+          PY
       - uses: astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86 # v5.4.2
       - run: uv sync --frozen
       - name: git の作者

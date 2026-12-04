@@ -1,5 +1,5 @@
 ---
-title: 令和8年度学童保育所入所申込について
+title: 学童保育所を利用したい方へ
 lg_code: '402036'
 lg_name: 久留米市
 support: null
@@ -9,11 +9,11 @@ source_id: R3gakudoumousikomi-527aa915
 source_updated: null
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
-content_sha256: 6cccf267e75ade7a1782a1bea13315378059c4894bd3aea285b8c843c220cac9
+content_sha256: 7e594097568a0be9e5c67b30a279604003719d2067615323665cd819d32d1aac
 facts_sha256: 6cccf267e75ade7a1782a1bea13315378059c4894bd3aea285b8c843c220cac9
 ---
 
-# 令和8年度学童保育所入所申込について
+# 学童保育所を利用したい方へ
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
 

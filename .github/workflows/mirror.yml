@@ -40,3 +40,6 @@ jobs:
           echo "github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl" > ~/.ssh/known_hosts
           GIT_SSH_COMMAND="ssh -i ~/.ssh/seido_data -o IdentitiesOnly=yes" \
             git push git@github.com:muroshima/seido-data.git HEAD:refs/heads/main
+          # 形式の版のタグ（docs/schema.md）も送る。すでに送ったものは変わらない
+          GIT_SSH_COMMAND="ssh -i ~/.ssh/seido_data -o IdentitiesOnly=yes" \
+            git push git@github.com:muroshima/seido-data.git 'refs/tags/schema-v*:refs/tags/schema-v*'

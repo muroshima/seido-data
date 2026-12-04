@@ -22,6 +22,8 @@ class Stats:
     added: list[str] = field(default_factory=list)
     changed: list[str] = field(default_factory=list)
     removed: list[str] = field(default_factory=list)
+    # 消した制度ファイル（.md）の frontmatter。removed.csv に題名などを残すため
+    removed_front: dict[str, dict] = field(default_factory=dict)
 
     @property
     def empty(self) -> bool:
@@ -86,6 +88,37 @@ def index_csv(root: Path, pref: str) -> str:
     for path in paths:
         writer.writerow([path.relative_to(root).as_posix(), *_index_rows[path][1]])
     return out.getvalue()
+
+
+REMOVED_COLUMNS = ("removed_on", "path", "lg_code", "lg_name", "title", "source", "reason")
+# 制度ファイルを削除した理由（#187）
+REMOVED_REASONS = {
+    "listing": "取得元の一覧から消えた",
+    "page-gone": "制度ページが 404・410 で続けて見つからなかった",
+    "allowed-drop": "大きな減少を人が確かめて許可した",
+    "not-support": "ページは残っているが本文がほとんど無く、制度として扱わなくなった",
+}
+
+
+def append_removed(root: Path, removed_on: str, source: str, rows: dict[str, str], fronts) -> None:
+    """消した制度ファイルを seido/<都道府県>/removed.csv に足す。rows はパス → 理由。"""
+    by_pref: dict[str, list[list[str]]] = {}
+    for path, reason in sorted(rows.items()):
+        assert reason in REMOVED_REASONS, reason
+        front = fronts.get(path, {})
+        lg_code = path.split("/")[2]
+        row = [removed_on, path, lg_code, front.get("lg_name") or "", front.get("title") or ""]
+        by_pref.setdefault(path.split("/")[1], []).append([*row, source, reason])
+    for pref, new in by_pref.items():
+        target = root / "seido" / pref / "removed.csv"
+        out = io.StringIO()
+        writer = csv.writer(out, lineterminator="\n")
+        if not target.exists():
+            writer.writerow(REMOVED_COLUMNS)
+        writer.writerows(new)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        with target.open("a", encoding="utf-8") as f:
+            f.write(out.getvalue())
 
 
 def index_prefs(root: Path) -> list[str]:
@@ -185,6 +218,8 @@ def _sync(directory: Path, files: dict[str, str], stats: Stats, root: Path) -> N
     for name in sorted(existing - files.keys()):
         path = directory / name
         stats.removed.append(str(path.relative_to(root)))
+        if name.endswith(".md"):
+            stats.removed_front[str(path.relative_to(root))] = read_front(path)
         path.unlink()
     if not any(directory.iterdir()):
         directory.rmdir()

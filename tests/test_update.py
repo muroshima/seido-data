@@ -230,6 +230,30 @@ def test_repository_index_is_fresh():
         assert actual == index_csv(ROOT, pref), "uv run seido index で作り直す"
 
 
+def test_removed_files_are_logged_with_reason(repo, monkeypatch):
+    """巡回で消した制度ファイルは、理由とともに removed.csv に残り、同じコミットに入る。"""
+    root, run = repo
+    sid = "tokyo-ods-support-132101"
+    two = Fetched(date(2026, 1, 1), {"132101": [rec("132101", "a"), rec("132101", "b")]})
+    one = Fetched(date(2026, 1, 2), {"132101": [rec("132101", "a")]})
+    fetched = iter([two, one])
+    monkeypatch.setattr(
+        cli, "loader_for", lambda row: SimpleNamespace(fetch=lambda row: next(fetched))
+    )
+    args = ["--root", str(root), "update", sid, "--commit"]
+    assert cli.main(args) == 0
+    assert not (root / "seido/13/removed.csv").exists()
+    assert cli.main(args) == 0
+    lines = (root / "seido/13/removed.csv").read_text(encoding="utf-8").splitlines()
+    assert lines == [
+        "removed_on,path,lg_code,lg_name,title,source,reason",
+        f"2026-01-02,seido/13/132101/{sid}/b.md,132101,小金井市,b,{sid},listing",
+    ]
+    files = run("show", "--name-only", "--format=", "HEAD").stdout.decode().split()
+    assert "seido/13/removed.csv" in files
+    assert not run("status", "--porcelain").stdout
+
+
 def test_sources_are_submitted_round_robin_by_host():
     by_id = {
         "a1": {"url": "https://a.example/1"},
@@ -352,6 +376,9 @@ def test_single_page_gone_for_days_is_removed(repo, monkeypatch, tmp_path_factor
     monkeypatch.setattr(cli, "today", lambda: date(2026, 1, 3))
     assert cli.main(args) == 0
     assert not md.exists()
+    removed = (root / "seido/15/removed.csv").read_text(encoding="utf-8").splitlines()
+    path = f"seido/15/152081/{sid}/p.md"
+    assert removed[1:] == [f"2026-01-03,{path},152081,小千谷市,p,{sid},page-gone"]
     assert cli.main(args) == 0  # 削除したあとは失敗として知らせない
     assert not run("status", "--porcelain").stdout
 
@@ -527,3 +554,5 @@ def test_pages_turning_blank_do_not_remove_seido_files(repo, monkeypatch):
     assert len(list(files.glob("*.md"))) == 6
     assert cli.main([*args, "--allow-drop", sid]) == 0
     assert not list(files.glob("*.md"))
+    removed = (root / "seido/13/removed.csv").read_text(encoding="utf-8").splitlines()
+    assert len(removed) == 7 and all(r.endswith(f",{sid},not-support") for r in removed[1:])

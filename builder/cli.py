@@ -33,7 +33,7 @@ from . import map as map_
 from .model import SourceInfo
 from .sources import Fetched, loader_for, source_info, stopped_at, today
 from .sources.webindex import GONE, LG, PDF, SINGLE_PAGE
-from .store import Stats, seido_dir, write_index, write_units
+from .store import Stats, append_removed, seido_dir, write_index, write_units
 
 # 同時に取りに行く取得元の数。同じホストへの間隔は http が守るので、増やしても 1 つのサイトへの
 # 負荷は変わらない
@@ -93,6 +93,24 @@ def page_gone(root: Path, row: dict[str, str], code: int, do_commit: bool, info)
             "URL が変わっただけなら対応表を直す"
         )
     return Fetched(observed, {LG.match(row["covers"]).group(1): []})
+
+
+def removal_reasons(
+    removed: list[str], fetched: Fetched, page_was_gone: bool, asked_drop: bool
+) -> dict[str, str]:
+    """消した制度ファイルのパス → 理由（store.REMOVED_REASONS）。具体的な理由を先に当てる。"""
+    no_text = {f"{r.record_id}.md" for rs in fetched.units.values() for r in rs if r.seido is None}
+    reasons = {}
+    for path in removed:
+        if page_was_gone:
+            reasons[path] = "page-gone"
+        elif path.rsplit("/", 1)[-1] in no_text:
+            reasons[path] = "not-support"
+        elif asked_drop:
+            reasons[path] = "allowed-drop"
+        else:
+            reasons[path] = "listing"
+    return reasons
 
 
 def sharp_drop(before: int, after: int) -> bool:
@@ -333,6 +351,7 @@ def update(
     do_extract: bool = False,
     allow_drop: frozenset[str] = frozenset(),
 ) -> int:
+    asked_drop = allow_drop  # 人が許可した取得元。404 で削除してよくなったものは後で足す
     entities, sources = registry.load(root)
     errors = registry.validate(entities, sources)
     if errors:
@@ -379,6 +398,7 @@ def update(
                 wait = None if run_deadline is None else max(0.0, run_deadline - time.monotonic())
                 gone = root / "raw" / sid / "gone.json"
                 restored = False
+                page_was_gone = False
                 try:
                     fetched: Fetched = futures[sid].result(timeout=wait)
                 except FuturesTimeout:
@@ -388,6 +408,7 @@ def update(
                     if e.code not in GONE or row["format"] not in (SINGLE_PAGE, PDF):
                         raise
                     fetched = page_gone(root, row, e.code, do_commit, info)
+                    page_was_gone = True
                     allow_drop = allow_drop | {sid}  # 続けて見つからなかったので削除してよい
                 else:
                     if gone.exists():
@@ -459,6 +480,14 @@ def update(
                     # 次の取得元のコミットに混ざるか、汚れた作業ツリーで同期が止まる
                     discard(root, sid)
                 continue
+            if seido_stats.removed:
+                append_removed(
+                    root,
+                    fetched.observed.isoformat(),
+                    sid,
+                    removal_reasons(seido_stats.removed, fetched, page_was_gone, sid in asked_drop),
+                    seido_stats.removed_front,
+                )
             if not seido_stats.empty:
                 write_index(root)  # 一覧も同じコミットに入れる
             summary = describe(seido_stats if not seido_stats.empty else raw_stats)
@@ -590,7 +619,12 @@ def commit(root: Path, info: SourceInfo, fetched: Fetched, summary: str) -> None
     env = {**os.environ, "GIT_AUTHOR_DATE": when, "GIT_COMMITTER_DATE": when}
     # コミットにはこの取得元の書き換えと一覧だけを入れる（始める前の未コミットの変更は
     # uncommitted() で弾いている）
-    paths = [p for _, p in changes(root, *source_paths(info.name), ":(glob)seido/*/index.csv")]
+    paths = [
+        p
+        for _, p in changes(
+            root, *source_paths(info.name), ":(glob)seido/*/index.csv", ":(glob)seido/*/removed.csv"
+        )
+    ]
     if paths:
         git_paths(root, paths, "add", "--all")
     subprocess.run(

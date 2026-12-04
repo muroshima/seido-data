@@ -45,7 +45,10 @@ jobs:
           merged = sorted((p for p in pulls if p["merged_at"]), key=lambda p: p["merged_at"], reverse=True)
           for p in merged[:5]:
               sha = p["merge_commit_sha"]
-              subprocess.run(["git", "fetch", "-q", "--depth=1", "origin", sha], check=True)
+              # 手元に無いときだけ取る。履歴を全部持つ clone（mirror）を浅くすると、push で
+              # 早送りかを確かめられなくなる
+              if subprocess.run(["git", "cat-file", "-e", f"{sha}^{{commit}}"]).returncode != 0:
+                  subprocess.run(["git", "fetch", "-q", "--depth=1", "origin", sha], check=True)
               diff = ["git", "diff", "--quiet", sha, "HEAD", "--", ".", ":!raw", ":!seido"]
               if subprocess.run(diff).returncode == 0:
                   print(f"コードは #{p['number']} のマージと同じ")

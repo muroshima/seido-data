@@ -106,7 +106,8 @@ def extract(llm, title: str, text: str) -> Facts:
         answer.update({k: retry.get(k, "") for k in copied})
     sections = {}
     for key in FACT_SECTIONS:
-        value = str(answer.get(key) or "").strip()[:FACT_MAX_CHARS]
+        # 改行は空白に畳む。「## 」で始まる行が残ると、読み戻したときに別の節になる（#211）
+        value = " ".join(str(answer.get(key) or "").split())[:FACT_MAX_CHARS]
         if value and longest_common_run(value, text) < VERBATIM_LIMIT and grounded(value, text):
             sections[key] = value
     return Facts(sections=sections)

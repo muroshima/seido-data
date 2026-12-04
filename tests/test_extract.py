@@ -210,3 +210,10 @@ def test_fill_stops_at_deadline_and_leaves_rest_for_next_run(tmp_path):
     assert llm.calls == [] and r.seido.facts_sha256 is None
     # 上限前なら取り出す
     assert extract.fill(tmp_path, "w", [r], session_of(llm), time.monotonic() + 60) == 1
+
+
+def test_newlines_in_answer_are_folded():
+    """項目に改行と見出しの行があっても、1 行に畳んで別の節にならないようにする。"""
+    answer = {**GOOD, "対象者": "中学生までの子どもを育てる人\n## 補足\n子ども家庭課"}
+    facts = extract.extract(FakeLLM(answer), "児童手当", PAGE)
+    assert facts.sections["対象者"] == "中学生までの子どもを育てる人 ## 補足 子ども家庭課"

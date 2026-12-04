@@ -91,3 +91,26 @@ def test_conflict_outside_data_stops(clones):
     assert not gitsync.rebasing(pc)
     assert git(pc, "rev-parse", "HEAD") == head
     assert remote_file(pc, "registry/sources.csv") == "id\nmac\n"
+
+
+def test_rebase_stopped_without_conflict_is_aborted(clones, monkeypatch):
+    """ぶつかったファイルが無いのに --continue が失敗し続けるときは、回し続けずに止める。"""
+    pc, mac = clones
+    commit(mac, "seido/a.md", "Mac", "mac")
+    gitsync.sync(mac, "upstream")
+    commit(pc, "seido/a.md", "PC", "pc")
+    real = gitsync.run
+    calls = []
+
+    def run(root, *args):
+        if args[-2:] == ("rebase", "--continue"):
+            calls.append(args)
+            if len(calls) > 3:
+                raise AssertionError("--continue を回し続けた")
+            return subprocess.CompletedProcess(args, 1, "", "hook failed")
+        return real(root, *args)
+
+    monkeypatch.setattr(gitsync, "run", run)
+    with pytest.raises(gitsync.SyncError, match="ぶつかり以外"):
+        gitsync.sync(pc, "mine")
+    assert not gitsync.rebasing(pc)

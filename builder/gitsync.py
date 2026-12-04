@@ -42,6 +42,10 @@ def rebase(root: Path, prefer: str, remote: str = "origin", branch: str = "main"
         if not rebasing(root):
             raise SyncError(f"git pull に失敗した: {result.stderr.strip()}")
         conflicted = run(root, "diff", "--name-only", "--diff-filter=U").stdout.split()
+        if not conflicted:
+            # ぶつかり以外の理由（hook など）で止まった。--continue を繰り返しても進まない（#196）
+            run(root, "rebase", "--abort")
+            raise SyncError(f"ぶつかり以外の理由で載せ直しが止まった: {result.stderr.strip()}")
         if any(not p.startswith(DATA) for p in conflicted):
             run(root, "rebase", "--abort")
             raise SyncError(f"データ以外がぶつかった: {conflicted}")

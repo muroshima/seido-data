@@ -52,33 +52,45 @@ class PageGone(Exception):
     """制度ページそのものを登録した行（html-page・pdf）のページが 404・410 を返した。"""
 
 
-# 制度ページが続けて見つからなかったら、制度が終わったとみなしてファイルを削除するまでの日数
+# 制度ページが見つからなかった日がこの日数に達したら、制度が終わったとみなしてファイルを削除する。
+# 暦の日数ではなく、実際に巡回して 404・410 を見た日を数える（巡回が飛んだ日は数えない・#183）
 GONE_DAYS = 3
 
 
 def page_gone(root: Path, row: dict[str, str], code: int, do_commit: bool, info) -> Fetched:
     """制度ページそのものを登録した行のページが消えたときの取り込み結果。
 
-    見つからなかった最初の日を raw/<source_id>/gone.json に残す。GONE_DAYS 日続くまでは失敗として
-    知らせ（URL が変わっただけなら対応表を直す）、続いたら制度が終わったとみなして空の結果を返す。
+    見つからなかった日を raw/<source_id>/gone.json に残す（since は最初の日、seen は見つからなかった
+    日の一覧）。GONE_DAYS 日に達するまでは失敗として知らせ（URL が変わっただけなら対応表を直す）、
+    達したら制度が終わったとみなして空の結果を返す。
     """
     sid, observed = row["source_id"], today()
     marker = root / "raw" / sid / "gone.json"
-    if marker.exists():
-        since = date.fromisoformat(json.loads(marker.read_text(encoding="utf-8"))["since"])
-    else:
-        since = observed
+    state = json.loads(marker.read_text(encoding="utf-8")) if marker.exists() else {}
+    since = state.get("since", observed.isoformat())
+    seen = set(state.get("seen", [since]))  # seen の無い古い印は、最初の日だけ見たものとする
+    if observed.isoformat() not in seen or not marker.exists():
+        seen.add(observed.isoformat())
         marker.parent.mkdir(parents=True, exist_ok=True)
         marker.write_text(
-            json.dumps({"url": row["url"], "since": since.isoformat()}, ensure_ascii=False) + "\n",
+            json.dumps(
+                {"url": row["url"], "since": since, "seen": sorted(seen)}, ensure_ascii=False
+            )
+            + "\n",
             encoding="utf-8",
         )
         if do_commit:
-            commit(root, info, Fetched(observed, {}), f"制度ページが見つからない（HTTP {code}）")
-    if (observed - since).days + 1 < GONE_DAYS:
+            commit(
+                root,
+                info,
+                Fetched(observed, {}),
+                f"制度ページが見つからない（HTTP {code}・{len(seen)} 日目）",
+            )
+    if len(seen) < GONE_DAYS:
         raise PageGone(
-            f"制度ページが HTTP {code}（{since} から）。{GONE_DAYS} 日続いたら制度が終わったと"
-            "みなして削除する。URL が変わっただけなら対応表を直す"
+            f"制度ページが HTTP {code}（{since} から {len(seen)} 日）。"
+            f"{GONE_DAYS} 日見つからなければ制度が終わったとみなして削除する。"
+            "URL が変わっただけなら対応表を直す"
         )
     return Fetched(observed, {LG.match(row["covers"]).group(1): []})
 

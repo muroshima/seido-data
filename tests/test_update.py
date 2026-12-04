@@ -344,7 +344,10 @@ def test_single_page_gone_for_days_is_removed(repo, monkeypatch, tmp_path_factor
         monkeypatch.setattr(cli, "today", lambda day=day: date(2026, 1, day))
         assert cli.main(args) == 2
         assert md.exists()
-        assert "PageGone: 制度ページが HTTP 404（2026-01-01 から）" in failed_file.read_text()
+        assert (
+            f"PageGone: 制度ページが HTTP 404（2026-01-01 から {day} 日）"
+            in failed_file.read_text()
+        )
     assert json.loads(marker.read_text())["since"] == "2026-01-01"
     monkeypatch.setattr(cli, "today", lambda: date(2026, 1, 3))
     assert cli.main(args) == 0
@@ -357,6 +360,35 @@ def test_single_page_gone_for_days_is_removed(repo, monkeypatch, tmp_path_factor
     assert cli.main(args) == 0
     assert md.exists() and not marker.exists()
     assert not run("status", "--porcelain").stdout
+
+
+def test_gone_counts_days_seen_not_calendar_days(repo, monkeypatch):
+    """巡回が飛んだ日は数えない。同じ日に何度見ても 1 日と数える。"""
+    root, run = repo
+    sid = "ojiya-d5"
+    seido = Seido(title="p", support="金銭", url=None, source_updated=None, sections={})
+    record = Record(lg_code="152081", lg_name="", record_id="p", raw={"title": "p"}, seido=seido)
+    page = Fetched(date(2026, 1, 1), {"152081": [record]})
+
+    def gone(row):
+        raise urllib.error.HTTPError(row["url"], 404, "Not Found", {}, None)
+
+    fetch = SimpleNamespace(fetch=lambda row: page)
+    monkeypatch.setattr(cli, "loader_for", lambda row: fetch)
+    args = ["--root", str(root), "update", sid, "--commit"]
+    md = root / "seido/15/152081" / sid / "p.md"
+    assert cli.main(args) == 0
+    fetch.fetch = gone
+    for day in (1, 1, 5):  # 2〜4 日は巡回が無かった
+        monkeypatch.setattr(cli, "today", lambda day=day: date(2026, 1, day))
+        assert cli.main(args) == 2
+        assert md.exists()
+    marker = json.loads((root / "raw" / sid / "gone.json").read_text())
+    assert marker["seen"] == ["2026-01-01", "2026-01-05"]
+    assert not run("status", "--porcelain").stdout
+    monkeypatch.setattr(cli, "today", lambda: date(2026, 1, 6))
+    assert cli.main(args) == 0
+    assert not md.exists()
 
 
 def test_listing_404_is_still_a_failure(repo, monkeypatch):

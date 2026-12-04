@@ -9,7 +9,7 @@ source_id: floor_guide-a1af3c81
 source_updated: null
 license: 不明
 attribution: 阿蘇市「阿蘇市 障害者への医療費の助成」を加工して作成
-content_sha256: d62cd4a5d441532bd97209b5e350d1a72e55c2ecaaf4d1850356aba51976a524
+content_sha256: 4bff8fe0439abf1424b9cdc8173426a4882e72aa481c521fb88ff2898fb9808b
 facts_sha256: d62cd4a5d441532bd97209b5e350d1a72e55c2ecaaf4d1850356aba51976a524
 ---
 

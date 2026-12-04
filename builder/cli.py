@@ -67,9 +67,12 @@ def page_gone(root: Path, row: dict[str, str], code: int, do_commit: bool, info)
     sid, observed = row["source_id"], today()
     marker = root / "raw" / sid / "gone.json"
     state = json.loads(marker.read_text(encoding="utf-8")) if marker.exists() else {}
+    if state.get("url", row["url"]) != row["url"]:
+        state = {}  # 対応表の URL を直した。直した先で数え直す（#207）
     since = state.get("since", observed.isoformat())
     seen = set(state.get("seen", [since]))  # seen の無い古い印は、最初の日だけ見たものとする
-    if observed.isoformat() not in seen or not marker.exists():
+    reached = len(seen) >= GONE_DAYS  # 削除まで済んでいる。毎日書き足してコミットしない（#207）
+    if not reached and (observed.isoformat() not in seen or not state):
         seen.add(observed.isoformat())
         marker.parent.mkdir(parents=True, exist_ok=True)
         marker.write_text(

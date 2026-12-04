@@ -416,6 +416,41 @@ def test_gone_counts_days_seen_not_calendar_days(repo, monkeypatch):
     monkeypatch.setattr(cli, "today", lambda: date(2026, 1, 6))
     assert cli.main(args) == 0
     assert not md.exists()
+    # 削除したあとは、印に日を書き足さず、コミットも作らない
+    head = run("rev-parse", "HEAD").stdout
+    monkeypatch.setattr(cli, "today", lambda: date(2026, 1, 7))
+    assert cli.main(args) == 0
+    assert run("rev-parse", "HEAD").stdout == head
+
+
+def test_gone_count_restarts_when_url_is_fixed(repo, monkeypatch):
+    """対応表の URL を直したら、直した先が 404 でも前の URL の日数を引き継がない。"""
+    root, run = repo
+    sid = "ojiya-d5"
+    seido = Seido(title="p", support="金銭", url=None, source_updated=None, sections={})
+    record = Record(lg_code="152081", lg_name="", record_id="p", raw={"title": "p"}, seido=seido)
+    page = Fetched(date(2026, 1, 1), {"152081": [record]})
+
+    def gone(row):
+        raise urllib.error.HTTPError(row["url"], 404, "Not Found", {}, None)
+
+    fetch = SimpleNamespace(fetch=lambda row: page)
+    monkeypatch.setattr(cli, "loader_for", lambda row: fetch)
+    args = ["--root", str(root), "update", sid, "--commit"]
+    md = root / "seido/15/152081" / sid / "p.md"
+    assert cli.main(args) == 0
+    fetch.fetch = gone
+    for day in (1, 2):
+        monkeypatch.setattr(cli, "today", lambda day=day: date(2026, 1, day))
+        assert cli.main(args) == 2
+    marker = root / "raw" / sid / "gone.json"
+    state = json.loads(marker.read_text())
+    marker.write_text(json.dumps({**state, "url": "https://example.invalid/old"}) + "\n")
+    run("commit", "-qam", "URL を直した（前の URL の印）")
+    monkeypatch.setattr(cli, "today", lambda: date(2026, 1, 3))
+    assert cli.main(args) == 2  # 直した先で 1 日目
+    assert md.exists()
+    assert json.loads(marker.read_text())["seen"] == ["2026-01-03"]
 
 
 def test_listing_404_is_still_a_failure(repo, monkeypatch):

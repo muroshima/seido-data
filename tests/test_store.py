@@ -148,3 +148,18 @@ def test_index_csv_rereads_only_changed_files(tmp_path, monkeypatch):
     second = store.index_csv(tmp_path, "13")
     assert read == ["a.md", "b.md", "b.md"]
     assert "医療費の助成" in second and "医療費の助成" not in first
+
+
+def test_repository_data_has_no_api_keys():
+    """公開する raw/ と seido/ に Google の API キーの形の文字列が無いこと（#213）。"""
+    import subprocess
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parents[1]
+    found = subprocess.run(
+        ["git", "grep", "-lE", store.API_KEY.pattern, "--", "raw", "seido"],
+        cwd=root,
+        capture_output=True,
+        text=True,
+    ).stdout.split()
+    assert not found, f"API キーが残っている: {found[:5]}"

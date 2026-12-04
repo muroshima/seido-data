@@ -52,7 +52,7 @@ macOS の launchd で起動する例です（`gh` が認証済みであること
 
 - update は GPU を使わない。取り出しは fill に任せる（2026-11-28 の巡回は、新しい取得元の初回の取り出しに時間を使い、約 4,000 件のうち 464 件しか回れなかった）
 - Mac の取り出し（fill-mac）は Mac の GPU を使う。Ollama は Homebrew で入れ、モデル（`qwen3:8b-q4_K_M`）を先に pull しておく
-- Mac の runner はコンテナの中で動く。コンテナには Mac のファイルも gh の認証も渡さず、runner の登録は 1 ジョブ限り（JIT）。Ollama だけは GPU を使うため `mac_runner.sh` が Mac の 127.0.0.1:11435 で起動し、コンテナは `host.docker.internal` から繋ぐ。Docker が止まっていれば起動し、終わったら止める
+- Mac の runner はコンテナの中で動く。コンテナには Mac のファイルも gh の認証も渡さず、runner の登録は 1 ジョブ限り（JIT）。Ollama だけは GPU を使うため `mac_runner.sh` が Mac の 127.0.0.1:11435 で起動する。runner のコンテナは関所のコンテナ（`scripts/mac-runner/gate/`）とネットワークを共有し、LAN・Mac・リンクローカルへは繋がらない。Ollama へは関所の中継が `/api/chat` と `/api/version` だけを通す。Docker が止まっていれば起動し、終わったら止める
 - Mac に置くもの: Docker、Ollama、`kick.sh` と `mac_runner.sh` と `mac-runner/` を同じディレクトリに置き、launchd から `kick.sh fill-mac` を呼ぶ
 - fill はロックを待たない。取れたら 10 分ごとに手放し、その間にほかのジョブが取っていればそこでやめる
 

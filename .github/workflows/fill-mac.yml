@@ -36,9 +36,10 @@ jobs:
       - name: 取り出し
         env:
           SEIDO_EXTRACT_BUDGET: "7200"
-          # Ollama は GPU を持つ Mac 側で mac_runner.sh が起動している。ここでは繋ぐだけ
+          # Ollama は GPU を持つ Mac 側で mac_runner.sh が起動している。ここでは関所の中継に
+          # 繋ぐだけ（Mac へ直接は繋がらない・#202）
           SEIDO_OLLAMA_BIN: ""
-          SEIDO_OLLAMA_HOST: host.docker.internal:11435
+          SEIDO_OLLAMA_HOST: 127.0.0.1:11435
         # 5 分ごとに main を取り込んで push する。ほかの機械が先に取り出した取得元は飛ばす
         run: uv run seido fill --commit --from-end --sync-every 300
       # 同じページの取り出しがほかの機械とぶつかったら、先に push された方を残す

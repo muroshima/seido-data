@@ -8,6 +8,7 @@ import csv
 import io
 import json
 import re
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -35,12 +36,16 @@ def seido_dir(root: Path, source: str, lg_code: str) -> Path:
     return root / "seido" / lg_code[:2] / lg_code / source
 
 
+# libyaml があれば C の safe な読み込みを使う（約 5 万ファイルを読む index が数倍速い・#185）
+SAFE_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+
+
 def read_front(path: Path) -> dict:
     """render() が書いた Markdown の frontmatter。"""
     text = path.read_text(encoding="utf-8")
     if not text.startswith("---\n"):
         return {}
-    return yaml.safe_load(text[4:].split("\n---\n", 1)[0]) or {}
+    return yaml.load(text[4:].split("\n---\n", 1)[0], Loader=SAFE_LOADER) or {}
 
 
 INDEX_COLUMNS = (
@@ -67,15 +72,19 @@ def index_csv(root: Path, pref: str) -> str:
     out = io.StringIO()
     writer = csv.writer(out, lineterminator="\n")
     writer.writerow(INDEX_COLUMNS)
-    for path in sorted((root / "seido" / pref).glob("*/*/*.md")):
+    paths = sorted((root / "seido" / pref).glob("*/*/*.md"))
+    keys = {}
+    for path in paths:
         st = path.stat()
-        key = (st.st_mtime_ns, st.st_size)
-        cached = _index_rows.get(path)
-        if cached is None or cached[0] != key:
-            front = read_front(path)
-            cached = (key, ["" if front.get(c) is None else front[c] for c in INDEX_COLUMNS[1:]])
-            _index_rows[path] = cached
-        writer.writerow([path.relative_to(root).as_posix(), *cached[1]])
+        keys[path] = (st.st_mtime_ns, st.st_size)
+    stale = [p for p in paths if (_index_rows.get(p) or (None,))[0] != keys[p]]
+    # 読み込みはファイルを開く待ちが大半なので、並べて読む（#185）
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        for path, front in zip(stale, pool.map(read_front, stale), strict=True):
+            row = ["" if front.get(c) is None else front[c] for c in INDEX_COLUMNS[1:]]
+            _index_rows[path] = (keys[path], row)
+    for path in paths:
+        writer.writerow([path.relative_to(root).as_posix(), *_index_rows[path][1]])
     return out.getvalue()
 
 

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.ora.gunma.jp/s025/030/010/syussan-iwaikin.html
 source: ora-jido-teate
 source_id: syussan-iwaikin-26647bb8
-source_updated: null
+source_updated: '2022-04-01'
 license: 許可なく転載を禁止
 attribution: 邑楽町「邑楽町 児童手当・助成」を加工して作成
 content_sha256: ff617ddbecf0c80dd8f01301df090f577727b6da2f64280fe0d56e2a3cf08193

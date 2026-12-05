@@ -6,7 +6,7 @@ support: null
 url: https://www.town.ora.gunma.jp/s039/040/050/010/shinnyugakujunbi.html
 source: ora-jido-teate
 source_id: shinnyugakujunbi-8f822b5d
-source_updated: null
+source_updated: '2022-12-01'
 license: 許可なく転載を禁止
 attribution: 邑楽町「邑楽町 児童手当・助成」を加工して作成
 content_sha256: 9eaeeeccbb2647effb3bb3159271f8cf764e7b9285090e464e976eec029cf1ac

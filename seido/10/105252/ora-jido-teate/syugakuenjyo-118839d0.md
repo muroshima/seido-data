@@ -6,7 +6,7 @@ support: null
 url: https://www.town.ora.gunma.jp/s039/040/050/010/syugakuenjyo.html
 source: ora-jido-teate
 source_id: syugakuenjyo-118839d0
-source_updated: null
+source_updated: '2024-03-27'
 license: 許可なく転載を禁止
 attribution: 邑楽町「邑楽町 児童手当・助成」を加工して作成
 content_sha256: 0bacd8c1ab2b0baa04a7cb32d73d87873f14be73eff02d7f668a8942581bbc57

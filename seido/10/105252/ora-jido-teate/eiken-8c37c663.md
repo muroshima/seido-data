@@ -6,7 +6,7 @@ support: null
 url: https://www.town.ora.gunma.jp/s040/040/050/010/eiken.html
 source: ora-jido-teate
 source_id: eiken-8c37c663
-source_updated: null
+source_updated: '2026-04-01'
 license: 許可なく転載を禁止
 attribution: 邑楽町「邑楽町 児童手当・助成」を加工して作成
 content_sha256: 1602f3ff5339f1a827a74ad30064db3b99b0ee7f04aed4b6dd985e2793da7019

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.ora.gunma.jp/s025/010/010/zidouteate.html
 source: ora-jido-teate
 source_id: zidouteate-99c84056
-source_updated: null
+source_updated: '2026-09-10'
 license: 許可なく転載を禁止
 attribution: 邑楽町「邑楽町 児童手当・助成」を加工して作成
 content_sha256: 2aa6e922ae856e8ba527424f8a21c6fbaea8e8b3d729f3bd9089dcfea008ab05

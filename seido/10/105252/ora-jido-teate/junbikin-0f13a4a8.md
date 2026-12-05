@@ -6,7 +6,7 @@ support: null
 url: https://www.town.ora.gunma.jp/s039/040/050/junbikin.html
 source: ora-jido-teate
 source_id: junbikin-0f13a4a8
-source_updated: null
+source_updated: '2022-11-30'
 license: 許可なく転載を禁止
 attribution: 邑楽町「邑楽町 児童手当・助成」を加工して作成
 content_sha256: be954181ad88ccef3b38810a52441d119fae17372c54e9cf233e01ac0165ef0e

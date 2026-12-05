@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yashio.lg.jp/kosodate/kosodate/teate/hitorioya.html
 source: yashio-kosodate-teate
 source_id: hitorioya-63f389cb
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断使用・複製・転載・改変を禁止
 attribution: 八潮市「八潮市 手当等（子育て）」を加工して作成
 content_sha256: 086bd2b5c5107750384a54b7f21bf45470cc79ccc66363037efaf7b66c0292eb

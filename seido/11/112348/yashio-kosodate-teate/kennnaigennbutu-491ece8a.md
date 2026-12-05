@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yashio.lg.jp/kosodate/kosodate/teate/kennnaigennbutu.html
 source: yashio-kosodate-teate
 source_id: kennnaigennbutu-491ece8a
-source_updated: null
+source_updated: '2022-08-10'
 license: 無断使用・複製・転載・改変を禁止
 attribution: 八潮市「八潮市 手当等（子育て）」を加工して作成
 content_sha256: 048bd6fcddfbcdc76024d6f392209152f36c8d6dbbec7d99f919d5064d958e01

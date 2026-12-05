@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yashio.lg.jp/kosodate/kosodate/teate/fuyoteate.html
 source: yashio-kosodate-teate
 source_id: fuyoteate-22f319b5
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断使用・複製・転載・改変を禁止
 attribution: 八潮市「八潮市 手当等（子育て）」を加工して作成
 content_sha256: 25f5080e6cf619a257d0d959bdfed4ca7a12148149cf462f9d91e7034439c473

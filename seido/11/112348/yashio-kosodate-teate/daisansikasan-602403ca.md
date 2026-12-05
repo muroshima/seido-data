@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yashio.lg.jp/kosodate/kosodate/teate/daisansikasan.html
 source: yashio-kosodate-teate
 source_id: daisansikasan-602403ca
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断使用・複製・転載・改変を禁止
 attribution: 八潮市「八潮市 手当等（子育て）」を加工して作成
 content_sha256: e6af23b4de40d590a9ebcfed44c99e91d359466d4c2c1a48f63ea754b88bb781

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yashio.lg.jp/kosodate/kosodate/teate/kosodateouenteate.html
 source: yashio-kosodate-teate
 source_id: kosodateouenteate-51844c76
-source_updated: null
+source_updated: '2026-05-01'
 license: 無断使用・複製・転載・改変を禁止
 attribution: 八潮市「八潮市 手当等（子育て）」を加工して作成
 content_sha256: 383829b793d9a08bbf776267656e27147535f884d2412dc89cd6a2da99c00d23

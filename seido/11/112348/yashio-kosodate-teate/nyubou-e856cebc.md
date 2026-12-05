@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yashio.lg.jp/kosodate/kosodate/teate/nyubou.html
 source: yashio-kosodate-teate
 source_id: nyubou-e856cebc
-source_updated: null
+source_updated: '2026-05-19'
 license: 無断使用・複製・転載・改変を禁止
 attribution: 八潮市「八潮市 手当等（子育て）」を加工して作成
 content_sha256: aef616e39c95acd594c6c656813ad73e8fd74e09ff187f3e868d36e4e48c97b8

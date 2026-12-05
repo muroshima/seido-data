@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yashio.lg.jp/kosodate/kosodate/teate/kodomoiryohi.html
 source: yashio-kosodate-teate
 source_id: kodomoiryohi-ec844b80
-source_updated: null
+source_updated: '2026-11-02'
 license: 無断使用・複製・転載・改変を禁止
 attribution: 八潮市「八潮市 手当等（子育て）」を加工して作成
 content_sha256: 3fa255874804732a3d319743596ea68c3e7634906fcfadda45a0f993d62dfd6a

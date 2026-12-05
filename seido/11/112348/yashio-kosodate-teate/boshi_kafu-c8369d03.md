@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yashio.lg.jp/kosodate/kosodate/teate/boshi_kafu.html
 source: yashio-kosodate-teate
 source_id: boshi_kafu-c8369d03
-source_updated: null
+source_updated: '2025-07-24'
 license: 無断使用・複製・転載・改変を禁止
 attribution: 八潮市「八潮市 手当等（子育て）」を加工して作成
 content_sha256: cf6cbc00ffda23d4cdcf2a3f8764afbab8b6272e1d8b455336009c0d33006ec7

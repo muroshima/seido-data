@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yashio.lg.jp/kosodate/kosodate/teate/tanjyoiwaikin.html
 source: yashio-kosodate-teate
 source_id: tanjyoiwaikin-03b6bafd
-source_updated: null
+source_updated: '2026-07-22'
 license: 無断使用・複製・転載・改変を禁止
 attribution: 八潮市「八潮市 手当等（子育て）」を加工して作成
 content_sha256: 5bba28baadc14eb79dd08444fd848f47d5dfc555deb4838a5795c17fcdb35ede

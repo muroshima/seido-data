@@ -104,14 +104,41 @@ def extract(llm, title: str, text: str) -> Facts:
             "原文と違う言葉で短く要約してください。",
         )
         answer.update({k: retry.get(k, "") for k in copied})
+    if MONEY.search(text) and not DIGIT.search(str(answer.get("支援内容") or "")):
+        # 本文に金額があるのに、支援内容に数字が無い。小さなモデルは短くまとめるときに数字を
+        # 落とすので、名指しで聞き直す（#223）。検査を通った項目だけ置き換える
+        retry = llm.ask(title, text, note=ASK_NUMBERS)
+        for key in NUMERIC_FIELDS:
+            value = clean(retry.get(key))
+            if DIGIT.search(value) and usable(value, text):
+                answer[key] = value
     sections = {}
     for key in FACT_SECTIONS:
-        # 改行は空白に畳む。「## 」で始まる行が残ると、読み戻したときに別の節になる（#211）
-        value = " ".join(str(answer.get(key) or "").split())[:FACT_MAX_CHARS]
-        if value and longest_common_run(value, text) < VERBATIM_LIMIT and grounded(value, text):
+        value = clean(answer.get(key))
+        if value and usable(value, text):
             sections[key] = value
     return Facts(sections=sections)
 
+
+def clean(value) -> str:
+    # 改行は空白に畳む。「## 」で始まる行が残ると、読み戻したときに別の節になる（#211）
+    return " ".join(str(value or "").split())[:FACT_MAX_CHARS]
+
+
+def usable(value: str, text: str) -> bool:
+    """原文の書き写しでなく、原文に根拠がある項目か。"""
+    return longest_common_run(value, text) < VERBATIM_LIMIT and grounded(value, text)
+
+
+# 本文に金額があるか（「30万円」「15,000円」）と、項目に数字があるか
+MONEY = re.compile(r"[0-9０-９][0-9０-９,，]*\s*[万千]?円")
+DIGIT = re.compile(r"[0-9０-９]")
+NUMERIC_FIELDS = ("対象者", "支援内容")
+ASK_NUMBERS = (
+    "前の回答の支援内容に、ページに書かれた数字がありませんでした。"
+    "支援内容には金額・割合・上限額・回数を、対象者には年齢・所得などの条件を、"
+    "ページの数字のまま入れて短く書き直してください。"
+)
 
 TERM = re.compile(r"[一-龥々ァ-ヶー]{2,}|[0-9０-９][0-9０-９,，.]*")
 

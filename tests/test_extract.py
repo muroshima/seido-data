@@ -106,7 +106,8 @@ def test_fill_does_not_retry_pages_with_no_facts(tmp_path):
     """LLM に回して項目が 1 つも取れなかったページは、本文が同じなら次は回さない。"""
     r = record()
     empty = dict.fromkeys(GOOD, "")
-    assert extract.fill(tmp_path, "w", [r], session_of(FakeLLM(empty))) == 1
+    # 本文に金額があるので、支援内容が空なら 1 度聞き直す（#223）
+    assert extract.fill(tmp_path, "w", [r], session_of(FakeLLM(empty, empty))) == 1
     assert r.seido.sections == {}
     write_units(tmp_path, INFO, {"131016": [r]})
     again = record()
@@ -217,3 +218,26 @@ def test_newlines_in_answer_are_folded():
     answer = {**GOOD, "対象者": "中学生までの子どもを育てる人\n## 補足\n子ども家庭課"}
     facts = extract.extract(FakeLLM(answer), "児童手当", PAGE)
     assert facts.sections["対象者"] == "中学生までの子どもを育てる人 ## 補足 子ども家庭課"
+
+
+def test_missing_amount_is_asked_again():
+    """本文に金額があるのに支援内容に数字が無ければ、数字を名指しで聞き直して使う。"""
+    vague = {**GOOD, "支援内容": "児童手当を支給"}
+    llm = FakeLLM(vague, GOOD)
+    facts = extract.extract(llm, "児童手当", PAGE)
+    assert facts.sections["支援内容"] == GOOD["支援内容"]
+    assert llm.calls == ["", extract.ASK_NUMBERS]
+
+
+def test_asked_again_answer_is_used_only_if_it_passes_checks():
+    """聞き直した答えが書き写しなら使わず、前の答えを残す。"""
+    vague = {**GOOD, "支援内容": "児童手当を支給"}
+    copied = {**GOOD, "支援内容": "支給額は、3歳未満は月額15,000円、3歳以上は月額10,000円です。"}
+    facts = extract.extract(FakeLLM(vague, copied), "児童手当", PAGE)
+    assert facts.sections["支援内容"] == "児童手当を支給"
+
+
+def test_no_second_question_when_amount_is_present():
+    llm = FakeLLM(GOOD)
+    extract.extract(llm, "児童手当", PAGE)
+    assert llm.calls == [""]

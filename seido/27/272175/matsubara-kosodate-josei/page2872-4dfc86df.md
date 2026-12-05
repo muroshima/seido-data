@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsubara.lg.jp/docs/page2872.html
 source: matsubara-kosodate-josei
 source_id: page2872-4dfc86df
-source_updated: null
+source_updated: '2026-07-29'
 license: 無断複製・転用を禁止
 attribution: 松原市「松原市 助成・支援（まつばら子育てネット）」を加工して作成
 content_sha256: 0bb47112f452e84f0dd5e07ed5512f0c5f3c1246c36c3c51fd9fed46c1c41bf6

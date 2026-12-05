@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/kosodate/kosodate/post_49.html
 source: yoshioka-kosodate
 source_id: post_49-b7dec52e
-source_updated: null
+source_updated: '2026-07-10'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 子育て」を加工して作成
 content_sha256: 3bb3a1b7020ed943668d79d1a73bb9baece4b55e74359440f6ace6117649f6e4

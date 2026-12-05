@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/kosodate/kosodate/jido_teate.html
 source: yoshioka-kosodate
 source_id: jido_teate-f3326853
-source_updated: null
+source_updated: '2025-12-10'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 子育て」を加工して作成
 content_sha256: acfd7ebbd622dd9d9b16e20d92c0b06a46720bc62a86c8a3686de2168d16491e

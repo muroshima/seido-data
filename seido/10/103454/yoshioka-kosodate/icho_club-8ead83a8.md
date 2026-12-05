@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/chousei/shisetsu/gakudo/icho_club.html
 source: yoshioka-kosodate
 source_id: icho_club-8ead83a8
-source_updated: null
+source_updated: '2026-11-16'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 子育て」を加工して作成
 content_sha256: e979b7943ca9641782a3b42178d40ba9d7586aec5c5e6757be92cb2de8a26dc4

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/kosodate/kosodate/akachan_eki.html
 source: yoshioka-kosodate
 source_id: akachan_eki-d913c166
-source_updated: null
+source_updated: '2026-01-15'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 子育て」を加工して作成
 content_sha256: 45edcd1f19eaf980d08fae8d915d4d620a4fb9bcf83098351fcbdec8fb7366ed

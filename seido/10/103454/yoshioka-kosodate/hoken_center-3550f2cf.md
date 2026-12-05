@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/chousei/shisetsu/hoken_center.html
 source: yoshioka-kosodate
 source_id: hoken_center-3550f2cf
-source_updated: null
+source_updated: '2026-11-25'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 子育て」を加工して作成
 content_sha256: 8036b74e9c596398bdb32060f4133c4f956c2b84559245d717054efe87a3ec4e

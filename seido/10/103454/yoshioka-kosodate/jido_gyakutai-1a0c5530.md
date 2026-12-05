@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/kosodate/kosodate/jido_gyakutai.html
 source: yoshioka-kosodate
 source_id: jido_gyakutai-1a0c5530
-source_updated: null
+source_updated: '2026-11-16'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 子育て」を加工して作成
 content_sha256: 549aece752dc55599eb2108e10cc693789d860d244f8f06b9cf5e07f9f1c1e50

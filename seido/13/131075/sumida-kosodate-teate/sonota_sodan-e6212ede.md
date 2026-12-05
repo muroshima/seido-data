@@ -10,7 +10,7 @@ source_updated: null
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・助成・支援（子育て応援サイト）」を加工して作成
 content_sha256: ea158e9f31283d55f9653ef03abf9a2ffb53abea5156a82cbe9035a5ecb0fe0e
-facts_sha256: cae25505dcbf94856e6809cc654dfe2a45e20b225eb06dfbc2597d977a17386e
+facts_sha256: ea158e9f31283d55f9653ef03abf9a2ffb53abea5156a82cbe9035a5ecb0fe0e
 ---
 
 # 離婚後の子の養育に関する民法等改正（共同親権等）

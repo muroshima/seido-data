@@ -6,7 +6,7 @@ support: null
 url: https://www.city.amagasaki.hyogo.jp/kosodate-kyoiku/kosodate/single/047jihuteteate.html
 source: amagasaki-hitorioya-shien
 source_id: 047jihuteteate-b6e99ece
-source_updated: null
+source_updated: '2026-05-07'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 尼崎市「尼崎市 ひとり親家庭支援」を加工して作成
 content_sha256: 1b6ddf5cc14b75aab7617775e9dbc8ee304aba4283886dac923dc79d36c95856

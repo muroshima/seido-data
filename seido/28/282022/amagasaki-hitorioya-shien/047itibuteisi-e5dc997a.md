@@ -6,7 +6,7 @@ support: null
 url: https://www.city.amagasaki.hyogo.jp/kosodate-kyoiku/kosodate/single/047itibuteisi.html
 source: amagasaki-hitorioya-shien
 source_id: 047itibuteisi-e5dc997a
-source_updated: null
+source_updated: '2018-02-23'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 尼崎市「尼崎市 ひとり親家庭支援」を加工して作成
 content_sha256: ca69ab047253596788bb5b1b98385dda7d456f44c2b114d149547cdde5a04b84

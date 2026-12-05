@@ -6,7 +6,7 @@ support: null
 url: https://www.city.amagasaki.hyogo.jp/kosodate-kyoiku/kosodate/single/047bosisoudan.html
 source: amagasaki-hitorioya-shien
 source_id: 047bosisoudan-ba4b87ee
-source_updated: null
+source_updated: '2026-04-27'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 尼崎市「尼崎市 ひとり親家庭支援」を加工して作成
 content_sha256: 1a24aebb19ed530e77e11d2449861ddb13982c50ae0d2de12efbe5731a1fd7a0

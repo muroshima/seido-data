@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minoh.lg.jp/kodomo/rinjikyufu/bukkadakakosodateouenteate.html
 source: minoh-kosodate-teate
 source_id: bukkadakakosodateouenteate-1f105341
-source_updated: null
+source_updated: '2026-07-01'
 license: 文章は出所明示で引用・転載・複製可（それ以外の無断転載は禁止）
 attribution: 箕面市「箕面市 子どもに関する手当」を加工して作成
 content_sha256: 957fd0810463bbb3144d14ecebdf1dceaa80f88e34b612229773221b1316573d

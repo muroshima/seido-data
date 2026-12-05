@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/koutsuplan.html
 source: uryu-d3
 source_id: koutsuplan-e5f6182d
-source_updated: null
+source_updated: '2026-12-03'
 license: 不明
 attribution: 雨竜町「雨竜町 タクシー利用助成」を加工して作成
 content_sha256: ca35136854cc597e3e9f55c5457d97d273a73ef9339706f8cdb90d1c3dc71824

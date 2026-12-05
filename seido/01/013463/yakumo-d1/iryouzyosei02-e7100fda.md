@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yakumo.lg.jp/soshiki/jyuumin/iryouzyosei02.html
 source: yakumo-d1
 source_id: iryouzyosei02-e7100fda
-source_updated: null
+source_updated: '2021-12-01'
 license: 不明
 attribution: 八雲町「八雲町 医療費の助成制度」を加工して作成
 content_sha256: c3418a47424959222631dbc9b3ba767c483394d6646e65be63006a96b54c300a

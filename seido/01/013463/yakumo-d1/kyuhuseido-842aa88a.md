@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yakumo.lg.jp/soshiki/hoken/kyuhuseido.html
 source: yakumo-d1
 source_id: kyuhuseido-842aa88a
-source_updated: null
+source_updated: '2025-03-05'
 license: 不明
 attribution: 八雲町「八雲町 医療費の助成制度」を加工して作成
 content_sha256: b11b54ca8c5e935c314502db072626259dbd44d3df8658836ef3bec1ae251e48

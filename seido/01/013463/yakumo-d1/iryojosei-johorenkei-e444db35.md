@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yakumo.lg.jp/soshiki/jyuumin/iryojosei-johorenkei.html
 source: yakumo-d1
 source_id: iryojosei-johorenkei-e444db35
-source_updated: null
+source_updated: '2025-08-01'
 license: 不明
 attribution: 八雲町「八雲町 医療費の助成制度」を加工して作成
 content_sha256: f2350cedbfe0b964092fcf77f5ac377d667bd84a24e1c193c12d434f57d8180b

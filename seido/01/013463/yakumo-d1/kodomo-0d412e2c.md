@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yakumo.lg.jp/soshiki/jyuumin/kodomo.html
 source: yakumo-d1
 source_id: kodomo-0d412e2c
-source_updated: null
+source_updated: '2021-06-01'
 license: 不明
 attribution: 八雲町「八雲町 医療費の助成制度」を加工して作成
 content_sha256: 0810c82c12ed435c5f3b95436d72a031a8f4887b04bdbe4ee574f3d199403b7e

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.eiheiji.lg.jp/200/228/221/p011922.html
 source: eiheiji-d2
 source_id: p011922-5eddcffd
-source_updated: null
+source_updated: '2026-03-31'
 license: 不明
 attribution: 永平寺町「永平寺町 家庭への支援・助成」を加工して作成
 content_sha256: 6ac84805b588dedc90770fdc1866221898d2c3dfca53313979480a14700b2cb7

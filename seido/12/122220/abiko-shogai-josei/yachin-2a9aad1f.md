@@ -6,7 +6,7 @@ support: null
 url: https://www.city.abiko.chiba.jp/kenko/shogaishafukushi/josei_service/service/yachin.html
 source: abiko-shogai-josei
 source_id: yachin-2a9aad1f
-source_updated: null
+source_updated: '2026-03-26'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 我孫子市「我孫子市 障害者 助成・手当・サービス」を加工して作成
 content_sha256: 4eca0cf8a2229b228568daf96f0534850e4d4146cb5c67d0d0118ad2f8abfc9e

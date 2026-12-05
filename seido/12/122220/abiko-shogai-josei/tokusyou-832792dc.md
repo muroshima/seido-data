@@ -6,7 +6,7 @@ support: null
 url: https://www.city.abiko.chiba.jp/kenko/shogaishafukushi/josei_service/shogai_teate/tokusyou.html
 source: abiko-shogai-josei
 source_id: tokusyou-832792dc
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 我孫子市「我孫子市 障害者 助成・手当・サービス」を加工して作成
 content_sha256: 1d3ecf23134f0319ddd8176df58703f282c3cc8067d703a5688ec3aab972f32d

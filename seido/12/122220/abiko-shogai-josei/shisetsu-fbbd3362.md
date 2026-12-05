@@ -6,7 +6,7 @@ support: null
 url: https://www.city.abiko.chiba.jp/kenko/shogaishafukushi/josei_service/service/shisetsu.html
 source: abiko-shogai-josei
 source_id: shisetsu-fbbd3362
-source_updated: null
+source_updated: '2015-07-01'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 我孫子市「我孫子市 障害者 助成・手当・サービス」を加工して作成
 content_sha256: c43d5ac6633559ed1110822af9721863eca2d04653994e2b6291f40d1b974611

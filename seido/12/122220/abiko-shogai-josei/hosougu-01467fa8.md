@@ -6,7 +6,7 @@ support: null
 url: https://www.city.abiko.chiba.jp/kenko/shogaishafukushi/josei_service/service/hosougu.html
 source: abiko-shogai-josei
 source_id: hosougu-01467fa8
-source_updated: null
+source_updated: '2025-04-10'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 我孫子市「我孫子市 障害者 助成・手当・サービス」を加工して作成
 content_sha256: d7cde4458dea5ad4003c3697259cd458c46c908e7fe9d532fe8032165dbc1b5c

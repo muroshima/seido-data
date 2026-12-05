@@ -6,7 +6,7 @@ support: null
 url: https://www.city.abiko.chiba.jp/kenko/shogaishafukushi/josei_service/shogai_iryo/iryohijosei.html
 source: abiko-shogai-josei
 source_id: iryohijosei-ff4db461
-source_updated: null
+source_updated: '2015-07-01'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 我孫子市「我孫子市 障害者 助成・手当・サービス」を加工して作成
 content_sha256: 15a47cc64e4f2d52c780edaf719e3613a8d8bfa44271bd2a7281b586a15edba4

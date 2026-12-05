@@ -6,7 +6,7 @@ support: null
 url: https://www.city.abiko.chiba.jp/kenko/shogaishafukushi/josei_service/service/syougaihukusisa-bisu.html
 source: abiko-shogai-josei
 source_id: syougaihukusisa-bisu-e210f490
-source_updated: null
+source_updated: '2022-06-16'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 我孫子市「我孫子市 障害者 助成・手当・サービス」を加工して作成
 content_sha256: 42d542fd5020bf28b5f5d5cda865e031ec6c9d01774fc739013648909277da10

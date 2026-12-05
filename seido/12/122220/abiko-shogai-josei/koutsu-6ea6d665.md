@@ -6,7 +6,7 @@ support: null
 url: https://www.city.abiko.chiba.jp/kenko/shogaishafukushi/josei_service/service/koutsu.html
 source: abiko-shogai-josei
 source_id: koutsu-6ea6d665
-source_updated: null
+source_updated: '2026-03-16'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 我孫子市「我孫子市 障害者 助成・手当・サービス」を加工して作成
 content_sha256: 44173abfcc392e1ae52b23507ad9be305aef1487dacf0b53191a59c59a582d05

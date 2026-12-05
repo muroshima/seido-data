@@ -6,7 +6,7 @@ support: null
 url: https://www.city.abiko.chiba.jp/kenko/shogaishafukushi/josei_service/service/nancho.html
 source: abiko-shogai-josei
 source_id: nancho-4f6da35e
-source_updated: null
+source_updated: '2019-12-10'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 我孫子市「我孫子市 障害者 助成・手当・サービス」を加工して作成
 content_sha256: 12dcc33e0d46b851ab76ff477409e995704b3e126f4beb9adc1864bed9fc970f

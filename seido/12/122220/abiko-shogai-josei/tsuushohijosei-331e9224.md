@@ -6,7 +6,7 @@ support: null
 url: https://www.city.abiko.chiba.jp/kenko/shogaishafukushi/josei_service/service/tsuushohijosei.html
 source: abiko-shogai-josei
 source_id: tsuushohijosei-331e9224
-source_updated: null
+source_updated: '2025-07-17'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 我孫子市「我孫子市 障害者 助成・手当・サービス」を加工して作成
 content_sha256: 3e2860a3d6c59bb75e6447e07fcf6fd501b54794c5d55297309ef9821c51ed84

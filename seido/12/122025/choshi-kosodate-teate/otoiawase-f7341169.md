@@ -6,7 +6,7 @@ support: null
 url: https://www.city.choshi.chiba.jp/soshiki/otoiawase.html
 source: choshi-kosodate-teate
 source_id: otoiawase-f7341169
-source_updated: null
+source_updated: '2011-06-13'
 license: 出所を明示すれば引用・転載可（営利目的の使用は不可）
 attribution: 銚子市「銚子市 手当・給付金」を加工して作成
 content_sha256: 5d90411006492e758740f3f27c2ee0ac6c14862e586eae19e0a849259fd57213

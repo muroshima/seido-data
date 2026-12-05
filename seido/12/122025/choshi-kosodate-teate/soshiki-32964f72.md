@@ -6,7 +6,7 @@ support: null
 url: https://www.city.choshi.chiba.jp/shisei/soshiki.html
 source: choshi-kosodate-teate
 source_id: soshiki-32964f72
-source_updated: null
+source_updated: '2023-04-01'
 license: 出所を明示すれば引用・転載可（営利目的の使用は不可）
 attribution: 銚子市「銚子市 手当・給付金」を加工して作成
 content_sha256: e03f06cfcd66daf0d3b8dd32e0ee5a9df7045907918ab0bb0e548de5b8c1be39

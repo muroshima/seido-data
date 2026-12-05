@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uchinada.lg.jp/life/sub/3/index-2.html
 source: uchinada-d1
 source_id: index-2-67f19cab
-source_updated: null
+source_updated: '2026-11-09'
 license: 不明
 attribution: 内灘町「内灘町 助成・手当」を加工して作成
 content_sha256: 70792af202723117874fbb1c7224d76f0aedbe69ce8a3a29476260888d069ed8

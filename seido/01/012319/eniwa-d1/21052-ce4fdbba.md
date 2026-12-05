@@ -6,7 +6,7 @@ support: null
 url: https://www.city.eniwa.hokkaido.jp/kurashi/kurashi_tetsuzuki/hoken_josei/kokuminkenkohoken/21052.html
 source: eniwa-d1
 source_id: 21052-ce4fdbba
-source_updated: null
+source_updated: '2026-06-03'
 license: 不明
 attribution: 恵庭市「恵庭市 保険・助成」を加工して作成
 content_sha256: e295e274a26064edf70fc526375f54d4641b13eff0963d3440a6ef49cc4177be

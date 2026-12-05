@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamagaya.chiba.jp/kenko-fukushi/koureishafukushi/teate/keirou_iwaikin.html
 source: kamagaya-korei-teate
 source_id: keirou_iwaikin-56a8af08
-source_updated: null
+source_updated: '2026-07-07'
 license: 営利目的の使用・無断転載を禁止
 attribution: 鎌ケ谷市「鎌ケ谷市 高齢者福祉 手当・助成・制度」を加工して作成
 content_sha256: 2163dffc23b912e000ea4697011cc9991cfc4890845b55e5d9701d23f47021a9

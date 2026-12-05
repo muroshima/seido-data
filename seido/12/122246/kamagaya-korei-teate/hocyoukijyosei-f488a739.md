@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamagaya.chiba.jp/kenko-fukushi/koureishafukushi/teate/hocyoukijyosei.html
 source: kamagaya-korei-teate
 source_id: hocyoukijyosei-f488a739
-source_updated: null
+source_updated: '2025-12-11'
 license: 営利目的の使用・無断転載を禁止
 attribution: 鎌ケ谷市「鎌ケ谷市 高齢者福祉 手当・助成・制度」を加工して作成
 content_sha256: 931974561877fcecdb19cfd6915eb3b3af2b2f5574f8d9c44737280ef3d3c8bf

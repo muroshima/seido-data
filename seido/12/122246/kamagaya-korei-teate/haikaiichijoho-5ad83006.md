@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamagaya.chiba.jp/kenko-fukushi/koureishafukushi/teate/haikaiichijoho.html
 source: kamagaya-korei-teate
 source_id: haikaiichijoho-5ad83006
-source_updated: null
+source_updated: '2026-06-01'
 license: 営利目的の使用・無断転載を禁止
 attribution: 鎌ケ谷市「鎌ケ谷市 高齢者福祉 手当・助成・制度」を加工して作成
 content_sha256: a61f01d17d7222b2750d928480e28f5946f42e5b845cc4812ced6428aa3839ea

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamagaya.chiba.jp/kenko-fukushi/koureishafukushi/teate/kyusyoku.html
 source: kamagaya-korei-teate
 source_id: kyusyoku-d321259f
-source_updated: null
+source_updated: '2026-05-07'
 license: 営利目的の使用・無断転載を禁止
 attribution: 鎌ケ谷市「鎌ケ谷市 高齢者福祉 手当・助成・制度」を加工して作成
 content_sha256: 18b572c0953afe5c00f3dcdb963e774013d963c5a8b84f65c17e0c13027dfa74

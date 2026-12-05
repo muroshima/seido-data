@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamagaya.chiba.jp/kenko-fukushi/koureishafukushi/teate/harikyu.html
 source: kamagaya-korei-teate
 source_id: harikyu-06f509a7
-source_updated: null
+source_updated: '2026-10-05'
 license: 営利目的の使用・無断転載を禁止
 attribution: 鎌ケ谷市「鎌ケ谷市 高齢者福祉 手当・助成・制度」を加工して作成
 content_sha256: 8828ee3b950d820bfcc6c69650221e078c21e348ce40a4d99713836b2fd259f8

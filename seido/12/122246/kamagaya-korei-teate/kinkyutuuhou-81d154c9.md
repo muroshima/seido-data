@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamagaya.chiba.jp/kenko-fukushi/koureishafukushi/teate/kinkyutuuhou.html
 source: kamagaya-korei-teate
 source_id: kinkyutuuhou-81d154c9
-source_updated: null
+source_updated: '2025-06-04'
 license: 営利目的の使用・無断転載を禁止
 attribution: 鎌ケ谷市「鎌ケ谷市 高齢者福祉 手当・助成・制度」を加工して作成
 content_sha256: 01746ef244bf068eb588f6a73dbfd2b2713009665778d7db39b809becd0b24cf

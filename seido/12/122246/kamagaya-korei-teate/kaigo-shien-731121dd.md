@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamagaya.chiba.jp/kenko-fukushi/koureishafukushi/teate/kaigo-shien.html
 source: kamagaya-korei-teate
 source_id: kaigo-shien-731121dd
-source_updated: null
+source_updated: '2025-10-08'
 license: 営利目的の使用・無断転載を禁止
 attribution: 鎌ケ谷市「鎌ケ谷市 高齢者福祉 手当・助成・制度」を加工して作成
 content_sha256: d1aaa2c07fdb729bfe933bd7f183e3e8dc0406be164445cb625dee33d0c09b8f

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamagaya.chiba.jp/kenko-fukushi/koureishafukushi/teate/kazokukaigo.html
 source: kamagaya-korei-teate
 source_id: kazokukaigo-00d2c99d
-source_updated: null
+source_updated: '2025-03-17'
 license: 営利目的の使用・無断転載を禁止
 attribution: 鎌ケ谷市「鎌ケ谷市 高齢者福祉 手当・助成・制度」を加工して作成
 content_sha256: 290a467357c211e25f6c0b0e08b01b6c9fe1d8055170a57371738e0977f22d58

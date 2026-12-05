@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/zerosengen.html
 source: fukuoka-pref-d4
 source_id: zerosengen-db51509a
-source_updated: null
+source_updated: '2026-11-19'
 license: 不明
 attribution: 福岡県「福岡県 各種届出・申請（事業者指定・加算・補助金等）【事業者の皆さま向け】」を加工して作成
 content_sha256: 16c9c60c4f07961ff348a7054178db06018c754d0383eb78a4192a6747d198b1

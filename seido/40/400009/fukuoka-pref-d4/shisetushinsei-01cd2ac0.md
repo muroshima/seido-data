@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/shisetushinsei.html
 source: fukuoka-pref-d4
 source_id: shisetushinsei-01cd2ac0
-source_updated: null
+source_updated: '2026-08-01'
 license: 不明
 attribution: 福岡県「福岡県 各種届出・申請（事業者指定・加算・補助金等）【事業者の皆さま向け】」を加工して作成
 content_sha256: 0a0ca0821571520a3607a344fb82e338b3e77f11fe81342af6cf7fa4dd910adb

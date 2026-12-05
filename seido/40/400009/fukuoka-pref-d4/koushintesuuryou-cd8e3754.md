@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/koushintesuuryou.html
 source: fukuoka-pref-d4
 source_id: koushintesuuryou-cd8e3754
-source_updated: null
+source_updated: '2026-01-26'
 license: 不明
 attribution: 福岡県「福岡県 各種届出・申請（事業者指定・加算・補助金等）【事業者の皆さま向け】」を加工して作成
 content_sha256: 145f0af51b3cde6739b430f75f6da1144f30f2cb1c1d54661e19ca424094ba5b

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/kakuhokyoka.html
 source: fukuoka-pref-d4
 source_id: kakuhokyoka-e84f1aa6
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 福岡県「福岡県 各種届出・申請（事業者指定・加算・補助金等）【事業者の皆さま向け】」を加工して作成
 content_sha256: ede658c9c99bfe7be1352b4c0a91e8d03c5a066e2439e00cb698cb2870260927

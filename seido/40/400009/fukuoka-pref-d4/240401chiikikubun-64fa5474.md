@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/240401chiikikubun.html
 source: fukuoka-pref-d4
 source_id: 240401chiikikubun-64fa5474
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 福岡県「福岡県 各種届出・申請（事業者指定・加算・補助金等）【事業者の皆さま向け】」を加工して作成
 content_sha256: 6e708b299900e73537f8c48692618cb7ed095e255721afaba5bca254e9c007ac

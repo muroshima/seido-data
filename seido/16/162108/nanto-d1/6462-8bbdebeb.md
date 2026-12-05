@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nanto.toyama.jp/lifescene/kosodate/6462.html
 source: nanto-d1
 source_id: 6462-8bbdebeb
-source_updated: null
+source_updated: '2026-09-18'
 license: 不明
 attribution: 南砺市「南砺市 【未就学児～高校生相当・妊婦対象】インフルエンザ任意予防接種費用助成のご案内」を加工して作成
 content_sha256: 7fef7d32c4e4229e4e75258a6cc4cb6f27fc01bca025bace6243f57424ae8234

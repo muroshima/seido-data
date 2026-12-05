@@ -6,7 +6,7 @@ support: null
 url: https://www.city.motomiya.lg.jp/site/userguide/copyright.html
 source: motomiya-d1
 source_id: copyright-921aa505
-source_updated: null
+source_updated: '2017-09-01'
 license: 不明
 attribution: 本宮市「本宮市 手当・助成」を加工して作成
 content_sha256: cc8cd593415ef0996a0b0bb191cc5047e5c303cc61bbf7e04ee6fbbd62587b6b

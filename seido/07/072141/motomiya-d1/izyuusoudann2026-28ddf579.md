@@ -6,7 +6,7 @@ support: null
 url: https://www.city.motomiya.lg.jp/site/teijyu/izyuusoudann2026.html
 source: motomiya-d1
 source_id: izyuusoudann2026-28ddf579
-source_updated: null
+source_updated: '2026-10-20'
 license: 不明
 attribution: 本宮市「本宮市 手当・助成」を加工して作成
 content_sha256: bff203a794699de27d22ab06f3c44f6c7d9a351b183be8b9a5f8e6bd1ad61e95

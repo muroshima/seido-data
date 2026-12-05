@@ -6,7 +6,7 @@ support: null
 url: https://www.city.motomiya.lg.jp/soshiki/11/funinchiryoujosei2023.html
 source: motomiya-d1
 source_id: funinchiryoujosei2023-addb0bc8
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 本宮市「本宮市 手当・助成」を加工して作成
 content_sha256: 467fc8f12ec8c4f5a6a94429ce369b39433cee709f7618bcc7a46f3a0266b7e4

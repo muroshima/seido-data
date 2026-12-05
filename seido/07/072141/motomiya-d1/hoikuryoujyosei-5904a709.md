@@ -6,7 +6,7 @@ support: null
 url: https://www.city.motomiya.lg.jp/soshiki/18/hoikuryoujyosei.html
 source: motomiya-d1
 source_id: hoikuryoujyosei-5904a709
-source_updated: null
+source_updated: '2021-07-01'
 license: 不明
 attribution: 本宮市「本宮市 手当・助成」を加工して作成
 content_sha256: b0c17840c21962e337d5accf0049b6da72bd40a1150a3575babc8e3267d86da4

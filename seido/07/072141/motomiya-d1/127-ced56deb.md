@@ -6,7 +6,7 @@ support: null
 url: https://www.city.motomiya.lg.jp/soshiki/18/127.html
 source: motomiya-d1
 source_id: 127-ced56deb
-source_updated: null
+source_updated: '2019-12-02'
 license: 不明
 attribution: 本宮市「本宮市 手当・助成」を加工して作成
 content_sha256: 769a3c0fe9ee3f68ac1544cd9e9ce1d785bb344c2d4765e5247fb8767c609539

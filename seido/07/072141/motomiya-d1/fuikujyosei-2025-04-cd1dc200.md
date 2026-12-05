@@ -6,7 +6,7 @@ support: null
 url: https://www.city.motomiya.lg.jp/soshiki/11/fuikujyosei-2025-04.html
 source: motomiya-d1
 source_id: fuikujyosei-2025-04-cd1dc200
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 本宮市「本宮市 手当・助成」を加工して作成
 content_sha256: eb09dd0d81edd0b787cb2fe78265c960ee5fa398ea12110b86d18ba5e0af5e9c

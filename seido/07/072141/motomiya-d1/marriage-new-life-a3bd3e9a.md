@@ -6,7 +6,7 @@ support: null
 url: https://www.city.motomiya.lg.jp/site/teijyu/marriage-new-life.html
 source: motomiya-d1
 source_id: marriage-new-life-a3bd3e9a
-source_updated: null
+source_updated: '2026-06-01'
 license: 不明
 attribution: 本宮市「本宮市 手当・助成」を加工して作成
 content_sha256: 926939e380744c1b28d8454d9693bff743be81633370433572f560a8d191cedf

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.motomiya.lg.jp/soshiki/11/seisyojuhojyokoufuuhi.html
 source: motomiya-d1
 source_id: seisyojuhojyokoufuuhi-a4185eb7
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 本宮市「本宮市 手当・助成」を加工して作成
 content_sha256: b8c704f4b2fbae9d5426b3da5ac345d2b2ee2d30815539b9332c08a801017ba5

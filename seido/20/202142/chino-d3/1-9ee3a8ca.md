@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chino.lg.jp/site/korona/1.html
 source: chino-d3
 source_id: 1-9ee3a8ca
-source_updated: null
+source_updated: '2024-12-02'
 license: 不明
 attribution: 茅野市「茅野市 給付（高額療養費・出産費・葬祭費など）」を加工して作成
 content_sha256: fe9455c52140a3285571d45647039a8d70d71c00c3addaff0a8fffd6995e4002

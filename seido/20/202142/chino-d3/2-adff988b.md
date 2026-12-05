@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chino.lg.jp/soshiki/koureisyahoken/2.html
 source: chino-d3
 source_id: 2-adff988b
-source_updated: null
+source_updated: '2025-08-01'
 license: 不明
 attribution: 茅野市「茅野市 給付（高額療養費・出産費・葬祭費など）」を加工して作成
 content_sha256: 710d68d22982bea7e46355500f3e893c5cfe991de333a2d2bee3fef0d5a915e1

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chino.lg.jp/soshiki/koureisyahoken/kougakukansoka1.html
 source: chino-d3
 source_id: kougakukansoka1-809f99d4
-source_updated: null
+source_updated: '2025-11-14'
 license: 不明
 attribution: 茅野市「茅野市 給付（高額療養費・出産費・葬祭費など）」を加工して作成
 content_sha256: d492836d9533bd5461e616d682ee2a23acc22965bc27d42de10bbfb327669d38

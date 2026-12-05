@@ -6,7 +6,7 @@ support: null
 url: https://www.town.mifune.kumamoto.jp/page7161.html
 source: mifune-d7
 source_id: page7161-7ff0cdbb
-source_updated: null
+source_updated: '2026-09-08'
 license: 不明
 attribution: 御船町「御船町 児童扶養手当について」を加工して作成
 content_sha256: 355aa6f8f40f098e1e776c7f9d06b7d4179cfd238a9ba118b6ef60e2db3cc90c

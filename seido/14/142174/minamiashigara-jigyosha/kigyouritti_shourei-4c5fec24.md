@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minamiashigara.kanagawa.jp/business/syoukou/kigyou/kigyouritti_shourei.html
 source: minamiashigara-jigyosha
 source_id: kigyouritti_shourei-4c5fec24
-source_updated: null
+source_updated: '2024-09-10'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 商工業・企業情報」を加工して作成
 content_sha256: f2ad9f5531b14cf2dc1b913d090094b977b1b3e11c6c0693ba69aab2cddd14c4

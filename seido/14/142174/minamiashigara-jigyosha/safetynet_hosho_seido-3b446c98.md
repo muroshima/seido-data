@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minamiashigara.kanagawa.jp/business/syoukou/kigyou/safetynet_hosho_seido.html
 source: minamiashigara-jigyosha
 source_id: safetynet_hosho_seido-3b446c98
-source_updated: null
+source_updated: '2024-08-29'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 商工業・企業情報」を加工して作成
 content_sha256: 773f1e060fd2d3d2728eb66f1f276ceef20708314f61abb67bbebbe4c51cdd0a

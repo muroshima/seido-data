@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minamiashigara.kanagawa.jp/business/syoukou/kigyou/ryokuka_hojyo_seido.html
 source: minamiashigara-jigyosha
 source_id: ryokuka_hojyo_seido-c6ea70d7
-source_updated: null
+source_updated: '2014-04-01'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 商工業・企業情報」を加工して作成
 content_sha256: bb7799c6399989cfe6c4502be38cbd76d3285597b5333729e8a3c85805390f3c

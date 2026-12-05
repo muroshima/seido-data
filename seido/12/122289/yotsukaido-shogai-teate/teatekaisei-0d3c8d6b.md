@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yotsukaido.chiba.jp/kenkofukushi/shogaifukushi/teate-joseikin/teatekaisei.html
 source: yotsukaido-shogai-teate
 source_id: teatekaisei-0d3c8d6b
-source_updated: null
+source_updated: '2024-04-04'
 license: 無断複製・転用を禁止（私的利用・引用を除く）
 attribution: 四街道市「四街道市 障がい者 手当・助成金のご案内」を加工して作成
 content_sha256: e7bb60708f34a0129e48f1290386b0e0cac152d0b662d085756bec16a52e0091

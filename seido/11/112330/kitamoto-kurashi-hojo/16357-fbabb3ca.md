@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kitamoto.lg.jp/mokutekikarasagasu/teatekyuhunado/kurashitetuduki/16357.html
 source: kitamoto-kurashi-hojo
 source_id: 16357-fbabb3ca
-source_updated: null
+source_updated: '2026-06-18'
 license: 無断複製・転用を禁止
 attribution: 北本市「北本市 手当・給付など > 暮らし・手続き」を加工して作成
 content_sha256: 3a1f52cbdbbfb63a7246f12b14f1e8062a21f039c4ba27e9ace573c29094d466

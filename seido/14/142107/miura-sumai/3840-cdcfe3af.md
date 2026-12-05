@@ -6,7 +6,7 @@ support: null
 url: https://www.city.miura.kanagawa.jp/kurashi/sumai/3840.html
 source: miura-sumai
 source_id: 3840-cdcfe3af
-source_updated: null
+source_updated: '2022-12-22'
 license: 法律で認められた場合を除き無断転用・引用を禁止
 attribution: 三浦市「三浦市 住まい・住宅」を加工して作成
 content_sha256: 1673e6c6f5fc5e49b2a94d89ca714c31f81dee9a3ba401f1c930ecca5f3eef93

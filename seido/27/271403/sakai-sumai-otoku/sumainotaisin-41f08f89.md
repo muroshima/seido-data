@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 住まいのお得情報」を加工して作成
 content_sha256: db9c3bcb2234a5c71d8786d16e72c5c89a6590951aa2721710084fe08891c08a
-facts_sha256: 4118030a08b448e6d3f471a0e3b5523961f7bef6e61474cb907281d3525e6ad2
+facts_sha256: db9c3bcb2234a5c71d8786d16e72c5c89a6590951aa2721710084fe08891c08a
 ---
 
 # 住まいの耐震対策・防火対策に関するもの
@@ -20,3 +20,7 @@ facts_sha256: 4118030a08b448e6d3f471a0e3b5523961f7bef6e61474cb907281d3525e6ad2
 ## 支援内容
 
 耐震・防火改修の補助
+
+## 問い合わせ
+
+各部署に直接お問い合わせください。

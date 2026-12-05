@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miyako.lg.jp/kosodatekennkoushiennka3/syougai/syogai_info_2.html
 source: miyako-40-d1
 source_id: syogai_info_2-565834b9
-source_updated: null
+source_updated: '2018-04-18'
 license: 不明
 attribution: みやこ町「みやこ町 各種手当・給付金一覧 2018年4月18日」を加工して作成
 content_sha256: 72dcdc6ba5ea20050f9b0f65b80859dd3f2946e8dbcb9500c281f9aa0499c38a

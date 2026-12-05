@@ -6,7 +6,7 @@ support: null
 url: https://www.tokunoshima-town.org/kaigofukushika/kurashi/fukushi/shusseijidouteate.html
 source: tokunoshima-town-d6
 source_id: shusseijidouteate-15d47f9b
-source_updated: null
+source_updated: '2024-08-28'
 license: 不明
 attribution: 徳之島町「徳之島町 出生時の児童手当の手続きについて」を加工して作成
 content_sha256: 8f5da36b36b49a17348290fd79daad6964ca4199ea35d0b4e8097e724afa08f8

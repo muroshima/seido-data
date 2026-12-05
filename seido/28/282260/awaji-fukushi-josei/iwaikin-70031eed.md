@@ -6,7 +6,7 @@ support: null
 url: https://www.city.awaji.lg.jp/soshiki/kosodate/iwaikin.html
 source: awaji-fukushi-josei
 source_id: iwaikin-70031eed
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断使用・複製・転載を禁止（私的使用・引用を除く）
 attribution: 淡路市「淡路市 助成・手当（福祉）」を加工して作成
 content_sha256: 69d7562cb934d19d5610ba41b9472ec72ff10f2cbd7cb12d7ac30c929879557d

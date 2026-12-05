@@ -6,7 +6,7 @@ support: null
 url: https://www.town.heguri.nara.jp/soshiki/13/5905.html
 source: heguri-hojo-josei
 source_id: 5905-cbddc8ac
-source_updated: null
+source_updated: '2023-06-01'
 license: 無断で複製・転用を禁止（著作権法上認められた場合を除く）
 attribution: 平群町「平群町で受けられる補助金・助成金一覧」を加工して作成
 content_sha256: 74c598fb4998bd17b1c630ca585e8d7bd85d69d6f8db86a343e652d833ae0fb9

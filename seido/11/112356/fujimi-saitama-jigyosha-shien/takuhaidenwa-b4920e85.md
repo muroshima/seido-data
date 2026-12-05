@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujimi.saitama.jp/kurashi_tetsuzuki/sangyo_shigoto/commerce_industr/takuhaidenwa.html
 source: fujimi-saitama-jigyosha-shien
 source_id: takuhaidenwa-b4920e85
-source_updated: null
+source_updated: '2026-08-17'
 license: 無断使用・複製・転載・改変を禁止（使用は許可申請）
 attribution: 富士見市「富士見市 事業者への支援」を加工して作成
 content_sha256: e39fe8f75506f81592d67f6c6dc02add9e29d549f53551bdbf456f3b81842ba6

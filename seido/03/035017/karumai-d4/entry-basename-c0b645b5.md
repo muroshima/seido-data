@@ -6,7 +6,7 @@ support: null
 url: https://www.town.karumai.iwate.jp/article/kurashitetsuduki/trash/cat904/entry-basename.html
 source: karumai-d4
 source_id: entry-basename-c0b645b5
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 軽米町「軽米町 各種補助制度」を加工して作成
 content_sha256: bcab399f2c222c56bf074e65b099dc80dcefbaa9b2e95036dec58a54e87d0107

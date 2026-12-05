@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/site/hojyoshien/funinchiryo.html
 source: matsusaka-d3
 source_id: funinchiryo-04b18cc6
-source_updated: null
+source_updated: '2024-03-29'
 license: 不明
 attribution: 松阪市「松阪市 医療費助成・制度」を加工して作成
 content_sha256: 4dbf97ad09451e20089cdc007cf9b4ab42ad5a4f56ba1e1a05cf1b90fc764db9

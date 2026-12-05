@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/soshiki/23/fukushiiryouhijyoseiseidokaisei-kougakutaiou20190701.html
 source: matsusaka-d3
 source_id: fukushiiryouhijyoseiseidokaisei-kougakut-4f1b53b0
-source_updated: null
+source_updated: '2024-03-29'
 license: 不明
 attribution: 松阪市「松阪市 医療費助成・制度」を加工して作成
 content_sha256: 569174d8561fc8885c912eba69937e3104b2cd1b800d972f3f6f6fdcf6aac127

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/soshiki/23/online-sinsei.html
 source: matsusaka-d3
 source_id: online-sinsei-4b64e5bc
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 松阪市「松阪市 医療費助成・制度」を加工して作成
 content_sha256: e79e4cbe29260c75b3fc4cae8cc6e98a410cab7ddd6a01ec120cec098d27473b

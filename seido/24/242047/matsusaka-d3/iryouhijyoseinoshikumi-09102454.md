@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/soshiki/23/iryouhijyoseinoshikumi.html
 source: matsusaka-d3
 source_id: iryouhijyoseinoshikumi-09102454
-source_updated: null
+source_updated: '2024-12-02'
 license: 不明
 attribution: 松阪市「松阪市 医療費助成・制度」を加工して作成
 content_sha256: bda63d7878b02403e63e15b923cdbcec72cd94b646343ec518486107db32fb4c

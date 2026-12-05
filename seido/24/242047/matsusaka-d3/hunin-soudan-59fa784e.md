@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/soshiki/95/hunin-soudan.html
 source: matsusaka-d3
 source_id: hunin-soudan-59fa784e
-source_updated: null
+source_updated: '2024-03-29'
 license: 不明
 attribution: 松阪市「松阪市 医療費助成・制度」を加工して作成
 content_sha256: acd0060edec3e0eebdcd02a05080c1c0d83c79604191581262f2e4965bd0348b

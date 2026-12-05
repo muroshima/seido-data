@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/soshiki/23/eriagairyousyu.html
 source: matsusaka-d3
 source_id: eriagairyousyu-6f9ac782
-source_updated: null
+source_updated: '2026-02-02'
 license: 不明
 attribution: 松阪市「松阪市 医療費助成・制度」を加工して作成
 content_sha256: 589a2d4f398ee70413d7476b4a711a832016d147a380850854c4ecf08f57ba64

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/site/kosodate-zyouhou/ikkagetukensin.html
 source: matsusaka-d3
 source_id: ikkagetukensin-f75bd298
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 松阪市「松阪市 医療費助成・制度」を加工して作成
 content_sha256: 00e77c81389739fbe3086d1c13e5026f95d884f315e97599247d133b2f58389d

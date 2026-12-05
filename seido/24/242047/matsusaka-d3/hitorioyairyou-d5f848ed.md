@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/soshiki/23/hitorioyairyou.html
 source: matsusaka-d3
 source_id: hitorioyairyou-d5f848ed
-source_updated: null
+source_updated: '2024-12-02'
 license: 不明
 attribution: 松阪市「松阪市 医療費助成・制度」を加工して作成
 content_sha256: 63bd08c9cf8f3cddcc24da03639d2443f191ed0adb278340838effedde7b7952

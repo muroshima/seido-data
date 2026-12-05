@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/site/hojyoshien/kotsudona.html
 source: matsusaka-d3
 source_id: kotsudona-bc448acb
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 松阪市「松阪市 医療費助成・制度」を加工して作成
 content_sha256: ce91c522a2d1481e93c915e4df51b16252adbac1226bbb6d76f7d72b62e1346a

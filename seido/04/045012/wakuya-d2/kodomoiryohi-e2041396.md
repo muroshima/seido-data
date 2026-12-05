@@ -6,7 +6,7 @@ support: null
 url: https://www.town.wakuya.miyagi.jp/kenko/fukushi/jido/kodomoiryohi.html
 source: wakuya-d2
 source_id: kodomoiryohi-e2041396
-source_updated: null
+source_updated: '2024-12-03'
 license: 不明
 attribution: 涌谷町「涌谷町 子ども(乳幼児)医療費助成」を加工して作成
 content_sha256: c32f626d0f8acb9295f9c9029df57fe184cc8172020b7d71b765bb170f8bb39e

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kagoshima.lg.jp/kenkofukushi/chouju/kaigohoken/kenko/fukushi/kaigo/hokenryo/tsuchisho.html
 source: kagoshima-46-d5
 source_id: tsuchisho-57784986
-source_updated: null
+source_updated: '2022-04-08'
 license: 不明
 attribution: 鹿児島市「鹿児島市 介護保険料の納め方・計算方法・減免等」を加工して作成
 content_sha256: 401c047ba4680858b717aa7b2c65263862b9d5bf612af1ee0d26dea4c05d82b9

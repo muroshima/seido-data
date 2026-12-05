@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kagoshima.lg.jp/kenkofukushi/chouju/kaigohoken/kenko/fukushi/kaigo/hokenryo/kanpu.html
 source: kagoshima-46-d5
 source_id: kanpu-35adbcfd
-source_updated: null
+source_updated: '2025-10-03'
 license: 不明
 attribution: 鹿児島市「鹿児島市 介護保険料の納め方・計算方法・減免等」を加工して作成
 content_sha256: 28b603f5d10dfbecf4e955e76a8e78f184cef0dfee1d9b8e0ffcfb8eefefcbda

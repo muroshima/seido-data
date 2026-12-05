@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kagoshima.lg.jp/kenkofukushi/chouju/kaigohoken/kenko/fukushi/kaigo/hokenryo/osamewasure.html
 source: kagoshima-46-d5
 source_id: osamewasure-7edd6e9b
-source_updated: null
+source_updated: '2026-01-01'
 license: 不明
 attribution: 鹿児島市「鹿児島市 介護保険料の納め方・計算方法・減免等」を加工して作成
 content_sha256: 2436a12ffc3cc8607f0e0cc91d836f715dcacefcf8d5b84d1d4a1e40b075c74a

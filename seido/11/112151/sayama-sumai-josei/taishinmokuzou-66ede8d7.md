@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kurashi/sumai/joseikin/taishinmokuzou.html
 source: sayama-sumai-josei
 source_id: taishinmokuzou-66ede8d7
-source_updated: null
+source_updated: '2026-06-25'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 助成金・貸付（住まい）」を加工して作成
 content_sha256: b6f681e51fd0aa0c9a85fb0733b0be79f73f4a69582fd50632e628beb2a9fec8

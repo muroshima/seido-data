@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kankou/shogyoshien/reform.html
 source: sayama-sumai-josei
 source_id: reform-2586fd0b
-source_updated: null
+source_updated: '2026-10-29'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 助成金・貸付（住まい）」を加工して作成
 content_sha256: 33c29b2dce1c965ed82d20360ebdc24a57630a3758619330db156d3a0a372714

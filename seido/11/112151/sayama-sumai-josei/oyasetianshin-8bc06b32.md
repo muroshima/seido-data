@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kurashi/sumai/joseikin/oyasetianshin.html
 source: sayama-sumai-josei
 source_id: oyasetianshin-8bc06b32
-source_updated: null
+source_updated: '2026-06-22'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 助成金・貸付（住まい）」を加工して作成
 content_sha256: 57291249cdf173ed664d54202c36bd22fc39cea96e87298adc95b4b09b4f396a

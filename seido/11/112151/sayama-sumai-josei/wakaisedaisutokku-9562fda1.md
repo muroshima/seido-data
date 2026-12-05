@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kurashi/sumai/joseikin/wakaisedaisutokku.html
 source: sayama-sumai-josei
 source_id: wakaisedaisutokku-9562fda1
-source_updated: null
+source_updated: '2026-04-08'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 助成金・貸付（住まい）」を加工して作成
 content_sha256: aedfb5b55c2ddaacc675b00b001b26238f8156e28d6ffdceb9584fcd53d2cbfe

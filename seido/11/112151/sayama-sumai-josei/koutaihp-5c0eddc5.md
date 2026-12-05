@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kurashi/sumai/joseikin/koutaihp.html
 source: sayama-sumai-josei
 source_id: koutaihp-5c0eddc5
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 助成金・貸付（住まい）」を加工して作成
 content_sha256: a5baa2d664149a1b07e201ee8c0768a571f4520eeb73b3f9e45d9de71943a9ed

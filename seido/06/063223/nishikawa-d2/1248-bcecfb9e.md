@@ -6,7 +6,7 @@ support: null
 url: https://www.town.nishikawa.yamagata.jp/soshiki/kenko/1248.html
 source: nishikawa-d2
 source_id: 1248-bcecfb9e
-source_updated: null
+source_updated: '2022-04-19'
 license: 不明
 attribution: 西川町「西川町 医療・給付」を加工して作成
 content_sha256: 6b27b0b27c7c650587c53aba1ab4f8f85d99170df065decab4b93ff63ac9f413

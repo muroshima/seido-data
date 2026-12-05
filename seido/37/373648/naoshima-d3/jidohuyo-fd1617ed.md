@@ -6,7 +6,7 @@ support: null
 url: https://www.town.naoshima.lg.jp/oshirase/care/jidohuyo.html
 source: naoshima-d3
 source_id: jidohuyo-fd1617ed
-source_updated: null
+source_updated: '2025-09-16'
 license: 不明
 attribution: 直島町「直島町 児童扶養手当」を加工して作成
 content_sha256: c2fe0b69cc95164d640352f9fd5789d804be7db2404b85dc97725de8079509f6

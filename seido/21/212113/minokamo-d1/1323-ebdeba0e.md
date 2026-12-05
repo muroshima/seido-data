@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minokamo.lg.jp/soshiki/6/1323.html
 source: minokamo-d1
 source_id: 1323-ebdeba0e
-source_updated: null
+source_updated: '2023-12-27'
 license: 不明
 attribution: 美濃加茂市「美濃加茂市 手当、医療費助成」を加工して作成
 content_sha256: 26fed60f9729869f2691b623b32e130007a986c946ae690bc58f653118a326c6

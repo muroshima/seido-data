@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.nagano.lg.jp/kenchiku/kurashi/sumai/shien/rishihokyu.html
 source: nagano-pref-d1
 source_id: rishihokyu-f233b639
-source_updated: null
+source_updated: '2022-11-28'
 license: 不明
 attribution: 長野県「長野県 支援・補助」を加工して作成
 content_sha256: ba80dee394704da8efc34f45e474b8ab10d8427d6fb9931ad87335cfbae5b036

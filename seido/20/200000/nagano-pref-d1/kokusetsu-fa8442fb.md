@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.nagano.lg.jp/kenchiku/kurashi/sumai/shien/kokusetsu.html
 source: nagano-pref-d1
 source_id: kokusetsu-fa8442fb
-source_updated: null
+source_updated: '2026-03-16'
 license: 不明
 attribution: 長野県「長野県 支援・補助」を加工して作成
 content_sha256: 1b68d6743b3f31cd412bb1caba7797eb4dd5f5caea8edc015b1d1088eeb28e95

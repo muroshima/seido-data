@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.nagano.lg.jp/kenchiku/kenkozeroene/joseikin.html
 source: nagano-pref-d1
 source_id: joseikin-221366b7
-source_updated: null
+source_updated: '2026-03-27'
 license: 不明
 attribution: 長野県「長野県 支援・補助」を加工して作成
 content_sha256: f087597f978ed5e37deec6c152c63dd23195eb93daea2edeb1c4bdfefe496f8d

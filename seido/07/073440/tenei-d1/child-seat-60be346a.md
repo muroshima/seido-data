@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.tenei.fukushima.jp/soshiki/2/child-seat.html
 source: tenei-d1
 source_id: child-seat-60be346a
-source_updated: null
+source_updated: '2020-09-01'
 license: 不明
 attribution: 天栄村「天栄村 補助金・助成金・給付金等」を加工して作成
 content_sha256: ffc9a5d6910344bef6aaad9d895478a63ea757b1228c0e49a574d675c55fc25a

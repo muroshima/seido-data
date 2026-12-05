@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.tenei.fukushima.jp/site/iju/ijukiboushakoutuuhi.html
 source: tenei-d1
 source_id: ijukiboushakoutuuhi-3735fdf4
-source_updated: null
+source_updated: '2024-05-21'
 license: 不明
 attribution: 天栄村「天栄村 補助金・助成金・給付金等」を加工して作成
 content_sha256: 6f27374cff76d1f2496fb3ccaf0e1a7be7466d4d883cc1574b3fda11bd089da5

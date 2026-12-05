@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.tenei.fukushima.jp/soshiki/6/keieikibo-kakudai.html
 source: tenei-d1
 source_id: keieikibo-kakudai-3332fec4
-source_updated: null
+source_updated: '2020-09-24'
 license: 不明
 attribution: 天栄村「天栄村 補助金・助成金・給付金等」を加工して作成
 content_sha256: e69cd5729c417185eb508775ad86308be7b5afc5efecee732838dc6dd4604eda

@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.tenei.fukushima.jp/soshiki/8/pu-rujyosei.html
 source: tenei-d1
 source_id: pu-rujyosei-2fee8308
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 天栄村「天栄村 補助金・助成金・給付金等」を加工して作成
 content_sha256: ef6a3da9d13bb2168f90832744446d45583e9f1dcc438c10f077aaee37f7fe31

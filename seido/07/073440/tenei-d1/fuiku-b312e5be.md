@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.tenei.fukushima.jp/soshiki/38/fuiku.html
 source: tenei-d1
 source_id: fuiku-b312e5be
-source_updated: null
+source_updated: '2022-04-06'
 license: 不明
 attribution: 天栄村「天栄村 補助金・助成金・給付金等」を加工して作成
 content_sha256: 8628bee3be8d0b220453c08a95cbc7c4dd2fe4dff905e15b65f2b18283c96639

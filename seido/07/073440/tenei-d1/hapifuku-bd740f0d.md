@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.tenei.fukushima.jp/soshiki/35/hapifuku.html
 source: tenei-d1
 source_id: hapifuku-bd740f0d
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 天栄村「天栄村 補助金・助成金・給付金等」を加工して作成
 content_sha256: 0709b3c4072145b5a9fa4d2193858cc0799ccc33b562b6e8a6a7569506773726

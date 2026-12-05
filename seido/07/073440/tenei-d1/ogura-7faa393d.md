@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.tenei.fukushima.jp/soshiki/6/ogura.html
 source: tenei-d1
 source_id: ogura-7faa393d
-source_updated: null
+source_updated: '2019-07-01'
 license: 不明
 attribution: 天栄村「天栄村 補助金・助成金・給付金等」を加工して作成
 content_sha256: b2dc522e82763b76852a747f79ec17fc81c6d8a617ba627fab2e3df1c6431e2d

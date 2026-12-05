@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.tenei.fukushima.jp/soshiki/35/fukushima-airport.html
 source: tenei-d1
 source_id: fukushima-airport-23c005bc
-source_updated: null
+source_updated: '2026-05-08'
 license: 不明
 attribution: 天栄村「天栄村 補助金・助成金・給付金等」を加工して作成
 content_sha256: 42d6c94bed132c0c89af99ef6579d899b6a7722b1d9a1babe4b2083c9a1e63b9

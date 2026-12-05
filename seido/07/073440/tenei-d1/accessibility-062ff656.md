@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.tenei.fukushima.jp/site/hajimete/accessibility.html
 source: tenei-d1
 source_id: accessibility-062ff656
-source_updated: null
+source_updated: '2017-02-14'
 license: 不明
 attribution: 天栄村「天栄村 補助金・助成金・給付金等」を加工して作成
 content_sha256: 05c45bb3008361a37b24a88751022050b8210df624b8d1c2258ddea78df4087b

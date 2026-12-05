@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.tenei.fukushima.jp/site/iju/shinseikatu-sumaidukuriouen.html
 source: tenei-d1
 source_id: shinseikatu-sumaidukuriouen-407fda0b
-source_updated: null
+source_updated: '2020-05-27'
 license: 不明
 attribution: 天栄村「天栄村 補助金・助成金・給付金等」を加工して作成
 content_sha256: dc81a029f3525e127766a0d63d5a0471deb23a32ec66088156ca75a515a265e1

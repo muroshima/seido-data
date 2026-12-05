@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.tenei.fukushima.jp/soshiki/6/shinki-syuryou.html
 source: tenei-d1
 source_id: shinki-syuryou-f310b646
-source_updated: null
+source_updated: '2020-10-01'
 license: 不明
 attribution: 天栄村「天栄村 補助金・助成金・給付金等」を加工して作成
 content_sha256: e40d23d7c14e2cb726832c80fc8f71e63a644ed559ae99466026daa58e63deaa

@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.tenei.fukushima.jp/soshiki/2/zyuutakuyoubouhannkamera.html
 source: tenei-d1
 source_id: zyuutakuyoubouhannkamera-df91d329
-source_updated: null
+source_updated: '2024-10-10'
 license: 不明
 attribution: 天栄村「天栄村 補助金・助成金・給付金等」を加工して作成
 content_sha256: 101a9733ee6e4a7a6fd47d70e614059f44948cabadaf2c445bccf705705b0d7b

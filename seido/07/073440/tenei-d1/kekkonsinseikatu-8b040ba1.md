@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.tenei.fukushima.jp/site/iju/kekkonsinseikatu.html
 source: tenei-d1
 source_id: kekkonsinseikatu-8b040ba1
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 天栄村「天栄村 補助金・助成金・給付金等」を加工して作成
 content_sha256: b5d18ba47d0c3e3b0d6dfb63f117d61df63469dd64f1e82f4b140c79158e9c98

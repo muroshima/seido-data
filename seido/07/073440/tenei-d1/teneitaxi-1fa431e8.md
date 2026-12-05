@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.tenei.fukushima.jp/soshiki/35/teneitaxi.html
 source: tenei-d1
 source_id: teneitaxi-1fa431e8
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 天栄村「天栄村 補助金・助成金・給付金等」を加工して作成
 content_sha256: 427922a624177e3eac478d912ecba11c5eca354264a9997f7a0148567d8710a5

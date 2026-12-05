@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.tenei.fukushima.jp/soshiki/8/wintersport2026.html
 source: tenei-d1
 source_id: wintersport2026-0e4ee372
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 天栄村「天栄村 補助金・助成金・給付金等」を加工して作成
 content_sha256: e358e2f369fdda01b6fc63ad17f4cf968a57bdb55424ef1641cffad19852c8bb

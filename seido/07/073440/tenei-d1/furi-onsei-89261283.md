@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.tenei.fukushima.jp/site/hajimete/furi-onsei.html
 source: tenei-d1
 source_id: furi-onsei-89261283
-source_updated: null
+source_updated: '2020-09-01'
 license: 不明
 attribution: 天栄村「天栄村 補助金・助成金・給付金等」を加工して作成
 content_sha256: d1c0c09c775f34edd6bbf27d19778bce2bf0d26c0f85dca53fb435ae6b8dfdfc

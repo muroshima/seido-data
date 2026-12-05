@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.tenei.fukushima.jp/site/bousai/kasaikeihoukihojyo.html
 source: tenei-d1
 source_id: kasaikeihoukihojyo-d9674bde
-source_updated: null
+source_updated: '2023-01-10'
 license: 不明
 attribution: 天栄村「天栄村 補助金・助成金・給付金等」を加工して作成
 content_sha256: b6585a0c1d191d9157f78ab7f8083356e679b29e74583ad6d69679149c8713e9

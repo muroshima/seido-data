@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.tenei.fukushima.jp/site/iju/shougakukin.html
 source: tenei-d1
 source_id: shougakukin-675ddf2c
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 天栄村「天栄村 補助金・助成金・給付金等」を加工して作成
 content_sha256: 623c4dcf85bbd2e92a8390346f3ad87913e66c552b3acb7dc67ca0d4b13f952e

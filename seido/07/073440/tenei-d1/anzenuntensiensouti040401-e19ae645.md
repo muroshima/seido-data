@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.tenei.fukushima.jp/soshiki/2/anzenuntensiensouti040401.html
 source: tenei-d1
 source_id: anzenuntensiensouti040401-e19ae645
-source_updated: null
+source_updated: '2022-03-01'
 license: 不明
 attribution: 天栄村「天栄村 補助金・助成金・給付金等」を加工して作成
 content_sha256: b762fffd2292072441e302dd9030f3b5b0c0ca2a770b2288a305567e6c0aa1e4

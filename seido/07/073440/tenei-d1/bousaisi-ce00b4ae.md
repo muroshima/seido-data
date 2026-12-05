@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.tenei.fukushima.jp/site/bousai/bousaisi.html
 source: tenei-d1
 source_id: bousaisi-ce00b4ae
-source_updated: null
+source_updated: '2023-05-23'
 license: 不明
 attribution: 天栄村「天栄村 補助金・助成金・給付金等」を加工して作成
 content_sha256: 2306789c8dcc1f064ff8236579d2324dd065ac7f647e17c500880f7d95fe657d

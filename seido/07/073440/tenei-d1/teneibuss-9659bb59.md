@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.tenei.fukushima.jp/soshiki/35/teneibuss.html
 source: tenei-d1
 source_id: teneibuss-9659bb59
-source_updated: null
+source_updated: '2025-08-01'
 license: 不明
 attribution: 天栄村「天栄村 補助金・助成金・給付金等」を加工して作成
 content_sha256: ad94bd1e4204b8a0bfbdd1c099a990c988658e6246240823394f3da31c14d6c8

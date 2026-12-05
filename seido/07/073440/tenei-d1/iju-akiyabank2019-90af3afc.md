@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.tenei.fukushima.jp/site/iju/iju-akiyabank2019.html
 source: tenei-d1
 source_id: iju-akiyabank2019-90af3afc
-source_updated: null
+source_updated: '2021-04-01'
 license: 不明
 attribution: 天栄村「天栄村 補助金・助成金・給付金等」を加工して作成
 content_sha256: 171a0568d3f930b95fb009ebfd3603ef9a627d89b2683995fece24e32952a29c

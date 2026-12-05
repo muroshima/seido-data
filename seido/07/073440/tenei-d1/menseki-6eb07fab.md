@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.tenei.fukushima.jp/site/hajimete/menseki.html
 source: tenei-d1
 source_id: menseki-6eb07fab
-source_updated: null
+source_updated: '2020-09-01'
 license: 不明
 attribution: 天栄村「天栄村 補助金・助成金・給付金等」を加工して作成
 content_sha256: 36d0d85847e95934d79ee29f73d36a52be5e5f9000025a6978adb2073a8ca590

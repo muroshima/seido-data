@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.tenei.fukushima.jp/soshiki/6/kakinokibassaisyoureikinn.html
 source: tenei-d1
 source_id: kakinokibassaisyoureikinn-7f20d741
-source_updated: null
+source_updated: '2026-04-02'
 license: 不明
 attribution: 天栄村「天栄村 補助金・助成金・給付金等」を加工して作成
 content_sha256: 1d01b0b245aefe4b773bcd657a7e7cd43c6979733191b3342468ef58f9920a73

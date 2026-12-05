@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.tenei.fukushima.jp/site/hajimete/kojinjoho.html
 source: tenei-d1
 source_id: kojinjoho-1c44a890
-source_updated: null
+source_updated: '2019-05-16'
 license: 不明
 attribution: 天栄村「天栄村 補助金・助成金・給付金等」を加工して作成
 content_sha256: ea5cacd97819301d0e3e8044d9a13d48e6b98d9968962eac0010928895a474b2

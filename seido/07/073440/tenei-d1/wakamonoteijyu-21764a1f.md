@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.tenei.fukushima.jp/site/iju/wakamonoteijyu.html
 source: tenei-d1
 source_id: wakamonoteijyu-21764a1f
-source_updated: null
+source_updated: '2023-04-05'
 license: 不明
 attribution: 天栄村「天栄村 補助金・助成金・給付金等」を加工して作成
 content_sha256: c7ecfd4b20dfa35dcfa46581856b7db153ad33476f4ede1866355411b00602cc

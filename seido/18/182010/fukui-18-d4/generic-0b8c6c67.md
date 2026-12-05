@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/fukusi/hoken/kyufu/generic.html
 source: fukui-18-d4
 source_id: generic-0b8c6c67
-source_updated: null
+source_updated: '2017-04-04'
 license: 不明
 attribution: 福井市「福井市 国民健康保険の各種給付」を加工して作成
 content_sha256: 90d62be3b7a8b202df7acbdafe4d6924f17ee9b5529fa54e230a6832ff5117a7

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/fukusi/hoken/kyufu/daisansya.html
 source: fukui-18-d4
 source_id: daisansya-a441a56c
-source_updated: null
+source_updated: '2018-08-28'
 license: 不明
 attribution: 福井市「福井市 国民健康保険の各種給付」を加工して作成
 content_sha256: c5a99e02aa27e7b77bd3fd902a547e847a152ccff8059365eda6e34a67f11773

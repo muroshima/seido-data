@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/fukusi/hoken/kyufu/kougakur.html
 source: fukui-18-d4
 source_id: kougakur-e57ecce7
-source_updated: null
+source_updated: '2026-08-01'
 license: 不明
 attribution: 福井市「福井市 国民健康保険の各種給付」を加工して作成
 content_sha256: f5cbac5f8271241638d1d1c578e544b6ac8605381091feb1a39d6589ba59826c

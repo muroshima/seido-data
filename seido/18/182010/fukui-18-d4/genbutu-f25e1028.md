@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/fukusi/hoken/kyufu/genbutu.html
 source: fukui-18-d4
 source_id: genbutu-f25e1028
-source_updated: null
+source_updated: '2026-08-01'
 license: 不明
 attribution: 福井市「福井市 国民健康保険の各種給付」を加工して作成
 content_sha256: d0839fc6a787062027b04c3a89e513192de09813c5230008fadcef8c4dcd87a7

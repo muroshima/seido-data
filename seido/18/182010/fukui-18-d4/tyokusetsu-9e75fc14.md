@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/fukusi/hoken/kyufu/tyokusetsu.html
 source: fukui-18-d4
 source_id: tyokusetsu-9e75fc14
-source_updated: null
+source_updated: '2011-04-01'
 license: 不明
 attribution: 福井市「福井市 国民健康保険の各種給付」を加工して作成
 content_sha256: 5d16990a2fcc70f507598d54bd12baf1ace89adf95f2d733c6de2858bf39f674

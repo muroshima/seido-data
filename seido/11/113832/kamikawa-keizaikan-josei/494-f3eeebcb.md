@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kamikawa.saitama.jp/soshiki/keizaikan/sumai_kenchiku/494.html
 source: kamikawa-keizaikan-josei
 source_id: 494-f3eeebcb
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 神川町「神川町 経済観光課 助成制度」を加工して作成
 content_sha256: 8a1870d382866393ce8a66ad92fd08ac8d9d3901ed34dad7c5f6b013151278a4

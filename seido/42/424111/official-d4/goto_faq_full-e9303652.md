@@ -6,7 +6,7 @@ support: null
 url: https://official.shinkamigoto.net/goto_faq_full.php?eid=00738&fcid=f00016&wcid=i00003x2z1
 source: official-d4
 source_id: goto_faq_full-e9303652
-source_updated: null
+source_updated: '2014-03-06'
 license: 不明
 attribution: 新上五島町「新上五島町 長寿祝金」を加工して作成
 content_sha256: 9db97e1247a71a80337000ad272cc4f4280c73a6b7aa3df21620a58602a31710

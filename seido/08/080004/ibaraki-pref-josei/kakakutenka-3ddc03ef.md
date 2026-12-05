@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.ibaraki.jp/shokorodo/chusho/keiei/kakakutenka.html
 source: ibaraki-pref-josei
 source_id: kakakutenka-3ddc03ef
-source_updated: null
+source_updated: '2026-12-04'
 license: 著作権法上の例外を除き無断転用不可
 attribution: 茨城県「茨城県 助成・支援金」を加工して作成
 content_sha256: 5dd37f6089a5f87db6efbebc31228d1eca10a93544d29fdd4af08ef287f695f2

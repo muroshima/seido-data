@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.ibaraki.jp/shokorodo/chusho/keiei/tokubetukouatushien.html
 source: ibaraki-pref-josei
 source_id: tokubetukouatushien-a7f196f8
-source_updated: null
+source_updated: '2026-12-01'
 license: 著作権法上の例外を除き無断転用不可
 attribution: 茨城県「茨城県 助成・支援金」を加工して作成
 content_sha256: 3062c862ba3623081d160595fac585af0d1edfdadb83aa0946416dfaa2708d46

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.ibaraki.jp/seikatsukankyo/bousaikiki/kiki/mimaikin/mimaikin.html
 source: ibaraki-pref-josei
 source_id: mimaikin-67ea2afb
-source_updated: null
+source_updated: '2026-10-28'
 license: 著作権法上の例外を除き無断転用不可
 attribution: 茨城県「茨城県 助成・支援金」を加工して作成
 content_sha256: 13fb52987c3f2f91a550983bc566511dfb1fe64823182a1bcbecbf68e2aa2cb6

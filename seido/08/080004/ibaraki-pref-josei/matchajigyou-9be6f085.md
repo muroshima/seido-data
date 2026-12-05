@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.ibaraki.jp/nourinsuisan/sansin/nosan/matcha/matchajigyou.html
 source: ibaraki-pref-josei
 source_id: matchajigyou-9be6f085
-source_updated: null
+source_updated: '2026-06-23'
 license: 著作権法上の例外を除き無断転用不可
 attribution: 茨城県「茨城県 助成・支援金」を加工して作成
 content_sha256: f8d555fd06bd5ae18440eeed38db683829c65ad51608c32075bb35806bb740ee

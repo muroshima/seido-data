@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.ibaraki.jp/nourinsuisan/sansin/kaju/r8kurijigyou.html
 source: ibaraki-pref-josei
 source_id: r8kurijigyou-3bfe0712
-source_updated: null
+source_updated: '2026-08-18'
 license: 著作権法上の例外を除き無断転用不可
 attribution: 茨城県「茨城県 助成・支援金」を加工して作成
 content_sha256: 6b0c9076b066279baf33138272c9dba80138e814b8fe1087552c97c987ed1a61

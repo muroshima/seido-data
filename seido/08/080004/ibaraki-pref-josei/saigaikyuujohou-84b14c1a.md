@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.ibaraki.jp/seikatsukankyo/bousaikiki/kiki/saigaikyuujohou.html
 source: ibaraki-pref-josei
 source_id: saigaikyuujohou-84b14c1a
-source_updated: null
+source_updated: '2026-11-04'
 license: 著作権法上の例外を除き無断転用不可
 attribution: 茨城県「茨城県 助成・支援金」を加工して作成
 content_sha256: aca4ea12dc444cfced510036c88d2357006233852c37686252ce6e0b6f24b952

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.ibaraki.jp/seikatsukankyo/kansei/chikyu/jiritsubunsan.html
 source: ibaraki-pref-josei
 source_id: jiritsubunsan-e52c2048
-source_updated: null
+source_updated: '2026-05-15'
 license: 著作権法上の例外を除き無断転用不可
 attribution: 茨城県「茨城県 助成・支援金」を加工して作成
 content_sha256: bd0705cb9bf7df4bcbb4aa161f53e011776776da19ca2aa50a5bd49bc448d252

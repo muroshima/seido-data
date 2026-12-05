@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.ibaraki.jp/hokenfukushi/shotaisaku/kekonsien/kekkonshinseikatsu.html
 source: ibaraki-pref-josei
 source_id: kekkonshinseikatsu-91d0a4c1
-source_updated: null
+source_updated: '2026-08-31'
 license: 著作権法上の例外を除き無断転用不可
 attribution: 茨城県「茨城県 助成・支援金」を加工して作成
 content_sha256: eb4e7cfdfb884acd5e510224fb1d7a14102a1b710b99c5b03ff0d423fc88767c

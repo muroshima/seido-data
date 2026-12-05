@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.ibaraki.jp/bousaikiki/bousaikiki/kiki/oukyuusyuuri.html
 source: ibaraki-pref-josei
 source_id: oukyuusyuuri-8335a78b
-source_updated: null
+source_updated: '2026-11-04'
 license: 著作権法上の例外を除き無断転用不可
 attribution: 茨城県「茨城県 助成・支援金」を加工して作成
 content_sha256: c7c016549c539d6c25446d80de11acd3e837c6c5804e700f1dcd2142878d96f6

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.ibaraki.jp/hokenfukushi/yakumu/yakuji/yakuzaishikakuho/syougakukinhensaishien.html
 source: ibaraki-pref-josei
 source_id: syougakukinhensaishien-eb9071c6
-source_updated: null
+source_updated: '2026-11-24'
 license: 著作権法上の例外を除き無断転用不可
 attribution: 茨城県「茨城県 助成・支援金」を加工して作成
 content_sha256: 2cca326678943706f891a493c7af49dd92b8c0b735636ccbf2049677e8356033

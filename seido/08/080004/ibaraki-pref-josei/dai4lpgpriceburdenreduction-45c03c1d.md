@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.ibaraki.jp/bousaikiki/shoboanzen/hoanshitsu/lpg/dai4lpgpriceburdenreduction.html
 source: ibaraki-pref-josei
 source_id: dai4lpgpriceburdenreduction-45c03c1d
-source_updated: null
+source_updated: '2026-11-11'
 license: 著作権法上の例外を除き無断転用不可
 attribution: 茨城県「茨城県 助成・支援金」を加工して作成
 content_sha256: 083d0c708baee80d59c20ebabe32c01af13fe72874e462fca7e8af273cea5f06

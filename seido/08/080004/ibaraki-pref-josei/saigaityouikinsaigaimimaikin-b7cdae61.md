@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.ibaraki.jp/seikatsukankyo/bousaikiki/kiki/saigaiengoshikin/saigaityouikinsaigaimimaikin.html
 source: ibaraki-pref-josei
 source_id: saigaityouikinsaigaimimaikin-b7cdae61
-source_updated: null
+source_updated: '2025-07-07'
 license: 著作権法上の例外を除き無断転用不可
 attribution: 茨城県「茨城県 助成・支援金」を加工して作成
 content_sha256: 615252cb3b7339eb71dd5d3a2a41c3d1dfd94412dcc8a1b4aaaba80de074b660

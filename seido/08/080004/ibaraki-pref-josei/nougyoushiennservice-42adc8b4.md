@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.ibaraki.jp/nourinsuisan/sansin/shushi/nougyoushiennservice.html
 source: ibaraki-pref-josei
 source_id: nougyoushiennservice-42adc8b4
-source_updated: null
+source_updated: '2026-09-28'
 license: 著作権法上の例外を除き無断転用不可
 attribution: 茨城県「茨城県 助成・支援金」を加工して作成
 content_sha256: 14011764502dc539dfa6798506796033d5b0d702d267086d3a064c19e2ba466f

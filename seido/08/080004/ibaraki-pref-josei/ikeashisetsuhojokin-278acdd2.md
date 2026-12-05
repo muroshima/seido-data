@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.ibaraki.jp/hokenfukushi/shofuku/kikaku/iryoutekikeaji/ikeashisetsuhojokin.html
 source: ibaraki-pref-josei
 source_id: ikeashisetsuhojokin-278acdd2
-source_updated: null
+source_updated: '2026-09-25'
 license: 著作権法上の例外を除き無断転用不可
 attribution: 茨城県「茨城県 助成・支援金」を加工して作成
 content_sha256: b45b59b0c94990951f121af38ca7fc2547a4c72a5b0477c572e155a2241d8c58

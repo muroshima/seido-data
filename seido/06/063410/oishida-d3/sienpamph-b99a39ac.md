@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oishida.yamagata.jp/life/hojo/sienpamph.html
 source: oishida-d3
 source_id: sienpamph-b99a39ac
-source_updated: null
+source_updated: '2026-06-25'
 license: 不明
 attribution: 大石田町「大石田町 各種補助制度」を加工して作成
 content_sha256: 564a0b64c1fc832032ebb7b3c62f19a66615be64d6b9fc285d038b7101a07f48

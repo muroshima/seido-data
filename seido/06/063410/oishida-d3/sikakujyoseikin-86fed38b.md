@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oishida.yamagata.jp/life/hojo/sikakujyoseikin.html
 source: oishida-d3
 source_id: sikakujyoseikin-86fed38b
-source_updated: null
+source_updated: '2025-12-26'
 license: 不明
 attribution: 大石田町「大石田町 各種補助制度」を加工して作成
 content_sha256: 7a49d248d581f27b123dbbc31a0634248472a5d3c45ecd05bfc43492dc0e97c3

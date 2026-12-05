@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oishida.yamagata.jp/life/jyuutaku/teijyusokusin.html
 source: oishida-d3
 source_id: teijyusokusin-d386c3eb
-source_updated: null
+source_updated: '2026-04-21'
 license: 不明
 attribution: 大石田町「大石田町 各種補助制度」を加工して作成
 content_sha256: d5478770fb66f1eb6a164944da2c99c1f5224616a6a0a114ef8b9225e32bb726

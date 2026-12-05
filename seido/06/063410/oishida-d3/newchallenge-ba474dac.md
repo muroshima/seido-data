@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oishida.yamagata.jp/life/hojo/newchallenge.html
 source: oishida-d3
 source_id: newchallenge-ba474dac
-source_updated: null
+source_updated: '2026-05-01'
 license: 不明
 attribution: 大石田町「大石田町 各種補助制度」を加工して作成
 content_sha256: d93e0b110e60aa09894e3fda0dac00c91b2b1653ad6992c4b4a5f3a1f280b3e1

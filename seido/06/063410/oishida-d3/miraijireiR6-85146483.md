@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oishida.yamagata.jp/life/hojo/miraijireiR6.html
 source: oishida-d3
 source_id: miraijireiR6-85146483
-source_updated: null
+source_updated: '2026-09-14'
 license: 不明
 attribution: 大石田町「大石田町 各種補助制度」を加工して作成
 content_sha256: 8ca2a6254b771f3b7ef6e078de38c13ec629d040afc40210e95a82e1a9f230fd

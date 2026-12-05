@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oishida.yamagata.jp/life/hojo/miraidukuri.html
 source: oishida-d3
 source_id: miraidukuri-eb7a189e
-source_updated: null
+source_updated: '2026-09-01'
 license: 不明
 attribution: 大石田町「大石田町 各種補助制度」を加工して作成
 content_sha256: c63e16fb4ab503951df09df3ed665a0a9b4d4be204943b7c3c95b8fd4cfda665

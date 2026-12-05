@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oishida.yamagata.jp/life/ijuteiju/kogatajosetukihojo.html
 source: oishida-d3
 source_id: kogatajosetukihojo-e4cced92
-source_updated: null
+source_updated: '2026-07-10'
 license: 不明
 attribution: 大石田町「大石田町 各種補助制度」を加工して作成
 content_sha256: d4f7a7aef9970029963ef165831613fd25beb8085e1e9b23d4aa4325f4ce3de8

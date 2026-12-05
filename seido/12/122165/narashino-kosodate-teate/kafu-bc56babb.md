@@ -6,7 +6,7 @@ support: null
 url: https://www.city.narashino.lg.jp/kosodate/teatejosei/hitorioyakatei/kafu.html
 source: narashino-kosodate-teate
 source_id: kafu-bc56babb
-source_updated: null
+source_updated: '2022-09-29'
 license: 無断転載を禁止（個人的な使用・引用を除く。引用・転載時は出所を明示）
 attribution: 習志野市「習志野市 子どもの手当て助成」を加工して作成
 content_sha256: ea7f22fa3421040584597941d3dad8c47958b48e08b338e26cab1ef2882e4bcc

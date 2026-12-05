@@ -6,7 +6,7 @@ support: null
 url: https://www.city.narashino.lg.jp/kosodate/teatejosei/mushouka.html
 source: narashino-kosodate-teate
 source_id: mushouka-0909f9b7
-source_updated: null
+source_updated: '2026-07-01'
 license: 無断転載を禁止（個人的な使用・引用を除く。引用・転載時は出所を明示）
 attribution: 習志野市「習志野市 子どもの手当て助成」を加工して作成
 content_sha256: b912892444294a9f56705bd26de74e88aabef252b4971ea79b09d10eb5147139

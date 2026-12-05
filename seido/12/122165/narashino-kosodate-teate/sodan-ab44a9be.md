@@ -6,7 +6,7 @@ support: null
 url: https://www.city.narashino.lg.jp/kosodate/teatejosei/hitorioyakatei/sodan.html
 source: narashino-kosodate-teate
 source_id: sodan-ab44a9be
-source_updated: null
+source_updated: '2026-08-25'
 license: 無断転載を禁止（個人的な使用・引用を除く。引用・転載時は出所を明示）
 attribution: 習志野市「習志野市 子どもの手当て助成」を加工して作成
 content_sha256: 9e345e0afadc6bcc41b8ce81153423041e546ca09e1d67693ff54ef8d1471b1a

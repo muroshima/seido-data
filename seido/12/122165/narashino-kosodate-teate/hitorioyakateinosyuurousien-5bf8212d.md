@@ -6,7 +6,7 @@ support: null
 url: https://www.city.narashino.lg.jp/kosodate/teatejosei/hitorioyakatei/hitorioyakateinosyuurousien.html
 source: narashino-kosodate-teate
 source_id: hitorioyakateinosyuurousien-5bf8212d
-source_updated: null
+source_updated: '2023-11-21'
 license: 無断転載を禁止（個人的な使用・引用を除く。引用・転載時は出所を明示）
 attribution: 習志野市「習志野市 子どもの手当て助成」を加工して作成
 content_sha256: 7dffb1d7ebb112518cb8b533c6bd97d9ebdd3268ec066fbd60d5ea853aa707cb

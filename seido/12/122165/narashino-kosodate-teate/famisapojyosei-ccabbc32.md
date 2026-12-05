@@ -6,7 +6,7 @@ support: null
 url: https://www.city.narashino.lg.jp/kosodate/teatejosei/hitorioyakatei/famisapojyosei.html
 source: narashino-kosodate-teate
 source_id: famisapojyosei-ccabbc32
-source_updated: null
+source_updated: '2025-04-01'
 license: 無断転載を禁止（個人的な使用・引用を除く。引用・転載時は出所を明示）
 attribution: 習志野市「習志野市 子どもの手当て助成」を加工して作成
 content_sha256: 8eca24b66bdeba2ab0bd6cd2e1335d0b584b8d8449841d07fa429e4a420ae981

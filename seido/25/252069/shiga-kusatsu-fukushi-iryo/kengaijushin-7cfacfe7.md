@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kusatsu.shiga.jp/fukushikenko/fukushiiryo/kengaijushin.html
 source: shiga-kusatsu-fukushi-iryo
 source_id: kengaijushin-7cfacfe7
-source_updated: null
+source_updated: '2026-01-28'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 福祉医療費助成制度」を加工して作成
 content_sha256: 17d6a152969eda465f0177ee8fadedb8975fe575276046c23328cfd8934a5907

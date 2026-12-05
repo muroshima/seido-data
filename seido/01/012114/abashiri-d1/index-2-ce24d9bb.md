@@ -6,7 +6,7 @@ support: null
 url: https://www.city.abashiri.hokkaido.jp/life/2/13/57/index-2.html
 source: abashiri-d1
 source_id: index-2-ce24d9bb
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 網走市「網走市 医療助成」を加工して作成
 content_sha256: 80ad38cd09500385dd5b7d2be47d7d548ee46b38db75d8719d5d4bf66a1f8838

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamagaya.chiba.jp/kenko-fukushi/shougaishafukushi/teate/nanbyouenzyokin.html
 source: kamagaya-shogai-teate
 source_id: nanbyouenzyokin-72cac573
-source_updated: null
+source_updated: '2025-02-26'
 license: 営利目的の使用・無断転載を禁止
 attribution: 鎌ケ谷市「鎌ケ谷市 障がい者福祉 手当等」を加工して作成
 content_sha256: 2bc67802338b462de7c5a9213b6583a8dbab54e599e3b2d50acd4f7f693aa436

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamagaya.chiba.jp/kenko-fukushi/shougaishafukushi/teate/sinnsinsyougaizidouf.html
 source: kamagaya-shogai-teate
 source_id: sinnsinsyougaizidouf-49a873fd
-source_updated: null
+source_updated: '2020-03-01'
 license: 営利目的の使用・無断転載を禁止
 attribution: 鎌ケ谷市「鎌ケ谷市 障がい者福祉 手当等」を加工して作成
 content_sha256: 75f2d14b99c57389752d127837ca5090e76882b1dfcab746ba54040b2ad2ecab

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamagaya.chiba.jp/kenko-fukushi/shougaishafukushi/teate/tokubetuzidoufuyoute.html
 source: kamagaya-shogai-teate
 source_id: tokubetuzidoufuyoute-54244556
-source_updated: null
+source_updated: '2026-04-01'
 license: 営利目的の使用・無断転載を禁止
 attribution: 鎌ケ谷市「鎌ケ谷市 障がい者福祉 手当等」を加工して作成
 content_sha256: 7906b0bfd2fed097df54659aa9880e78ed149a0adac15c2adf72de797d5c6ebd

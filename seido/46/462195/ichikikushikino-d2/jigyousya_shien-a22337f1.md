@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ichikikushikino.lg.jp/shokan1/jigyousya_shien.html
 source: ichikikushikino-d2
 source_id: jigyousya_shien-a22337f1
-source_updated: null
+source_updated: '2026-11-25'
 license: 不明
 attribution: いちき串木野市「いちき串木野市 市内事業者等への支援・補助制度」を加工して作成
 content_sha256: 7b4bbd914b1b3155ee154952f13ef1989990a954f7584dbfbeec0afd3c68560e

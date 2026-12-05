@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/fukuimai/syuzoukoutekimai.html
 source: fukui-pref-d1
 source_id: syuzoukoutekimai-2f302fa2
-source_updated: null
+source_updated: '2026-04-06'
 license: 不明
 attribution: 福井県「福井県 産業支援制度・事例集」を加工して作成
 content_sha256: 3e67ca2c343dce0d536b4a87dee709531450c48d30e8da8b9d12c13a0cbfa07a

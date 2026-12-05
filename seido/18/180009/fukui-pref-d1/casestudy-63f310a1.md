@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/sanroubu/casestudy.html
 source: fukui-pref-d1
 source_id: casestudy-63f310a1
-source_updated: null
+source_updated: '2026-06-11'
 license: 不明
 attribution: 福井県「福井県 産業支援制度・事例集」を加工して作成
 content_sha256: 552fde774be96016d94d79755c417a639f16efbcf1a214843a92f8f6bf0d0e8d

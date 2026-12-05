@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/sanroubu/new-vision.html
 source: fukui-pref-d1
 source_id: new-vision-aa78679f
-source_updated: null
+source_updated: '2025-02-12'
 license: 不明
 attribution: 福井県「福井県 産業支援制度・事例集」を加工して作成
 content_sha256: 661a7fdaa18ea239fa4e61d363f4db64cd817b345b4de7a1b5743eee9a78daeb

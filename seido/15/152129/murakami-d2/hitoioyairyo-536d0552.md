@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murakami.lg.jp/site/kodomo/hitoioyairyo.html
 source: murakami-d2
 source_id: hitoioyairyo-536d0552
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 村上市「村上市 医療費助成」を加工して作成
 content_sha256: 05a0a3cddeaf51c35ecce8f8e8c7936c8afd1a6039d89f6bece525a96261958b

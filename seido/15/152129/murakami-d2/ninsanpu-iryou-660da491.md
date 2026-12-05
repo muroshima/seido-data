@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murakami.lg.jp/soshiki/32/ninsanpu-iryou.html
 source: murakami-d2
 source_id: ninsanpu-iryou-660da491
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 村上市「村上市 医療費助成」を加工して作成
 content_sha256: 9898436b6c17eb26a4b29e6364c31bffc856816d4ff13b285453e606f0123678

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murakami.lg.jp/soshiki/32/seijinnyouyobousessyu.html
 source: murakami-d2
 source_id: seijinnyouyobousessyu-7f28054d
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 村上市「村上市 医療費助成」を加工して作成
 content_sha256: 2996f92f9164186d398056a18a92908bc0d9fb204082dc35d8ae40a3cb0ef722

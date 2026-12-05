@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murakami.lg.jp/soshiki/32/iryouyouhoseigu.html
 source: murakami-d2
 source_id: iryouyouhoseigu-0e604110
-source_updated: null
+source_updated: '2025-03-28'
 license: 不明
 attribution: 村上市「村上市 医療費助成」を加工して作成
 content_sha256: eeb2e5ec2a0cf6edd362bfeea7659ba155b0f6948e10e2099038f73825b66a32

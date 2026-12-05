@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murakami.lg.jp/soshiki/32/kotuzuitouisyokudona.html
 source: murakami-d2
 source_id: kotuzuitouisyokudona-99c2eede
-source_updated: null
+source_updated: '2024-10-10'
 license: 不明
 attribution: 村上市「村上市 医療費助成」を加工して作成
 content_sha256: 8ca2d2d4ba781d6b6459d48bc9502afc70a573b2bbd51101f5a466d67fe528e7

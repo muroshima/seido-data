@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murakami.lg.jp/soshiki/32/funin.html
 source: murakami-d2
 source_id: funin-c130cd48
-source_updated: null
+source_updated: '2023-04-01'
 license: 不明
 attribution: 村上市「村上市 医療費助成」を加工して作成
 content_sha256: 8725276a4001c3ae05d169d0c73d83f9f42d32f5afd1626d956cfe6747e50a96

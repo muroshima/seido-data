@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kudoyama.lg.jp/fukushi/kyuuhukin/tuika_kodomokasan.html
 source: kudoyama-kyufukin
 source_id: tuika_kodomokasan-88cac2e8
-source_updated: null
+source_updated: '2025-04-14'
 license: 無断使用禁止（非営利の個人利用を除く・転載時は要連絡）
 attribution: 九度山町「九度山町 給付金」を加工して作成
 content_sha256: 750aa5384276666d3aa3b588de8026cb390dcb910ff65690fa806f323ae4bb75

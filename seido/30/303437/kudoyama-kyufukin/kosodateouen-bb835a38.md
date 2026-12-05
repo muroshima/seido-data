@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kudoyama.lg.jp/fukushi/kyuuhukin/kosodateouen.html
 source: kudoyama-kyufukin
 source_id: kosodateouen-bb835a38
-source_updated: null
+source_updated: '2026-02-24'
 license: 無断使用禁止（非営利の個人利用を除く・転載時は要連絡）
 attribution: 九度山町「九度山町 給付金」を加工して作成
 content_sha256: a816b83bb6905e1e620199ccd850708faa675b3cc20b56b16639bb457223c2aa

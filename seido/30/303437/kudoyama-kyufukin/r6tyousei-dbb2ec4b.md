@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kudoyama.lg.jp/fukushi/kyuuhukin/r6tyousei.html
 source: kudoyama-kyufukin
 source_id: r6tyousei-dbb2ec4b
-source_updated: null
+source_updated: '2026-03-17'
 license: 無断使用禁止（非営利の個人利用を除く・転載時は要連絡）
 attribution: 九度山町「九度山町 給付金」を加工して作成
 content_sha256: 36341bddb60dcf26a45ec25cb47d57792daf9fa69febef89aa7316fcfac566b4

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kudoyama.lg.jp/fukushi/kyuuhukin/tuika_hikazei.html
 source: kudoyama-kyufukin
 source_id: tuika_hikazei-5fb26f11
-source_updated: null
+source_updated: '2025-04-14'
 license: 無断使用禁止（非営利の個人利用を除く・転載時は要連絡）
 attribution: 九度山町「九度山町 給付金」を加工して作成
 content_sha256: 890910f616f38a18147216d0d79671e6bd698111994a46ccd39c90ddcc19c8ec

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kudoyama.lg.jp/fukushi/kyuuhukin/rinzi2.html
 source: kudoyama-kyufukin
 source_id: rinzi2-ccf89efe
-source_updated: null
+source_updated: '2025-05-01'
 license: 無断使用禁止（非営利の個人利用を除く・転載時は要連絡）
 attribution: 九度山町「九度山町 給付金」を加工して作成
 content_sha256: b2fc20b3b90f675921928bc5c9295fb384f98d3f9574306bb013d43017f6b813

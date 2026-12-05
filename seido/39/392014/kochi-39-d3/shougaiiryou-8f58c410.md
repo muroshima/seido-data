@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kochi.kochi.jp/soshiki/29/shougaiiryou.html
 source: kochi-39-d3
 source_id: shougaiiryou-8f58c410
-source_updated: null
+source_updated: '2024-12-02'
 license: 不明
 attribution: 高知市「高知市 重度心身障害者に対する医療費の助成について」を加工して作成
 content_sha256: a01f791a3ce35f832e9b014f03de9b3d9867bfe38388801060e00def8d55a2cc

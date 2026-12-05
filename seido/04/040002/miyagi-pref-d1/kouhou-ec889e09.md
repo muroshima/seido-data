@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.miyagi.jp/soshiki/kifuku/kouhou.html
 source: miyagi-pref-d1
 source_id: kouhou-ec889e09
-source_updated: null
+source_updated: '2016-05-31'
 license: 不明
 attribution: 宮城県「宮城県 補助金・助成金」を加工して作成
 content_sha256: ea9805a502593765c2926517c9d7e2dfd8e2ed11b6bb0d6bc409f86858c9a2ff

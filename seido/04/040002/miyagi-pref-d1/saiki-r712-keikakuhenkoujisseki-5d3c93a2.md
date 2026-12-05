@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.miyagi.jp/soshiki/chukisi/saiki-r712-keikakuhenkoujisseki.html
 source: miyagi-pref-d1
 source_id: saiki-r712-keikakuhenkoujisseki-5d3c93a2
-source_updated: null
+source_updated: '2026-05-20'
 license: 不明
 attribution: 宮城県「宮城県 補助金・助成金」を加工して作成
 content_sha256: 63890534c8ad5242660a20220ff29a2cc7f2b32d733b77acbb1612240c760f80

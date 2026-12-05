@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nakagawa.lg.jp/soshiki/16/jutakukaisyukoujihojo.html
 source: nakagawa-40-d2
 source_id: jutakukaisyukoujihojo-54bf56ad
-source_updated: null
+source_updated: '2026-11-30'
 license: 不明
 attribution: 那珂川市「那珂川市 住宅改修工事費補助金制度（補助金の残りは12件分です）」を加工して作成
 content_sha256: 2b88058072fadf3134ec1dfe6cd421e0a7c1e149a61f5367449f54142dbbebc7

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.shichinohe.lg.jp/kurashi/iryou/shien/haikai.html
 source: shichinohe-d5
 source_id: haikai-142b125e
-source_updated: null
+source_updated: '2025-03-19'
 license: 不明
 attribution: 七戸町「七戸町 支援・助成」を加工して作成
 content_sha256: b13d2acd0c07820dca55fcd5e19b16fe8f2bb290952a72bd699d8cf281d18949

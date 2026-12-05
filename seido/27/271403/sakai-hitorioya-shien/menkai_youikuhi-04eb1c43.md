@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: f819c58f9b3fe8e2851232744a154b123ec86682f819bca5ff6dd55e68277055
-facts_sha256: f8d1ea8f61de35f82a9d8192bc8738e8eab0508eb31a50018ebf1da77bca5819
+facts_sha256: f819c58f9b3fe8e2851232744a154b123ec86682f819bca5ff6dd55e68277055
 ---
 
 # 親子交流（面会交流）・養育費
@@ -19,7 +19,7 @@ facts_sha256: f8d1ea8f61de35f82a9d8192bc8738e8eab0508eb31a50018ebf1da77bca5819
 
 ## 支援内容
 
-親子交流・養育費の取り決めを推奨
+親子交流・養育費の取り決めを支援
 
 ## 期間
 
@@ -27,7 +27,7 @@ facts_sha256: f8d1ea8f61de35f82a9d8192bc8738e8eab0508eb31a50018ebf1da77bca5819
 
 ## 利用方法
 
-父母が話し合い、合意できない場合は家庭裁判所で取り決め
+父母が話し合い、話し合いがまとまらない場合は家庭裁判所で取り決め
 
 ## 問い合わせ
 

@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: f3b00f028883dbe82c12196c2964506cb47d7ca51b95e4ccd8a25e4a303ef13d
-facts_sha256: 642f0f37a9bed7c6d2851f921415ea3b9921f25a44348da3d8986ea5ded79727
+facts_sha256: f3b00f028883dbe82c12196c2964506cb47d7ca51b95e4ccd8a25e4a303ef13d
 ---
 
 # 児童扶養手当
@@ -19,11 +19,11 @@ facts_sha256: 642f0f37a9bed7c6d2851f921415ea3b9921f25a44348da3d8986ea5ded79727
 
 ## 対象者
 
-児童扶養手当を受給している方
+児童が18歳未満で、扶養義務者（父、母、養育者）が所得制限以内で、児童の生活を支えることになっている者
 
 ## 支援内容
 
-児童扶養手当の支給
+月額10,000円（※1）
 
 ## 期間
 

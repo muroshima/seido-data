@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kofu.yamanashi.jp/jidoikuse/kenko/kosodate/hitori/jido.html
 source: kofu-d1
 source_id: jido-a5d9c5aa
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 甲府市「甲府市 手当や医療費助成など」を加工して作成
 content_sha256: 4d9754a68c6dad9c1cab769721dfb5f988f802b947f2bb6078ffb3b1b9918dfb

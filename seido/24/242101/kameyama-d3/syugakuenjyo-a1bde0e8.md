@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kameyama.mie.jp/kyouiku/article/2014112307337/syugakuenjyo.html
 source: kameyama-d3
 source_id: syugakuenjyo-a1bde0e8
-source_updated: null
+source_updated: '2026-06-03'
 license: 不明
 attribution: 亀山市「亀山市 手当・助成」を加工して作成
 content_sha256: 64bedb3c6615e3591e9164a556ba66ba7fb1bc6cb92ba58e9ea0654bb0b6df40

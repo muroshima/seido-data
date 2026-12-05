@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kameyama.mie.jp/kyouiku/article/2014112309942/enkyori.html
 source: kameyama-d3
 source_id: enkyori-37eb3858
-source_updated: null
+source_updated: '2026-03-31'
 license: 不明
 attribution: 亀山市「亀山市 手当・助成」を加工して作成
 content_sha256: dc8381ad07ee0b90a723830858f456518ef5598bb60f900e41d51544ff6030cf

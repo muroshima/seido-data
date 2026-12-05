@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 阿蘇市「阿蘇市 障害者への医療費の助成」を加工して作成
 content_sha256: 4bff8fe0439abf1424b9cdc8173426a4882e72aa481c521fb88ff2898fb9808b
-facts_sha256: d62cd4a5d441532bd97209b5e350d1a72e55c2ecaaf4d1850356aba51976a524
+facts_sha256: 4bff8fe0439abf1424b9cdc8173426a4882e72aa481c521fb88ff2898fb9808b
 ---
 
 # 市役所庁舎のフロアガイド
@@ -19,4 +19,4 @@ facts_sha256: d62cd4a5d441532bd97209b5e350d1a72e55c2ecaaf4d1850356aba51976a524
 
 ## 問い合わせ
 
-市役所・支所位置図・フロアガイド・業務窓口案内・電話番号を掲載。各支所のPDF案内あり。
+市役所・支所位置図・フロアガイド・業務窓口案内・各課電話番号を掲載。PDFファイルで確認可能。

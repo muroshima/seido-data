@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ichikikushikino.lg.jp/kodomo2/kenko/kenko/chiryo/chiryo.html
 source: ichikikushikino-d1
 source_id: chiryo-e2e2ae0f
-source_updated: null
+source_updated: '2026-09-03'
 license: 不明
 attribution: いちき串木野市「いちき串木野市 特定不妊治療費助成事業」を加工して作成
 content_sha256: f1bc4057976c76b4221356a64a5a9a85d9c431c66e954be6df2addbb56f9f277

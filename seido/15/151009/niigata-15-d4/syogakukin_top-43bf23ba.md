@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/kosodate/gakko/school_jyosei/syogakukin_top.html
 source: niigata-15-d4
 source_id: syogakukin_top-43bf23ba
-source_updated: null
+source_updated: '2026-11-20'
 license: 不明
 attribution: 新潟市「新潟市 学校教育の助成・補助金」を加工して作成
 content_sha256: e770bca7a64573a925afd596a8ab884e7ab0528bb9511f9271fabafe5cbe84cf

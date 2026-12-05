@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/kosodate/gakko/school_jyosei/otoiawase.html
 source: niigata-15-d4
 source_id: otoiawase-1b3ca0d1
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 新潟市「新潟市 学校教育の助成・補助金」を加工して作成
 content_sha256: 6ab4f19f364b804d2d5edbc27be89be726b5c06cbc861230fae828df115164b3

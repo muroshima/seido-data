@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/iryo/shofuku/iryou/ikuseikouseikousin2.html
 source: niigata-15-d3
 source_id: ikuseikouseikousin2-eee3f8f2
-source_updated: null
+source_updated: '2026-10-20'
 license: 不明
 attribution: 新潟市「新潟市 障がい者への医療費助成」を加工して作成
 content_sha256: dddac21e17e5435f7f0feba3474a62e6e337585e4560ed1d611dde5b6fe3444c

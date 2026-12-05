@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/iryo/shofuku/iryou/jiritusien.html
 source: niigata-15-d3
 source_id: jiritusien-3d972711
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 新潟市「新潟市 障がい者への医療費助成」を加工して作成
 content_sha256: df529513022b4c70b7d97f069b15ac47b357db8f6719441eea257bc3bf56137f

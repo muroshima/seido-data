@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/iryo/shofuku/iryou/mrs2.html
 source: niigata-15-d3
 source_id: mrs2-3b50dd1c
-source_updated: null
+source_updated: '2026-10-20'
 license: 不明
 attribution: 新潟市「新潟市 障がい者への医療費助成」を加工して作成
 content_sha256: 7dbad51895abaca61a8d28e9b732a712d7b98ad386956f69317537b8b00bd5d2

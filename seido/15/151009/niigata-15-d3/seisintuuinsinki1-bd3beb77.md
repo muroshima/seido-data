@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/iryo/shofuku/iryou/seisintuuinsinki1.html
 source: niigata-15-d3
 source_id: seisintuuinsinki1-bd3beb77
-source_updated: null
+source_updated: '2026-10-20'
 license: 不明
 attribution: 新潟市「新潟市 障がい者への医療費助成」を加工して作成
 content_sha256: 856d028ef0883281d96bccdfdd63ec0756ee048d02c4ea2744963af053e34c2f

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/iryo/shofuku/iryou/kosei2.html
 source: niigata-15-d3
 source_id: kosei2-a5f591ca
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 新潟市「新潟市 障がい者への医療費助成」を加工して作成
 content_sha256: 51b361702d98060c7860253e89bb570a39d8101335e27f2299914e7ad946a05a

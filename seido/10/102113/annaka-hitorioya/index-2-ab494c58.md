@@ -6,7 +6,7 @@ support: null
 url: https://www.city.annaka.lg.jp/life/3/19/83/index-2.html
 source: annaka-hitorioya
 source_id: index-2-ab494c58
-source_updated: null
+source_updated: '2026-09-02'
 license: 許可なく使用・複製・転載・改変を禁止
 attribution: 安中市「安中市 ひとり親」を加工して作成
 content_sha256: 6793bc19fd14c2503415a981a1690cf780a5a60829f1e7c006e9535d4e9f0e5d

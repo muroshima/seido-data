@@ -6,7 +6,7 @@ support: null
 url: https://www.city.oita.oita.jp/o097/kosodate/nyuyouji.html
 source: oita-44-d5
 source_id: nyuyouji-f52edfb1
-source_updated: null
+source_updated: '2026-06-17'
 license: 不明
 attribution: 大分市「大分市 出産・育児に関する給付の手続き」を加工して作成
 content_sha256: 899e3ad152ca0b5fa837805d23f925071dc8e649d8b5e7e560c0c6263557e7f7

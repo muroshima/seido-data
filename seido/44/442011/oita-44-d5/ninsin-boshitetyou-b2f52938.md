@@ -6,7 +6,7 @@ support: null
 url: https://www.city.oita.oita.jp/o097/kosodate/ninsin-boshitetyou.html
 source: oita-44-d5
 source_id: ninsin-boshitetyou-b2f52938
-source_updated: null
+source_updated: '2026-09-24'
 license: 不明
 attribution: 大分市「大分市 出産・育児に関する給付の手続き」を加工して作成
 content_sha256: 52cdfc4f56cfd23d9839e865eb6aca5c4e21e26551cfc64bbcd1a858a7f0d017

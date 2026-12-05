@@ -6,7 +6,7 @@ support: null
 url: https://www.city.oita.oita.jp/o097/kosodate/tennyu-boshi.html
 source: oita-44-d5
 source_id: tennyu-boshi-047fcf44
-source_updated: null
+source_updated: '2026-06-04'
 license: 不明
 attribution: 大分市「大分市 出産・育児に関する給付の手続き」を加工して作成
 content_sha256: fb624879910fbb570fabd1e7f175e8d4da1ff7205b23604f539111158d61a6ea

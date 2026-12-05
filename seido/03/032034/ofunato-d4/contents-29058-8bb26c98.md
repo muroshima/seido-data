@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ofunato.iwate.jp/archive/contents-29058
 source: ofunato-d4
 source_id: contents-29058-8bb26c98
-source_updated: null
+source_updated: '2024-04-04'
 license: 不明
 attribution: 大船渡市「大船渡市 飲用水等給水施設整備費補助金」を加工して作成
 content_sha256: 04df62be5d02cf2eae404054432c6fc17a9de3e948ab501661e20918aa94c977

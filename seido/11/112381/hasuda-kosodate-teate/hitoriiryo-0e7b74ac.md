@@ -6,7 +6,7 @@ support: null
 url: https://www.city.hasuda.saitama.jp/kodomo/kosodate/teate/hitorioya/hitoriiryo.html
 source: hasuda-kosodate-teate
 source_id: hitoriiryo-0e7b74ac
-source_updated: null
+source_updated: '2025-01-06'
 license: 権利者の許可なく複製・転用・販売等の二次利用を禁止
 attribution: 蓮田市「蓮田市 手当・助成（子育て）」を加工して作成
 content_sha256: 426730b1c8a291c7a281fc817332cd15b6c87bdaa0197b73f4ad2e012d125f4f

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.hasuda.saitama.jp/kodomo/kosodate/teate/ikusei.html
 source: hasuda-kosodate-teate
 source_id: ikusei-c70e377f
-source_updated: null
+source_updated: '2024-11-27'
 license: 権利者の許可なく複製・転用・販売等の二次利用を禁止
 attribution: 蓮田市「蓮田市 手当・助成（子育て）」を加工して作成
 content_sha256: c232cdeaa04762af0a28348ee14ed52d8f57656f163577b328cdd66f4c87cd0b

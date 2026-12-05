@@ -6,7 +6,7 @@ support: null
 url: https://www.kawauchimura.jp/search.php?keyword=%E8%A3%9C%E5%8A%A9%E9%87%91
 source: kawauchimura-d1
 source_id: search-63c1f9fd
-source_updated: null
+source_updated: '2024-11-14'
 license: 不明
 attribution: '川内村「川内村 #補助金」を加工して作成'
 content_sha256: c91c28652f28d10ffbb0b282c0c755bd26c08aec4926f5bab7b9e5a156f6cf9a

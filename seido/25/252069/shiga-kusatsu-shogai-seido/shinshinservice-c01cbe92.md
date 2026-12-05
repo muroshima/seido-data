@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kusatsu.shiga.jp/fukushikenko/shogaisha/seido/shinshinservice.html
 source: shiga-kusatsu-shogai-seido
 source_id: shinshinservice-c01cbe92
-source_updated: null
+source_updated: '2013-10-01'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 障害福祉制度」を加工して作成
 content_sha256: 8fbd88baffa7da9d3530457b9d42591b6593fae55d336a997c5cb3a065fb2c48

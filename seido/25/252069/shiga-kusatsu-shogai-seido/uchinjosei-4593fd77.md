@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kusatsu.shiga.jp/fukushikenko/shogaisha/seido/uchinjosei.html
 source: shiga-kusatsu-shogai-seido
 source_id: uchinjosei-4593fd77
-source_updated: null
+source_updated: '2013-10-01'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 障害福祉制度」を加工して作成
 content_sha256: 699cb1aa15487e12ed9834854650c30cfbc4672c5d575f4bac4b6333c9e63964

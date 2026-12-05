@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kusatsu.shiga.jp/fukushikenko/shogaisha/seido/youshiitiran.html
 source: shiga-kusatsu-shogai-seido
 source_id: youshiitiran-5618f3e5
-source_updated: null
+source_updated: '2026-07-03'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 障害福祉制度」を加工して作成
 content_sha256: f857935f1ca1624b1cbebc3a31a0a7bb965580d39e04dd8b26c80fc720483661

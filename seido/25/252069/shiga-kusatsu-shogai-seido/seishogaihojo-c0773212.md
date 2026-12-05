@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kusatsu.shiga.jp/fukushikenko/shogaisha/seido/seishogaihojo.html
 source: shiga-kusatsu-shogai-seido
 source_id: seishogaihojo-c0773212
-source_updated: null
+source_updated: '2026-11-20'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 障害福祉制度」を加工して作成
 content_sha256: e05bb59f872103b698f55ab1009be12665f8aac46b35887633a7e095a664ec80

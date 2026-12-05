@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kusatsu.shiga.jp/fukushikenko/shogaisha/seido/tebiki.html
 source: shiga-kusatsu-shogai-seido
 source_id: tebiki-c518b3c7
-source_updated: null
+source_updated: '2026-08-01'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 障害福祉制度」を加工して作成
 content_sha256: 112c5b552d811ab83af40c9f445e0e7d7172914a51f8f3d67e9cc1a3b9068001

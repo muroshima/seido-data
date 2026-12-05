@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kusatsu.shiga.jp/fukushikenko/shogaisha/seido/sippeiitirann.html
 source: shiga-kusatsu-shogai-seido
 source_id: sippeiitirann-efaeaa2a
-source_updated: null
+source_updated: '2024-05-09'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 障害福祉制度」を加工して作成
 content_sha256: e506d2656ed630d1211b8b10941188c02d84649f5a9a3fdab968ea46fe8a73b7

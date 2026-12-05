@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kusatsu.shiga.jp/kosodate/teatejosei/teate/tokubetsujidofuyo.html
 source: shiga-kusatsu-shogai-seido
 source_id: tokubetsujidofuyo-1c26fdc3
-source_updated: null
+source_updated: '2026-07-22'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 障害福祉制度」を加工して作成
 content_sha256: 885d43a3e8f281b1ffa2a44d9e858eea10d62835c5f7037e5e6a06e25cba0de0

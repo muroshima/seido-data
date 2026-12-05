@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kusatsu.shiga.jp/fukushikenko/shogaisha/seido/kofuyoko.html
 source: shiga-kusatsu-shogai-seido
 source_id: kofuyoko-e1057bb7
-source_updated: null
+source_updated: '2019-03-05'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 障害福祉制度」を加工して作成
 content_sha256: d3a9745abab3445f66926db1a16ef162cc5b6578dc5641dc4510377fc6314d8f

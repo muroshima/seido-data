@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kusatsu.shiga.jp/fukushikenko/shogaisha/seido/shogaikinkyutuho.html
 source: shiga-kusatsu-shogai-seido
 source_id: shogaikinkyutuho-e2bf887c
-source_updated: null
+source_updated: '2019-03-01'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 障害福祉制度」を加工して作成
 content_sha256: d2177be0491b15882d0e9c6f88c44094c9a0237d54b713c8deca3abea09d978b

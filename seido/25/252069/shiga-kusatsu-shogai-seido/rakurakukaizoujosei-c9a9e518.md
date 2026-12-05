@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kusatsu.shiga.jp/fukushikenko/koreisha/service/rakurakukaizoujosei.html
 source: shiga-kusatsu-shogai-seido
 source_id: rakurakukaizoujosei-c9a9e518
-source_updated: null
+source_updated: '2024-12-23'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 障害福祉制度」を加工して作成
 content_sha256: 4179eb4901d92d7515d5a941bf8ab8c41908c454f4b0bb12145ad4d5545449fa

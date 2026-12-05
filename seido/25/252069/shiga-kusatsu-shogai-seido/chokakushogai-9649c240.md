@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kusatsu.shiga.jp/fukushikenko/shogaisha/seido/chokakushogai.html
 source: shiga-kusatsu-shogai-seido
 source_id: chokakushogai-9649c240
-source_updated: null
+source_updated: '2026-09-02'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 障害福祉制度」を加工して作成
 content_sha256: c9b898c0c95aa0f7da06e00c2b8738e361a41a5d81ea371a17865334d41dd997

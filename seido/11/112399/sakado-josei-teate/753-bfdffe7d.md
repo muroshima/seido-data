@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sakado.lg.jp/soshiki/20/753.html
 source: sakado-josei-teate
 source_id: 753-bfdffe7d
-source_updated: null
+source_updated: '2026-07-01'
 license: 市の許可なく無断使用・複製・転載・改変を禁止
 attribution: 坂戸市「坂戸市 助成・手当て」を加工して作成
 content_sha256: 8175340353eb046470885a3671c1554c8ebe50a0174f486deca496afec7e8794

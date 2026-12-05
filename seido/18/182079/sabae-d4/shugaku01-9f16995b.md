@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kosodate_kyoiku/gakko_kyoiku/shienseido/shugaku01.html
 source: sabae-d4
 source_id: shugaku01-9f16995b
-source_updated: null
+source_updated: '2021-12-01'
 license: 不明
 attribution: 鯖江市「鯖江市 支援制度」を加工して作成
 content_sha256: d410775a9a478023205db461bda482ad9905a99b534d17d6a8ddd49b3b700c5f

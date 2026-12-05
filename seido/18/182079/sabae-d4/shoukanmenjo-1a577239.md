@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kosodate_kyoiku/gakko_kyoiku/shienseido/shogakukintaiyosedo/shoukanmenjo.html
 source: sabae-d4
 source_id: shoukanmenjo-1a577239
-source_updated: null
+source_updated: '2026-08-31'
 license: 不明
 attribution: 鯖江市「鯖江市 支援制度」を加工して作成
 content_sha256: 2bb5a2b984dae46cc131bc35d38af982b2c1d091785f50b74cb3e49dfbb3c974

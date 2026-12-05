@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kosodate_kyoiku/gakko_kyoiku/shienseido/shogakukintaiyosedo/shogakuseido.html
 source: sabae-d4
 source_id: shogakuseido-8ba51438
-source_updated: null
+source_updated: '2025-08-15'
 license: 不明
 attribution: 鯖江市「鯖江市 支援制度」を加工して作成
 content_sha256: effaeb1fa5fc91e840aa9e937dea289fa73397f8a81011b881815c678f67d9bb

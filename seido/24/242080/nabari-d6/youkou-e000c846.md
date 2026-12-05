@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nabari.lg.jp/s037/100/010/240/youkou.html
 source: nabari-d6
 source_id: youkou-e000c846
-source_updated: null
+source_updated: '2023-12-15'
 license: 不明
 attribution: 名張市「名張市 創業・事業承継に関する支援制度について」を加工して作成
 content_sha256: 0709fe63e48415848df0883ee11ab173532b6b3622bea8c543375815cd40a508

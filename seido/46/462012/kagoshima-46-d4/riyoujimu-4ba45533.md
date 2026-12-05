@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kagoshima.lg.jp/soumu/ict/mynumber/riyoujimu.html
 source: kagoshima-46-d4
 source_id: riyoujimu-4ba45533
-source_updated: null
+source_updated: '2020-12-18'
 license: 不明
 attribution: 鹿児島市「鹿児島市 母子・父子家庭等医療費助成制度」を加工して作成
 content_sha256: 1a71c6b12d5fea8dd2d1f5ccaeeb4836bea5bc3974d6ed1a0b943414df1323f6

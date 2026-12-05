@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kagoshima.lg.jp/kosodate/kodomofuku/kosodate/kosodate/teate/iryo/doisho.html
 source: kagoshima-46-d4
 source_id: doisho-f0d82afd
-source_updated: null
+source_updated: '2021-04-01'
 license: 不明
 attribution: 鹿児島市「鹿児島市 母子・父子家庭等医療費助成制度」を加工して作成
 content_sha256: 372e2ea07d578fbfda453f070e5d8e9560f5cb309c4bfd1803a6688a7756c02f

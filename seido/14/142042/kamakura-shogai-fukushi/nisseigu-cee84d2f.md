@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/syougaijisha/nisseigu.html
 source: kamakura-shogai-fukushi
 source_id: nisseigu-cee84d2f
-source_updated: null
+source_updated: '2026-02-13'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 障害者福祉」を加工して作成
 content_sha256: b9b006be58943537ab2990eb77fac72a29da6884f03be6893ee4ab9ee2c1633e

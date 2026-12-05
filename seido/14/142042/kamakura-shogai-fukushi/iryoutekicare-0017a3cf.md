@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/syougaijisha/iryoutekicare.html
 source: kamakura-shogai-fukushi
 source_id: iryoutekicare-0017a3cf
-source_updated: null
+source_updated: '2026-03-19'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 障害者福祉」を加工して作成
 content_sha256: 7221cd9ab476eefabeac264b931414fd5e276ee52cf9726239148d0233f58c7a

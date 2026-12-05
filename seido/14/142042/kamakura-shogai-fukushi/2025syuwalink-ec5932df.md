@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/syougaijisha/2025syuwalink.html
 source: kamakura-shogai-fukushi
 source_id: 2025syuwalink-ec5932df
-source_updated: null
+source_updated: '2025-12-15'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 障害者福祉」を加工して作成
 content_sha256: 7565477a6712e263555dced291bd4abd80e981953e84e50752c0611dbc833fc7

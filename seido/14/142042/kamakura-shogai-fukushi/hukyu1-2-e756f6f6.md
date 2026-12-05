@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/gesui/hukyu1-2.html
 source: kamakura-shogai-fukushi
 source_id: hukyu1-2-e756f6f6
-source_updated: null
+source_updated: '2026-10-14'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 障害者福祉」を加工して作成
 content_sha256: 2c39ce2a0585cea617a34181f6f109bbd9db1eee02dccedc3f132a274c3a961c

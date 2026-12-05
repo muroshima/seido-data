@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/syougaijisha/yuuryougomibukuro.html
 source: kamakura-shogai-fukushi
 source_id: yuuryougomibukuro-5642d832
-source_updated: null
+source_updated: '2026-02-13'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 障害者福祉」を加工して作成
 content_sha256: e1574fd5e817d1a5f7c9a8c62da3e007ff58b758172b2c2a0113f12a765e0949

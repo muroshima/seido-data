@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/syougaijisha/taxi-keiyaku.html
 source: kamakura-shogai-fukushi
 source_id: taxi-keiyaku-c7037481
-source_updated: null
+source_updated: '2026-05-01'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 障害者福祉」を加工して作成
 content_sha256: 45d4e54c1ef2a317bf1e9c9705260fa8529dff2c33f05d0931f30e7ce4e5f739

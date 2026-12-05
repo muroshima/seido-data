@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/syougaijisha/taxiryoukinwaribiki.html
 source: kamakura-shogai-fukushi
 source_id: taxiryoukinwaribiki-c90cb79a
-source_updated: null
+source_updated: '2026-11-09'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 障害者福祉」を加工して作成
 content_sha256: 11e18e00736cb04a54dc85d067d79efc2a939875a05bf9a0e7947d923d011993

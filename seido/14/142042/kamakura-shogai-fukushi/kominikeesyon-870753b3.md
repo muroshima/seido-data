@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/syougaijisha/kominikeesyon.html
 source: kamakura-shogai-fukushi
 source_id: kominikeesyon-870753b3
-source_updated: null
+source_updated: '2026-02-13'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 障害者福祉」を加工して作成
 content_sha256: 4f6b92373841ece444da10581e7d38b00bb07d100cf08d9630bc703fdf9166da

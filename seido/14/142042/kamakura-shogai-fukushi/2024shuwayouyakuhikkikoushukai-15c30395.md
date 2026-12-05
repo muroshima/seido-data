@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/syougaijisha/2024shuwayouyakuhikkikoushukai.html
 source: kamakura-shogai-fukushi
 source_id: 2024shuwayouyakuhikkikoushukai-15c30395
-source_updated: null
+source_updated: '2026-07-13'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 障害者福祉」を加工して作成
 content_sha256: 52fb6235d3af2a97f871ade4e7cb5ce4eec96ef6e5e54e3cdf655e54b63077a0

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/syougaijisha/zyutakukaizou.html
 source: kamakura-shogai-fukushi
 source_id: zyutakukaizou-02f37be9
-source_updated: null
+source_updated: '2026-02-13'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 障害者福祉」を加工して作成
 content_sha256: bef93d291afe8b45ef9dc831c03c20cea7acde84870b1ad0ce71a64b4e8a0457

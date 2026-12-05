@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/syougaijisha/musyoukaseikyu.html
 source: kamakura-shogai-fukushi
 source_id: musyoukaseikyu-b8c76b77
-source_updated: null
+source_updated: '2026-02-13'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 障害者福祉」を加工して作成
 content_sha256: 108e28d92bc143d6e8d0682f1603e1a036a05d65e7cdd05a253cc6a3cbaf5b89

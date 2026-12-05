@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/syougaijisha/seinennkoukenn.html
 source: kamakura-shogai-fukushi
 source_id: seinennkoukenn-cbff1d1f
-source_updated: null
+source_updated: '2026-02-13'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 障害者福祉」を加工して作成
 content_sha256: 15910974305a08ad17959f92a57fba9378b996f3c0e197d4cd9aa463b0eec7a4

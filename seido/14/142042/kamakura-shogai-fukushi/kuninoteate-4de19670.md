@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/syougaijisha/kuninoteate.html
 source: kamakura-shogai-fukushi
 source_id: kuninoteate-4de19670
-source_updated: null
+source_updated: '2026-07-29'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 障害者福祉」を加工して作成
 content_sha256: bf55097484a7ad0aa088b89ca4da54ff06031dcffcf58b99727641d14d064a13

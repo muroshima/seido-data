@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/syougaijisha/soudan-shitei.html
 source: kamakura-shogai-fukushi
 source_id: soudan-shitei-c6696c76
-source_updated: null
+source_updated: '2026-11-09'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 障害者福祉」を加工して作成
 content_sha256: d60d14e4f9427ed856d5e0b5dd1521b3458b57b97d14314091d8f58ff9d961d3

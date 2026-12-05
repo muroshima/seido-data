@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/shiminzei/zeimokubetsu/01000053kojinjuuminzei-shotokukoujo.html
 source: kamakura-shogai-fukushi
 source_id: 01000053kojinjuuminzei-shotokukoujo-9153d965
-source_updated: null
+source_updated: '2026-02-13'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 障害者福祉」を加工して作成
 content_sha256: ab7578686c5374c383439b6775280461229d344601b38b2d7d467b23e7a8f055

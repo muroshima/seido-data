@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/syougaijisha/ziritsushienseishin.html
 source: kamakura-shogai-fukushi
 source_id: ziritsushienseishin-de2695f4
-source_updated: null
+source_updated: '2026-02-13'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 障害者福祉」を加工して作成
 content_sha256: e11477c061e674bcfee5a6e052b034aa142faa82330a8fbc9d1a1b3faf33ec9f

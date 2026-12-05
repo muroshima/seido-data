@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/syougaijisha/jigyousyomoushide.html
 source: kamakura-shogai-fukushi
 source_id: jigyousyomoushide-ad50e55a
-source_updated: null
+source_updated: '2026-02-13'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 障害者福祉」を加工して作成
 content_sha256: 326f5a5f29e457c7be6bcd90e06b68b698f0264e41c4b912707e426853eab40a

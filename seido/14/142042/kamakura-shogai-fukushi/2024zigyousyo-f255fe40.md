@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/syougaijisha/2024zigyousyo.html
 source: kamakura-shogai-fukushi
 source_id: 2024zigyousyo-f255fe40
-source_updated: null
+source_updated: '2026-02-13'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 障害者福祉」を加工して作成
 content_sha256: 5ac74beac7f4ffe94176a723f35f859eaebd8fa5fa11634a2c4aa57fa87fc29d

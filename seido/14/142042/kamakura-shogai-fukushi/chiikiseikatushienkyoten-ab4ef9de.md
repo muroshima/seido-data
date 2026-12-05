@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/syougaijisha/chiikiseikatushienkyoten.html
 source: kamakura-shogai-fukushi
 source_id: chiikiseikatushienkyoten-ab4ef9de
-source_updated: null
+source_updated: '2026-08-27'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 障害者福祉」を加工して作成
 content_sha256: f3e3a4c9a2e2c267ddafca849b8c4de23092c54fe7b2d639e2b25472232e770f

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/syougaijisha/2000koyo.html
 source: kamakura-shogai-fukushi
 source_id: 2000koyo-cc9a69ab
-source_updated: null
+source_updated: '2026-10-05'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 障害者福祉」を加工して作成
 content_sha256: 1b3cae12b090d9e7aa80e3ab11111d16e7b01dd6eb457a15c6c1dd7111090d36

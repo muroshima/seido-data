@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kumano.lg.jp/prevention/?content=708
 source: kumano-d3
 source_id: prevention-5e7ab151
-source_updated: null
+source_updated: '2024-07-08'
 license: 不明
 attribution: 熊野市「熊野市 防災関連支援制度」を加工して作成
 content_sha256: c7d4e4c4f7ca9512887336b01e8ed99af032486830fa227d18299a8f433effa8

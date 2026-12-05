@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.osaka.lg.jp/o090135/kateishien/teate/tokubetsujihu.html
 source: osaka-pref-kosodate-teate
 source_id: tokubetsujihu-79650456
-source_updated: null
+source_updated: '2026-03-17'
 license: 無断転載を禁止
 attribution: 大阪府「大阪府 子育てに係る手当」を加工して作成
 content_sha256: 70afffcb81e1e54a9641bb64b463b09618b8eb51ba70bd199ee94ba9c08a1cb3

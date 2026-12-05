@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.osaka.lg.jp/o090135/kateishien/teate/jifu.html
 source: osaka-pref-kosodate-teate
 source_id: jifu-9be03c50
-source_updated: null
+source_updated: '2026-09-09'
 license: 無断転載を禁止
 attribution: 大阪府「大阪府 子育てに係る手当」を加工して作成
 content_sha256: 7a1cf37204998179c3343e435eea9b008bedf0ac6f05593e88d53e18c530b04d

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.osaka.lg.jp/o090135/kateishien/teate/teate_hyoka.html
 source: osaka-pref-kosodate-teate
 source_id: teate_hyoka-2847d096
-source_updated: null
+source_updated: '2026-03-10'
 license: 無断転載を禁止
 attribution: 大阪府「大阪府 子育てに係る手当」を加工して作成
 content_sha256: b977f5a3fa7fbbf6c5e9e6bec553d2a07f3aa02f3873a763f78622c2bce9f883

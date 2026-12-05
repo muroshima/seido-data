@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.osaka.lg.jp/o090135/kateishien/teate/jihuteatejukyuusyahe.html
 source: osaka-pref-kosodate-teate
 source_id: jihuteatejukyuusyahe-6a28b250
-source_updated: null
+source_updated: '2009-06-29'
 license: 無断転載を禁止
 attribution: 大阪府「大阪府 子育てに係る手当」を加工して作成
 content_sha256: a512b8df8fcfd54313d0e2cb7c3f39af7178dc22036f26336b258c8e15caa521

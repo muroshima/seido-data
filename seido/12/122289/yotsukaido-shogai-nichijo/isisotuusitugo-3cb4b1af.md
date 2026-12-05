@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yotsukaido.chiba.jp/kenkofukushi/shogaifukushi/nitijou-sien/ishisotsu_haken/isisotuusitugo.html
 source: yotsukaido-shogai-nichijo
 source_id: isisotuusitugo-3cb4b1af
-source_updated: null
+source_updated: '2026-07-01'
 license: 無断複製・転用を禁止（私的利用・引用を除く）
 attribution: 四街道市「四街道市 障がいのある人の日常生活を支援する制度のご案内」を加工して作成
 content_sha256: 3729f090bb04f8d1de788f319c4d85d93b6cdf855fd8f1af86d625b663f1d1d0

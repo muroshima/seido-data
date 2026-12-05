@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yotsukaido.chiba.jp/kenkofukushi/shogaifukushi/nitijou-sien/ishisotsu_haken/situgosyou.html
 source: yotsukaido-shogai-nichijo
 source_id: situgosyou-18fd4481
-source_updated: null
+source_updated: '2025-12-16'
 license: 無断複製・転用を禁止（私的利用・引用を除く）
 attribution: 四街道市「四街道市 障がいのある人の日常生活を支援する制度のご案内」を加工して作成
 content_sha256: fe6d62c27d6778c68b04bc1f4fd8a9774ec2beb72f0231350b1d6517171d7057

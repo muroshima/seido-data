@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yotsukaido.chiba.jp/kenkofukushi/shogaifukushi/nitijou-sien/yuuryoudourowaribiki.html
 source: yotsukaido-shogai-nichijo
 source_id: yuuryoudourowaribiki-ba615c8e
-source_updated: null
+source_updated: '2022-05-18'
 license: 無断複製・転用を禁止（私的利用・引用を除く）
 attribution: 四街道市「四街道市 障がいのある人の日常生活を支援する制度のご案内」を加工して作成
 content_sha256: e691e4d9176d45c3dd3e05271a534d7bcdade088794e9e9bfe56c8c3a17187cf

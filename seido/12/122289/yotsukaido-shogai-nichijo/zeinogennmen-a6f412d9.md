@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yotsukaido.chiba.jp/kenkofukushi/shogaifukushi/nitijou-sien/zeinogennmen.html
 source: yotsukaido-shogai-nichijo
 source_id: zeinogennmen-a6f412d9
-source_updated: null
+source_updated: '2011-03-31'
 license: 無断複製・転用を禁止（私的利用・引用を除く）
 attribution: 四街道市「四街道市 障がいのある人の日常生活を支援する制度のご案内」を加工して作成
 content_sha256: 10bff94dd67d633f8199c68d4c80d6f96db7e523775fe4742a1dd98e44f48e74

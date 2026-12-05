@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yotsukaido.chiba.jp/kenkofukushi/shogaifukushi/nitijou-sien/seisindennsya.html
 source: yotsukaido-shogai-nichijo
 source_id: seisindennsya-c244fc59
-source_updated: null
+source_updated: '2025-04-04'
 license: 無断複製・転用を禁止（私的利用・引用を除く）
 attribution: 四街道市「四街道市 障がいのある人の日常生活を支援する制度のご案内」を加工して作成
 content_sha256: 31f39e09122080636039e9c495f2ba6283e0835c06dfebd778aeadbe7e46b49e

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kochi.kochi.jp/soshiki/58/uketukejyoukyou.html
 source: kochi-39-d6
 source_id: uketukejyoukyou-380982f5
-source_updated: null
+source_updated: '2026-11-26'
 license: 不明
 attribution: 高知市「高知市 各補助金の受付状況」を加工して作成
 content_sha256: e1280b48082936c76997c25bd6fe8ff580272d76257c4d0b0e9a414562d1c457

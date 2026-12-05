@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takashima.lg.jp/shigoto_sangyo/sangyoshinko_shien_josei_yushi/2/5233.html
 source: takashima-jigyosha-josei
 source_id: 5233-9efeeeeb
-source_updated: null
+source_updated: '2024-12-28'
 license: 不明
 attribution: 高島市「高島市 融資・助成」を加工して作成
 content_sha256: 9dc508b12e69a47ef52fdaa7e9785eb2bf30271a1ccc17026a6790dc59c316b5

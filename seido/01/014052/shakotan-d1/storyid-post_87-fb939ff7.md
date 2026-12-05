@@ -6,7 +6,7 @@ support: null
 url: https://www.town.shakotan.lg.jp/topics/storyid-post_87.html
 source: shakotan-d1
 source_id: storyid-post_87-fb939ff7
-source_updated: null
+source_updated: '2022-04-01'
 license: 不明
 attribution: 積丹町「積丹町 結婚新生活支援事業補助金について」を加工して作成
 content_sha256: c359fd4d172780c2f94d891e94c8a2de4fa3a2340ed20c3572e6643b074e016d

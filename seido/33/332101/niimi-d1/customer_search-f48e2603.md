@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niimi.okayama.jp/akurashi/customer/customer_search
 source: niimi-d1
 source_id: customer_search-f48e2603
-source_updated: null
+source_updated: '2024-09-02'
 license: 不明
 attribution: 新見市「新見市 移住への支援制度」を加工して作成
 content_sha256: 85a51a6435157e826ef434ae15e40fbaf6aae94f3ba4f3d9d2cd9e7aaea89bd2

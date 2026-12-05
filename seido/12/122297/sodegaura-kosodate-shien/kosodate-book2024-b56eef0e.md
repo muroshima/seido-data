@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/site/happy-net/kosodate-book2024.html
 source: sodegaura-kosodate-shien
 source_id: kosodate-book2024-b56eef0e
-source_updated: null
+source_updated: '2024-09-20'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 育児支援」を加工して作成
 content_sha256: cfcef8bdcfaac8dd15c046fb1d444c6e0385463b92f552ccd213bcb37f426fae

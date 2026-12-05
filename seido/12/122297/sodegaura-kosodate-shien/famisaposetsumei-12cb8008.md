@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/site/happy-net/famisaposetsumei.html
 source: sodegaura-kosodate-shien
 source_id: famisaposetsumei-12cb8008
-source_updated: null
+source_updated: '2025-07-01'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 育児支援」を加工して作成
 content_sha256: cab9cbdbc43dbe7c48189b3820759bd2c18aff97ed7e671a7e1d96e5c43483e5

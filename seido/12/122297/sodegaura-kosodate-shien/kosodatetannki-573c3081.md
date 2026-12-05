@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/site/happy-net/kosodatetannki.html
 source: sodegaura-kosodate-shien
 source_id: kosodatetannki-573c3081
-source_updated: null
+source_updated: '2023-08-30'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 育児支援」を加工して作成
 content_sha256: 40ae2bbe4383b992d32478e0c7e1ae9b68d403fffde586a2ec7df7dbb3d57954

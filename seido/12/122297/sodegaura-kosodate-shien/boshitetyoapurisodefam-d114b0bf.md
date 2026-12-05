@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/site/happy-net/boshitetyoapurisodefam.html
 source: sodegaura-kosodate-shien
 source_id: boshitetyoapurisodefam-d114b0bf
-source_updated: null
+source_updated: '2025-09-10'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 育児支援」を加工して作成
 content_sha256: 7839db31dd11fad62b82f22dc6ada53ef50bab9b215a1150dee3f09c29f1c1d1

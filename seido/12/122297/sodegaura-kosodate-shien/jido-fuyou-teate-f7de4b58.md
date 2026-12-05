@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/site/happy-net/jido-fuyou-teate.html
 source: sodegaura-kosodate-shien
 source_id: jido-fuyou-teate-f7de4b58
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 育児支援」を加工して作成
 content_sha256: c08d2c84a09920aac9a461c45112be3f27199753cceb07f999fb45e01734d913

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/site/happy-net/jidouteater6kaisei.html
 source: sodegaura-kosodate-shien
 source_id: jidouteater6kaisei-bdad98aa
-source_updated: null
+source_updated: '2025-01-15'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 育児支援」を加工して作成
 content_sha256: a51ed362f9a10a0418f41d7d81a5c21bb62e88cf44ee7da375ea050261332a4b

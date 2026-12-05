@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/site/happy-net/hitorioyakateikyoikusyokugyokunren.html
 source: sodegaura-kosodate-shien
 source_id: hitorioyakateikyoikusyokugyokunren-e07ea7e3
-source_updated: null
+source_updated: '2025-02-10'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 育児支援」を加工して作成
 content_sha256: 05415948a87499c29051ad497e6b15c4f77da1160170855ea9c413b9e0a10816

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/site/happy-net/kosodateouen-chipass.html
 source: sodegaura-kosodate-shien
 source_id: kosodateouen-chipass-138ba713
-source_updated: null
+source_updated: '2024-04-01'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 育児支援」を加工して作成
 content_sha256: c8a151bf067694f08c13b5c42a3938df58a7bcf635efeab19399a26383361bd1

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/site/happy-net/hitorioyakateikasituke.html
 source: sodegaura-kosodate-shien
 source_id: hitorioyakateikasituke-c6b086eb
-source_updated: null
+source_updated: '2025-05-15'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 育児支援」を加工して作成
 content_sha256: e8edab4812b8973ea2c3ea02e05b2764c22ebb371d78ffc3550c768615d01b28

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.ora.gunma.jp/s022/030/010/hukushitakusi-ken.html
 source: ora-shogai-fukushi
 source_id: hukushitakusi-ken-199b4a72
-source_updated: null
+source_updated: '2026-03-03'
 license: 許可なく転載を禁止
 attribution: 邑楽町「邑楽町 障害福祉」を加工して作成
 content_sha256: 8d6e51db4e66aeba2e353874330856022091c7e8cf2c54f2241a7f20e1a1df62

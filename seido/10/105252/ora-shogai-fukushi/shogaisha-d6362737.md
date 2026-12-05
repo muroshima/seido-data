@@ -6,7 +6,7 @@ support: null
 url: https://www.town.ora.gunma.jp/s022/030/010/010/shogaisha.html
 source: ora-shogai-fukushi
 source_id: shogaisha-d6362737
-source_updated: null
+source_updated: '2024-03-28'
 license: 許可なく転載を禁止
 attribution: 邑楽町「邑楽町 障害福祉」を加工して作成
 content_sha256: 5d62adf28239ffb1ae582858d2a8d315747b0cf5997b4e0faacd1f18e480af30

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.ora.gunma.jp/s022/030/syuwagenngonokokusai.html
 source: ora-shogai-fukushi
 source_id: syuwagenngonokokusai-a7045634
-source_updated: null
+source_updated: '2024-09-03'
 license: 許可なく転載を禁止
 attribution: 邑楽町「邑楽町 障害福祉」を加工して作成
 content_sha256: f46d77674fa0eafa86bd5581fea773c6636bde1171e8e8d8c9d96c61112403b3

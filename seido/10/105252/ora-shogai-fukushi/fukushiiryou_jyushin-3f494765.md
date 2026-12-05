@@ -6,7 +6,7 @@ support: null
 url: https://www.town.ora.gunma.jp/s016/030/040/hukusi03/fukushiiryou_jyushin.html
 source: ora-shogai-fukushi
 source_id: fukushiiryou_jyushin-3f494765
-source_updated: null
+source_updated: '2026-08-01'
 license: 許可なく転載を禁止
 attribution: 邑楽町「邑楽町 障害福祉」を加工して作成
 content_sha256: 04270edd949a152e8376e7f45dfba1c197b7269436ac0c34e8953278f9779917

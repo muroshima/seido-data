@@ -6,7 +6,7 @@ support: null
 url: https://www.town.ora.gunma.jp/s022/newinfo/dehurinpikku.html
 source: ora-shogai-fukushi
 source_id: dehurinpikku-f3c727d9
-source_updated: null
+source_updated: '2025-12-12'
 license: 許可なく転載を禁止
 attribution: 邑楽町「邑楽町 障害福祉」を加工して作成
 content_sha256: 2832feb57139273024fab3e832357d51330c120f53212fb08912075bfc76f674

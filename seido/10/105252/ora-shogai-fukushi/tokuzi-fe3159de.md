@@ -6,7 +6,7 @@ support: null
 url: https://www.town.ora.gunma.jp/s025/010/010/020/tokuzi.html
 source: ora-shogai-fukushi
 source_id: tokuzi-fe3159de
-source_updated: null
+source_updated: '2026-04-01'
 license: 許可なく転載を禁止
 attribution: 邑楽町「邑楽町 障害福祉」を加工して作成
 content_sha256: 06a504715f0bb48ea648fe4f7580ea6449e77e9c426965a6440abeddaaf27660

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.ora.gunma.jp/s022/030/010/shogai_buppin.html
 source: ora-shogai-fukushi
 source_id: shogai_buppin-59d4e002
-source_updated: null
+source_updated: '2021-11-19'
 license: 許可なく転載を禁止
 attribution: 邑楽町「邑楽町 障害福祉」を加工して作成
 content_sha256: 06e257a6221b247f2f9942f0ed2ccab552952b4823e0c01cf38eb44d5d4ea947

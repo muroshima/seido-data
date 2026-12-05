@@ -6,7 +6,7 @@ support: null
 url: https://www.town.ora.gunma.jp/s022/kikannsoudannsienn.html
 source: ora-shogai-fukushi
 source_id: kikannsoudannsienn-35978751
-source_updated: null
+source_updated: '2025-12-25'
 license: 許可なく転載を禁止
 attribution: 邑楽町「邑楽町 障害福祉」を加工して作成
 content_sha256: 5ee454600ea58e44127abdbaa436413d2ecb0fa6534438dde8ca65cf2f90005d

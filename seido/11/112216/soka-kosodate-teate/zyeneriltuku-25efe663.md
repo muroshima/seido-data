@@ -6,7 +6,7 @@ support: null
 url: https://www.city.soka.saitama.jp/cont/s1601/010/010/030/zyeneriltuku.html
 source: soka-kosodate-teate
 source_id: zyeneriltuku-25efe663
-source_updated: null
+source_updated: '2025-01-30'
 license: 無断使用・転載・二次利用を禁止
 attribution: 草加市「草加市 子どもに関する手当・補助」を加工して作成
 content_sha256: 11a4af0457fa728e5cbb8f7698843dd176f17a74e88fc05625e439f11dd260ec

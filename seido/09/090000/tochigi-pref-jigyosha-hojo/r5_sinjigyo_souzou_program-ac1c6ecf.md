@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f03/startup/r5_sinjigyo_souzou_program.html
 source: tochigi-pref-jigyosha-hojo
 source_id: r5_sinjigyo_souzou_program-ac1c6ecf
-source_updated: null
+source_updated: '2023-09-01'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: 5491c728d27cab6dd8a8fda140a7df17b44fd12b3461c1033ee8c16e1f47c09a

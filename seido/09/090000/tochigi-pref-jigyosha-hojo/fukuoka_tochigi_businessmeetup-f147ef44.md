@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f03/startup/fukuoka_tochigi_businessmeetup.html
 source: tochigi-pref-jigyosha-hojo
 source_id: fukuoka_tochigi_businessmeetup-f147ef44
-source_updated: null
+source_updated: '2025-08-19'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: 72a55f6af0b03d0dfd83b807bbfc8f62df3dd2266fdc15eb26764af2b3b1e108

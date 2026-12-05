@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f02/r7_tokuteijuyoubusshi_supplier_kyojinka.html
 source: tochigi-pref-jigyosha-hojo
 source_id: r7_tokuteijuyoubusshi_supplier_kyojinka-0ac613b7
-source_updated: null
+source_updated: '2025-04-15'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: 2630013b7a79acf5d6cc7ceed62b97cbedae134db960a1053b5f342fbac50a36

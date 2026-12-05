@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f03/sinjigyoutenkai.html
 source: tochigi-pref-jigyosha-hojo
 source_id: sinjigyoutenkai-f42e44f7
-source_updated: null
+source_updated: '2023-08-14'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: 16ba177acc36d7880dc448fbde848057422546a4b5bd58099bca81881314bca7

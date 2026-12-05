@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f03/startup/r4_seikahappyoukai.html
 source: tochigi-pref-jigyosha-hojo
 source_id: r4_seikahappyoukai-bdd64edb
-source_updated: null
+source_updated: '2023-03-29'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: 766cc08e4096666b80d3251b959130739a05e0783ac2808a9651515f413dd4b6

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f01/work/shoukougyou/sesaku/r8nousyoukoufand_koubo2.html
 source: tochigi-pref-jigyosha-hojo
 source_id: r8nousyoukoufand_koubo2-85a45bf2
-source_updated: null
+source_updated: '2026-09-03'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: dfe5c7571ef6b73bdc9139f19ddf19a74cdf0af5f27252e1940bfcf38ef6f96c

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f01/work/shoukougyou/sesaku/2023_greenhojo_boshuu.html
 source: tochigi-pref-jigyosha-hojo
 source_id: 2023_greenhojo_boshuu-2bb74c62
-source_updated: null
+source_updated: '2026-05-01'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: 9391ca690e9365bdd6e3300bfb518a6d06d580952130eca7f34694dd3c738e7a

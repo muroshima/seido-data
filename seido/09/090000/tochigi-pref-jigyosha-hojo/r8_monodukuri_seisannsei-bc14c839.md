@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f02/r8_monodukuri_seisannsei.html
 source: tochigi-pref-jigyosha-hojo
 source_id: r8_monodukuri_seisannsei-bc14c839
-source_updated: null
+source_updated: '2026-04-15'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: 029005ae6aae7752c4cf68ea79ee230984b66826f0e642b28023211b25f677b6

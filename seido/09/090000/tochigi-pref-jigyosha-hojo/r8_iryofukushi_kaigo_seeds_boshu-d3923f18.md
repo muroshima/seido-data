@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f02/r8_iryofukushi_kaigo_seeds_boshu.html
 source: tochigi-pref-jigyosha-hojo
 source_id: r8_iryofukushi_kaigo_seeds_boshu-d3923f18
-source_updated: null
+source_updated: '2026-07-14'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: 41f52f3636574c5a8c01ecdf49c9445b90c4cfeb4e95d4b085657e5781f9a973

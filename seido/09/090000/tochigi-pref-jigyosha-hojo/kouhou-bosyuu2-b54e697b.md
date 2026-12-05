@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f02/r8_monodukuri_gizyutsukyouka/kouhou-bosyuu2.html
 source: tochigi-pref-jigyosha-hojo
 source_id: kouhou-bosyuu2-b54e697b
-source_updated: null
+source_updated: '2026-06-08'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: 27bfa859f4b058fd8e652c2b0ff6f5c8783a85e331fd9b775e3d190f631266c7

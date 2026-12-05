@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f03/bcp/tikubetu.html
 source: tochigi-pref-jigyosha-hojo
 source_id: tikubetu-4337b7e0
-source_updated: null
+source_updated: '2025-10-22'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: 233bb5aafdad0898ed2bd414d3484d9915d46071e5ac7dcd65e29869ba43299c

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f01/chihokyotenkyouka.html
 source: tochigi-pref-jigyosha-hojo
 source_id: chihokyotenkyouka-959c06c9
-source_updated: null
+source_updated: '2026-11-04'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: b63f3e3860421f7b875326e55367081822d0309debdd712dfa3a52834c79a4b5

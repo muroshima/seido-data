@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f03/startup/r5_sgp.html
 source: tochigi-pref-jigyosha-hojo
 source_id: r5_sgp-54c61f3e
-source_updated: null
+source_updated: '2023-07-25'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: 423b979a5f34c98c1c8357fd6693df112c28f57b72e0b8db2ad7705e641b90f8

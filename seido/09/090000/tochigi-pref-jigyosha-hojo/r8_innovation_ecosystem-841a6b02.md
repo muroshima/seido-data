@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f02/r8_innovation_ecosystem.html
 source: tochigi-pref-jigyosha-hojo
 source_id: r8_innovation_ecosystem-841a6b02
-source_updated: null
+source_updated: '2025-08-18'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: 9d811e3659af2342fede7a974bc88f315a30fee640d4a5ec51692d85f55b0bd4

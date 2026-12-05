@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f03/carbonneutral/r5_startup_seikahoukokukai.html
 source: tochigi-pref-jigyosha-hojo
 source_id: r5_startup_seikahoukokukai-8f2fa60b
-source_updated: null
+source_updated: '2024-04-04'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: af8a791995884945c2b93fd6e15a16b75b7c03db91b477ced5e1c2372c9fb41a

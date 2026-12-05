@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f03/work/shoukougyou/yuushi/risihokyu.html
 source: tochigi-pref-jigyosha-hojo
 source_id: risihokyu-b632f676
-source_updated: null
+source_updated: '2026-06-24'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: ff822b222471bea675366dc194678b2fab884a1b87d38db85c8d60d7d388808b

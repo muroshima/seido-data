@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f03/startup/r7_su_reversepitch.html
 source: tochigi-pref-jigyosha-hojo
 source_id: r7_su_reversepitch-8601dae5
-source_updated: null
+source_updated: '2025-04-21'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: 76cb3c3834e569656399b6f725137b14550a849e261af496c81b9f319bec3409

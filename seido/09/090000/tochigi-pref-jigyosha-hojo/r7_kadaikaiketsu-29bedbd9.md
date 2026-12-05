@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f03/startup/r7_kadaikaiketsu.html
 source: tochigi-pref-jigyosha-hojo
 source_id: r7_kadaikaiketsu-29bedbd9
-source_updated: null
+source_updated: '2025-08-28'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: aa54a8ac8b0a88243164ac088420d02de87d8d59dbd268e9bb4a33f6cec56d5c

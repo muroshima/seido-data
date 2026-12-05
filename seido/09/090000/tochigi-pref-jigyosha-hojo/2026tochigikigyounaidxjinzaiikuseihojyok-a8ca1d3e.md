@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f01/2026tochigikigyounaidxjinzaiikuseihojyokin.html
 source: tochigi-pref-jigyosha-hojo
 source_id: 2026tochigikigyounaidxjinzaiikuseihojyok-a8ca1d3e
-source_updated: null
+source_updated: '2026-10-02'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: 4bb5be0ef2107545cdc6055a087135fa2cfaa58906221257b768ae071892c2cb

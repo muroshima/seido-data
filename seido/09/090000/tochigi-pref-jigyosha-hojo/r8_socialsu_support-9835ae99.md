@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f03/startup/r8_socialsu_support.html
 source: tochigi-pref-jigyosha-hojo
 source_id: r8_socialsu_support-9835ae99
-source_updated: null
+source_updated: '2026-10-13'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: 92b72cf582a242f640d35ccdeb933b9666d84a73072ad063c96481d40e3ad7c5

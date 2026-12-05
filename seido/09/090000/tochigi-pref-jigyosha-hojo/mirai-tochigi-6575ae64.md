@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f01/mirai-tochigi.html
 source: tochigi-pref-jigyosha-hojo
 source_id: mirai-tochigi-6575ae64
-source_updated: null
+source_updated: '2024-06-27'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: afa6eb23b6507ff7a4b1b4d8b0b84853be6eabdd94a9228eba5ae6110ee04a45

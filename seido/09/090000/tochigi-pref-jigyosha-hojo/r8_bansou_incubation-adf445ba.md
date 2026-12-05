@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f03/startup/r8_bansou_incubation.html
 source: tochigi-pref-jigyosha-hojo
 source_id: r8_bansou_incubation-adf445ba
-source_updated: null
+source_updated: '2026-06-03'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: 974ffa5b1e554d50a5969587c65a6e8404dd47130e3c432dc577aee36463c5e9

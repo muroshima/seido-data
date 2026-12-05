@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f03/startup/startup_growth.html
 source: tochigi-pref-jigyosha-hojo
 source_id: startup_growth-ee8a5d29
-source_updated: null
+source_updated: '2024-08-20'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: 5183fa6163191f1c09a1c25671113087f66140f165cab5098d72d96dccfde1cd

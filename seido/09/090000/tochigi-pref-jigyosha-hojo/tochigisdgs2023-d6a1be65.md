@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f01/work/shoukougyou/sesaku/tochigisdgs2023.html
 source: tochigi-pref-jigyosha-hojo
 source_id: tochigisdgs2023-d6a1be65
-source_updated: null
+source_updated: '2026-08-19'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: bb34782ef9242ae43f5d174bbb4cfb93cd202a9877c73ec9c92e741265ac598f

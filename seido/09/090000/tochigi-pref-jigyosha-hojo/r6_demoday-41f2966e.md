@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f03/startup/r6_demoday.html
 source: tochigi-pref-jigyosha-hojo
 source_id: r6_demoday-41f2966e
-source_updated: null
+source_updated: '2025-01-22'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: 5c8145677d9e36df8c088e3bd19f693e4bdea52a44dd360fa74187b486dc8dac

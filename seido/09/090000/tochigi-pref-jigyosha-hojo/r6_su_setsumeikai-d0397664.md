@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f03/startup/r6_su_setsumeikai.html
 source: tochigi-pref-jigyosha-hojo
 source_id: r6_su_setsumeikai-d0397664
-source_updated: null
+source_updated: '2025-06-12'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: 7f0c6e2532a56817cacc66ec8cd884bfd19195c91cbc0035f64acc91e1232c9d

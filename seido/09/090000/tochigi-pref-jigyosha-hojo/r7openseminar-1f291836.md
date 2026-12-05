@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f03/service/r7openseminar.html
 source: tochigi-pref-jigyosha-hojo
 source_id: r7openseminar-1f291836
-source_updated: null
+source_updated: '2025-07-31'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: 5158e7c08f8cde7e48d2a454513ed32ff0ce6c30f3f18fd0ebace1883fd9078f

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f02/work/shoukougyou/sesaku/yakushinproject_top.html
 source: tochigi-pref-jigyosha-hojo
 source_id: yakushinproject_top-60377dbc
-source_updated: null
+source_updated: '2026-10-01'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
 content_sha256: 01d2bd3da60e2c2e00196df9914c1baa91620de3634fb6d84fd3d5198114579c

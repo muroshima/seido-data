@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/machizukuri/doro_koen_kenchiku/josetsuki_hojokin.html
 source: saku-d1
 source_id: josetsuki_hojokin-c3ef3d0e
-source_updated: null
+source_updated: '2024-09-05'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: 65a0fe72573d3d6d477fcd99735a02ca871568d74a5866fc419e61f9239dfd0f

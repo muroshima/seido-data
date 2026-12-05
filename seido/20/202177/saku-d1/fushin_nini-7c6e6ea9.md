@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kenko/kenshin_yobosesshu/yobosesshu/fushin_nini.html
 source: saku-d1
 source_id: fushin_nini-7c6e6ea9
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: cce9c6c889c164797c9c4c8144d01dfc3759fc96d40beab865264a10423b63ec

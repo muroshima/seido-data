@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kankyo_shizen/kankyo_kogai/ondankataisaku/hojo/buy_box_subsidy.html
 source: saku-d1
 source_id: buy_box_subsidy-90c3f5c9
-source_updated: null
+source_updated: '2026-07-24'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: e6bcae53f1b8b5bd7d54be2e61a7e299b2364fe10c7aa8806ff6b1619bfcafea

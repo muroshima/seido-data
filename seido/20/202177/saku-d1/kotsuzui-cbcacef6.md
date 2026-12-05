@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kenko/kenkozoshin/topics/kotsuzui.html
 source: saku-d1
 source_id: kotsuzui-cbcacef6
-source_updated: null
+source_updated: '2020-04-01'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: 1efe08e09942a74db41abe0962e0209f194233404419c20888e5896b79ceff74

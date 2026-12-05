@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kenko/seikatsushien_hogo/seikatsushien/seikatsukonkyusha.html
 source: saku-d1
 source_id: seikatsukonkyusha-7a6b922d
-source_updated: null
+source_updated: '2025-10-31'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: 0d3a98e0f95838cd7ef46ae3240adc4723e75cb88b1253729730afd3fa400aef

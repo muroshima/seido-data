@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kankyo_shizen/kankyo_kogai/ondankataisaku/hojo/taiyokohatsuden/taiyoukoutikudennti.html
 source: saku-d1
 source_id: taiyoukoutikudennti-10114a84
-source_updated: null
+source_updated: '2026-06-10'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: 2456054f2495262a9941e7b4bf2d074579f25de087d3c58c94d5fde5bf60845a

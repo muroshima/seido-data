@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kenko/ikiiki/ninijigyo_sonota/sakushininchishocafe.html
 source: saku-d1
 source_id: sakushininchishocafe-e03a5f22
-source_updated: null
+source_updated: '2026-04-14'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: 24ef1769840e78c82eacd4ac32ae67df3938f970118f7f2785cd56264abd0b9b

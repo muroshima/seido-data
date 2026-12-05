@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kankyo_shizen/kankyo_kogai/ondankataisaku/hojo/jisedaijyuukyuuden.html
 source: saku-d1
 source_id: jisedaijyuukyuuden-3cb1ed5c
-source_updated: null
+source_updated: '2026-07-03'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: 9baf9fd98f2e2e8878b011abcb4b5ca0e2c1bbf449ee9d237d8d566359d14c4c

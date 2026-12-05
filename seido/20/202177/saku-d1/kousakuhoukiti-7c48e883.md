@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/machizukuri/nogyo/hojyo/kousakuhoukiti.html
 source: saku-d1
 source_id: kousakuhoukiti-7c48e883
-source_updated: null
+source_updated: '2026-04-06'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: 2c0969224c57f212fb6ca747abe3d345e94f749a772d0d22d49f1b33d1724608

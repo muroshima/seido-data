@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/machizukuri/toshi_machizukuri/machizukuri/akiyakaishu.html
 source: saku-d1
 source_id: akiyakaishu-2f88cbd0
-source_updated: null
+source_updated: '2015-02-02'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: edb76ec941fd6c892db69d829e217aa161aa7e2d034b4b8321cfbcb29dff9043

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kenko/ikiiki/R8shien_menu.html
 source: saku-d1
 source_id: R8shien_menu-3baf2c28
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: c30337bff5b750b7f38dc5c2c2e1d008f80128a2eb09d88bb9944c67aa0b5425

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kurashi/tochi_jutaku/akiya/musetsudoshikichi.html
 source: saku-d1
 source_id: musetsudoshikichi-6b9bee78
-source_updated: null
+source_updated: '2026-04-21'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: f5d8cba65a4530350e2e98132da8f1ba672ee096267511160cdc5256a829b3a1

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kurashi/tochi_jutaku/jutakutou/taishinshindan.html
 source: saku-d1
 source_id: taishinshindan-395113dc
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: 1f6a51554f704ed2333df601618019740950b306752b4d9d0cd36d65327059dd

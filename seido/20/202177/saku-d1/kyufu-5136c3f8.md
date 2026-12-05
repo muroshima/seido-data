@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kurashi/zeikin_hokenryo/kokuho_nenkin_kouki/kokuho/kokuhokyuuhukankei/kyufu.html
 source: saku-d1
 source_id: kyufu-5136c3f8
-source_updated: null
+source_updated: '2026-08-01'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: 60852074c0854021f02f0883c5ee62254cfef78037b85a7c08e44ac0d504865b

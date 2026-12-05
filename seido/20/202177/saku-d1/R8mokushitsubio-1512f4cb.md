@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kankyo_shizen/kankyo_kogai/ondankataisaku/hojo/pelletstoveetc/R8mokushitsubio.html
 source: saku-d1
 source_id: R8mokushitsubio-1512f4cb
-source_updated: null
+source_updated: '2026-07-13'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: 5ef75fb61dd6a626f0b6d3c5f6f656a1e31438676b829bca27076a98067a62ee

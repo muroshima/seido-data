@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kenko/ikiiki/kaigoyobo/zyuminsyutaisa-bisu.html
 source: saku-d1
 source_id: zyuminsyutaisa-bisu-10c60fef
-source_updated: null
+source_updated: '2022-05-12'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: e1b3450d1c34128f81a2cc0c41dec8baf54f810ac4a7fe40d80259d0ec9e3126

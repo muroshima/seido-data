@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kenko/kenkozoshin/topics/apiaransu.html
 source: saku-d1
 source_id: apiaransu-84da5858
-source_updated: null
+source_updated: '2026-02-04'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: c0be496e89fbef2127d67cee4e8e9eee8c3080d96dd8d4b7a4b885351ae54671

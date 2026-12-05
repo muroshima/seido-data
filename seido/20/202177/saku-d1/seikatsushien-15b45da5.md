@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kenko/shogaishafukushi/fukushiservice/seikatsushien.html
 source: saku-d1
 source_id: seikatsushien-15b45da5
-source_updated: null
+source_updated: '2024-09-04'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: 0c0b123db2496caa68daa42a5cf441b7410843436f48149b635c684d7209b3e6

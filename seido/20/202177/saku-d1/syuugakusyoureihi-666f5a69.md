@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kyoiku/kyoiku/shochugakko/syuugakusyoureihi.html
 source: saku-d1
 source_id: syuugakusyoureihi-666f5a69
-source_updated: null
+source_updated: '2025-11-27'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: cc121b829b016f70d4bb695d8d7729b4f1bb0a0b76b9d5ec79b7561b6a068f7b

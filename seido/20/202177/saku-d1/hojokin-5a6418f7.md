@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/bunka/bunkazigyou/bunkasinkoukikin/hojokin.html
 source: saku-d1
 source_id: hojokin-5a6418f7
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: 2e6efab91a97c354be41366b776b38fcd350d7006c9ace63a51d4b8e210fa2e6

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kurashi/zeikin_hokenryo/kokuho_nenkin_kouki/kokikoreishairyo/ninngenndog_hozyo.html
 source: saku-d1
 source_id: ninngenndog_hozyo-8b319e87
-source_updated: null
+source_updated: '2026-10-26'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: b818602b17ceeab86ac0aa8ef63c5dedb9e780438ad21f1515327ef47cee1765

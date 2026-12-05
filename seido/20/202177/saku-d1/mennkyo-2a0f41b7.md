@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kankyo_shizen/dobutsu_pet/yaseidoubutu/mennkyo.html
 source: saku-d1
 source_id: mennkyo-2a0f41b7
-source_updated: null
+source_updated: '2025-07-25'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: 5f6df93f2c5264d8ec769e94ecf48ed9aa92dfe115f12cda9da2d7c78b735c24

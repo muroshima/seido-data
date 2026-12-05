@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kenko/ikiiki/ninijigyo_sonota/gps_mimamorishien.html
 source: saku-d1
 source_id: gps_mimamorishien-15ecc506
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: 0bdfae928a865ece0944009570111c622da530fde5ce121798726166746e3f9e

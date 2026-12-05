@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kyoiku/kosodate/mokuteki/teate/konotori.html
 source: saku-d1
 source_id: konotori-da46eaca
-source_updated: null
+source_updated: '2026-07-22'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: a63084e7e47c19fb848bec144dfa44a758a5aa8f821de6f6c469fba4ad94d624

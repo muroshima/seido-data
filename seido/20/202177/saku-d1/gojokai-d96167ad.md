@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/machizukuri/shokogyo/koyo_rodo/gojokai.html
 source: saku-d1
 source_id: gojokai-d96167ad
-source_updated: null
+source_updated: '2025-11-13'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: 207de8b6b8b6b79dfd182dfd97ce87e3df5dff961e6e42014240a7737486b66b

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kankyo_shizen/kankyo_kogai/ondankataisaku/hojo/evhojyokin.html
 source: saku-d1
 source_id: evhojyokin-4c7c405f
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: 11ca240d1584bfb4969cf9a6b31a96c0f427ec2c4e9ee4e90406f183eb47c2db

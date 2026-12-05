@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kyoiku/kosodate/mokuteki/teate/syokaisannkajusinnryo.html
 source: saku-d1
 source_id: syokaisannkajusinnryo-9cd9ad77
-source_updated: null
+source_updated: '2026-05-07'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: 6d4ec4973b4f5d857cad2fdf7527feafd5e1064d03a43e362f5e267600a01a24

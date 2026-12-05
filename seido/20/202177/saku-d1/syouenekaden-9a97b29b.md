@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kankyo_shizen/kankyo_kogai/ondankataisaku/hojo/syouenekaden.html
 source: saku-d1
 source_id: syouenekaden-9a97b29b
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: aa32d3daff3f30a90c9ac716c736cadb277519ff7a86403cb61bc2463a4f24c0

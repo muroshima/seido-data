@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kurashi/tochi_jutaku/jutakutou/block-hei-hojo.html
 source: saku-d1
 source_id: block-hei-hojo-cdf3ad26
-source_updated: null
+source_updated: '2025-12-01'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: 10e1418fa78fa720f069762d48a89082dd3ef6fc4574364979e39ddf2133363f

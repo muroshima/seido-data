@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kurashi/anzen_doro_kasen/kotsuanzen/herumettohojo.html
 source: saku-d1
 source_id: herumettohojo-b9de890f
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: 3a8478ad30e174977938c5f5c1010d999f0be1e963b9c523a983a6fe7cf34868

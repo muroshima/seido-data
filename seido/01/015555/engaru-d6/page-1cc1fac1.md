@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 遠軽町「遠軽町 児童手当」を加工して作成
 content_sha256: f59fde032d42f460d37e13c4b4ae7c885e39000ac1c40ff1c04bfd2cb5004d25
-facts_sha256: f942a3ed8fd2c929fdf1023f24a18e3a20d2f2f758bc302171c665d2c923f149
+facts_sha256: f59fde032d42f460d37e13c4b4ae7c885e39000ac1c40ff1c04bfd2cb5004d25
 ---
 
 # 遠軽町 児童手当

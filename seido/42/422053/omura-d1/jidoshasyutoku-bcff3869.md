@@ -6,7 +6,7 @@ support: null
 url: https://www.city.omura.nagasaki.jp/seikatsu/kenko/fukushi/shogaisha/waribiki/jidoshasyutoku.html
 source: omura-d1
 source_id: jidoshasyutoku-bcff3869
-source_updated: null
+source_updated: '2026-05-11'
 license: 不明
 attribution: 大村市「大村市 交通費の助成」を加工して作成
 content_sha256: 0d67dd1b8904a906a63c51d14e72d49b61f4f94004b04f62421a5d89aa8fa2b6

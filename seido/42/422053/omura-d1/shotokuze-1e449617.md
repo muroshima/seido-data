@@ -6,7 +6,7 @@ support: null
 url: https://www.city.omura.nagasaki.jp/seikatsu/kenko/fukushi/shogaisha/waribiki/shotokuze.html
 source: omura-d1
 source_id: shotokuze-1e449617
-source_updated: null
+source_updated: '2026-03-17'
 license: 不明
 attribution: 大村市「大村市 交通費の助成」を加工して作成
 content_sha256: 9d59c5c38d68ab0b3075af1b610d9fe7d672bdce37767e5cf56eec22f47156cf

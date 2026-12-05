@@ -6,7 +6,7 @@ support: null
 url: https://www.city.omura.nagasaki.jp/shien/kenko/fukushi/shogaisha/waribiki/jinkotoseki.html
 source: omura-d1
 source_id: jinkotoseki-2074d908
-source_updated: null
+source_updated: '2026-04-16'
 license: 不明
 attribution: 大村市「大村市 交通費の助成」を加工して作成
 content_sha256: 743c57fb7a9fa2e503636bab1c235ce61d730c1c19ec8de5e05f6e2b8eac34ef

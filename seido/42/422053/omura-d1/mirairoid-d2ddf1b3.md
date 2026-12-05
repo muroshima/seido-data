@@ -6,7 +6,7 @@ support: null
 url: https://www.city.omura.nagasaki.jp/seikatsu/kenko/fukushi/shogaisha/waribiki/mirairoid.html
 source: omura-d1
 source_id: mirairoid-d2ddf1b3
-source_updated: null
+source_updated: '2025-10-30'
 license: 不明
 attribution: 大村市「大村市 交通費の助成」を加工して作成
 content_sha256: 26c3129645958bb27066e3137d98a12869d2bdca71617ca646a12327b0d576c8

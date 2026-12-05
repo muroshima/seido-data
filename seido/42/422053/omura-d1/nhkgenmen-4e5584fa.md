@@ -6,7 +6,7 @@ support: null
 url: https://www.city.omura.nagasaki.jp/seikatsu/kenko/fukushi/shogaisha/waribiki/nhkgenmen.html
 source: omura-d1
 source_id: nhkgenmen-4e5584fa
-source_updated: null
+source_updated: '2026-03-12'
 license: 不明
 attribution: 大村市「大村市 交通費の助成」を加工して作成
 content_sha256: e3486f306f8c191b9e3d49737f19f081ad57e397defacfa7e66e9a14f59e3d10

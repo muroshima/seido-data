@@ -6,7 +6,7 @@ support: null
 url: https://www.city.uonuma.lg.jp/page/1423.html
 source: uonuma-d1
 source_id: 1423-cacda0ea
-source_updated: null
+source_updated: '2023-01-10'
 license: 不明
 attribution: 魚沼市「魚沼市 助成金・ 手当て」を加工して作成
 content_sha256: 6b14f86137df19b9c93095097cf57c7d5f5e7ae978874e871b80f48f1eaade1d

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.tosa.kochi.jp/life/detail.php?hdnKey=144
 source: tosa-d5
 source_id: detail-8cec039c
-source_updated: null
+source_updated: '2026-01-10'
 license: 不明
 attribution: 土佐町「土佐町 ひとり親家庭医療費助成制度」を加工して作成
 content_sha256: 36079ecb4cf930a32b5736ccbc34a8495a4e6f2f8f7b1781b0757a89769415ba

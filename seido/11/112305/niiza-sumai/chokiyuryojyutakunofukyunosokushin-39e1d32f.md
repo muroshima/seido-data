@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/soshiki/34/chokiyuryojyutakunofukyunosokushin.html
 source: niiza-sumai
 source_id: chokiyuryojyutakunofukyunosokushin-39e1d32f
-source_updated: null
+source_updated: '2022-10-03'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 住宅」を加工して作成
 content_sha256: 88a1779470baf5e6423021cbe24c5de58df54fd0b58c9b5aca442a24a748f8f5

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/soshiki/34/sefuthinettojuutaku.html
 source: niiza-sumai
 source_id: sefuthinettojuutaku-b104b17d
-source_updated: null
+source_updated: '2022-04-15'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 住宅」を加工して作成
 content_sha256: a6adf98e292b95225db5cb5b53329105301cbc2fad9febbfdb1bde1b1fd461f6

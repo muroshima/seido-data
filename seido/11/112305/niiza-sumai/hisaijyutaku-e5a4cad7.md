@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/soshiki/34/hisaijyutaku.html
 source: niiza-sumai
 source_id: hisaijyutaku-e5a4cad7
-source_updated: null
+source_updated: '2024-08-02'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 住宅」を加工して作成
 content_sha256: 38dd33f46a8491915901286d3b30db01f630ad8ff521b3464e561e40e0474070

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/soshiki/34/kentikukaihatu2.html
 source: niiza-sumai
 source_id: kentikukaihatu2-1035df46
-source_updated: null
+source_updated: '2026-09-10'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 住宅」を加工して作成
 content_sha256: 9c0bf4018822b077889ef5e086bb8febd1784b58203cd3cae47b9ee4b30585e3

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/soshiki/34/zyuutakusoudan.html
 source: niiza-sumai
 source_id: zyuutakusoudan-b269bd19
-source_updated: null
+source_updated: '2016-11-28'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 住宅」を加工して作成
 content_sha256: 2e48f0e817ebf7a260607938afe07d8ca7b88884307d1bcf9447763bd233a388

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/soshiki/34/rifo-mu2.html
 source: niiza-sumai
 source_id: rifo-mu2-1b4b4e97
-source_updated: null
+source_updated: '2019-03-29'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 住宅」を加工して作成
 content_sha256: 13b51b1992fd23ea5b8b9134085eeacb15ca9a646f99c1d523d5916db2b95342

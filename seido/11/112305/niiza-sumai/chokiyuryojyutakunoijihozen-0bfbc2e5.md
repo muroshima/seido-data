@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/soshiki/34/chokiyuryojyutakunoijihozen.html
 source: niiza-sumai
 source_id: chokiyuryojyutakunoijihozen-0bfbc2e5
-source_updated: null
+source_updated: '2026-04-27'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 住宅」を加工して作成
 content_sha256: eaff1ff98a792349edc30dd912a51a28caa4d6be281de459fc1c336eb95692ec

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/soshiki/15/usuihojo.html
 source: niiza-sumai
 source_id: usuihojo-9aa8b4c3
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 住宅」を加工して作成
 content_sha256: fe8b0a84a5e955ef831b4bd660f9bb886b6f0872476c3e3966876fddac6c4eaf

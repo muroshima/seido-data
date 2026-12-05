@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/soshiki/34/mansyonnet.html
 source: niiza-sumai
 source_id: mansyonnet-115b33cc
-source_updated: null
+source_updated: '2022-04-01'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 住宅」を加工して作成
 content_sha256: 0691279bbbc4bd618b627e875cf89809b39e0e0af674f3f36e2bcdc859b0c520

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/soshiki/34/risaikuru.html
 source: niiza-sumai
 source_id: risaikuru-7531f2b1
-source_updated: null
+source_updated: '2024-04-01'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 住宅」を加工して作成
 content_sha256: 7b90fb2d2f338bca4ee2d769ffb8a7e3bf7c69573864e4cc3bfad75dd44ac20c

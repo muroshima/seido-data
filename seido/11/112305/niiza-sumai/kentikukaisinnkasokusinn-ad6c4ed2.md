@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/soshiki/34/kentikukaisinnkasokusinn.html
 source: niiza-sumai
 source_id: kentikukaisinnkasokusinn-ad6c4ed2
-source_updated: null
+source_updated: '2020-12-08'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 住宅」を加工して作成
 content_sha256: 28cd823c81be9435dd9c2f6486969d8d9ad69e20e3c664a0a32f1027a847531a

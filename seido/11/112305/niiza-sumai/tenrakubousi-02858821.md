@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/soshiki/34/tenrakubousi.html
 source: niiza-sumai
 source_id: tenrakubousi-02858821
-source_updated: null
+source_updated: '2020-09-14'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 住宅」を加工して作成
 content_sha256: d8acd95304c3687bdaaa7a7d420247c5a04b1baa07c1d5c0fc24275844a44551

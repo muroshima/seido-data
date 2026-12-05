@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/soshiki/32/yoheki.html
 source: niiza-sumai
 source_id: yoheki-30db4ab1
-source_updated: null
+source_updated: '2025-11-26'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 住宅」を加工して作成
 content_sha256: 272d7553fb8d88414b2414598e66dbfc34e6e638359c6ac4600315fa1f8de2ca

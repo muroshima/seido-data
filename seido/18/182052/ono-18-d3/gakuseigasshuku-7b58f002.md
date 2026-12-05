@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kanko/kanko-joho/kanko_oyakudati/gakuseigasshuku.html
 source: ono-18-d3
 source_id: gakuseigasshuku-7b58f002
-source_updated: null
+source_updated: '2025-06-18'
 license: 不明
 attribution: 大野市「大野市 補助・助成について」を加工して作成
 content_sha256: ef323273b18a82a919dce5ab5408766b0966608f3bf1df63e729c1911eb220e2

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kenko/sports/hojo/totojosei.html
 source: ono-18-d3
 source_id: totojosei-94be2b99
-source_updated: null
+source_updated: '2026-08-26'
 license: 不明
 attribution: 大野市「大野市 補助・助成について」を加工して作成
 content_sha256: e04eb3b8e7042cfc35abe96ea82ac2ae09cbe10eed6ae29d8d91e5f47c941b4f

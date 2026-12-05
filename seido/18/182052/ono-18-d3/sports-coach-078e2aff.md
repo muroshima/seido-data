@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kenko/sports/hojo/sports-coach.html
 source: ono-18-d3
 source_id: sports-coach-078e2aff
-source_updated: null
+source_updated: '2022-04-15'
 license: 不明
 attribution: 大野市「大野市 補助・助成について」を加工して作成
 content_sha256: ec6ae51834ae329d2e7dda1b3a8c004582f7786c16136a6c75441d6c82410f56

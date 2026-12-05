@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kenko/sports/hojo/sports-zenkoku-josei.html
 source: ono-18-d3
 source_id: sports-zenkoku-josei-585052bf
-source_updated: null
+source_updated: '2026-03-30'
 license: 不明
 attribution: 大野市「大野市 補助・助成について」を加工して作成
 content_sha256: 5a57ce20b437e3e5604cf615cd10667c68f82934a54a5e7c610f901519565420

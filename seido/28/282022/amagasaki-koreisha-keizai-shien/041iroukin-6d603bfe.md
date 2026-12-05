@@ -6,7 +6,7 @@ support: null
 url: https://www.city.amagasaki.hyogo.jp/kurashi/koreisya/sien/041iroukin.html
 source: amagasaki-koreisha-keizai-shien
 source_id: 041iroukin-6d603bfe
-source_updated: null
+source_updated: '2024-05-15'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 尼崎市「尼崎市 高齢者 経済的支援」を加工して作成
 content_sha256: 00807bd90970b5ee2482c96b2b5e417dc91661e00578507ebc546f0046913fef

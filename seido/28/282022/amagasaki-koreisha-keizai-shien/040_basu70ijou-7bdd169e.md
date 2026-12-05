@@ -6,7 +6,7 @@ support: null
 url: https://www.city.amagasaki.hyogo.jp/kurashi/koreisya/sien/040_basu70ijou.html
 source: amagasaki-koreisha-keizai-shien
 source_id: 040_basu70ijou-7bdd169e
-source_updated: null
+source_updated: '2026-09-01'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 尼崎市「尼崎市 高齢者 経済的支援」を加工して作成
 content_sha256: 03b2a5da03c055f16ef508efc0e67d4a15b4d0a351097086b0c36b7327585996

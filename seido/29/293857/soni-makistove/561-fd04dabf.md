@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.soni.nara.jp/info/561
 source: soni-makistove
 source_id: 561-fd04dabf
-source_updated: null
+source_updated: '2023-04-06'
 license: 不明
 attribution: 曽爾村「曽爾村 薪ストーブ設置費補助金」を加工して作成
 content_sha256: d9b9865d8c68eefc9314576ac363858657d42032938bd94cf1f4a3d86416a29f

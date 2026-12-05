@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kinokawa.lg.jp/031/j-system.html
 source: kinokawa-jigyosha-shien
 source_id: j-system-26cfe38f
-source_updated: null
+source_updated: '2021-11-02'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 紀の川市「紀の川市 商工業者に対する支援」を加工して作成
 content_sha256: 501f6a5999cf02887b0ddd5643e41794eca6f1029ae1f0e540382b4bc4cff61e

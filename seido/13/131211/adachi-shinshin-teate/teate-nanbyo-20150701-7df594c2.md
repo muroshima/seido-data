@@ -6,7 +6,7 @@ support: null
 url: https://www.city.adachi.tokyo.jp/shogai/fukushi-kenko/shinshin/teate-nanbyo-20150701.html
 source: adachi-shinshin-teate
 source_id: teate-nanbyo-20150701-7df594c2
-source_updated: null
+source_updated: '2026-08-01'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「手当・年金（障害）」を加工して作成
 content_sha256: 210a8676dd4673c72408e01abf41fe8e091d73561f8b646208e6803875d773b8

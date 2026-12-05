@@ -6,7 +6,7 @@ support: null
 url: https://www.city.adachi.tokyo.jp/shogai/kurashi/todokede/n-shogaimono.html
 source: adachi-shinshin-teate
 source_id: n-shogaimono-c31d1fab
-source_updated: null
+source_updated: '2024-09-19'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「手当・年金（障害）」を加工して作成
 content_sha256: b58ff2fa13d60dab9f4a9fea1c1c83bca0747cefd3fa37f1fbadd217c490f53e

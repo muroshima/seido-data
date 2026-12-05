@@ -6,7 +6,7 @@ support: null
 url: https://www.city.adachi.tokyo.jp/shogai/fukushi-kenko/shinshin/teate-judoshinshin.html
 source: adachi-shinshin-teate
 source_id: teate-judoshinshin-9fb6a5f8
-source_updated: null
+source_updated: '2026-11-01'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「手当・年金（障害）」を加工して作成
 content_sha256: 73eda9d115566dce071602fbff77c623a9ce65feda36502fd55d0c6c6d93a95f

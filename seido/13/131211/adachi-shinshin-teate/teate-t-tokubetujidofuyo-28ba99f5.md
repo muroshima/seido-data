@@ -6,7 +6,7 @@ support: null
 url: https://www.city.adachi.tokyo.jp/oyako/fukushi-kenko/shinshin/teate-t-tokubetujidofuyo.html
 source: adachi-shinshin-teate
 source_id: teate-t-tokubetujidofuyo-28ba99f5
-source_updated: null
+source_updated: '2026-05-01'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「手当・年金（障害）」を加工して作成
 content_sha256: e7ba585a68afcd5ee10b86168045f7fa2cec52d5ca1215022cd9e28b342aeb7f

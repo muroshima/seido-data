@@ -6,7 +6,7 @@ support: null
 url: https://www.city.adachi.tokyo.jp/shogai/kurashi/todokede/n-shinshinshogai.html
 source: adachi-shinshin-teate
 source_id: n-shinshinshogai-aa4f3dca
-source_updated: null
+source_updated: '2025-04-01'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「手当・年金（障害）」を加工して作成
 content_sha256: 1d87e3746a585db5197b611edf818f4e160721fab4995fe7454b056fe37e0d18

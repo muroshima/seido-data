@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oishida.yamagata.jp/life/fukushikenkou/jyosei/hoseigu2.html
 source: oishida-d1
 source_id: hoseigu2-90e738d7
-source_updated: null
+source_updated: '2026-04-14'
 license: 不明
 attribution: 大石田町「大石田町 各種助成」を加工して作成
 content_sha256: 05d6b614051d47da8d26da612b04b6200c8ee7d1d5cae449cc4fe7cc6851bb4e

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oishida.yamagata.jp/life/fukushikenkou/jyosei/zyuuryuushi.html
 source: oishida-d1
 source_id: zyuuryuushi-932483a5
-source_updated: null
+source_updated: '2025-05-01'
 license: 不明
 attribution: 大石田町「大石田町 各種助成」を加工して作成
 content_sha256: 2d436ffd201e1499909465d329832fcecbb201263777e2fcee21c4eecddf1504

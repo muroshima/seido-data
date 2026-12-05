@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oishida.yamagata.jp/life/fukushikenkou/jyosei/hansen.html
 source: oishida-d1
 source_id: hansen-9a709c8b
-source_updated: null
+source_updated: '2026-06-26'
 license: 不明
 attribution: 大石田町「大石田町 各種助成」を加工して作成
 content_sha256: 5a6a6950bf57c5f526dc05a0e344bd77fefa325d6b8ad0b234f2ad20a1d25c13

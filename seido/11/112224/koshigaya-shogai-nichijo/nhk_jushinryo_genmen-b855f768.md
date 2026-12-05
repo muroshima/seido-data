@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/syogaisien/joseigenmen/kokyoryokinkeigen/nhk_jushinryo_genmen.html
 source: koshigaya-shogai-nichijo
 source_id: nhk_jushinryo_genmen-b855f768
-source_updated: null
+source_updated: '2026-04-01'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 障がい者 日常生活に関する支援」を加工して作成
 content_sha256: 4feaa11619e7de195b9eecdbb9304134a65c1e0fc27c2b3359ddf5ffd653bc32

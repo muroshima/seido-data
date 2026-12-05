@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/syogaisien/joseigenmen/kotukikanwaribiki/tetudouunchin2024.html
 source: koshigaya-shogai-nichijo
 source_id: tetudouunchin2024-088cab28
-source_updated: null
+source_updated: '2025-12-01'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 障がい者 日常生活に関する支援」を加工して作成
 content_sha256: 0b319242ce3bafbd4c487872e4a66dcde8e538e1fb18dfd4688da37266d8a786

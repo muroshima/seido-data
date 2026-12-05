@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/syogaisien/hosoguhi/hosougubuhin.html
 source: koshigaya-shogai-nichijo
 source_id: hosougubuhin-a31e585a
-source_updated: null
+source_updated: '2025-08-25'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 障がい者 日常生活に関する支援」を加工して作成
 content_sha256: 880d6737f2524ce1ebf2b56fcb08aeb85f49cb7e80576bbc6acdbd4de69f891c

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/syogaisien/joseigenmen/kokyoryokinkeigen/ntt.html
 source: koshigaya-shogai-nichijo
 source_id: ntt-28cc8f50
-source_updated: null
+source_updated: '2016-01-13'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 障がい者 日常生活に関する支援」を加工して作成
 content_sha256: 7268b615509938cbe756866828e131c854ad5727ab2db06ee6bc63838d838240

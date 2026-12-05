@@ -6,7 +6,7 @@ support: null
 url: https://www.city.hida.gifu.jp/soshiki/8/kurashiniyakudatsu.html
 source: hida-d2
 source_id: kurashiniyakudatsu-1837d43d
-source_updated: null
+source_updated: '2026-06-01'
 license: 不明
 attribution: 飛騨市「飛騨市 各種補助制度」を加工して作成
 content_sha256: 21bac8fb64b725cc5ea87fb8747f99140c010f18606e5ed5462fb2efadc621b4

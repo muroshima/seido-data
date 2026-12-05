@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nanao.lg.jp/kosodate/kurashi/kosodate/kosodate/teate/kodomoiryohi.html
 source: nanao-d1
 source_id: kodomoiryohi-ce7b746a
-source_updated: null
+source_updated: '2026-07-22'
 license: 不明
 attribution: 七尾市「七尾市 手当・助成金」を加工して作成
 content_sha256: 3b13f35f235139750207f6480a11df6d64290f5d2b29ed48e344f7a09b4d32e5

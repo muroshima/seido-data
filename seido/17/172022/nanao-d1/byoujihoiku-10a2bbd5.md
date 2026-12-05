@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nanao.lg.jp/kosodate/kurashi/kosodate/kosodate/teate/byoujihoiku.html
 source: nanao-d1
 source_id: byoujihoiku-10a2bbd5
-source_updated: null
+source_updated: '2025-09-02'
 license: 不明
 attribution: 七尾市「七尾市 手当・助成金」を加工して作成
 content_sha256: 6348878c1909a6aee226729d933695ee30d9021992c54c1486bcb2088263c6e0

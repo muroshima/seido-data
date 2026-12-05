@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nanao.lg.jp/kosodate/kurashi/kosodate/kosodate/teate/jidoteate.html
 source: nanao-d1
 source_id: jidoteate-53875ca6
-source_updated: null
+source_updated: '2025-07-01'
 license: 不明
 attribution: 七尾市「七尾市 手当・助成金」を加工して作成
 content_sha256: a424a93b03564033db5248003f7c1a5328f4a8f38bf91dec6888bfff8ea77020

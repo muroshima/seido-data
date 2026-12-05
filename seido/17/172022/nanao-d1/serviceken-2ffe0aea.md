@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nanao.lg.jp/kosodate/kurashi/kosodate/kosodate/teate/serviceken.html
 source: nanao-d1
 source_id: serviceken-2ffe0aea
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 七尾市「七尾市 手当・助成金」を加工して作成
 content_sha256: 9537c76ef09a5301a15946d459c0b8346730866e82ac53227a7cbd06deaa039c

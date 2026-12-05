@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nanao.lg.jp/kosodate/kurashi/kosodate/kosodate/teate/shussaniwaikin.html
 source: nanao-d1
 source_id: shussaniwaikin-d35693f1
-source_updated: null
+source_updated: '2026-05-27'
 license: 不明
 attribution: 七尾市「七尾市 手当・助成金」を加工して作成
 content_sha256: a76bf53f65210e112a9c741754aaac1ad230f20a6e76ec66938ffd95c4e5f388

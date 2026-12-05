@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murakami.lg.jp/soshiki/32/syugaku-bosyu.html
 source: murakami-d5
 source_id: syugaku-bosyu-b3418290
-source_updated: null
+source_updated: '2026-06-01'
 license: 不明
 attribution: 村上市「村上市 医学生への支援制度」を加工して作成
 content_sha256: 7361e64410b8efc1633d58f0e3ff046aa1337d414a0c34e41d0cfb0409c6f432

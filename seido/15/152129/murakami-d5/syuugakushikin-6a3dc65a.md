@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murakami.lg.jp/soshiki/32/syuugakushikin.html
 source: murakami-d5
 source_id: syuugakushikin-6a3dc65a
-source_updated: null
+source_updated: '2026-06-01'
 license: 不明
 attribution: 村上市「村上市 医学生への支援制度」を加工して作成
 content_sha256: 98f4602f8fff67c2551d744aef7e3e7b438edf917da528e62287c21b53d35296

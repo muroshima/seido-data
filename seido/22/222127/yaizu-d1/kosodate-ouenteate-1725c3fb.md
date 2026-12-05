@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaizu.lg.jp/child-edu/kodomo/mokuteki/application/kosodate-ouenteate.html
 source: yaizu-d1
 source_id: kosodate-ouenteate-1725c3fb
-source_updated: null
+source_updated: '2026-04-30'
 license: 不明
 attribution: 焼津市「焼津市 手当・助成」を加工して作成
 content_sha256: 0b8c7cda9aa96ee11d7d30734696ee342126cfd38d32f6c1b37e9c86f5ffd4be

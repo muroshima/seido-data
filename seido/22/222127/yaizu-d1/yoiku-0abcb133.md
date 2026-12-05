@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaizu.lg.jp/child-edu/kodomo/mokuteki/application/yoiku.html
 source: yaizu-d1
 source_id: yoiku-0abcb133
-source_updated: null
+source_updated: '2024-12-17'
 license: 不明
 attribution: 焼津市「焼津市 手当・助成」を加工して作成
 content_sha256: 214574a699eeaa0f4bc1a1a65db63cb2a936e8e7377276ca4c2d066abedefc7a

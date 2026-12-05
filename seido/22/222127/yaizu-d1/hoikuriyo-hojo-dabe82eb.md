@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaizu.lg.jp/child-edu/kodomo/mokuteki/application/hoikuriyo-hojo.html
 source: yaizu-d1
 source_id: hoikuriyo-hojo-dabe82eb
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 焼津市「焼津市 手当・助成」を加工して作成
 content_sha256: 810e9ddb867193e83fe2d6e120faa65e40931560a4bba68512103fab8ce07796

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaizu.lg.jp/life/digital-cityoffice/yaichan-ai.html
 source: yaizu-d1
 source_id: yaichan-ai-257c8672
-source_updated: null
+source_updated: '2025-09-09'
 license: 不明
 attribution: 焼津市「焼津市 手当・助成」を加工して作成
 content_sha256: e9c23179f468217a0bb571da154a5febf5de837cb139eb9ee5bf2bb6f2681a53

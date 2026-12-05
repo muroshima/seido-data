@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaizu.lg.jp/child-edu/kodomo/mokuteki/application/ouen-jigyo.html
 source: yaizu-d1
 source_id: ouen-jigyo-762b85b0
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 焼津市「焼津市 手当・助成」を加工して作成
 content_sha256: 98ceef77b4e4295441c9ec6d859a94377f56c0183a0832fef6156ff584eaa9d0

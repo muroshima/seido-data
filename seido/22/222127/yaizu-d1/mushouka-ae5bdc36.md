@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaizu.lg.jp/child-edu/kodomo/mokuteki/application/mushouka.html
 source: yaizu-d1
 source_id: mushouka-ae5bdc36
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 焼津市「焼津市 手当・助成」を加工して作成
 content_sha256: 7802187e52d11f55186939123c07be4dbbfeedc1c31384eb6b9897c3c11433c1

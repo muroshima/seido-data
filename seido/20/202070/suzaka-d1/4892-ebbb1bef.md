@@ -6,7 +6,7 @@ support: null
 url: https://www.city.suzaka.nagano.jp/kosodate_kyoiku/kakushuteate_kyufukin/4/4892.html
 source: suzaka-d1
 source_id: 4892-ebbb1bef
-source_updated: null
+source_updated: '2026-09-01'
 license: 不明
 attribution: 須坂市「須坂市 各種手当・給付金」を加工して作成
 content_sha256: bcdb80e9b8cee5bca21c37a6cd79d425241f43deb8b92c7fc0c0de173a9b97c5

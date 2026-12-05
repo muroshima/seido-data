@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tomigusuku.lg.jp/kurashi_tetsuzuki/service_madoguchi/4/7_1/9404.html
 source: tomigusuku-d1
 source_id: 9404-cf6fcdec
-source_updated: null
+source_updated: '2023-02-01'
 license: 不明
 attribution: 豊見城市「豊見城市 補助金、助成金、給付金」を加工して作成
 content_sha256: 366dd11812dce8dcc5f209a715c9f7594ad8739d70d0d05baaec08eda71691eb

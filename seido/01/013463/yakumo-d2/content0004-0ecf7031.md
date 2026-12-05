@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yakumo.lg.jp/soshiki/hoken/content0004.html
 source: yakumo-d2
 source_id: content0004-0ecf7031
-source_updated: null
+source_updated: '2026-03-24'
 license: 不明
 attribution: 八雲町「八雲町 各種手当」を加工して作成
 content_sha256: 47d16a73a519c0b5b412b6f5cc3d5528c413ab5820739172ae59c490c3adff24

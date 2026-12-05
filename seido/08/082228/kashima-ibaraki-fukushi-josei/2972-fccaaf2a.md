@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kashima.ibaraki.jp/site/nobishika/2972.html
 source: kashima-ibaraki-fukushi-josei
 source_id: 2972-fccaaf2a
-source_updated: null
+source_updated: '2026-04-03'
 license: 無断使用・転載・引用を禁止
 attribution: 鹿嶋市「鹿嶋市 助成・補助・給付・融資 > 福祉・介護」を加工して作成
 content_sha256: 2b4724a41513f31400f54f3e2c4b94c46f3b50e223ade6fb40a23e856ac12215

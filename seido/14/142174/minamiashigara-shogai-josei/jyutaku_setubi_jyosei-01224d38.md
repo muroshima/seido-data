@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minamiashigara.kanagawa.jp/kurashi/fukushi/jyosei/jyutaku_setubi_jyosei.html
 source: minamiashigara-shogai-josei
 source_id: jyutaku_setubi_jyosei-01224d38
-source_updated: null
+source_updated: '2014-03-11'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 障害者への助成・減免」を加工して作成
 content_sha256: 1b36800bc73be909f64ac484b1e3157bbe872e7954a3d7c9a77dda29b8054510

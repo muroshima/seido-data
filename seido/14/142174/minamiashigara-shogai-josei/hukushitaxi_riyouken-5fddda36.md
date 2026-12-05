@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minamiashigara.kanagawa.jp/kurashi/fukushi/jyosei/hukushitaxi_riyouken.html
 source: minamiashigara-shogai-josei
 source_id: hukushitaxi_riyouken-5fddda36
-source_updated: null
+source_updated: '2026-09-11'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 障害者への助成・減免」を加工して作成
 content_sha256: 33c3fe2eebb674abaab47c71328daf7b511d00ab99cee4702e2f77f99f3e818a

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minamiashigara.kanagawa.jp/kurashi/fukushi/jyosei/menkyoshutoku_hojyo.html
 source: minamiashigara-shogai-josei
 source_id: menkyoshutoku_hojyo-d6ec9b65
-source_updated: null
+source_updated: '2014-03-11'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 障害者への助成・減免」を加工して作成
 content_sha256: 72ccee31a2e64b8ea5d17f2b375d41b7f53323cc263af1dbbce39f4da72c93cc

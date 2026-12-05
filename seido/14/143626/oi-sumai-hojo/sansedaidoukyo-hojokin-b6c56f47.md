@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oi.kanagawa.jp/site/iju/sansedaidoukyo-hojokin.html
 source: oi-sumai-hojo
 source_id: sansedaidoukyo-hojokin-b6c56f47
-source_updated: null
+source_updated: '2026-04-01'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 大井町「大井町 住宅・建築」を加工して作成
 content_sha256: b9b92f5d9602b133b82a10168f78c036d06de52a4132f7fa886520c60b73ba20

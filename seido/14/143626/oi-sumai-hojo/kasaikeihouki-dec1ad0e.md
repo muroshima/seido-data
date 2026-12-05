@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oi.kanagawa.jp/soshiki/3/kasaikeihouki.html
 source: oi-sumai-hojo
 source_id: kasaikeihouki-dec1ad0e
-source_updated: null
+source_updated: '2017-10-23'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 大井町「大井町 住宅・建築」を加工して作成
 content_sha256: dfdd3cd8dd741f9f67781415f5c8a25d70da58aba25b3af10cc4825e0a00a3d3

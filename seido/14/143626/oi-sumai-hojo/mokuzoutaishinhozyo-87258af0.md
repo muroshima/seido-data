@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oi.kanagawa.jp/soshiki/11/mokuzoutaishinhozyo.html
 source: oi-sumai-hojo
 source_id: mokuzoutaishinhozyo-87258af0
-source_updated: null
+source_updated: '2025-04-30'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 大井町「大井町 住宅・建築」を加工して作成
 content_sha256: e8258b5c6d04991cb440e4f9abd6e3ef3076a7b924ac286a2351face51d64dc5

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oi.kanagawa.jp/soshiki/11/tenrakujikobousi.html
 source: oi-sumai-hojo
 source_id: tenrakujikobousi-f8c380af
-source_updated: null
+source_updated: '2025-09-18'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 大井町「大井町 住宅・建築」を加工して作成
 content_sha256: e210f179e6d59da3ab80d4f37c45967da0878743ff0cecdd38d485e39afc14a8

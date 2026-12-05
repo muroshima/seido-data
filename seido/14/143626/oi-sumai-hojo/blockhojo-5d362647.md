@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oi.kanagawa.jp/soshiki/11/blockhojo.html
 source: oi-sumai-hojo
 source_id: blockhojo-5d362647
-source_updated: null
+source_updated: '2025-04-30'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 大井町「大井町 住宅・建築」を加工して作成
 content_sha256: a04e344a77383229611ba7354375b1c83fbdcd813185f17874f9e51bdb845b37

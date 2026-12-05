@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/syoukou/jigyosha/shokogyo/shien/chitekizaisanken.html
 source: fukui-sakai-d6
 source_id: chitekizaisanken-7bc2444b
-source_updated: null
+source_updated: '2026-04-22'
 license: 不明
 attribution: 坂井市「坂井市 支援制度」を加工して作成
 content_sha256: 7984f5afce16ffc04a7e24314d4c970603a31e831212da632af29e9c61445626

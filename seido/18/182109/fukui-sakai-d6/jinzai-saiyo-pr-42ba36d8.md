@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/syoukou/jigyosha/shokogyo/shien/jinzai-saiyo-pr.html
 source: fukui-sakai-d6
 source_id: jinzai-saiyo-pr-42ba36d8
-source_updated: null
+source_updated: '2026-04-22'
 license: 不明
 attribution: 坂井市「坂井市 支援制度」を加工して作成
 content_sha256: 9ce9852f41fbf688ead3b49540f81f8f8e5b537606d57269aeec86dd92184edd

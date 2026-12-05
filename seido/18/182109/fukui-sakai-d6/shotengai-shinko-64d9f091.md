@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/syoukou/jigyosha/shokogyo/shinko/shotengai-shinko.html
 source: fukui-sakai-d6
 source_id: shotengai-shinko-64d9f091
-source_updated: null
+source_updated: '2024-05-16'
 license: 不明
 attribution: 坂井市「坂井市 支援制度」を加工して作成
 content_sha256: 3b74aa9fc182f7e48ebc9f1b8933b5a6d8da667f8367574a32fffb1deea277fa

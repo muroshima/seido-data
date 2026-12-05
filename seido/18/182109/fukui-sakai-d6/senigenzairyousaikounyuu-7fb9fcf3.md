@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/syoukou/jigyosha/shokogyo/shien/senigenzairyousaikounyuu.html
 source: fukui-sakai-d6
 source_id: senigenzairyousaikounyuu-7fb9fcf3
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 坂井市「坂井市 支援制度」を加工して作成
 content_sha256: c3bfb5a12b5d7c97c2e4819555b94de88ec19eb93707722362ba38aa07392eeb

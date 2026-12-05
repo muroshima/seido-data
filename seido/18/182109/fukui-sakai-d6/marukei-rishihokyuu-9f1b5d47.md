@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/syoukou/jigyosha/shokogyo/shien/marukei-rishihokyuu.html
 source: fukui-sakai-d6
 source_id: marukei-rishihokyuu-9f1b5d47
-source_updated: null
+source_updated: '2026-07-02'
 license: 不明
 attribution: 坂井市「坂井市 支援制度」を加工して作成
 content_sha256: a6938e5cc7ae2126e70ebc160886be8588fad5f877c87c43e6e891a73a54e09d

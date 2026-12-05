@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/syoukou/jigyosha/shokogyo/shien/chuso-sarftynrt.html
 source: fukui-sakai-d6
 source_id: chuso-sarftynrt-c7019cf1
-source_updated: null
+source_updated: '2026-10-06'
 license: 不明
 attribution: 坂井市「坂井市 支援制度」を加工して作成
 content_sha256: 158bf145c3cfeb1a7643a780a677a01f77038c0eb658c5ad7b7baa0fb281c82f

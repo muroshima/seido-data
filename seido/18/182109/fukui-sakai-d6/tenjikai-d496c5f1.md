@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/syoukou/jigyosha/shokogyo/shien/tenjikai.html
 source: fukui-sakai-d6
 source_id: tenjikai-d496c5f1
-source_updated: null
+source_updated: '2026-04-22'
 license: 不明
 attribution: 坂井市「坂井市 支援制度」を加工して作成
 content_sha256: eb4234769a9ab59d5037a986a8a13295d4263da8d30cb205f99a5043e2e1f9fc

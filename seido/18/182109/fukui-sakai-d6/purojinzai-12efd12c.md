@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/syoukou/jigyosha/shokogyo/shien/purojinzai.html
 source: fukui-sakai-d6
 source_id: purojinzai-12efd12c
-source_updated: null
+source_updated: '2026-08-18'
 license: 不明
 attribution: 坂井市「坂井市 支援制度」を加工して作成
 content_sha256: 474bba7d5e438d5e4774451a0b0802a4c6f3d61cc7984398156c1fb31e43068c

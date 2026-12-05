@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/syoukou/jigyosha/shokogyo/shien/seidoyushi-hosyouryouhokyuu.html
 source: fukui-sakai-d6
 source_id: seidoyushi-hosyouryouhokyuu-1dfee43e
-source_updated: null
+source_updated: '2022-04-28'
 license: 不明
 attribution: 坂井市「坂井市 支援制度」を加工して作成
 content_sha256: 29c373f609d127192cfae0265f1b7bb79fbaec2d40fa5d13f54aade2c015274d

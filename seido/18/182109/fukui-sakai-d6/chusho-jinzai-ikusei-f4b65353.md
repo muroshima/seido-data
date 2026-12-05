@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/syoukou/jigyosha/shokogyo/shien/chusho-jinzai-ikusei.html
 source: fukui-sakai-d6
 source_id: chusho-jinzai-ikusei-f4b65353
-source_updated: null
+source_updated: '2026-04-28'
 license: 不明
 attribution: 坂井市「坂井市 支援制度」を加工して作成
 content_sha256: 511f0327bdd4d8735892694baf6e4a9eed9af5eb7610eeacb5f3e3f9be5f609b

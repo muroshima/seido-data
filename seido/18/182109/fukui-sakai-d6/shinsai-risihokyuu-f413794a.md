@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/syoukou/jigyosha/shokogyo/shien/shinsai-risihokyuu.html
 source: fukui-sakai-d6
 source_id: shinsai-risihokyuu-f413794a
-source_updated: null
+source_updated: '2026-04-22'
 license: 不明
 attribution: 坂井市「坂井市 支援制度」を加工して作成
 content_sha256: 0671c82d1db7e9ac7661fdaa3db4bfb1844ed4437659cec8186538d6e3b1ea3b

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/syoukou/jigyosha/shokogyo/shinko/r7hukugyopurozinzai.html
 source: fukui-sakai-d6
 source_id: r7hukugyopurozinzai-1e59149b
-source_updated: null
+source_updated: '2026-08-17'
 license: 不明
 attribution: 坂井市「坂井市 支援制度」を加工して作成
 content_sha256: 4ddfefc1316cf1d5c41ccbe175c53d9f03f7ccf993ff829094c6428792ef1c7b

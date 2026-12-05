@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/syoukou/jigyosha/shokogyo/shien/chusho-shien.html
 source: fukui-sakai-d6
 source_id: chusho-shien-c0cef6ed
-source_updated: null
+source_updated: '2026-04-22'
 license: 不明
 attribution: 坂井市「坂井市 支援制度」を加工して作成
 content_sha256: a50426cf5a2fb34e39824ebcfe88599880509ba4c5aa1a0bc635c3e7490bd219

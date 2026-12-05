@@ -6,7 +6,7 @@ support: null
 url: https://www.town.shonai.lg.jp/kurashi/kaigo/kenko/yobosesshu/r4infulenza.html
 source: shonai-d3
 source_id: r4infulenza-68642d5b
-source_updated: null
+source_updated: '2026-09-03'
 license: 不明
 attribution: 庄内町「庄内町 インフルコロナ予防接種助成」を加工して作成
 content_sha256: 302d7f2defbeb67a66321d92458cc6a00f4e2946bdfcc5573a43ef29b2167da0

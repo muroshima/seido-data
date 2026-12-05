@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ojiya.niigata.jp/soshiki/kensetsu/teiju-sokusin.html
 source: ojiya-d2
 source_id: teiju-sokusin-77e9872a
-source_updated: null
+source_updated: '2026-03-26'
 license: 不明
 attribution: 小千谷市「小千谷市 定住促進マイホーム取得補助金」を加工して作成
 content_sha256: 9d36d8cae3b741ee62834a4074db606160453e8ef6a24a4b90f1785c8430ed61

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kagoshima.jp/kenko-fukushi/kodomo/kosodate/shien.html
 source: kagoshima-pref-d1
 source_id: shien-ff7c59ea
-source_updated: null
+source_updated: '2023-03-22'
 license: 不明
 attribution: 鹿児島県「鹿児島県 助成・手当（リンク集）」を加工して作成
 content_sha256: ef361d559a9d3f50af2dc41601f4e37c96068833fc5fb22c008f6d679f1ec7f9

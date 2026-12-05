@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kagoshima.jp/copyright.html
 source: kagoshima-pref-d1
 source_id: copyright-6b337ae2
-source_updated: null
+source_updated: '2013-07-29'
 license: 不明
 attribution: 鹿児島県「鹿児島県 助成・手当（リンク集）」を加工して作成
 content_sha256: c2eef807b1d56d2049c6df5965ff8cfeeba8b117050f560b5ec2b47ec73e6204

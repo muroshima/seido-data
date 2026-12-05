@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kagoshima.jp/mojiiro.html
 source: kagoshima-pref-d1
 source_id: mojiiro-a40df46e
-source_updated: null
+source_updated: '2022-01-11'
 license: 不明
 attribution: 鹿児島県「鹿児島県 助成・手当（リンク集）」を加工して作成
 content_sha256: 3470bd8628acdd71993c5559a69cdb29033c05054b57e19812d195012bf12b9d

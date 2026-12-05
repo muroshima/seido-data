@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kagoshima.jp/ae34/kyodoshinken.html
 source: kagoshima-pref-d1
 source_id: kyodoshinken-3942e267
-source_updated: null
+source_updated: '2026-02-05'
 license: 不明
 attribution: 鹿児島県「鹿児島県 助成・手当（リンク集）」を加工して作成
 content_sha256: eb2be00a6ce2a7212a83a72b1ec7920357c3955eefc165959e65328e232a2301

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kagoshima.jp/kenko-fukushi/kodomo/kosodate/shiensesaku_index.html
 source: kagoshima-pref-d1
 source_id: shiensesaku_index-1e258c4c
-source_updated: null
+source_updated: '2023-03-22'
 license: 不明
 attribution: 鹿児島県「鹿児島県 助成・手当（リンク集）」を加工して作成
 content_sha256: 71ad34c841eb896d80518e7a5227c1c019c85c9020711779adfac16743e1d1a6

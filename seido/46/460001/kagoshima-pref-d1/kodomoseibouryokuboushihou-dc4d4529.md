@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kagoshima.jp/ae34/kodomoseibouryokuboushihou.html
 source: kagoshima-pref-d1
 source_id: kodomoseibouryokuboushihou-dc4d4529
-source_updated: null
+source_updated: '2026-10-29'
 license: 不明
 attribution: 鹿児島県「鹿児島県 助成・手当（リンク集）」を加工して作成
 content_sha256: a847fb5c446bfcf4c90ade83927a5a94b4960bd753506a98cb5b8c11343052f3

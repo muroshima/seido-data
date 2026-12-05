@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kagoshima.jp/aa02/otoiawase.html
 source: kagoshima-pref-d1
 source_id: otoiawase-3855e3df
-source_updated: null
+source_updated: '2023-07-10'
 license: 不明
 attribution: 鹿児島県「鹿児島県 助成・手当（リンク集）」を加工して作成
 content_sha256: 0373f86dc484fdfbe582b89ef0c40dc2d422b2d109af206d94d0c266461dc47e

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kagoshima.jp/ae34/kosodate-portal.html
 source: kagoshima-pref-d1
 source_id: kosodate-portal-81f9d3dc
-source_updated: null
+source_updated: '2025-04-03'
 license: 不明
 attribution: 鹿児島県「鹿児島県 助成・手当（リンク集）」を加工して作成
 content_sha256: 5c4c943e136837559bb22872f0d72dde5783a115a3028517bec4932c2118ab13

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kagoshima.jp/kenko-fukushi/kodomo/shikaku/kenshu_rink_index.html
 source: kagoshima-pref-d1
 source_id: kenshu_rink_index-56af9a73
-source_updated: null
+source_updated: '2023-03-22'
 license: 不明
 attribution: 鹿児島県「鹿児島県 助成・手当（リンク集）」を加工して作成
 content_sha256: c7e1a48e2020a1445fdb5fe19646fedbd4d6ef0baba3291d543b822c271d9961

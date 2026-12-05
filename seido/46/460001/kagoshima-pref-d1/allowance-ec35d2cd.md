@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kagoshima.jp/ae32/kosodate/subsidy/allowance.html
 source: kagoshima-pref-d1
 source_id: allowance-ec35d2cd
-source_updated: null
+source_updated: '2023-03-30'
 license: 不明
 attribution: 鹿児島県「鹿児島県 助成・手当（リンク集）」を加工して作成
 content_sha256: 32bf7fdbc0e1006fd6b95b387a091f87982103bb7e6240a998bdf22f80867f4e

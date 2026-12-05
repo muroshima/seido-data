@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kanra.lg.jp/kyouiku/kyouiku/kyushoku/kanranokyushoku.html
 source: kanra-kosodate
 source_id: kanranokyushoku-a53e40fb
-source_updated: null
+source_updated: '2026-11-27'
 license: 無断で複製・転用を禁止
 attribution: 甘楽町「甘楽町 出産・子育て」を加工して作成
 content_sha256: bc1961247580aeda503343723dbadcc842d3036a9db4e5a9d924d02e93b8d3db

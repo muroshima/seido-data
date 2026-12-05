@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shibuya.tokyo.jp/bosai/josei/tentoboshi-josei/kaguten_hojo.html
 source: shibuya-shinsei-josei
 source_id: kaguten_hojo-ace2e959
-source_updated: null
+source_updated: '2026-07-09'
 license: 転載・複製禁止（希望時は広報コミュニケーション課へ連絡）
 attribution: 渋谷区「助成・あっせん（申請・各種申し込み一覧）」を加工して作成
 content_sha256: a5c6160f5418e10c62340a7512b48558df6fc1e9dc6fe81c67511045e0e12290

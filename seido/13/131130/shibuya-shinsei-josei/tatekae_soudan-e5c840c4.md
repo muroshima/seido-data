@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shibuya.tokyo.jp/bosai/josei/taishinjosei/tatekae_soudan.html
 source: shibuya-shinsei-josei
 source_id: tatekae_soudan-e5c840c4
-source_updated: null
+source_updated: '2026-06-15'
 license: 転載・複製禁止（希望時は広報コミュニケーション課へ連絡）
 attribution: 渋谷区「助成・あっせん（申請・各種申し込み一覧）」を加工して作成
 content_sha256: 386e8d031fde11535bb825fa1ff971817d3c8ed7fc9fc6e3db4017e2ee918260

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shibuya.tokyo.jp/bosai/josei/yohin-assen/netsukemu.html
 source: shibuya-shinsei-josei
 source_id: netsukemu-29c271f9
-source_updated: null
+source_updated: '2026-04-10'
 license: 転載・複製禁止（希望時は広報コミュニケーション課へ連絡）
 attribution: 渋谷区「助成・あっせん（申請・各種申し込み一覧）」を加工して作成
 content_sha256: 8bd1e784acf2b21cfed914a289803106313c2675222ebad14022c5118320df93

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shibuya.tokyo.jp/bosai/josei/taishinjosei/tokutei_kinkyu.html
 source: shibuya-shinsei-josei
 source_id: tokutei_kinkyu-5abe420d
-source_updated: null
+source_updated: '2026-05-26'
 license: 転載・複製禁止（希望時は広報コミュニケーション課へ連絡）
 attribution: 渋谷区「助成・あっせん（申請・各種申し込み一覧）」を加工して作成
 content_sha256: 58a573e62b11930dc4ff857a26577cf80066f6322074d09098339d8f22a274ae

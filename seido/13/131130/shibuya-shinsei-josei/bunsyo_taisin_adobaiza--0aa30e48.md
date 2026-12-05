@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shibuya.tokyo.jp/bosai/josei/taishinjosei/bunsyo_taisin_adobaiza-.html
 source: shibuya-shinsei-josei
 source_id: bunsyo_taisin_adobaiza--0aa30e48
-source_updated: null
+source_updated: '2026-06-15'
 license: 転載・複製禁止（希望時は広報コミュニケーション課へ連絡）
 attribution: 渋谷区「助成・あっせん（申請・各種申し込み一覧）」を加工して作成
 content_sha256: b75c4c8ace14d89712c4daf6b19cc728884dc1b43647381ec3ccaddf45e140e1

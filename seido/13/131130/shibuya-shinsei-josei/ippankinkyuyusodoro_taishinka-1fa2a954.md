@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shibuya.tokyo.jp/bosai/josei/taishinjosei/ippankinkyuyusodoro_taishinka.html
 source: shibuya-shinsei-josei
 source_id: ippankinkyuyusodoro_taishinka-1fa2a954
-source_updated: null
+source_updated: '2026-07-27'
 license: 転載・複製禁止（希望時は広報コミュニケーション課へ連絡）
 attribution: 渋谷区「助成・あっせん（申請・各種申し込み一覧）」を加工して作成
 content_sha256: 0621170004f896efa6e441e063695681f82c5fa9afa7bb5866d6852ed12257a2

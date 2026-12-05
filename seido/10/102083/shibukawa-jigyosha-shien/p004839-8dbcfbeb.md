@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shibukawa.lg.jp/sangyou/000149/000150/p004839.html
 source: shibukawa-jigyosha-shien
 source_id: p004839-8dbcfbeb
-source_updated: null
+source_updated: '2026-05-26'
 license: 許可なく使用・転載を禁止
 attribution: 渋川市「渋川市 中小企業向け支援」を加工して作成
 content_sha256: d53dead403151cf9b07a4a89f0cc3d21df1ba6a2597f0cbed5635b3abec68c5e

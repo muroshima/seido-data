@@ -6,7 +6,7 @@ support: null
 url: https://www.city.echizen.lg.jp/office/050/010/kousoku.html
 source: echizen-d4
 source_id: kousoku-f301b4ea
-source_updated: null
+source_updated: '2025-01-10'
 license: 不明
 attribution: 越前市「越前市 その他のサービス・助成」を加工して作成
 content_sha256: 8a789d4f95a8983e2952693c7f773ae488f4229b004948252b0776306cc3ed33

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.echizen.lg.jp/office/050/010/koutu/futusi-taxi.html
 source: echizen-d4
 source_id: futusi-taxi-a6d946f5
-source_updated: null
+source_updated: '2025-08-18'
 license: 不明
 attribution: 越前市「越前市 その他のサービス・助成」を加工して作成
 content_sha256: 3ad84a79fe18e380cec8b314cd1547f1fd4e33dbd757376ef3102e9c95bb72da

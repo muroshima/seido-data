@@ -6,7 +6,7 @@ support: null
 url: https://www.city.echizen.lg.jp/office/050/010/koutu/gaisyutu.html
 source: echizen-d4
 source_id: gaisyutu-a512d201
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 越前市「越前市 その他のサービス・助成」を加工して作成
 content_sha256: 907e61c9a8a8dc5e73ad8c5895af669554902bf2e4f6d5aa64b416f4808c40d0

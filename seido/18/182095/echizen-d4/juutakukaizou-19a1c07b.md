@@ -6,7 +6,7 @@ support: null
 url: https://www.city.echizen.lg.jp/office/050/010/juutakukaizou.html
 source: echizen-d4
 source_id: juutakukaizou-19a1c07b
-source_updated: null
+source_updated: '2025-01-17'
 license: 不明
 attribution: 越前市「越前市 その他のサービス・助成」を加工して作成
 content_sha256: c7a6b51f1e5221047200f847d51a3bdebd8892dda0dfb6e8fe8ee317c3afe449

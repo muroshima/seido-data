@@ -6,7 +6,7 @@ support: null
 url: https://www.city.echizen.lg.jp/office/050/010/waribiki.html
 source: echizen-d4
 source_id: waribiki-4968450d
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 越前市「越前市 その他のサービス・助成」を加工して作成
 content_sha256: ca3857086d1a20b8372755b5753602f55a4c9510a3eb44081425d667f6d94cff

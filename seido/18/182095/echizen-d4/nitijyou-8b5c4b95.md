@@ -6,7 +6,7 @@ support: null
 url: https://www.city.echizen.lg.jp/office/050/010/hosougu/nitijyou.html
 source: echizen-d4
 source_id: nitijyou-8b5c4b95
-source_updated: null
+source_updated: '2025-01-10'
 license: 不明
 attribution: 越前市「越前市 その他のサービス・助成」を加工して作成
 content_sha256: 69424eebf9aa00423e69c16cc281da84bb8569161e7b878ca937eed94c3d483f

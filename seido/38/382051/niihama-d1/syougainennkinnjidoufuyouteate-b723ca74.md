@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niihama.lg.jp/soshiki/kosodate/syougainennkinnjidoufuyouteate.html
 source: niihama-d1
 source_id: syougainennkinnjidoufuyouteate-b723ca74
-source_updated: null
+source_updated: '2021-01-08'
 license: 不明
 attribution: 新居浜市「新居浜市 手当・給付・助成金」を加工して作成
 content_sha256: 6b09a0b408b48b3600efd737289a1749ed0d84935803e220b4d0f1c68cfa12f6

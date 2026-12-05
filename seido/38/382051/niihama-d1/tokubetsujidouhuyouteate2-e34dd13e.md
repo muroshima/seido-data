@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niihama.lg.jp/soshiki/kosodate/tokubetsujidouhuyouteate2.html
 source: niihama-d1
 source_id: tokubetsujidouhuyouteate2-e34dd13e
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 新居浜市「新居浜市 手当・給付・助成金」を加工して作成
 content_sha256: 9924fb479570bf5449f1d479cae608db618e8930d8f139e7b1294541ad9838c8

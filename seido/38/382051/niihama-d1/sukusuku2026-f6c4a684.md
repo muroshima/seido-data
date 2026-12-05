@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niihama.lg.jp/soshiki/kateicenter/sukusuku2026.html
 source: niihama-d1
 source_id: sukusuku2026-f6c4a684
-source_updated: null
+source_updated: '2026-09-01'
 license: 不明
 attribution: 新居浜市「新居浜市 手当・給付・助成金」を加工して作成
 content_sha256: aadb9202388b1af01629ac640bde8e33ef52c5043aae5dd7a6941e913a0d6f6c

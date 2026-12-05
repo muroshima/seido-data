@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niihama.lg.jp/soshiki/kosodate/r7bukkadakataioukosodateouenteate.html
 source: niihama-d1
 source_id: r7bukkadakataioukosodateouenteate-01c105aa
-source_updated: null
+source_updated: '2026-06-04'
 license: 不明
 attribution: 新居浜市「新居浜市 手当・給付・助成金」を加工して作成
 content_sha256: 003cd01c3193b6e5252840fab066b3f451546d339433e63fa55f2524d356f071

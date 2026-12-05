@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niihama.lg.jp/soshiki/128/ehimekennhoikusishuuugakusikinnkasitukejigyou.html
 source: niihama-d1
 source_id: ehimekennhoikusishuuugakusikinnkasitukej-a87523ac
-source_updated: null
+source_updated: '2017-01-16'
 license: 不明
 attribution: 新居浜市「新居浜市 手当・給付・助成金」を加工して作成
 content_sha256: dc19dbff4cbed8c452098f81d49e3aa1eeb1ab7b11b6fc53231cba4822a5dcc4

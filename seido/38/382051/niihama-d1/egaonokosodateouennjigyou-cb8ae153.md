@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niihama.lg.jp/soshiki/kosodate/egaonokosodateouennjigyou.html
 source: niihama-d1
 source_id: egaonokosodateouennjigyou-cb8ae153
-source_updated: null
+source_updated: '2026-07-15'
 license: 不明
 attribution: 新居浜市「新居浜市 手当・給付・助成金」を加工して作成
 content_sha256: 118332de6f8f4fcce0e0d940117100101b58765356be701fc053250c0a0e2299

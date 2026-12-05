@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukuchiyama.lg.jp/site/shinsei1/1558.html
 source: fukuchiyama-shogai-fukushi
 source_id: 1558-edfaccbd
-source_updated: null
+source_updated: '2021-09-07'
 license: 無断複製・転用禁止（私的使用・引用を除く）
 attribution: 福知山市「福知山市 障害のある人の福祉」を加工して作成
 content_sha256: 2863be2a48e697fb8be48416bd24f9a6a6ff6274f9fcb6df3998d07350055ad6

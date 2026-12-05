@@ -6,7 +6,7 @@ support: null
 url: https://www.city.soka.saitama.jp/cont/s1503/020/010/030/06.html
 source: soka-shogai-shien
 source_id: 06-3dcd0def
-source_updated: null
+source_updated: '2015-12-28'
 license: 無断使用・転載・二次利用を禁止
 attribution: 草加市「草加市 障がい者支援」を加工して作成
 content_sha256: d1279b63fdfe3dbc2b24378301fb94c575cfd97fb9664d1c0c70af102329ddd2

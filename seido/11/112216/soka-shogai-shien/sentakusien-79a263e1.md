@@ -6,7 +6,7 @@ support: null
 url: https://www.city.soka.saitama.jp/cont/s1503/020/010/sentakusien.html
 source: soka-shogai-shien
 source_id: sentakusien-79a263e1
-source_updated: null
+source_updated: '2025-10-27'
 license: 無断使用・転載・二次利用を禁止
 attribution: 草加市「草加市 障がい者支援」を加工して作成
 content_sha256: 98b06a8f76e13364fdd2c6df1ab84b6d2a1808f63d209622e3a27e079013dcc0

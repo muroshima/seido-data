@@ -6,7 +6,7 @@ support: null
 url: https://www.maoi-net.jp/kenko_fukushi/kokuho/shikyu_kyufu/sosaihi.html
 source: maoi-net-d4
 source_id: sosaihi-bd30cc2c
-source_updated: null
+source_updated: '2025-05-23'
 license: 不明
 attribution: 長沼町「長沼町 支給・給付」を加工して作成
 content_sha256: 8c818a436bee20d1e5cc32b560b4f9fe87a863d6c017c43264dad06d1f00eb40

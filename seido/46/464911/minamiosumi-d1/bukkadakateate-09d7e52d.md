@@ -6,7 +6,7 @@ support: null
 url: https://www.town.minamiosumi.lg.jp/kaigohukushi/bukkadakateate.html
 source: minamiosumi-d1
 source_id: bukkadakateate-09d7e52d
-source_updated: null
+source_updated: '2025-12-25'
 license: 不明
 attribution: 南大隅町「南大隅町 物価高対応子育て応援手当」を加工して作成
 content_sha256: aa6fd92ce67e5fa032ba46237bb77d06c351034bd664462bd1907575e38ee59d

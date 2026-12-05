@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kosodate/homeciao/teate/hitorioyashien/bosikoutouginou.html
 source: sayama-kosodate-teate
 source_id: bosikoutouginou-bff13965
-source_updated: null
+source_updated: '2024-11-26'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 手当・助成（子育てサイトHomeCiao）」を加工して作成
 content_sha256: 364b75971520d5ce3601c1ab642d7fcbd043e8a2cff089e024981ca85c2fc767

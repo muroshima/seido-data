@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kosodate/homeciao/teate/R4joseikin.html
 source: sayama-kosodate-teate
 source_id: R4joseikin-4afee9cb
-source_updated: null
+source_updated: '2026-04-06'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 手当・助成（子育てサイトHomeCiao）」を加工して作成
 content_sha256: bbe7cecd1901d53843ab5ee87a6faf3dd4342fdd93c1449e4490d3ad21161a8f

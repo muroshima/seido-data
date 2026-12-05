@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kosodate/homeciao/teate/kennai-genbutukyuhu.html
 source: sayama-kosodate-teate
 source_id: kennai-genbutukyuhu-a11760de
-source_updated: null
+source_updated: '2022-12-08'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 手当・助成（子育てサイトHomeCiao）」を加工して作成
 content_sha256: 141ea2ce6c0f8d479e2e99187acdd18acddb3a510dbdb2c38535e011c74e7df4

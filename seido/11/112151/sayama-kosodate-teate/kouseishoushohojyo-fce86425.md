@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kosodate/homeciao/teate/hitorioyashien/kouseishoushohojyo.html
 source: sayama-kosodate-teate
 source_id: kouseishoushohojyo-fce86425
-source_updated: null
+source_updated: '2022-05-26'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 手当・助成（子育てサイトHomeCiao）」を加工して作成
 content_sha256: a26f4bf9e2c6c2d44da528eb5e0d48ed42eb23eb4f1a33dfab6168bd82cd75bf

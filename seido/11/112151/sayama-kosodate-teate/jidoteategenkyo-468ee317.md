@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kosodate/homeciao/teate/jidouteate/jidoteategenkyo.html
 source: sayama-kosodate-teate
 source_id: jidoteategenkyo-468ee317
-source_updated: null
+source_updated: '2026-05-26'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 手当・助成（子育てサイトHomeCiao）」を加工して作成
 content_sha256: d025d078d62ba391851d146fb174098734593bd048d927c30bf9222d66929c51

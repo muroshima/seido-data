@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kosodate/homeciao/teate/kodomoiryohi/kodomoiryohi/kodomoiryou_qa.html
 source: sayama-kosodate-teate
 source_id: kodomoiryou_qa-bd5b0620
-source_updated: null
+source_updated: '2025-05-07'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 手当・助成（子育てサイトHomeCiao）」を加工して作成
 content_sha256: 9db526d8d9d3619745fd689defd133b73feda2225c7016743414386ef64dbd2c

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kosodate/homeciao/teate/hitorioyashien/jr_tuukinteiki.html
 source: sayama-kosodate-teate
 source_id: jr_tuukinteiki-f6789825
-source_updated: null
+source_updated: '2011-03-01'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 手当・助成（子育てサイトHomeCiao）」を加工して作成
 content_sha256: cd72b1d4d5e5f0b89fa8a9fd558c95ee5590def62896ef0baef11dde14679a1d

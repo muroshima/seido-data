@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kosodate/homeciao/teate/jidoufuyou/jifute_tetuzuki.html
 source: sayama-kosodate-teate
 source_id: jifute_tetuzuki-8f02f261
-source_updated: null
+source_updated: '2023-03-09'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 手当・助成（子育てサイトHomeCiao）」を加工して作成
 content_sha256: c5e8dc9236506206bc112a81370eeaeaa7cea9e163e98ff87ba1fbec8988964a

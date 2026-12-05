@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kosodate/homeciao/teate/jidoufuyou/heikyuminaosi.html
 source: sayama-kosodate-teate
 source_id: heikyuminaosi-8bb2614d
-source_updated: null
+source_updated: '2021-03-05'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 手当・助成（子育てサイトHomeCiao）」を加工して作成
 content_sha256: 40b7394650c3cc48e6d6e0f67c93f6e03765afc899b345cfdd6252b0846ff6bc

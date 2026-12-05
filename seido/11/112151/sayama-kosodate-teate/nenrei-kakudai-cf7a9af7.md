@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kosodate/homeciao/teate/kodomoiryohi/kodomoiryohi/nenrei-kakudai.html
 source: sayama-kosodate-teate
 source_id: nenrei-kakudai-cf7a9af7
-source_updated: null
+source_updated: '2023-12-20'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 手当・助成（子育てサイトHomeCiao）」を加工して作成
 content_sha256: 4b96f7453074679f7f0d02a0c8b836ab42d2c389793c929cb3dddff785223491

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kosodate/homeciao/teate/familysupport/sanzensangojyosei.html
 source: sayama-kosodate-teate
 source_id: sanzensangojyosei-0809057c
-source_updated: null
+source_updated: '2024-06-18'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 手当・助成（子育てサイトHomeCiao）」を加工して作成
 content_sha256: 5c037f29b788cadc37254eadb74fae772bb7aae021de573932e5d17b1c5a04ea

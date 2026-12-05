@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kosodate/homeciao/teate/mijukuji/mijyukuji.html
 source: sayama-kosodate-teate
 source_id: mijyukuji-f0d31a27
-source_updated: null
+source_updated: '2025-12-08'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 手当・助成（子育てサイトHomeCiao）」を加工して作成
 content_sha256: 8cfa8c59cd05a40d68d1637f5a5bc77bea3861143cad4faafff0143e00e6bc95

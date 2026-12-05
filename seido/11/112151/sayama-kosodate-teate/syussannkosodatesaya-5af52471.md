@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kosodate/homeciao/teate/syussannkosodatesaya/syussannkosodatesaya.html
 source: sayama-kosodate-teate
 source_id: syussannkosodatesaya-5af52471
-source_updated: null
+source_updated: '2025-04-04'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 手当・助成（子育てサイトHomeCiao）」を加工して作成
 content_sha256: 878a9b54485207f70a7ffee43862610218ef00dd1f88958fe9efae1a11e3c92b

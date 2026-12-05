@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kosodate/homeciao/teate/hitorioyashien/kousotuninteisien.html
 source: sayama-kosodate-teate
 source_id: kousotuninteisien-6d95c3f9
-source_updated: null
+source_updated: '2023-04-01'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 手当・助成（子育てサイトHomeCiao）」を加工して作成
 content_sha256: 773222408bc4cff7412c545c060654868844da237d2493a519a4ee684dcd5f55

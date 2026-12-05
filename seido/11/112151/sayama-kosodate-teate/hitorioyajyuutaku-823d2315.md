@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kosodate/homeciao/teate/hitorioyashien/hitorioyajyuutaku.html
 source: sayama-kosodate-teate
 source_id: hitorioyajyuutaku-823d2315
-source_updated: null
+source_updated: '2025-12-05'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 手当・助成（子育てサイトHomeCiao）」を加工して作成
 content_sha256: 1d043a645ec5b60ecd72260405810f95780123a59ef99d075d3f538f3ab8518d

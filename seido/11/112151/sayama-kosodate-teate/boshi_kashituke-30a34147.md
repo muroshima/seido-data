@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kosodate/homeciao/teate/hitorioyashien/boshi_kashituke.html
 source: sayama-kosodate-teate
 source_id: boshi_kashituke-30a34147
-source_updated: null
+source_updated: '2024-06-18'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 手当・助成（子育てサイトHomeCiao）」を加工して作成
 content_sha256: bb7e2e2228831d89511a6a29abb6e08380df08a45035b5aa32f91582c73446f2

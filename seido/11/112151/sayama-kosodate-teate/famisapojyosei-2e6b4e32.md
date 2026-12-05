@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kosodate/homeciao/teate/familysupport/famisapojyosei.html
 source: sayama-kosodate-teate
 source_id: famisapojyosei-2e6b4e32
-source_updated: null
+source_updated: '2024-06-18'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 手当・助成（子育てサイトHomeCiao）」を加工して作成
 content_sha256: a08557248395163d4e553720619b326464576eb027b3dc110461fe292bcbf453

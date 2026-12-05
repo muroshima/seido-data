@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kosodate/homeciao/teate/shuen/syougakukin3-2.html
 source: sayama-kosodate-teate
 source_id: syougakukin3-2-970fe604
-source_updated: null
+source_updated: '2026-11-24'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 手当・助成（子育てサイトHomeCiao）」を加工して作成
 content_sha256: 40aa57d1ebd3c9ffe6d85ed0480953c4ad71e7c23a69ca18858bd26e99645309

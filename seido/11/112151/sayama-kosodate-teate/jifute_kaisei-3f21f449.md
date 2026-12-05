@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kosodate/homeciao/teate/jidoufuyou/jifute_kaisei.html
 source: sayama-kosodate-teate
 source_id: jifute_kaisei-3f21f449
-source_updated: null
+source_updated: '2012-02-14'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 手当・助成（子育てサイトHomeCiao）」を加工して作成
 content_sha256: 142f7911d57a8f47f06cd1b0e6a655d8a11af06e35ca9c6a6d4eb42088261683

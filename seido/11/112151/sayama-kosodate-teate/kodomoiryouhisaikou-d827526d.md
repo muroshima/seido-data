@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/shinseisho/bunya/fukusiiryou/kodomoiryouhisaikou.html
 source: sayama-kosodate-teate
 source_id: kodomoiryouhisaikou-d827526d
-source_updated: null
+source_updated: '2022-04-01'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 手当・助成（子育てサイトHomeCiao）」を加工して作成
 content_sha256: 02960ab48dfb56ca97291de9ac3555644e01611d58e0572b9992403274b03320

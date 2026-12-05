@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kochi.kochi.jp/soshiki/29/shougaishateate.html
 source: kochi-39-d5
 source_id: shougaishateate-0c222a34
-source_updated: null
+source_updated: '2026-08-01'
 license: 不明
 attribution: 高知市「高知市 障害者手当について」を加工して作成
 content_sha256: 1869275be652fc91d109443ddeece746a8bc89200be9c28ed6fce7ccbc6dcc38

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.tosa.kochi.jp/life/detail.php?hdnKey=142
 source: tosa-d7
 source_id: detail-aa1c7753
-source_updated: null
+source_updated: '2026-11-20'
 license: 不明
 attribution: 土佐町「土佐町 児童扶養手当」を加工して作成
 content_sha256: 7cad7a43678d93bc283c08fec85898a2d9bb8173559d3da39282161013d0fb36

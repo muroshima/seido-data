@@ -6,7 +6,7 @@ support: null
 url: https://www.town.hirogawa.wakayama.jp/sangyou/kinonukumori.html
 source: hirogawa-shien-seido
 source_id: kinonukumori-6e329296
-source_updated: null
+source_updated: '2024-04-01'
 license: 無断転用・販売禁止（私的使用・引用を除く）
 attribution: 広川町「広川町 支援制度（移住定住支援サイト）」を加工して作成
 content_sha256: 2b0ad477f7093552c0113ad75961364915aec8d86b9aa1d066f0156eefd81187

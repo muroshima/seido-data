@@ -6,7 +6,7 @@ support: null
 url: https://www.town.hirogawa.wakayama.jp/juumin/nobinobi.html
 source: hirogawa-shien-seido
 source_id: nobinobi-88500dce
-source_updated: null
+source_updated: '2026-03-31'
 license: 無断転用・販売禁止（私的使用・引用を除く）
 attribution: 広川町「広川町 支援制度（移住定住支援サイト）」を加工して作成
 content_sha256: d03fb5c0dd873aa2e18d7a60aa6fc4b48706d569ac4a79286de3ea9a7ed50231

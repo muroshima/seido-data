@@ -6,7 +6,7 @@ support: null
 url: https://www.town.hirogawa.wakayama.jp/soumu/reformhojokin.html
 source: hirogawa-shien-seido
 source_id: reformhojokin-628f8580
-source_updated: null
+source_updated: '2025-07-07'
 license: 無断転用・販売禁止（私的使用・引用を除く）
 attribution: 広川町「広川町 支援制度（移住定住支援サイト）」を加工して作成
 content_sha256: 4165b760694efe52522573e21bf26463e6cb69578e82445c3bd36154ef539a18

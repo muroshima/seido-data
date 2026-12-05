@@ -6,7 +6,7 @@ support: null
 url: https://www.town.hirogawa.wakayama.jp/sangyou/reborn.html
 source: hirogawa-shien-seido
 source_id: reborn-0f2de686
-source_updated: null
+source_updated: '2026-03-04'
 license: 無断転用・販売禁止（私的使用・引用を除く）
 attribution: 広川町「広川町 支援制度（移住定住支援サイト）」を加工して作成
 content_sha256: 156cd25a90dcdc6e740d024cbdf1c36e899e1afe5d75e862bdb45073d3a38351

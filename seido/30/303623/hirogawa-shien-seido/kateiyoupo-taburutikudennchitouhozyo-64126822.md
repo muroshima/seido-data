@@ -6,7 +6,7 @@ support: null
 url: https://www.town.hirogawa.wakayama.jp/bousai/kateiyoupo-taburutikudennchitouhozyo.html
 source: hirogawa-shien-seido
 source_id: kateiyoupo-taburutikudennchitouhozyo-64126822
-source_updated: null
+source_updated: '2026-06-03'
 license: 無断転用・販売禁止（私的使用・引用を除く）
 attribution: 広川町「広川町 支援制度（移住定住支援サイト）」を加工して作成
 content_sha256: 2a2e7699d6dd9ba0b4b311a1b5547dfab1a04104c1fdc1588031b78959aa3b74

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.hirogawa.wakayama.jp/juumin/hoikusyo.html
 source: hirogawa-shien-seido
 source_id: hoikusyo-aa9d2bac
-source_updated: null
+source_updated: '2026-09-29'
 license: 無断転用・販売禁止（私的使用・引用を除く）
 attribution: 広川町「広川町 支援制度（移住定住支援サイト）」を加工して作成
 content_sha256: eb6b94ae0aed666650d8cabd10f849133e232e6e86934007b075c7119dd201f8

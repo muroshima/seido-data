@@ -6,7 +6,7 @@ support: null
 url: https://www.town.hirogawa.wakayama.jp/sangyou/kigyoushien.html
 source: hirogawa-shien-seido
 source_id: kigyoushien-69ef8e1a
-source_updated: null
+source_updated: '2025-09-04'
 license: 無断転用・販売禁止（私的使用・引用を除く）
 attribution: 広川町「広川町 支援制度（移住定住支援サイト）」を加工して作成
 content_sha256: 72b61ba94254520b46b6cc83b07c7adcabf2944e280d693edfea3ed8a57d70c6

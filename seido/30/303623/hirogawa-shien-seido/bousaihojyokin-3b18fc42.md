@@ -6,7 +6,7 @@ support: null
 url: https://www.town.hirogawa.wakayama.jp/bousai/bousaihojyokin.html
 source: hirogawa-shien-seido
 source_id: bousaihojyokin-3b18fc42
-source_updated: null
+source_updated: '2026-06-03'
 license: 無断転用・販売禁止（私的使用・引用を除く）
 attribution: 広川町「広川町 支援制度（移住定住支援サイト）」を加工して作成
 content_sha256: 77788d9cefee4ea3b6e12b427c1b90c64de12b9791fe565d1f27fb3c0b9a0688

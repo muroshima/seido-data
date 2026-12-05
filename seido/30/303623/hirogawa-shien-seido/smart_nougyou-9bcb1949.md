@@ -6,7 +6,7 @@ support: null
 url: https://www.town.hirogawa.wakayama.jp/sangyou/smart_nougyou.html
 source: hirogawa-shien-seido
 source_id: smart_nougyou-9bcb1949
-source_updated: null
+source_updated: '2026-04-23'
 license: 無断転用・販売禁止（私的使用・引用を除く）
 attribution: 広川町「広川町 支援制度（移住定住支援サイト）」を加工して作成
 content_sha256: d63d08acca6abb4e68d8b24da81b23b39276903fe8e748f7dabfb6c7600bfb3a

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.hirogawa.wakayama.jp/juumin/ippan_funin_chiryou.html
 source: hirogawa-shien-seido
 source_id: ippan_funin_chiryou-37e0edd5
-source_updated: null
+source_updated: '2026-10-02'
 license: 無断転用・販売禁止（私的使用・引用を除く）
 attribution: 広川町「広川町 支援制度（移住定住支援サイト）」を加工して作成
 content_sha256: ec819bb66183022c2d8fb356cc2d977a3919492906c6599ef2a0d8eb0c50f2e9

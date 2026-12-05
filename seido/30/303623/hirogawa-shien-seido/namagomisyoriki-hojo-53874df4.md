@@ -6,7 +6,7 @@ support: null
 url: https://www.town.hirogawa.wakayama.jp/juumin/namagomisyoriki-hojo.html
 source: hirogawa-shien-seido
 source_id: namagomisyoriki-hojo-53874df4
-source_updated: null
+source_updated: '2026-04-02'
 license: 無断転用・販売禁止（私的使用・引用を除く）
 attribution: 広川町「広川町 支援制度（移住定住支援サイト）」を加工して作成
 content_sha256: 50fe66c7863d79aafdb39ca09485c74d208a8e44cbfe5b940af9b9ac3b0767fd

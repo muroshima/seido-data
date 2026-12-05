@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3050kosodate/syussankosodate-oen-kyufukin.html
 source: kurume-d1
 source_id: syussankosodate-oen-kyufukin-6ada9e31
-source_updated: null
+source_updated: '2024-06-25'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 0756548eac24d237e594d11f8b7eb1049a6ffbe3880f4172d3cdbcd1e7c167cd

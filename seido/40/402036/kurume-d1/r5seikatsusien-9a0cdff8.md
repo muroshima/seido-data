@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3050kosodate/r5seikatsusien.html
 source: kurume-d1
 source_id: r5seikatsusien-9a0cdff8
-source_updated: null
+source_updated: '2024-03-19'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: d0b047dab2f35508662efb4544751566cdc3d4d39039ef814f7645563d7fccf6

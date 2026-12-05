@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3280egaoplan/kodomo-kosodatekaigi.html
 source: kurume-d1
 source_id: kodomo-kosodatekaigi-2ecfa669
-source_updated: null
+source_updated: '2026-01-08'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 1e71870979b1a82ea0211b4c76f50aac056d6eff9ef1826df657bf1d5c33bd54

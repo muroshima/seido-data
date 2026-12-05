@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3220hoikushi/senzaihoikushi.html
 source: kurume-d1
 source_id: senzaihoikushi-26fe4a90
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: f1b76cfe48663636a17f06ad6b2d5d84c25e7eebf6ba60eabe7f63e4e3ec67cb

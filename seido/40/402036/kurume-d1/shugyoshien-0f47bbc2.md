@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3190hitorioyasoudan/shugyoshien.html
 source: kurume-d1
 source_id: shugyoshien-0f47bbc2
-source_updated: null
+source_updated: '2026-08-28'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: b1030aeb2084cb9d5d7279ebc0efd6514bf38d4f26d06802f93e9ceb7ea5cd7f

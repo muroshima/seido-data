@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3250ouenjigyou/kekkonouenlink.html
 source: kurume-d1
 source_id: kekkonouenlink-915b67e4
-source_updated: null
+source_updated: '2023-02-17'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 22d23d51f91c9b4970386980d1bc22d8e26303c8350a687d3721dfbc10e8ba90

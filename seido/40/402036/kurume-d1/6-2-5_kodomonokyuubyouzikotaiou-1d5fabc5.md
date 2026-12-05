@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3140kyoushitsu/6-2-5_kodomonokyuubyouzikotaiou.html
 source: kurume-d1
 source_id: 6-2-5_kodomonokyuubyouzikotaiou-1d5fabc5
-source_updated: null
+source_updated: '2026-10-21'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 925b4ff88a097a56785a64daaf02f7fef0745f34d57941e6f55149dc0ae6f100

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3080ninnshin_kosodate/4-1-2_sangokea.html
 source: kurume-d1
 source_id: 4-1-2_sangokea-89f577d3
-source_updated: null
+source_updated: '2026-10-23'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 8d7e0f5e19b652466901277bf66cde71186eff909e4759e6f69e350e4e10e888

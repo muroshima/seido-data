@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3070mijukuji/tokujifu.html
 source: kurume-d1
 source_id: tokujifu-b920526c
-source_updated: null
+source_updated: '2026-04-06'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 63a0ddbdcfea769b5266baedb97e7ef94c11882829c71fa5710c844c7ef4e392

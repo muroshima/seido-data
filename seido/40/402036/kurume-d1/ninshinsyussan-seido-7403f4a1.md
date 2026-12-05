@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3260lifeplan/ninshinsyussan-seido.html
 source: kurume-d1
 source_id: ninshinsyussan-seido-7403f4a1
-source_updated: null
+source_updated: '2026-03-02'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: fbd04c5e67d8b936c74403e1563019fb014c69dfbac4946a5eea72fb85378960

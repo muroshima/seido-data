@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3160ninshinsoudan/7-1-3_huninsenyou.html
 source: kurume-d1
 source_id: 7-1-3_huninsenyou-3a06d2db
-source_updated: null
+source_updated: '2026-10-21'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: f0a6a9bdadf77ae56eaa32ee5b62fdb554eb69a0ffe4f65fba10421f385b7c32

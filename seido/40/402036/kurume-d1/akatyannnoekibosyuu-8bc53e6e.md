@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1500soshiki/9048egao/3020shinsei/akatyannnoekibosyuu.html
 source: kurume-d1
 source_id: akatyannnoekibosyuu-8bc53e6e
-source_updated: null
+source_updated: '2022-02-22'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: b765fdfa4629c73bd7e499f097c9b1a180e5774b18c2cfc784ed822494eb8c71

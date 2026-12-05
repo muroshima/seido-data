@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3290sesaku/kodomonoegaogaafurerumatisenngenn.html
 source: kurume-d1
 source_id: kodomonoegaogaafurerumatisenngenn-3bd3c6ad
-source_updated: null
+source_updated: '2021-09-01'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: d8489d4ee1a5f6516391d734c56f631c273204956613685d6201ebc759c7f6a2

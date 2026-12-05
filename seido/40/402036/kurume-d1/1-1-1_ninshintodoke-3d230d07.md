@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3010ninshin/1-1-1_ninshintodoke.html
 source: kurume-d1
 source_id: 1-1-1_ninshintodoke-3d230d07
-source_updated: null
+source_updated: '2025-12-18'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: b92fa95b721f17de7acf8496190b90e624b2e19c8dbc962d971a28dc8b5b148f

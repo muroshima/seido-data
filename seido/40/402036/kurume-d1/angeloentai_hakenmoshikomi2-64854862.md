@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1500soshiki/9055kokosapo/3020shinsei/angeloentai_hakenmoshikomi2.html
 source: kurume-d1
 source_id: angeloentai_hakenmoshikomi2-64854862
-source_updated: null
+source_updated: '2025-05-21'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: e70e67578c3b605fae042688d49a4aee5c862ca870102ac5062b9330d62471c9

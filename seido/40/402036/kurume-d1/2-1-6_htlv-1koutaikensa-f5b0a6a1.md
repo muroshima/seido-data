@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3020ninsanpu/2-1-6_htlv-1koutaikensa.html
 source: kurume-d1
 source_id: 2-1-6_htlv-1koutaikensa-f5b0a6a1
-source_updated: null
+source_updated: '2026-01-23'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: eb9025ac92cf6bbf3968eea2b56e3b16b96b87f1b7732d7c91766ed254c412ea

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3170kosodatesoudan/kosodate-ouen.html
 source: kurume-d1
 source_id: kosodate-ouen-d89867a6
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 24a16590ade6fe1adbe20ca67b3045b5a1f1a3791f1e3738c88357b79d58fa4d

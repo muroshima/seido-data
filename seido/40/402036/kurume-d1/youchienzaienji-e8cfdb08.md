@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3100youchien/youchienzaienji.html
 source: kurume-d1
 source_id: youchienzaienji-e8cfdb08
-source_updated: null
+source_updated: '2026-10-07'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 701506e173914b4461df5922038c92bc1aa5ce59c4e4dc503ee808034c9d0143

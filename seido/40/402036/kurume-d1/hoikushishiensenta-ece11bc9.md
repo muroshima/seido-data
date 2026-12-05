@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3220hoikushi/hoikushishiensenta.html
 source: kurume-d1
 source_id: hoikushishiensenta-ece11bc9
-source_updated: null
+source_updated: '2026-10-30'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 1fb8ba6d40667a6195f927ee0eec2ac38d08dbfc3e0065229d5dde93d5b7e7cf

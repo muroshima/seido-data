@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3010ninshin/1-1-2_syusseirenrakuhyou.html
 source: kurume-d1
 source_id: 1-1-2_syusseirenrakuhyou-0137d2a3
-source_updated: null
+source_updated: '2025-12-18'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: b9599df68dd05762eed39c5fa7fd23b453117415edfeeb2fcd46c955aef0cc82

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3020ninsanpu/2-1-3_ninpushika.html
 source: kurume-d1
 source_id: 2-1-3_ninpushika-eeeef9d1
-source_updated: null
+source_updated: '2026-12-02'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 38cda39a145ee9b98e0dfecf4672c93e84c2490a0d74b02bce666c4a46248f86

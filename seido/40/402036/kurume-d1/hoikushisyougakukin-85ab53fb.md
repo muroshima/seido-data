@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3220hoikushi/hoikushisyougakukin.html
 source: kurume-d1
 source_id: hoikushisyougakukin-85ab53fb
-source_updated: null
+source_updated: '2026-05-01'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 6acde05166cec4f15f1c76060f8f8ec3e9bef8ef86cc5b2c8876c0aba9c495ef

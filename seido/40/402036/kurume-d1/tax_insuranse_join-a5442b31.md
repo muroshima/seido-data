@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1070kenkou/2020kokuhonenkin/3020kokuhokanyuu/tax_insuranse_join.html
 source: kurume-d1
 source_id: tax_insuranse_join-a5442b31
-source_updated: null
+source_updated: '2026-10-26'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 13f46450285505a793fa590b54658ae3dfe94218358755af793d76a961e66438

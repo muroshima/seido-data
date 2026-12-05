@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3090hoikusho/hoikusyokyuusyoku.html
 source: kurume-d1
 source_id: hoikusyokyuusyoku-f2782072
-source_updated: null
+source_updated: '2025-12-19'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 39a3732ffb0b5a06a047b45fed0626751b15bf94b50acf03a9132ba5ba130e48

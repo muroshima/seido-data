@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3300hitorioyasesaku/hitorioyakateizittaityousakekka03.html
 source: kurume-d1
 source_id: hitorioyakateizittaityousakekka03-517e3d99
-source_updated: null
+source_updated: '2022-09-30'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: df19e489ff084630718249e66c49fbec8927699a5cbfe7b07c35d841008bc8d7

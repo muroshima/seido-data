@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3020ninsanpu/2-1-1_ninpukensa.html
 source: kurume-d1
 source_id: 2-1-1_ninpukensa-9bec828f
-source_updated: null
+source_updated: '2025-12-18'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 466058852894560d4204ee47ea27acf6499fe17ac0c7515f5c7c4453dd3b35a8

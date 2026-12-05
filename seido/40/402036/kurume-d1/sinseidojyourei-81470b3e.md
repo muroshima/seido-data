@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3270shinseido/sinseidojyourei.html
 source: kurume-d1
 source_id: sinseidojyourei-81470b3e
-source_updated: null
+source_updated: '2021-09-08'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 59f0af2171a7c1178c611a00e71f0c09eb9e1b68cc9f5fc326abe46637424305

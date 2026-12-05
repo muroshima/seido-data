@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3260lifeplan/kekkontetsuduki.html
 source: kurume-d1
 source_id: kekkontetsuduki-35e4fded
-source_updated: null
+source_updated: '2026-02-27'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: effa396c21829ba8374bdfa5f842c648f44a0fb8c6c0772e4891134344bb59a6

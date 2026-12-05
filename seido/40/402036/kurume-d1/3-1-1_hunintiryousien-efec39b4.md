@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3040ninshinshussan/3-1-1_hunintiryousien.html
 source: kurume-d1
 source_id: 3-1-1_hunintiryousien-efec39b4
-source_updated: null
+source_updated: '2025-04-30'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 0d1521ef2526caac105888a398ee16a3485fb79c13172b70e4691dd4f55eaf32

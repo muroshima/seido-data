@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3240jdantai_group/10-1-2_kosodatesienvol.html
 source: kurume-d1
 source_id: 10-1-2_kosodatesienvol-8614b5b8
-source_updated: null
+source_updated: '2025-02-28'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: c8c313dd31c6f5aff1c49164af9b9901d9a2b5fc2401928239b7387f91008159

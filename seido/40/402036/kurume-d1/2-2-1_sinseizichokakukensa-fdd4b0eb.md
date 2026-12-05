@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3030nyuuyouji/2-2-1_sinseizichokakukensa.html
 source: kurume-d1
 source_id: 2-2-1_sinseizichokakukensa-fdd4b0eb
-source_updated: null
+source_updated: '2026-09-25'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 48973b56b7801e798819eb61fa5e69c9a771ee2b9e7a09bd099b1012d754a9fa

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3060hitorioya/jidofuyo.html
 source: kurume-d1
 source_id: jidofuyo-b2b4ee5d
-source_updated: null
+source_updated: '2026-08-27'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 0cbf93f37ae18ea2771a193626316607fad6e74dcc4baca88a2a37a7d1e3f70c

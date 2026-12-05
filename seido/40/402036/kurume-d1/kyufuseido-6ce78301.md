@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3060hitorioya/kyufuseido.html
 source: kurume-d1
 source_id: kyufuseido-6ce78301
-source_updated: null
+source_updated: '2025-09-01'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 64c216d620b5139dc60c500054da9d37266ca73b62a171624d9d6d95b89955a2

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3060hitorioya/kajisienn.html
 source: kurume-d1
 source_id: kajisienn-27ff3612
-source_updated: null
+source_updated: '2026-02-12'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 35ed73c7e91fd6b79a254b22752e14d828d0d99c6f58065e170197f323fde1d5

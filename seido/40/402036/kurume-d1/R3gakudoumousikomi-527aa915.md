@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3120gakudou/R3gakudoumousikomi.html
 source: kurume-d1
 source_id: R3gakudoumousikomi-527aa915
-source_updated: null
+source_updated: '2026-12-04'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 7e594097568a0be9e5c67b30a279604003719d2067615323665cd819d32d1aac

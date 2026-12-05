@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3140kyoushitsu/6-2-4_ritorunikoniko.html
 source: kurume-d1
 source_id: 6-2-4_ritorunikoniko-8ccb0610
-source_updated: null
+source_updated: '2026-03-26'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: fe0ad085139c055c336ca6e42f0eea94edc685712082a866ffb426861298a0fe

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3090hoikusho/hoikuryou.html
 source: kurume-d1
 source_id: hoikuryou-7caf3cf3
-source_updated: null
+source_updated: '2026-06-11'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 63913b1dfd230ce6b97b745513593f810ccded067c01552a99095627f8c43e06

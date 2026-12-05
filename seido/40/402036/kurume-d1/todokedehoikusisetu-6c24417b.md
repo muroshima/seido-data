@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3110sonota/todokedehoikusisetu.html
 source: kurume-d1
 source_id: todokedehoikusisetu-6c24417b
-source_updated: null
+source_updated: '2026-02-18'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 364b592e60098664c17626e0956c72e543026d9a1886827d29904cf27320461d

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3210joseisoudan/kakushusoudan.html
 source: kurume-d1
 source_id: kakushusoudan-1cac2c7c
-source_updated: null
+source_updated: '2024-12-17'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 19c5d7a4e488a408a7f27e3bfe85d1e813f0b468dd90564b6a1a722156ebbe62

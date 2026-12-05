@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3140kyoushitsu/6-2-13-yokuarukomatta.html
 source: kurume-d1
 source_id: 6-2-13-yokuarukomatta-8160e35e
-source_updated: null
+source_updated: '2022-08-24'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 767c0fae986e73afa7723bf089c1fdbd3e52e059cae8ec5e2c793360cde218a3

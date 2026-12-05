@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3280egaoplan/kodomonoegaopuran.html
 source: kurume-d1
 source_id: kodomonoegaopuran-52ee1588
-source_updated: null
+source_updated: '2022-03-18'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 0f17aa5451a3bfe3890be32492a8fd6262d634cfa3e08b846d9c5ca1d4ad630c

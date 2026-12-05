@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3140kyoushitsu/6-2-7_danseikosodate.html
 source: kurume-d1
 source_id: 6-2-7_danseikosodate-1987fc52
-source_updated: null
+source_updated: '2026-01-23'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 54b83e3653f24a7e6f55590e43b2405741c0bb41edc1f7df779aa2312381961d

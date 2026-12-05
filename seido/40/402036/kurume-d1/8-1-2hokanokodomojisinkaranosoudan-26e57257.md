@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3200mizukarasoudan/8-1-2hokanokodomojisinkaranosoudan.html
 source: kurume-d1
 source_id: 8-1-2hokanokodomojisinkaranosoudan-26e57257
-source_updated: null
+source_updated: '2026-01-15'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: fcbfc57fbc905e8b69f40b3e9843a262488760ad157f469b9547d39c7a7195f4

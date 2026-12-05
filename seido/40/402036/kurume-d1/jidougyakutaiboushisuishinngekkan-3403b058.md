@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3170kosodatesoudan/jidougyakutaiboushisuishinngekkan.html
 source: kurume-d1
 source_id: jidougyakutaiboushisuishinngekkan-3403b058
-source_updated: null
+source_updated: '2026-10-23'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 1d06a49b27d90043e7c27352b527fb6cb7c4f101736d6739d9e66ca251e3f516

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3080ninnshin_kosodate/4-1-5_famisuppo.html
 source: kurume-d1
 source_id: 4-1-5_famisuppo-bccc2589
-source_updated: null
+source_updated: '2025-12-15'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 593b00a39f2f939aa23f2d4603e1cd59cf6edd8e3416c478b20186a490e08ce3

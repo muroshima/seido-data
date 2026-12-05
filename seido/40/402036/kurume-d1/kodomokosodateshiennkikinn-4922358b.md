@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3290sesaku/kodomokosodateshiennkikinn.html
 source: kurume-d1
 source_id: kodomokosodateshiennkikinn-4922358b
-source_updated: null
+source_updated: '2026-03-27'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 277494f0d1732b1e3aee55babce7a57ac20aa5f845e83bd1e911de1231fb42db

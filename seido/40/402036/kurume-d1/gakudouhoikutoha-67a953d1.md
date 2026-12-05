@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3120gakudou/gakudouhoikutoha.html
 source: kurume-d1
 source_id: gakudouhoikutoha-67a953d1
-source_updated: null
+source_updated: '2026-12-04'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 4229cb21f02a9615714903f9a599de97cb7297db352ca7b30ef276be1b8aefa6

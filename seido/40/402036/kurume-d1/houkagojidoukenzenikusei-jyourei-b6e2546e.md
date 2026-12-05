@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3290sesaku/houkagojidoukenzenikusei-jyourei.html
 source: kurume-d1
 source_id: houkagojidoukenzenikusei-jyourei-b6e2546e
-source_updated: null
+source_updated: '2021-09-02'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 01199efa2de7a7d3b68e18103c1ce70d123507dd7aad780855dec4069b8f5d06

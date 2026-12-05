@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3250ouenjigyou/2023kekkonsinseikatusienhojyokin.html
 source: kurume-d1
 source_id: 2023kekkonsinseikatusienhojyokin-13794e0e
-source_updated: null
+source_updated: '2026-12-02'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 2aefd0168a6864cc2b49b730e01b2f5096bc16071ed0264f09400ec2e7274857

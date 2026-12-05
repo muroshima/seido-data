@@ -6,7 +6,7 @@ support: null
 url: https://www.city-kirishima.jp/syunou/kurashi/zekin/shinkoku/kyujitsu.html
 source: city-kirishima-d2
 source_id: kyujitsu-11462fba
-source_updated: null
+source_updated: '2026-04-15'
 license: 不明
 attribution: 霧島市「霧島市 納税が困難な方へ（猶予・減免）」を加工して作成
 content_sha256: bca34d88c475aaaecc2b0f4415cfb35c06480f9c080d0c3ea663bf7e61c1eefb

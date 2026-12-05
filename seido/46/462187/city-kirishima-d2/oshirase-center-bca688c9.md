@@ -6,7 +6,7 @@ support: null
 url: https://www.city-kirishima.jp/syunou/kurashi/zekin/shinkoku/oshirase-center.html
 source: city-kirishima-d2
 source_id: oshirase-center-bca688c9
-source_updated: null
+source_updated: '2024-07-03'
 license: 不明
 attribution: 霧島市「霧島市 納税が困難な方へ（猶予・減免）」を加工して作成
 content_sha256: c8da59eac8ce21609b8e0a9fc99a5cf81873ecda269fb098aded37effc06a799

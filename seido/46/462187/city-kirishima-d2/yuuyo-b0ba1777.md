@@ -6,7 +6,7 @@ support: null
 url: https://www.city-kirishima.jp/syunou/shise/yuuyo.html
 source: city-kirishima-d2
 source_id: yuuyo-b0ba1777
-source_updated: null
+source_updated: '2024-03-12'
 license: 不明
 attribution: 霧島市「霧島市 納税が困難な方へ（猶予・減免）」を加工して作成
 content_sha256: 6d62dae1b1b2f17181dce6d798013298997748467cfd4fe223c091cf74c207a8

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.abiko.chiba.jp/kurashi/sumai/josei/joseiseido.html
 source: abiko-sumai-josei
 source_id: joseiseido-29d96746
-source_updated: null
+source_updated: '2026-10-22'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 我孫子市「我孫子市 住まいに関わる助成・補助など」を加工して作成
 content_sha256: 8139a5d3c5d848df65bab4bcd7397c6c33bcd5b186543b32a39a05d26fceb576

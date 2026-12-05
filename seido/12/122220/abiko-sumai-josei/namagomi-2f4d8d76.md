@@ -6,7 +6,7 @@ support: null
 url: https://www.city.abiko.chiba.jp/kurashi/gomi_shigen/hojokin_sonota/namagomi.html
 source: abiko-sumai-josei
 source_id: namagomi-2f4d8d76
-source_updated: null
+source_updated: '2026-10-15'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 我孫子市「我孫子市 住まいに関わる助成・補助など」を加工して作成
 content_sha256: dedeb458bc4bcb481dd84852c1e3ff1e49ab02a7a9885a9117349ee64ea92fa5

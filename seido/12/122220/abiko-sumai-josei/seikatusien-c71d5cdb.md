@@ -6,7 +6,7 @@ support: null
 url: https://www.city.abiko.chiba.jp/kenko/shogaishafukushi/josei_service/service/seikatusien.html
 source: abiko-sumai-josei
 source_id: seikatusien-c71d5cdb
-source_updated: null
+source_updated: '2015-07-01'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 我孫子市「我孫子市 住まいに関わる助成・補助など」を加工して作成
 content_sha256: 16598733b47abe9c85f68a3b1ade03b924573a8c5f3ecb3d19b4ea0d1e813363

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.abiko.chiba.jp/kurashi/sumai/josei/taishinshindan.html
 source: abiko-sumai-josei
 source_id: taishinshindan-ab7bfc4f
-source_updated: null
+source_updated: '2026-12-04'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 我孫子市「我孫子市 住まいに関わる助成・補助など」を加工して作成
 content_sha256: ffc0d0bbc36cb1ad126aa6a52d5b6fbaa4d3518c0a50ff8a1c1ab9c64cb3a98c

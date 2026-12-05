@@ -6,7 +6,7 @@ support: null
 url: https://www.city.abiko.chiba.jp/anshin/kankyo_kougai/chikyuondanka/shoenergy_hojo.html
 source: abiko-sumai-josei
 source_id: shoenergy_hojo-4e1ae2a4
-source_updated: null
+source_updated: '2026-12-01'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 我孫子市「我孫子市 住まいに関わる助成・補助など」を加工して作成
 content_sha256: ac7fafb9c700d95e94081729882baec69ad5430147fcb646e9672c3f31dc15a4

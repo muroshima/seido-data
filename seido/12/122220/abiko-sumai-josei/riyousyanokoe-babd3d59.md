@@ -6,7 +6,7 @@ support: null
 url: https://www.city.abiko.chiba.jp/kurashi/sumai/josei/riyousyanokoe.html
 source: abiko-sumai-josei
 source_id: riyousyanokoe-babd3d59
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 我孫子市「我孫子市 住まいに関わる助成・補助など」を加工して作成
 content_sha256: 6b0946232e87d494e9d2b696cc7338780767dbfc33e7271e50ce44a213aa8c9d

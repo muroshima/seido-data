@@ -6,7 +6,7 @@ support: null
 url: https://www.chatan.jp/kenko_fukushi/koureishafukushi/oshirase/hochoukijosei.html
 source: chatan-d3
 source_id: hochoukijosei-62497ce5
-source_updated: null
+source_updated: '2026-06-26'
 license: 不明
 attribution: 北谷町「北谷町 北谷町加齢性難聴者補聴器購入費助成事業のご案内」を加工して作成
 content_sha256: f26410ec583137ca3ae20f6cf2f5383e000512747e5565ac53919a752e128b57

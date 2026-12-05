@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kochi.kochi.jp/soshiki/186/r8hojyokinn.html
 source: kochi-39-d7
 source_id: r8hojyokinn-f2e02a64
-source_updated: null
+source_updated: '2026-09-14'
 license: 不明
 attribution: 高知市「高知市 令和8年度補助金情報」を加工して作成
 content_sha256: 13320fc0f29dbeff68280a750386063838d8c34cd3a85806baaf48d7697dbbba

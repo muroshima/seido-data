@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.yamanashi.jp/shinchaku/shoukosomu/0111/shoukosomu1911.html
 source: yamanashi-pref-d2
 source_id: shoukosomu1911-2d851aef
-source_updated: null
+source_updated: '2026-11-11'
 license: 不明
 attribution: 山梨県「山梨県 補助・支援」を加工して作成
 content_sha256: a2c332bed796b9f1447aedc515e2fbc4311243e7e74f8cec8456d552d998d084

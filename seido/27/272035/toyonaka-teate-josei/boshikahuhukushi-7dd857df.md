@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/kosodate/teate_josei/hitorioya/boshikahuhukushi.html
 source: toyonaka-teate-josei
 source_id: boshikahuhukushi-7dd857df
-source_updated: null
+source_updated: '2026-09-03'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当・助成等（分野横断）」を加工して作成
 content_sha256: 3c3f50e553b3bf8c61878c7287acac609fd5a4e2ba849648fa0e61d2f6da7eba

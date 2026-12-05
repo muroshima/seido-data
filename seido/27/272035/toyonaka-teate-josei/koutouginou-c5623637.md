@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/kosodate/teate_josei/hitorioya/koutouginou.html
 source: toyonaka-teate-josei
 source_id: koutouginou-c5623637
-source_updated: null
+source_updated: '2026-09-03'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当・助成等（分野横断）」を加工して作成
 content_sha256: aaa438a2e2650fba2ff0b913f17bf70da5ad86b4ef01191b370485e95ac500d1

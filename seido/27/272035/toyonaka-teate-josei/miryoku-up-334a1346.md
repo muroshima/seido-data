@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/jinken_gakushu/bunka/miryokujosei/miryoku-up.html
 source: toyonaka-teate-josei
 source_id: miryoku-up-334a1346
-source_updated: null
+source_updated: '2026-08-06'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当・助成等（分野横断）」を加工して作成
 content_sha256: bf5ee919225dac5a0bcf63e6aa53af2a1dd55b6022738aac14d2ce0b1a2f9583

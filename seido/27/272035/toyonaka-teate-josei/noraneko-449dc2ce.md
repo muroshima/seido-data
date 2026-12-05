@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/kurashi/pettp-inuneko/noraneko/noraneko.html
 source: toyonaka-teate-josei
 source_id: noraneko-449dc2ce
-source_updated: null
+source_updated: '2026-12-04'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当・助成等（分野横断）」を加工して作成
 content_sha256: 3c7db0307c08daf9b019b1c3cba888f126c7daa7116fdf1e6bd188faec2bba60

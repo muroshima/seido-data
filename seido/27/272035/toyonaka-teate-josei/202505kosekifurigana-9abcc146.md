@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/kurashi/shimin/shimin_topics/202505kosekifurigana.html
 source: toyonaka-teate-josei
 source_id: 202505kosekifurigana-9abcc146
-source_updated: null
+source_updated: '2025-10-01'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当・助成等（分野横断）」を加工して作成
 content_sha256: 994a41534465fe741dd38ed214c5965964523f4c0131ad3e2b57cd7c7529a24b

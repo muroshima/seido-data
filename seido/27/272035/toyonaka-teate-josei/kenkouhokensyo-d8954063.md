@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/kenko/kokuho/kanyuu/kenkouhokensyo.html
 source: toyonaka-teate-josei
 source_id: kenkouhokensyo-d8954063
-source_updated: null
+source_updated: '2026-12-02'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当・助成等（分野横断）」を加工して作成
 content_sha256: 23d4a59ccdb5f4fd4cdb96a0653e2d6386aef9231180375dc24ff90be5d614a1

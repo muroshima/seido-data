@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/kurashi/jutaku/manshonuser/toyomansion_suisin.html
 source: toyonaka-teate-josei
 source_id: toyomansion_suisin-21c61bbf
-source_updated: null
+source_updated: '2026-07-02'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当・助成等（分野横断）」を加工して作成
 content_sha256: 963bca654d364572ebc696fc977f48109d9ed13bbeab71c41bb720c798ff8ae2

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.wakkanai.hokkaido.jp/fukushi/shogaishashien/teatenenkin/fukushiteate.html
 source: wakkanai-d6
 source_id: fukushiteate-e7bbb73a
-source_updated: null
+source_updated: '2026-03-30'
 license: 不明
 attribution: 稚内市「稚内市 手当・年金」を加工して作成
 content_sha256: a45914807f67ef59199b271d2b15ae325fdc0129a0b506d41ca5b997c7818246

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaizuka.lg.jp/kakuka/kodomo/kodomo/menu/boshikatei/kodomogakusyuusienn.html
 source: kaizuka-hitorioya
 source_id: kodomogakusyuusienn-f8cdcf28
-source_updated: null
+source_updated: '2026-01-05'
 license: 著作権法上認められる範囲で出典明示により転載・複製可
 attribution: 貝塚市「貝塚市 母子家庭等の福祉」を加工して作成
 content_sha256: fc0df330800a4da9a44b58a777a85a8be0874ed945fd183524468d4f9246f9d6

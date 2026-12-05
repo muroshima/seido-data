@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaizuka.lg.jp/kakuka/kodomo/kodomo/menu/boshikatei/hitorioya.html
 source: kaizuka-hitorioya
 source_id: hitorioya-9fd4d287
-source_updated: null
+source_updated: '2026-09-14'
 license: 著作権法上認められる範囲で出典明示により転載・複製可
 attribution: 貝塚市「貝塚市 母子家庭等の福祉」を加工して作成
 content_sha256: b3bfa3100da40c35b4c643748c5c77208fea520a075372c6bba2486120c7bae6

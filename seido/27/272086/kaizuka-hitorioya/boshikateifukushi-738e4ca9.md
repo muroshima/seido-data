@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaizuka.lg.jp/kakuka/kodomo/kodomo/menu/boshikatei/boshikateifukushi.html
 source: kaizuka-hitorioya
 source_id: boshikateifukushi-738e4ca9
-source_updated: null
+source_updated: '2019-08-09'
 license: 著作権法上認められる範囲で出典明示により転載・複製可
 attribution: 貝塚市「貝塚市 母子家庭等の福祉」を加工して作成
 content_sha256: 741a315841e34e6c59189a9d6efc82b81fb9c4aba10ccb322535109df8c0e8cb

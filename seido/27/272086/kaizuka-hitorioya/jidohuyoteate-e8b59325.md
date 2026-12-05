@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaizuka.lg.jp/kakuka/kodomo/kodomo/menu/boshikatei/jidohuyoteate.html
 source: kaizuka-hitorioya
 source_id: jidohuyoteate-e8b59325
-source_updated: null
+source_updated: '2026-04-01'
 license: 著作権法上認められる範囲で出典明示により転載・複製可
 attribution: 貝塚市「貝塚市 母子家庭等の福祉」を加工して作成
 content_sha256: 54f157de34f5d3c04b339956a465bea6368481049fb1765e2c6fde34639839be

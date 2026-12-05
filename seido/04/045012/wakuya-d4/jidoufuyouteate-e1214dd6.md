@@ -6,7 +6,7 @@ support: null
 url: https://www.town.wakuya.miyagi.jp/kenko/fukushi/jido/jidoufuyouteate.html
 source: wakuya-d4
 source_id: jidoufuyouteate-e1214dd6
-source_updated: null
+source_updated: '2026-06-24'
 license: 不明
 attribution: 涌谷町「涌谷町 児童扶養手当」を加工して作成
 content_sha256: b4f1afc08af6279ec5d30627676410047f9165110d689793d8b6f24f937c4de9

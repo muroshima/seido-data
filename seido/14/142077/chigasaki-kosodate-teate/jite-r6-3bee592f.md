@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chigasaki.kanagawa.jp/kosodate/1024750/teate/jite-r6.html
 source: chigasaki-kosodate-teate
 source_id: jite-r6-3bee592f
-source_updated: null
+source_updated: '2025-05-19'
 license: 私的使用・引用を超える無断複製・転用不可
 attribution: 茅ヶ崎市「茅ヶ崎市 子どもの手当・助成」を加工して作成
 content_sha256: 7b87b417c305a1117dd04919ae36443c5f3b641f83019240cf6f7db23dd3f1d3

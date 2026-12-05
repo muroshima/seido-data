@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/hokenfukushi/kenkofukushi/chiikifukushi/minseiiin.html
 source: chiba-city-korei-josei
 source_id: minseiiin-5a120832
-source_updated: null
+source_updated: '2026-04-07'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 高齢者への助成・支援制度」を加工して作成
 content_sha256: 30b6415a8d3e4bea5dbf4ea85c547b6fc7d766c9329d541709d5112eace55053

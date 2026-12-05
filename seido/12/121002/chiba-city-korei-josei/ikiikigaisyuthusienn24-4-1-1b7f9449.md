@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/hokenfukushi/koreishogai/korei/ikiikigaisyuthusienn24-4-1.html
 source: chiba-city-korei-josei
 source_id: ikiikigaisyuthusienn24-4-1-1b7f9449
-source_updated: null
+source_updated: '2026-06-15'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 高齢者への助成・支援制度」を加工して作成
 content_sha256: 8778aaa483e9fb847f46abdbb2379eba34c10ba695a24ca96219adb2a544c791

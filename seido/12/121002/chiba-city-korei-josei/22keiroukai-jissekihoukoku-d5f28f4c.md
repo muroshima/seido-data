@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/hokenfukushi/koreishogai/korei/22keiroukai-jissekihoukoku.html
 source: chiba-city-korei-josei
 source_id: 22keiroukai-jissekihoukoku-d5f28f4c
-source_updated: null
+source_updated: '2026-09-25'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 高齢者への助成・支援制度」を加工して作成
 content_sha256: 2dd8f7feaf0c0cba90024bd264cc856260ea208303bcd87abea2131a2188d85b

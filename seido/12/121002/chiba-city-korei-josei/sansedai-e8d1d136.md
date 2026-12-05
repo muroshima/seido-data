@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/hokenfukushi/koreishogai/korei/sansedai.html
 source: chiba-city-korei-josei
 source_id: sansedai-e8d1d136
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 高齢者への助成・支援制度」を加工して作成
 content_sha256: fcf07a781ebc57e8d5deba1d84284321ec8230172072a61407943703a75cf53c

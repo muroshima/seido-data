@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/hokenfukushi/koreishogai/korei/fukusiyushouunsounituite.html
 source: chiba-city-korei-josei
 source_id: fukusiyushouunsounituite-41701567
-source_updated: null
+source_updated: '2026-10-06'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 高齢者への助成・支援制度」を加工して作成
 content_sha256: 0ea04483887d4a951656e93c68e811d381c01e989394a5d3c3d72c288cc116d6

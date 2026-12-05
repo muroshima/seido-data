@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/hokenfukushi/koreishogai/korei/gomidashishienhojokin.html
 source: chiba-city-korei-josei
 source_id: gomidashishienhojokin-2e8f4025
-source_updated: null
+source_updated: '2026-07-01'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 高齢者への助成・支援制度」を加工して作成
 content_sha256: c4f7f0863354af4ca3d5ac4356c2ba1fc19cb82d8ef595ddc2c5ea4f2b0ae2f5

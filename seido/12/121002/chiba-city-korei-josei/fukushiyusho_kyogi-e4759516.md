@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/hokenfukushi/koreishogai/korei/fukushiyusho_kyogi.html
 source: chiba-city-korei-josei
 source_id: fukushiyusho_kyogi-e4759516
-source_updated: null
+source_updated: '2026-10-27'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 高齢者への助成・支援制度」を加工して作成
 content_sha256: f5addc9104ab5c06b1fd3db9d264a0e8550ca678f594e77f57ba2f1412d3add2

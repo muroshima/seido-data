@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tainai.niigata.jp/kurashi/kosodate/kosodateouenteate.html
 source: tainai-d6
 source_id: kosodateouenteate-c01d7789
-source_updated: null
+source_updated: '2025-12-26'
 license: 不明
 attribution: 胎内市「胎内市 物価高対応子育て応援手当」を加工して作成
 content_sha256: d292263173b3cceabb7f5f80e3f6212af365e4ac693ecf9dbf22b7cf5867b0a1

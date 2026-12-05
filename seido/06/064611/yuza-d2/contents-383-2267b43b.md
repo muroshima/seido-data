@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yuza.yamagata.jp/archive/contents-383
 source: yuza-d2
 source_id: contents-383-2267b43b
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 遊佐町「遊佐町 手当」を加工して作成
 content_sha256: ccacc439e8c111b9022be2d4720c22fa952d623e973b3aa6560f0cb87ba5c791

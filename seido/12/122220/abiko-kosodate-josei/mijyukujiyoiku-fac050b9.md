@@ -6,7 +6,7 @@ support: null
 url: https://www.city.abiko.chiba.jp/kosodate/children/syussanshitara/support_subsidies/mijyukujiyoiku.html
 source: abiko-kosodate-josei
 source_id: mijyukujiyoiku-fac050b9
-source_updated: null
+source_updated: '2024-01-31'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 我孫子市「我孫子市 家庭への助成・給付」を加工して作成
 content_sha256: 21fa001b3b7751e394c7d0296e0ab8d538ff22269c9b379d2740e443106afb54

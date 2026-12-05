@@ -6,7 +6,7 @@ support: null
 url: https://www.city.abiko.chiba.jp/kosodate/children/josei_kyufu/specialbenefits/genkyoutodoke.html
 source: abiko-kosodate-josei
 source_id: genkyoutodoke-2fee0b78
-source_updated: null
+source_updated: '2026-06-05'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 我孫子市「我孫子市 家庭への助成・給付」を加工して作成
 content_sha256: c4e633f09f89d661adf47a1cd6aac15a42141f00e8b5d67ada4eb2d3324971d4

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.abiko.chiba.jp/kosodate/children/josei_kyufu/specialbenefits/sotsugyouyotei03.html
 source: abiko-kosodate-josei
 source_id: sotsugyouyotei03-e79d79bb
-source_updated: null
+source_updated: '2026-03-02'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 我孫子市「我孫子市 家庭への助成・給付」を加工して作成
 content_sha256: 1ac5d0576895a1f75ea2e763b946482b7814ce0c35c6eeb8a4a8897c2e7ff6a5

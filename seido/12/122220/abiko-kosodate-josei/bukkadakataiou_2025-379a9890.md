@@ -6,7 +6,7 @@ support: null
 url: https://www.city.abiko.chiba.jp/kosodate/children/josei_kyufu/children_allowance/bukkadakataiou_2025.html
 source: abiko-kosodate-josei
 source_id: bukkadakataiou_2025-379a9890
-source_updated: null
+source_updated: '2026-01-29'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 我孫子市「我孫子市 家庭への助成・給付」を加工して作成
 content_sha256: e82995d0a354534072079a06379232c594331d891c91b555cd8d0230edf13de4

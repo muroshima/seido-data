@@ -6,7 +6,7 @@ support: null
 url: https://www.city.abiko.chiba.jp/kosodate/children/syussanshitara/support_subsidies/kodomoiryohi.html
 source: abiko-kosodate-josei
 source_id: kodomoiryohi-ee8beead
-source_updated: null
+source_updated: '2026-10-30'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 我孫子市「我孫子市 家庭への助成・給付」を加工して作成
 content_sha256: 9c44f90158914c4283d110f2f0c7784d7a16c8adac7a4e610e61c7f291e977c1

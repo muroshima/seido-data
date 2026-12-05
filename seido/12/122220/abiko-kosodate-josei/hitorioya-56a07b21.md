@@ -6,7 +6,7 @@ support: null
 url: https://www.city.abiko.chiba.jp/kosodate/children/josei_kyufu/single_parent/hitorioya.html
 source: abiko-kosodate-josei
 source_id: hitorioya-56a07b21
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 我孫子市「我孫子市 家庭への助成・給付」を加工して作成
 content_sha256: 6506a432248ee604b7bfe1e5fabd191e12fd28d9d991b8a375893cbda1d3861c

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.abiko.chiba.jp/kosodate/children/ninshinshitara/ninnpushiennkyuuhu.html
 source: abiko-kosodate-josei
 source_id: ninnpushiennkyuuhu-5a0eabc7
-source_updated: null
+source_updated: '2025-10-10'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 我孫子市「我孫子市 家庭への助成・給付」を加工して作成
 content_sha256: dbdb2c9aa12b93a045b6c617e1086ce2c639cb011ada700b3bb7c39d0fbb8b53

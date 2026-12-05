@@ -6,7 +6,7 @@ support: null
 url: https://www.city.abiko.chiba.jp/kenko/kenkou/ninnsanpu/ttc/ninkatsukenshin.html
 source: abiko-kosodate-josei
 source_id: ninkatsukenshin-d7a6e489
-source_updated: null
+source_updated: '2026-10-29'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 我孫子市「我孫子市 家庭への助成・給付」を加工して作成
 content_sha256: 73719ce225b581d92fe4dbabc1b288a4504c9cf8f8fea9013f64042dd58cebf0

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kinko.lg.jp/zeimu-h/kurashi/zekin/koteshisan/genmen.html
 source: kinko-d6
 source_id: genmen-a023cb38
-source_updated: null
+source_updated: '2023-01-13'
 license: 不明
 attribution: 錦江町「錦江町 錦江町新築住宅に対する固定資産税減免制度」を加工して作成
 content_sha256: 21db4859aac69ced258b2e14a0701526c46d7b59336db005dc016641d754185c

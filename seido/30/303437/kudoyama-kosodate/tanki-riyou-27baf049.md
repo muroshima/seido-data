@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kudoyama.lg.jp/fukushi/kosodate-shien/tanki-riyou.html
 source: kudoyama-kosodate
 source_id: tanki-riyou-27baf049
-source_updated: null
+source_updated: '2016-02-23'
 license: 無断使用禁止（非営利の個人利用を除く・転載時は要連絡）
 attribution: 九度山町「九度山町 育児・子育て（ライフイベント）」を加工して作成
 content_sha256: 0fe5a4d31401e449fda6481331197825caed656f79d121542c94e17fbb2e0a88

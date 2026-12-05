@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kudoyama.lg.jp/bousai/koutu/chairudo.html
 source: kudoyama-kosodate
 source_id: chairudo-e8cfb7ae
-source_updated: null
+source_updated: '2024-09-17'
 license: 無断使用禁止（非営利の個人利用を除く・転載時は要連絡）
 attribution: 九度山町「九度山町 育児・子育て（ライフイベント）」を加工して作成
 content_sha256: 09a2b8350bb9d8e0c6682d6514eba647a9c28b246bb7dee328be8dafb12cf12d

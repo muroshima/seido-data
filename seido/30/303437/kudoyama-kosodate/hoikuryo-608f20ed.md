@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kudoyama.lg.jp/fukushi/kosodate-shien/hoikuryo.html
 source: kudoyama-kosodate
 source_id: hoikuryo-608f20ed
-source_updated: null
+source_updated: '2025-06-03'
 license: 無断使用禁止（非営利の個人利用を除く・転載時は要連絡）
 attribution: 九度山町「九度山町 育児・子育て（ライフイベント）」を加工して作成
 content_sha256: fc69d5d65f2635e81b3dac1251812239634e39a409502560102bcd6000e7a5eb

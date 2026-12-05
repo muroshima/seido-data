@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kudoyama.lg.jp/fukushi/kosodate-shien/atumarechicksandmommy.html
 source: kudoyama-kosodate
 source_id: atumarechicksandmommy-125da368
-source_updated: null
+source_updated: '2026-06-17'
 license: 無断使用禁止（非営利の個人利用を除く・転載時は要連絡）
 attribution: 九度山町「九度山町 育児・子育て（ライフイベント）」を加工して作成
 content_sha256: e88c7f9e0a1acb9ed533fa946076a983b58ea13cb8fcea2e35f8f2e059718957

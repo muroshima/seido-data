@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kudoyama.lg.jp/fukushi/kosodate-shien/kudoyama-hoikusyo-setumeikai.html
 source: kudoyama-kosodate
 source_id: kudoyama-hoikusyo-setumeikai-d3054063
-source_updated: null
+source_updated: '2026-11-05'
 license: 無断使用禁止（非営利の個人利用を除く・転載時は要連絡）
 attribution: 九度山町「九度山町 育児・子育て（ライフイベント）」を加工して作成
 content_sha256: b6c516606714c2e629c7d0d1928dfb52d426f781fc1b1f169a936e59e6872493

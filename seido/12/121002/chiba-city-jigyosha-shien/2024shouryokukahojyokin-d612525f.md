@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/keizainosei/keizai/kikaku/2024shouryokukahojyokin.html
 source: chiba-city-jigyosha-shien
 source_id: 2024shouryokukahojyokin-d612525f
-source_updated: null
+source_updated: '2025-05-14'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 経営・起業の支援」を加工して作成
 content_sha256: c7228047a9ff79a3ca755d10a1cd1b5cef1d145c52a13b9014af149bb97bf5f8

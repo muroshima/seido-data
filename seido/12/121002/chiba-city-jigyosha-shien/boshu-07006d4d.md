@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/keizainosei/keizai/sangyo/boshu.html
 source: chiba-city-jigyosha-shien
 source_id: boshu-07006d4d
-source_updated: null
+source_updated: '2026-08-03'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 経営・起業の支援」を加工して作成
 content_sha256: 68baed5315dbfdfbda595e463944aebb2d143e96fb31b80a567dd974db4f9726

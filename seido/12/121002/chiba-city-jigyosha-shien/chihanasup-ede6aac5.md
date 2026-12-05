@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/keizainosei/keizai/sangyo/chihanasup.html
 source: chiba-city-jigyosha-shien
 source_id: chihanasup-ede6aac5
-source_updated: null
+source_updated: '2026-02-12'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 経営・起業の支援」を加工して作成
 content_sha256: 6790ae5fd755184220a2ef036e844f240ac6773930f59a36ae71a85014a7c887

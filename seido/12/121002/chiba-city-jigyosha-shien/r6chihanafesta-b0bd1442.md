@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/keizainosei/keizai/sangyo/r6chihanafesta.html
 source: chiba-city-jigyosha-shien
 source_id: r6chihanafesta-b0bd1442
-source_updated: null
+source_updated: '2025-10-24'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 経営・起業の支援」を加工して作成
 content_sha256: 8da4719bb9b7d1eaab4c20b3fa1aa80a25c647d4c0773196022a8ddadb00ac62

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/keizainosei/keizai/sangyo/keieisoudankai.html
 source: chiba-city-jigyosha-shien
 source_id: keieisoudankai-7f68991e
-source_updated: null
+source_updated: '2026-04-10'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 経営・起業の支援」を加工して作成
 content_sha256: 711fc1ae8ec7b6fc7ea8b88a91b72f4ffa4c68cb6457719c02c3ddea3f3bf060

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/keizainosei/keizai/sangyo/seisanseitokusohou.html
 source: chiba-city-jigyosha-shien
 source_id: seisanseitokusohou-5709def5
-source_updated: null
+source_updated: '2025-12-17'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 経営・起業の支援」を加工して作成
 content_sha256: 037dd4cf2ff00875af61b87597eab5ac7c25935aa2873b88667def73a2cca0b7

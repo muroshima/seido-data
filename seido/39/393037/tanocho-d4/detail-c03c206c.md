@@ -6,7 +6,7 @@ support: null
 url: https://tanocho.jp/life/detail.php?hdnKey=201
 source: tanocho-d4
 source_id: detail-c03c206c
-source_updated: null
+source_updated: '2026-05-29'
 license: 不明
 attribution: 田野町「田野町 児童手当」を加工して作成
 content_sha256: 8549b1f20d03a93cbe8c6e5b36fdb71391eed0ebf0de452958394c74abd8696c

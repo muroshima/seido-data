@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kenko/fukushi/shogaisha/teate/kosenenkin.html
 source: minato-shogaisha-teate
 source_id: kosenenkin-f336352e
-source_updated: null
+source_updated: '2012-03-30'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「障害者の手当・年金」を加工して作成
 content_sha256: 8c326b94f246e66da878d957e3e7f653bf1d1ea7e8b099a5b84fdfaa0838c580

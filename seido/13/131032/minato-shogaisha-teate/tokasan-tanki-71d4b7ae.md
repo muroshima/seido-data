@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kenko/fukushi/shogaisha/jigyosha/tokasan-tanki.html
 source: minato-shogaisha-teate
 source_id: tokasan-tanki-71d4b7ae
-source_updated: null
+source_updated: '2025-06-27'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「障害者の手当・年金」を加工して作成
 content_sha256: ea368a080b4bfa32c1fd7247ca38aafd914cd3ac2667d21d16c5c3b3f8f1b0eb

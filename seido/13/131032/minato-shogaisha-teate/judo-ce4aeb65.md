@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kenko/fukushi/shogaisha/teate/judo.html
 source: minato-shogaisha-teate
 source_id: judo-ce4aeb65
-source_updated: null
+source_updated: '2026-05-27'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「障害者の手当・年金」を加工して作成
 content_sha256: 589d29628684603159103aca525ebbf7cf44d2ee73a8ecd386c418ede5e54c13

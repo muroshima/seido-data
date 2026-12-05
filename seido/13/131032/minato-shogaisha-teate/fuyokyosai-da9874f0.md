@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kenko/fukushi/shogaisha/teate/fuyokyosai.html
 source: minato-shogaisha-teate
 source_id: fuyokyosai-da9874f0
-source_updated: null
+source_updated: '2024-11-20'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「障害者の手当・年金」を加工して作成
 content_sha256: c8def6821f8d012ceee18bb8111e4ec787e56eab4c0490cfdf6668f385450185

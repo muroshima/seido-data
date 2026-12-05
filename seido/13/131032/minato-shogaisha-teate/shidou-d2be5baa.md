@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kenko/fukushi/shogaisha/jigyosha/shidou.html
 source: minato-shogaisha-teate
 source_id: shidou-d2be5baa
-source_updated: null
+source_updated: '2026-06-03'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「障害者の手当・年金」を加工して作成
 content_sha256: 16a11880e89a0dedcc88975e357acf048724a0a790889dc3c5e675a7b2d58e6e

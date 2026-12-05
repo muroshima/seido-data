@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kenko/fukushi/shogaisha/teate/nenkinsodan.html
 source: minato-shogaisha-teate
 source_id: nenkinsodan-e7a02e31
-source_updated: null
+source_updated: '2025-12-08'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「障害者の手当・年金」を加工して作成
 content_sha256: d5dc0611b591e65a141525af143ad8132e1ed837f96b6389fe83f141f713bda7

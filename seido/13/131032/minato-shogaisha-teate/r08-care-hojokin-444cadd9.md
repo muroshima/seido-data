@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kenko/fukushi/shogaisha/jigyosha/r08-care-hojokin.html
 source: minato-shogaisha-teate
 source_id: r08-care-hojokin-444cadd9
-source_updated: null
+source_updated: '2026-03-27'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「障害者の手当・年金」を加工して作成
 content_sha256: 38e47048891ecf38e059031d2fb37b391c44925db9889022ec2c5356cea4e78d

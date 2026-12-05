@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kenko/fukushi/shogaisha/jigyosha/soudanshien.html
 source: minato-shogaisha-teate
 source_id: soudanshien-723f7f74
-source_updated: null
+source_updated: '2024-03-25'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「障害者の手当・年金」を加工して作成
 content_sha256: 88dc32fbf59662bc6b40504afbbc37c24a6036455d9c1f5c62cd28d228721616

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kenko/fukushi/shogaisha/teate/fukushi.html
 source: minato-shogaisha-teate
 source_id: fukushi-f196fc24
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「障害者の手当・年金」を加工して作成
 content_sha256: 9691ed9c5a9c59c1ad744c76d35bcc532420c67b545a54798623f21694f7e667

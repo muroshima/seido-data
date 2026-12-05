@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kenko/fukushi/shogaisha/teate/nasva.html
 source: minato-shogaisha-teate
 source_id: nasva-286b91cf
-source_updated: null
+source_updated: '2025-12-08'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「障害者の手当・年金」を加工して作成
 content_sha256: 6d7ba062fd2e829e63f565fd66e3ccba45503a257ac9d686e082f30dce8f3c9d

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kenko/fukushi/shogaisha/teate/jidofuyo-kuni.html
 source: minato-shogaisha-teate
 source_id: jidofuyo-kuni-9c900070
-source_updated: null
+source_updated: '2026-10-01'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「障害者の手当・年金」を加工して作成
 content_sha256: eef39fcb438fd7d193f47c4541be4433a0a12c56066dd2507d9a096aaff05163

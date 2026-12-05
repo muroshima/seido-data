@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kenko/fukushi/shogaisha/teate/teatekin.html
 source: minato-shogaisha-teate
 source_id: teatekin-6bf4db56
-source_updated: null
+source_updated: '2024-11-20'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「障害者の手当・年金」を加工して作成
 content_sha256: 0e6ea5f23d12f2b0abbde8a4a8d34b12439fb6dc13ff0c1b938063dcb81b4ddf

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/shougaifukushi/20260105ikennmousideseido.html
 source: minato-shogaisha-teate
 source_id: 20260105ikennmousideseido-297615eb
-source_updated: null
+source_updated: '2026-01-07'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「障害者の手当・年金」を加工して作成
 content_sha256: 75e5e3b841d2531f0eab5d761828aeecfe7eb9842e31f7454b8bac72c2cd710c

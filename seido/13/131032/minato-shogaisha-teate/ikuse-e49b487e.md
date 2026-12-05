@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kenko/fukushi/shogaisha/teate/ikuse.html
 source: minato-shogaisha-teate
 source_id: ikuse-e49b487e
-source_updated: null
+source_updated: '2026-05-27'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「障害者の手当・年金」を加工して作成
 content_sha256: 74867ea5febc2ac00ba05fbc011fdb65822ebcc20e95b26c3ffcf92f9d1b96f8

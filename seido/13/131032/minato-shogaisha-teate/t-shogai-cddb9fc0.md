@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kenko/fukushi/shogaisha/teate/t-shogai.html
 source: minato-shogaisha-teate
 source_id: t-shogai-cddb9fc0
-source_updated: null
+source_updated: '2026-10-01'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「障害者の手当・年金」を加工して作成
 content_sha256: b11448d8ae66bca8caabcc3b15663a80bfdc87539533a2f47997548491d3cbd4

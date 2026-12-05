@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kenko/fukushi/shogaisha/jigyosha/jikohasseiji.html
 source: minato-shogaisha-teate
 source_id: jikohasseiji-3598a4f9
-source_updated: null
+source_updated: '2025-07-09'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「障害者の手当・年金」を加工して作成
 content_sha256: ac9170787442618f74fb85fd9083423a7b614e441bee1936a47b9f7c0f61c148

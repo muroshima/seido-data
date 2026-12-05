@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kenko/fukushi/shogaisha/jigyosha/r03-kyuin-shakin.html
 source: minato-shogaisha-teate
 source_id: r03-kyuin-shakin-b34f5904
-source_updated: null
+source_updated: '2026-05-15'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「障害者の手当・年金」を加工して作成
 content_sha256: b45e259a3fe8a0e309e2f2bbd1e5c7f307b97c2b808f72dbbfbc9e11e9fed6b6

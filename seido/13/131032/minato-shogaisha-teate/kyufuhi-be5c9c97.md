@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kenko/fukushi/shogaisha/jigyosha/kyufuhi.html
 source: minato-shogaisha-teate
 source_id: kyufuhi-be5c9c97
-source_updated: null
+source_updated: '2025-09-10'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「障害者の手当・年金」を加工して作成
 content_sha256: bfbc06b287e8ac8233a6eb2ba05955adc09aefb101a5f62b0ccc25e91daa0c36

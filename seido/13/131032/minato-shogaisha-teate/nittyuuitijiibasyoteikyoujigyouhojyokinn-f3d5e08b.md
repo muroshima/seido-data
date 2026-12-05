@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/shougaifukushi/nittyuuitijiibasyoteikyoujigyouhojyokinn.html
 source: minato-shogaisha-teate
 source_id: nittyuuitijiibasyoteikyoujigyouhojyokinn-f3d5e08b
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「障害者の手当・年金」を加工して作成
 content_sha256: f81e68b6d2fa9b804641cf83210be27e322c56b7fd1e5a87a7d7eaeda368d366

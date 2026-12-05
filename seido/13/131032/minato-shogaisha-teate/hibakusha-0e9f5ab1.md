@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kenko/fukushi/shogaisha/teate/hibakusha.html
 source: minato-shogaisha-teate
 source_id: hibakusha-0e9f5ab1
-source_updated: null
+source_updated: '2026-05-27'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「障害者の手当・年金」を加工して作成
 content_sha256: 6087ed339311e895cabe62f1ec1c7e3511fc7e9d8a8efa93219676175049b193

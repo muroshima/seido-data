@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kenko/fukushi/shogaisha/jigyosha/riyoukeikaku.html
 source: minato-shogaisha-teate
 source_id: riyoukeikaku-5c704e21
-source_updated: null
+source_updated: '2024-03-25'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「障害者の手当・年金」を加工して作成
 content_sha256: 316f5aff90f752387c195dd5efdacb11ce315b4602bba874a3db306803b8c612

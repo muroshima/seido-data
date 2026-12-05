@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kenko/fukushi/shogaisha/jigyosha/ikusei-hozyo.html
 source: minato-shogaisha-teate
 source_id: ikusei-hozyo-e8a91594
-source_updated: null
+source_updated: '2026-03-27'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「障害者の手当・年金」を加工して作成
 content_sha256: 06fc1e50e4ff5cf58879fbffdd4a5b2311fee6464b04139d9783ea0974f8c6b9

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.echizen.lg.jp/office/050/020/jisedaig/hitorioyairyouhi.html
 source: echizen-d2
 source_id: hitorioyairyouhi-4f19e4d8
-source_updated: null
+source_updated: '2025-09-01'
 license: 不明
 attribution: 越前市「越前市 手当医療助成制度」を加工して作成
 content_sha256: d74f604f56d8133a033c2082b637a4b595f7a2b9bc55529b01e1a5ac1ff54792

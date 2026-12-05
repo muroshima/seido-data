@@ -6,7 +6,7 @@ support: null
 url: https://www.city.echizen.lg.jp/office/050/010/iryou/jyudo-iryo.html
 source: echizen-d2
 source_id: jyudo-iryo-039ba8ea
-source_updated: null
+source_updated: '2026-08-01'
 license: 不明
 attribution: 越前市「越前市 手当医療助成制度」を加工して作成
 content_sha256: 299d0e8433056918434b284276bb68d25a2e3a8408730a86d7fede475e450ca5

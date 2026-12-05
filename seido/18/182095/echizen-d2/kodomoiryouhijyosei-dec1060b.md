@@ -6,7 +6,7 @@ support: null
 url: https://www.city.echizen.lg.jp/office/050/020/jisedaig/kodomoiryouhijyosei.html
 source: echizen-d2
 source_id: kodomoiryouhijyosei-dec1060b
-source_updated: null
+source_updated: '2025-04-14'
 license: 不明
 attribution: 越前市「越前市 手当医療助成制度」を加工して作成
 content_sha256: 3e11a46dcec1d69c9e3ae77e941cd2b146dde4ca33496cbe4e80acd9c9754086

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.setouchi.lg.jp/yobou/zoketsusaiboishokugovaccinesaisesshuhiyojosei.html
 source: setouchi-d6
 source_id: zoketsusaiboishokugovaccinesaisesshuhiyo-ea786ecb
-source_updated: null
+source_updated: '2026-06-08'
 license: 不明
 attribution: 瀬戸内町「瀬戸内町 造血細胞移植後ワクチン再接種費用助成」を加工して作成
 content_sha256: a829a8d3151436e75e9a649df8230f1cdeeae44121b3d26af8f50e194980596f

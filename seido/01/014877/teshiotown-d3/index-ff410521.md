@@ -6,7 +6,7 @@ support: null
 url: https://www.teshiotown.hokkaido.jp/?page_id=817
 source: teshiotown-d3
 source_id: index-ff410521
-source_updated: null
+source_updated: '2026-02-05'
 license: 不明
 attribution: 天塩町「天塩町 児童扶養手当」を加工して作成
 content_sha256: 6d7e6d0dcae7e6765df09a68ccc695db24db9765fb8442fd21f8fee5a2072b31

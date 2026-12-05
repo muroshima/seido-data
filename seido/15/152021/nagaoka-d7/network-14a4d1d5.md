@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate04/hikikomori/network.html
 source: nagaoka-d7
 source_id: network-14a4d1d5
-source_updated: null
+source_updated: '2025-03-03'
 license: 不明
 attribution: 長岡市「長岡市 助成金・サービス」を加工して作成
 content_sha256: 7ae74c53033534ac9f2ef4089628bdd1e8d99e06f0171a7a517245c4b5ecacf9

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate04/shidou-kansa.html
 source: nagaoka-d7
 source_id: shidou-kansa-f9c77430
-source_updated: null
+source_updated: '2026-04-06'
 license: 不明
 attribution: 長岡市「長岡市 助成金・サービス」を加工して作成
 content_sha256: f7bc9fdff28bd25537cc1eaae3cdbde19cceb8d3a6ffd731996903a2424e9641

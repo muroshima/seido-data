@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate04/shinano-pfi.html
 source: nagaoka-d7
 source_id: shinano-pfi-7bc298e5
-source_updated: null
+source_updated: '2017-04-01'
 license: 不明
 attribution: 長岡市「長岡市 助成金・サービス」を加工して作成
 content_sha256: 868b4f3f01505a5a68ebdc712cea3f2ef45b1cb4965c3d4ba2ffed05e8e616d6

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate04/fukushi-yusou.html
 source: nagaoka-d7
 source_id: fukushi-yusou-f61af4d7
-source_updated: null
+source_updated: '2026-06-08'
 license: 不明
 attribution: 長岡市「長岡市 助成金・サービス」を加工して作成
 content_sha256: 1ba00461f8d5da16eb6ba51e4345ad90978e4f5eff95db83c7e4e437b7e6379f

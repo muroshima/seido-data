@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate04/y-jyosetu.html
 source: nagaoka-d7
 source_id: y-jyosetu-476a4a97
-source_updated: null
+source_updated: '2026-11-11'
 license: 不明
 attribution: 長岡市「長岡市 助成金・サービス」を加工して作成
 content_sha256: b5724c9ec842f49518750e9578b1da50953cfbc77d1541ac3fbf20fcbc0d8a94

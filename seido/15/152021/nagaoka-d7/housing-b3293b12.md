@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate04/housing.html
 source: nagaoka-d7
 source_id: housing-b3293b12
-source_updated: null
+source_updated: '2026-07-01'
 license: 不明
 attribution: 長岡市「長岡市 助成金・サービス」を加工して作成
 content_sha256: bc1291dca67d2f853536214f0d5ce3d867af71fccbf813b2c3213b5fed95236a

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate04/application.html
 source: nagaoka-d7
 source_id: application-64fc21bb
-source_updated: null
+source_updated: '2026-01-16'
 license: 不明
 attribution: 長岡市「長岡市 助成金・サービス」を加工して作成
 content_sha256: 39e2a0b747e1a046a2cd416df4ac205638f90b8c4254831a657f058685c403c9

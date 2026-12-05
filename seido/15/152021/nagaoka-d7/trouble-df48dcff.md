@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate04/trouble.html
 source: nagaoka-d7
 source_id: trouble-df48dcff
-source_updated: null
+source_updated: '2023-04-01'
 license: 不明
 attribution: 長岡市「長岡市 助成金・サービス」を加工して作成
 content_sha256: e297b1a7b5e496f7a1d1ab9dc1160f339a9065542b6c214db5d44ad51bef1410

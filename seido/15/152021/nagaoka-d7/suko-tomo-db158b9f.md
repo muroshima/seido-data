@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate04/suko-tomo.html
 source: nagaoka-d7
 source_id: suko-tomo-db158b9f
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 長岡市「長岡市 助成金・サービス」を加工して作成
 content_sha256: 93df3c6dac84ab146b3c1dbabee93cd070221fa6e134d9e8a52232aba7278fda

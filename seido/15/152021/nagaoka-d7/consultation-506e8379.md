@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate04/hikikomori/consultation.html
 source: nagaoka-d7
 source_id: consultation-506e8379
-source_updated: null
+source_updated: '2025-10-14'
 license: 不明
 attribution: 長岡市「長岡市 助成金・サービス」を加工して作成
 content_sha256: 04106f1bc76e16b2a328c64d36d3e704a7614978b55ae86bbf6d318085e242e5

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate04/seikatu.html
 source: nagaoka-d7
 source_id: seikatu-039ddb5a
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 長岡市「長岡市 助成金・サービス」を加工して作成
 content_sha256: ddb5b4b21e6050d11264123b061f4fe0876c1e810219e41f63a02f2ca88ebb5e

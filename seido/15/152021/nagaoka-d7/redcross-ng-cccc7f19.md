@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate04/redcross-ng.html
 source: nagaoka-d7
 source_id: redcross-ng-cccc7f19
-source_updated: null
+source_updated: '2026-08-05'
 license: 不明
 attribution: 長岡市「長岡市 助成金・サービス」を加工して作成
 content_sha256: c97ebf64994f7dcb7eacdf7613ce3850c09d40556594686f706589d2630e2cae

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kanra.lg.jp/kenkou/hokatsu/hoken/seinenkouken.html
 source: kanra-kaigo-fukushi
 source_id: seinenkouken-ef065d09
-source_updated: null
+source_updated: '2025-05-15'
 license: 無断で複製・転用を禁止
 attribution: 甘楽町「甘楽町 介護・福祉」を加工して作成
 content_sha256: 6439ab8a1a736a9c43fe34ddd0410fd10e2f5087b33a5646727a5c1d5d2f3554

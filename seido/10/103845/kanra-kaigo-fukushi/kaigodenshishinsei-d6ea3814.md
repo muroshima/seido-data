@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kanra.lg.jp/kenkou/kaigo/service/kaigodenshishinsei.html
 source: kanra-kaigo-fukushi
 source_id: kaigodenshishinsei-d6ea3814
-source_updated: null
+source_updated: '2024-12-26'
 license: 無断で複製・転用を禁止
 attribution: 甘楽町「甘楽町 介護・福祉」を加工して作成
 content_sha256: 159b712cbef63b1be6fd8563f3a15fb8274eec4fd0b93bd4361e22660e7be78b

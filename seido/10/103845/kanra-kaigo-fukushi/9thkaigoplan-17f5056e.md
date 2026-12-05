@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kanra.lg.jp/kenkou/kaigo/news/9thkaigoplan.html
 source: kanra-kaigo-fukushi
 source_id: 9thkaigoplan-17f5056e
-source_updated: null
+source_updated: '2025-05-02'
 license: 無断で複製・転用を禁止
 attribution: 甘楽町「甘楽町 介護・福祉」を加工して作成
 content_sha256: e3922263c8e81db6f842507f25392712f03f7dcf32e6a50c0760540dff9a42ae

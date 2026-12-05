@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kanra.lg.jp/kenkou/kaigo/hoken/shogaishakojo.html
 source: kanra-kaigo-fukushi
 source_id: shogaishakojo-166245f6
-source_updated: null
+source_updated: '2023-12-18'
 license: 無断で複製・転用を禁止
 attribution: 甘楽町「甘楽町 介護・福祉」を加工して作成
 content_sha256: df5de94f3a6e27fffeaea9339f7a78506a5b80bd7a1971d2f982d943ca1be12e

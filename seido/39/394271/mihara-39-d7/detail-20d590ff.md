@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.mihara.kochi.jp/life/detail.php?hdnKey=213
 source: mihara-39-d7
 source_id: detail-20d590ff
-source_updated: null
+source_updated: '2025-04-22'
 license: 不明
 attribution: 三原村「三原村 国民健康保険の給付について」を加工して作成
 content_sha256: e74cfcfb4fd1cb28700e887cff4d3e5ac5285fbd3d20102119a5868e61a1bb11

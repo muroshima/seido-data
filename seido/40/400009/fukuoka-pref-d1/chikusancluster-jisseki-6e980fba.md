@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/chikusancluster-jisseki.html
 source: fukuoka-pref-d1
 source_id: chikusancluster-jisseki-6e980fba
-source_updated: null
+source_updated: '2026-07-31'
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: 3cc04256765c36332f72552f969b8be2602c0b5d22b0493591e6e04ff8ca17ba

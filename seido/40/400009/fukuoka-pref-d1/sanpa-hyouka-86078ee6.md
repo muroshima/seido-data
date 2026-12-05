@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/sanpa-hyouka.html
 source: fukuoka-pref-d1
 source_id: sanpa-hyouka-86078ee6
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: 76da18341fdc2e5b68bf4f55de76198d6c00e73d48783ecbde9a89bebb7e17d3

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/mugidaizu.html
 source: fukuoka-pref-d1
 source_id: mugidaizu-3173f09e
-source_updated: null
+source_updated: '2022-06-21'
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: fc8c449614d0cbdc72e6a085b22ef9d6144a78b0edb0cd8b8a303a310a80e5aa

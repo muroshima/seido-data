@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/syunyuhokennseido.html
 source: fukuoka-pref-d1
 source_id: syunyuhokennseido-645a28d9
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: 6a2778a0616bdf6475bd8c002ca815332dfb120303cd09adcc7371d2ec42dbb4

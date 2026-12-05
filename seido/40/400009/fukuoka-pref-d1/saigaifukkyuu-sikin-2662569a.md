@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/saigaifukkyuu-sikin.html
 source: fukuoka-pref-d1
 source_id: saigaifukkyuu-sikin-2662569a
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: 89150698316549b2da84f90bd6d42830fd2bcc5f22a097be3bdc79feb7f0e005

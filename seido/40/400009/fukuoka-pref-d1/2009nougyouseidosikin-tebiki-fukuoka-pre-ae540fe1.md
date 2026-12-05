@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/2009nougyouseidosikin-tebiki-fukuoka-pref.html
 source: fukuoka-pref-d1
 source_id: 2009nougyouseidosikin-tebiki-fukuoka-pre-ae540fe1
-source_updated: null
+source_updated: '2026-07-01'
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: 28dfa113a441d6ea79b09b671757c582bb63433dcbab8444c095a39ca52af0e8

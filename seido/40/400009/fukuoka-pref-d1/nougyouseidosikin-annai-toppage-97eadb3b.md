@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/nougyouseidosikin-annai-toppage.html
 source: fukuoka-pref-d1
 source_id: nougyouseidosikin-annai-toppage-97eadb3b
-source_updated: null
+source_updated: '2026-07-01'
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: 57616b3c365aafbd6aab7c19aec4931d4d99e8787f168444d9958fbe693fcf82

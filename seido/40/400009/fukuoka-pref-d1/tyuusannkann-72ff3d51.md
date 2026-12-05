@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/tyuusannkann.html
 source: fukuoka-pref-d1
 source_id: tyuusannkann-72ff3d51
-source_updated: null
+source_updated: '2026-08-31'
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: 210fa50bda6f7018217f168d24eddc5088ab68290b2a763e6b77449de7124407

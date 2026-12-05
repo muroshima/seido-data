@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/tikusankankyou-sikin.html
 source: fukuoka-pref-d1
 source_id: tikusankankyou-sikin-6e0b3110
-source_updated: null
+source_updated: '2022-12-26'
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: c1a7d3d172ba4ecdc7cf9f1dfdbf7bc3c1b4054f652409019674c73f9b2c4ce3

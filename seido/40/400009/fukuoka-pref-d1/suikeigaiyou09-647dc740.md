@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/suikeigaiyou09.html
 source: fukuoka-pref-d1
 source_id: suikeigaiyou09-647dc740
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: 8e57395e4cbaa4e55900e1b2369d97d7b9b9ffa926fd695cf4be64355d2ff7e9

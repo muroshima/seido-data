@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/fukuoka-tsuyoi-nougyou-zukuri-jigyouhyouka.html
 source: fukuoka-pref-d1
 source_id: fukuoka-tsuyoi-nougyou-zukuri-jigyouhyou-40f799cd
-source_updated: null
+source_updated: '2025-03-28'
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: a4dea716b1ed345964ac4b3d923e0dc349574ddd4291ec1f49a2176d7e83aa8b

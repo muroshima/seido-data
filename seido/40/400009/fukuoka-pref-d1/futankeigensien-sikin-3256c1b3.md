@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/futankeigensien-sikin.html
 source: fukuoka-pref-d1
 source_id: futankeigensien-sikin-3256c1b3
-source_updated: null
+source_updated: '2022-12-26'
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: 5042bc3504b428b5b84b1ae61001c3e4d2089b612431be3e204e8f3fc9a93f33

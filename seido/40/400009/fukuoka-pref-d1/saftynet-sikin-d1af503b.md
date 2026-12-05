@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/saftynet-sikin.html
 source: fukuoka-pref-d1
 source_id: saftynet-sikin-d1af503b
-source_updated: null
+source_updated: '2026-05-15'
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: dfdf43966bab5f22bde5cde1f1a053aacb3b729ce536363951ee6139abec6ccd

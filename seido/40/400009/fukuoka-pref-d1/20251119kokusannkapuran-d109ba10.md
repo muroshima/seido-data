@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/20251119kokusannkapuran.html
 source: fukuoka-pref-d1
 source_id: 20251119kokusannkapuran-d109ba10
-source_updated: null
+source_updated: '2025-10-24'
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: dda1e263c9be5ab16fd80384871adc0054df52f046c1b20b1b016975d54ef41f

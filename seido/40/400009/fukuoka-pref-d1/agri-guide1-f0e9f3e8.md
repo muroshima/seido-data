@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/agri-guide1.html
 source: fukuoka-pref-d1
 source_id: agri-guide1-f0e9f3e8
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: 0d262f94936b0132e82232e2c98201f87a7bd42493404484de3e18999e9f4743

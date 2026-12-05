@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/yushututuyonou-kouhutaishoujigyou.html
 source: fukuoka-pref-d1
 source_id: yushututuyonou-kouhutaishoujigyou-129d8538
-source_updated: null
+source_updated: '2024-07-05'
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: 7626a0821f676297ea8d5e8f27595d150b78c8d61d5c3b8c901544a493daf0ad

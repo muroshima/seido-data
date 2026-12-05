@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/fukuoka-tuyoinougyou-jigyouhyouka-tuyonou.html
 source: fukuoka-pref-d1
 source_id: fukuoka-tuyoinougyou-jigyouhyouka-tuyono-5f2053ae
-source_updated: null
+source_updated: '2026-02-18'
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: 69f44453209572b68e7ab08eb2a05ef4f3a53461158979b33e62951e911549a4

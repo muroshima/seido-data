@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/nougyoukindaika-sikin.html
 source: fukuoka-pref-d1
 source_id: nougyoukindaika-sikin-eae170b9
-source_updated: null
+source_updated: '2025-11-17'
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: c3c5f573b9451b123a8441d75b9a86240ed674765821492335519d90555cb7a8

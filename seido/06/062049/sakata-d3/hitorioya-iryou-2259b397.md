@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sakata.lg.jp/kosodate/kosodate/kosodateshien/hitorioya-iryou.html
 source: sakata-d3
 source_id: hitorioya-iryou-2259b397
-source_updated: null
+source_updated: '2026-08-31'
 license: 不明
 attribution: 酒田市「酒田市 子育て支援制度」を加工して作成
 content_sha256: 40a3d82ea62a44053e029482fafdc621aaf5908a331efd8d844fe7a8b5b5226d

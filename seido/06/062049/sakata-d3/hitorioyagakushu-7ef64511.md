@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sakata.lg.jp/kosodate/kosodate/kosodateshien/hitorioyagakushu.html
 source: sakata-d3
 source_id: hitorioyagakushu-7ef64511
-source_updated: null
+source_updated: '2026-08-20'
 license: 不明
 attribution: 酒田市「酒田市 子育て支援制度」を加工して作成
 content_sha256: 7511b7cf48744c5f8abe917b405b632cd4fbc0483910efb509629ded66f63515

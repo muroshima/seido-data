@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/koreisha-kaigo/kaigohoken-igai-service/zaitaku-yoengo-shien/seikatuansin.html
 source: yokohama-koreisha-shien
 source_id: seikatuansin-208786cf
-source_updated: null
+source_updated: '2026-04-21'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 在宅の要援護高齢者への支援」を加工して作成
 content_sha256: 77edae665ddc1797106ed77a6281444f04ae89b9c1bd49a5c9b665ad331f51bd

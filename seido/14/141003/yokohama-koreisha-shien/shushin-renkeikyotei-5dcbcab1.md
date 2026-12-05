@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/koreisha-kaigo/kaigohoken-igai-service/shushin-renkeikyotei.html
 source: yokohama-koreisha-shien
 source_id: shushin-renkeikyotei-5dcbcab1
-source_updated: null
+source_updated: '2026-09-11'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 在宅の要援護高齢者への支援」を加工して作成
 content_sha256: 81cf6ec334ce1a37c26ec69d5b6b406cec0f91b1d050188211632a7de77964cc

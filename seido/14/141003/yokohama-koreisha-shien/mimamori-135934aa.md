@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/koreisha-kaigo/kaigohoken-igai-service/zaitaku-yoengo-shien/mimamori.html
 source: yokohama-koreisha-shien
 source_id: mimamori-135934aa
-source_updated: null
+source_updated: '2026-10-27'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 在宅の要援護高齢者への支援」を加工して作成
 content_sha256: 466804664c501a52827110b73cf835bee06c1a50511183cf5ef4f2947ff3de20

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/koreisha-kaigo/kaigohoken-igai-service/zaitaku-yoengo-shien/thuto.html
 source: yokohama-koreisha-shien
 source_id: thuto-dd71e6b3
-source_updated: null
+source_updated: '2026-12-03'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 在宅の要援護高齢者への支援」を加工して作成
 content_sha256: bc6e15a268986a02400f3151244f7476567476eaef19e551e012bde114f485c8

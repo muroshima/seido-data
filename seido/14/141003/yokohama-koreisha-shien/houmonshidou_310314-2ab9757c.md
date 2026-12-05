@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/koreisha-kaigo/kaigohoken-igai-service/zaitaku-yoengo-shien/houmonshidou_310314.html
 source: yokohama-koreisha-shien
 source_id: houmonshidou_310314-2ab9757c
-source_updated: null
+source_updated: '2024-07-09'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 在宅の要援護高齢者への支援」を加工して作成
 content_sha256: 1018d55ac8438fc8ebd0ee96b92f14a4c6e4778d3209789e965b92d8220ab42e

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/koreisha-kaigo/kaigohoken-igai-service/syukatsu.html
 source: yokohama-koreisha-shien
 source_id: syukatsu-a3aa93c8
-source_updated: null
+source_updated: '2026-04-14'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 在宅の要援護高齢者への支援」を加工して作成
 content_sha256: 988e2d9c089dad264761bf306d1e1749f90c0dfd09fb4825dcead6e8fd892497

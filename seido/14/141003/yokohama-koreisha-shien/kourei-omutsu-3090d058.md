@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/koreisha-kaigo/kaigohoken-igai-service/zaitaku-yoengo-shien/kourei-omutsu.html
 source: yokohama-koreisha-shien
 source_id: kourei-omutsu-3090d058
-source_updated: null
+source_updated: '2026-11-02'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 在宅の要援護高齢者への支援」を加工して作成
 content_sha256: 174979354f2b81582364b2ff506995dcba56229561a89a6146043593f7d165a5

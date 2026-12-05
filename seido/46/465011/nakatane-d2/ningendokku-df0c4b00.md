@@ -6,7 +6,7 @@ support: null
 url: https://town.nakatane.kagoshima.jp/kokuho/kenko-fukushi/kokuminkenko/kyufu/ningendokku.html
 source: nakatane-d2
 source_id: ningendokku-df0c4b00
-source_updated: null
+source_updated: '2026-08-19'
 license: 不明
 attribution: 中種子町「中種子町 人間ドックの助成」を加工して作成
 content_sha256: cc055dca6a356fe10adec63e176b106f929b5a1a1929ba4ad961ef40cd3aed9e

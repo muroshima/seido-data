@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/soumujinji/ouinminaoshi.html
 source: yaita-kosodate-teate
 source_id: ouinminaoshi-14d6b801
-source_updated: null
+source_updated: '2025-04-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 手当・助成制度（子育て）」を加工して作成
 content_sha256: 4203dd46046273cc92c495c2efb218dfdabeff66bf1d77a4df826a82dc72be41

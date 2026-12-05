@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/site/kosodate/kyoudousinnkenntou.html
 source: yaita-kosodate-teate
 source_id: kyoudousinnkenntou-676e41ca
-source_updated: null
+source_updated: '2025-10-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 手当・助成制度（子育て）」を加工して作成
 content_sha256: 80d4f7c245cd6565f86075e221e1a5891a10a572177d1d7aedc832fbc75b498b

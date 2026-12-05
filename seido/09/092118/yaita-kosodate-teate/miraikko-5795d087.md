@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/site/kosodate/miraikko.html
 source: yaita-kosodate-teate
 source_id: miraikko-5795d087
-source_updated: null
+source_updated: '2024-04-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 手当・助成制度（子育て）」を加工して作成
 content_sha256: b6ca3cc8e3710531d2fbe547f44b548bc2963440757a0d97ea2e9bc03e44a959

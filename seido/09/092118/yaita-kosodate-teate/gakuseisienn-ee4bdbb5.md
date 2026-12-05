@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/sougouseisaku/gakuseisienn.html
 source: yaita-kosodate-teate
 source_id: gakuseisienn-ee4bdbb5
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 手当・助成制度（子育て）」を加工して作成
 content_sha256: 7d87f88d70730eecc2e8728ddda718f7dbe6dd13b90fb46e00db939b0296b62e

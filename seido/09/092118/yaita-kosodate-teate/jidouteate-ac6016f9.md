@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/site/kosodate/jidouteate.html
 source: yaita-kosodate-teate
 source_id: jidouteate-ac6016f9
-source_updated: null
+source_updated: '2024-10-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 手当・助成制度（子育て）」を加工して作成
 content_sha256: f95c7978166a359c95c33d582631f9c7db5b6f7a4e8ce4c1fcb6abed3fdb3575

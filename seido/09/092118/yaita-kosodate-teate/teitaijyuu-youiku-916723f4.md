@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/site/kosodate/teitaijyuu-youiku.html
 source: yaita-kosodate-teate
 source_id: teitaijyuu-youiku-916723f4
-source_updated: null
+source_updated: '2025-04-09'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 手当・助成制度（子育て）」を加工して作成
 content_sha256: a182eb3b8a321cdd34b30cc87126fdadf838da078288cbf0bac576741ae45033

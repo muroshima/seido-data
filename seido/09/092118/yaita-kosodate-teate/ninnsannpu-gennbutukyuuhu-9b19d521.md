@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/site/kosodate/ninnsannpu-gennbutukyuuhu.html
 source: yaita-kosodate-teate
 source_id: ninnsannpu-gennbutukyuuhu-9b19d521
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 手当・助成制度（子育て）」を加工して作成
 content_sha256: 664a80b7b9cf60ee65caa82e0a3c4d4d58f55b171f527c922352d7a9cf344b51

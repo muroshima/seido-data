@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/site/kosodate/hitorioyairyou.html
 source: yaita-kosodate-teate
 source_id: hitorioyairyou-3cc67dd3
-source_updated: null
+source_updated: '2025-12-02'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 手当・助成制度（子育て）」を加工して作成
 content_sha256: 514dc79e7f6266cae3a6b01987f9f9b71135ae7db645c3b741ad7d60679c130b

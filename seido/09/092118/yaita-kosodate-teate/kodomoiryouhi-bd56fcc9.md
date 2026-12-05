@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/site/kosodate/kodomoiryouhi.html
 source: yaita-kosodate-teate
 source_id: kodomoiryouhi-bd56fcc9
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 手当・助成制度（子育て）」を加工して作成
 content_sha256: 891099314380ef5614fad09f36e35cc470b2c4e15166c7363177edf02d0366d1

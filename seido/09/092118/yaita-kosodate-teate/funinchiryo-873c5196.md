@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/site/kosodate/funinchiryo.html
 source: yaita-kosodate-teate
 source_id: funinchiryo-873c5196
-source_updated: null
+source_updated: '2025-04-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 手当・助成制度（子育て）」を加工して作成
 content_sha256: 463c04f69bdd7e2c6213c7c9c6d78bbc436f09abbf6fda04fa6bd59ef38e9335

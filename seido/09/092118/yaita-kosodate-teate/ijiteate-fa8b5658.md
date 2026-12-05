@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/site/kosodate/ijiteate.html
 source: yaita-kosodate-teate
 source_id: ijiteate-fa8b5658
-source_updated: null
+source_updated: '2013-03-18'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 手当・助成制度（子育て）」を加工して作成
 content_sha256: cb13c961b513476f8f05cfc8fcaa02ff120f183f748a243bc896a3df2824f9a9

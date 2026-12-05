@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/site/kosodate/sanngokea.html
 source: yaita-kosodate-teate
 source_id: sanngokea-a9906291
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 手当・助成制度（子育て）」を加工して作成
 content_sha256: 957c4e22b408e4982f6b1673ca1c4cd4078de9766e93f85b3055c2b0144b1d99

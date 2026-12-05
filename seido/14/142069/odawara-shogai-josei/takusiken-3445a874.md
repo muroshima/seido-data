@@ -6,7 +6,7 @@ support: null
 url: https://www.city.odawara.kanagawa.jp/field/welfare/handic-s/medical/takusiken.html
 source: odawara-shogai-josei
 source_id: takusiken-3445a874
-source_updated: null
+source_updated: '2026-03-18'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 各種助成・給付制度（障がい）」を加工して作成
 content_sha256: 6ed9ef8d64291638dcb6125b93f4890a4e55360a040beee7357296a08e2acb8c

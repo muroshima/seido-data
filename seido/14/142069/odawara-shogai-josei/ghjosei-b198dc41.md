@@ -6,7 +6,7 @@ support: null
 url: https://www.city.odawara.kanagawa.jp/field/welfare/handic-s/medical/ghjosei.html
 source: odawara-shogai-josei
 source_id: ghjosei-b198dc41
-source_updated: null
+source_updated: '2026-06-02'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 各種助成・給付制度（障がい）」を加工して作成
 content_sha256: ef9e1dfac14fb9c186b61c98a37fa1123a540fff035da6375269743ddf34c388

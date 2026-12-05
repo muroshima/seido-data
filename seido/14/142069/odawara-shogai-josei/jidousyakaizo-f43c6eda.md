@@ -6,7 +6,7 @@ support: null
 url: https://www.city.odawara.kanagawa.jp/field/welfare/handic-s/medical/jidousyakaizo.html
 source: odawara-shogai-josei
 source_id: jidousyakaizo-f43c6eda
-source_updated: null
+source_updated: '2021-07-28'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 各種助成・給付制度（障がい）」を加工して作成
 content_sha256: 9a51c76c7300a84e5dee18362c3a20f00d95b3b710f57d17a0c6b6ffcdb5a616

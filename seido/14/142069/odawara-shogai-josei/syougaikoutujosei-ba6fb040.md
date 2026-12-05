@@ -6,7 +6,7 @@ support: null
 url: https://www.city.odawara.kanagawa.jp/field/welfare/handic-s/medical/syougaikoutujosei.html
 source: odawara-shogai-josei
 source_id: syougaikoutujosei-ba6fb040
-source_updated: null
+source_updated: '2026-05-11'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 各種助成・給付制度（障がい）」を加工して作成
 content_sha256: dd201392ac0ab531ac4fb550d220b7c1c47df7bd2830166319e587627f14a36e

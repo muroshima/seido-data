@@ -6,7 +6,7 @@ support: null
 url: https://www.city.odawara.kanagawa.jp/field/welfare/handic-s/medical/juutakusetubi.html
 source: odawara-shogai-josei
 source_id: juutakusetubi-407d5e4f
-source_updated: null
+source_updated: '2025-02-19'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 各種助成・給付制度（障がい）」を加工して作成
 content_sha256: 1d2cadb9a22ee7056fee740265824ecbb11dd94caaae4599bebd8a6d87818681

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koto.lg.jp/102020/sangyoshigoto/chusho/hojokin/shoryokuka.html
 source: koto-chusho-hojokin
 source_id: shoryokuka-25d7d0a0
-source_updated: null
+source_updated: '2026-11-10'
 license: 著作権法上の行為を除き無断使用・転載・二次利用禁止
 attribution: 江東区「各種補助金（中小企業）」を加工して作成
 content_sha256: d2346e246078fb53f43d60c4518fa0909f3bdad0e6e550020f27231d934db952

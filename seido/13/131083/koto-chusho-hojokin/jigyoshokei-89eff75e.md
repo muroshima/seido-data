@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koto.lg.jp/102020/sangyoshigoto/chusho/hojokin/jigyoshokei.html
 source: koto-chusho-hojokin
 source_id: jigyoshokei-89eff75e
-source_updated: null
+source_updated: '2026-04-01'
 license: 著作権法上の行為を除き無断使用・転載・二次利用禁止
 attribution: 江東区「各種補助金（中小企業）」を加工して作成
 content_sha256: b6603d75407036ce76b02a668d3ce182af6fb45ce384459edf5a990377c4e02d

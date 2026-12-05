@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koto.lg.jp/102020/sangyoshigoto/sougyo_shiyo.html
 source: koto-chusho-hojokin
 source_id: sougyo_shiyo-f6345302
-source_updated: null
+source_updated: '2026-09-14'
 license: 著作権法上の行為を除き無断使用・転載・二次利用禁止
 attribution: 江東区「各種補助金（中小企業）」を加工して作成
 content_sha256: 69ee0cb9fcc7da55a3fc4a3648e6a1f99e0f3b8e71f0e22edd2511b52023a20e

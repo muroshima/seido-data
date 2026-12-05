@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koto.lg.jp/102010/sangyoshigoto/chusho/sodan/dxcenter.html
 source: koto-chusho-hojokin
 source_id: dxcenter-66dad444
-source_updated: null
+source_updated: '2026-06-29'
 license: 著作権法上の行為を除き無断使用・転載・二次利用禁止
 attribution: 江東区「各種補助金（中小企業）」を加工して作成
 content_sha256: 0ee5aaff1b061979bb00c9e8b1492a05fa37d3d6f8fa32ed4863994d3fb9897c

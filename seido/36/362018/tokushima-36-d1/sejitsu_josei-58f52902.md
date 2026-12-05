@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/kenko_fukushi/josei_kyufu/sejitsu_josei.html
 source: tokushima-36-d1
 source_id: sejitsu_josei-58f52902
-source_updated: null
+source_updated: '2026-11-04'
 license: 不明
 attribution: 徳島市「徳島市 医療費助成・給付金」を加工して作成
 content_sha256: d8f18e851a6ed79256643dd9be53bce49e7748eea48f1a2abfd623a9a2b04953

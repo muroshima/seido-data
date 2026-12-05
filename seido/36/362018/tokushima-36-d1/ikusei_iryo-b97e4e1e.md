@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/kenko_fukushi/josei_kyufu/ikusei_iryo.html
 source: tokushima-36-d1
 source_id: ikusei_iryo-b97e4e1e
-source_updated: null
+source_updated: '2024-12-06'
 license: 不明
 attribution: 徳島市「徳島市 医療費助成・給付金」を加工して作成
 content_sha256: f4a71b1e5df34e70f7211b1680c58029d53953e67942bbac083304d411417679

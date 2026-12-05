@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/kenko_fukushi/josei_kyufu/seishin_iryo.html
 source: tokushima-36-d1
 source_id: seishin_iryo-879e2e0a
-source_updated: null
+source_updated: '2025-12-01'
 license: 不明
 attribution: 徳島市「徳島市 医療費助成・給付金」を加工して作成
 content_sha256: cbeaaf579afbabbcfef148ae410fbac735a03c41b73cebede3d060e796353e29

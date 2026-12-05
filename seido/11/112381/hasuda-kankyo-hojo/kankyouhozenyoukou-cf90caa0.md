@@ -6,7 +6,7 @@ support: null
 url: https://www.city.hasuda.saitama.jp/kankyo/kankyouhozenyoukou.html
 source: hasuda-kankyo-hojo
 source_id: kankyouhozenyoukou-cf90caa0
-source_updated: null
+source_updated: '2024-03-01'
 license: 権利者の許可なく複製・転用・販売等の二次利用を禁止
 attribution: 蓮田市「蓮田市 環境 補助・助成」を加工して作成
 content_sha256: 730ba30424b0daa7258fbde949b66cc431283f36ab6fd5cd77abca4edc594acd

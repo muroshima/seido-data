@@ -6,7 +6,7 @@ support: null
 url: https://www.city.hasuda.saitama.jp/kankyo/machi/kankyo/hojo/documents/documents/kankyohozenhojokin2021.html
 source: hasuda-kankyo-hojo
 source_id: kankyohozenhojokin2021-6652831f
-source_updated: null
+source_updated: '2026-11-30'
 license: 権利者の許可なく複製・転用・販売等の二次利用を禁止
 attribution: 蓮田市「蓮田市 環境 補助・助成」を加工して作成
 content_sha256: 3560200d28415f634a6451e9c635c3e0a0f239b5b26f2600f033044b1548ea08

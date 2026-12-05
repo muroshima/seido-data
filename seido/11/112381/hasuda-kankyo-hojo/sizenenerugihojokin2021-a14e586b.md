@@ -6,7 +6,7 @@ support: null
 url: https://www.city.hasuda.saitama.jp/kankyo/machi/kankyo/hojo/sizenenerugihojokin2021.html
 source: hasuda-kankyo-hojo
 source_id: sizenenerugihojokin2021-a14e586b
-source_updated: null
+source_updated: '2026-04-01'
 license: 権利者の許可なく複製・転用・販売等の二次利用を禁止
 attribution: 蓮田市「蓮田市 環境 補助・助成」を加工して作成
 content_sha256: 5cd645fcce5880e4b5e54c188c1dd0967ad54bbd3d3dae1bf3ab3cf0615c10e2

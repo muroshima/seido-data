@@ -6,7 +6,7 @@ support: null
 url: https://www.town.china.lg.jp/guide/fukushi-shogai-kaigo/3/1759.html
 source: china-d2
 source_id: 1759-fcede5ab
-source_updated: null
+source_updated: '2026-08-28'
 license: 不明
 attribution: 知名町「知名町 医療費・旅費助成」を加工して作成
 content_sha256: 0efb4957f6b049b0c73124d427533134b442260f7038a544d1232bedfa4c5952

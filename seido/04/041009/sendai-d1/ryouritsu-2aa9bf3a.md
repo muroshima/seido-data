@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sendai.jp/kodomo-hoken/kurashi/kenkotofukushi/kosodate/funin/ryouritsu.html
 source: sendai-d1
 source_id: ryouritsu-2aa9bf3a
-source_updated: null
+source_updated: '2024-07-16'
 license: 不明
 attribution: 仙台市「仙台市 各種支援・助成・給付」を加工して作成
 content_sha256: 5471a2bef80b6e689a32a977533e11b61b21915ab11705866e46aea9f8f46a92

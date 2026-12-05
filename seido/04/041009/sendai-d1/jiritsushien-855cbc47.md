@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sendai.jp/kate/kurashi/kenkotofukushi/kosodate/shogai/shien/jiritsushien.html
 source: sendai-d1
 source_id: jiritsushien-855cbc47
-source_updated: null
+source_updated: '2026-07-05'
 license: 不明
 attribution: 仙台市「仙台市 各種支援・助成・給付」を加工して作成
 content_sha256: 7ea111d140198be57e88312b4b0b5fff3171b53273c883e53df9288354305912

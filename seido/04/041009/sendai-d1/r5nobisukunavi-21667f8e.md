@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sendai.jp/kodomo-somu/kurashi/kenkotofukushi/kosodate/nobisukunavi/r5nobisukunavi.html
 source: sendai-d1
 source_id: r5nobisukunavi-21667f8e
-source_updated: null
+source_updated: '2024-04-18'
 license: 不明
 attribution: 仙台市「仙台市 各種支援・助成・給付」を加工して作成
 content_sha256: fd5008c24e576a6bfbf389a4e7893b119abc4b369897a2c4fa74306891c9b6a2

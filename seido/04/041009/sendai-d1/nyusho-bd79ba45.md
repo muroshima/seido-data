@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sendai.jp/kodomo-jigyo/kurashi/kenkotofukushi/kosodate/yogoshisetsu/nyusho.html
 source: sendai-d1
 source_id: nyusho-bd79ba45
-source_updated: null
+source_updated: '2026-04-07'
 license: 不明
 attribution: 仙台市「仙台市 各種支援・助成・給付」を加工して作成
 content_sha256: a54b7b1538776febef1b7b4c1f0ac16604d8613963e8a9b8f0c432b28436eae8

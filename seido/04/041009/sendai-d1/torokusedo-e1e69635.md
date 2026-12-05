@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sendai.jp/kodomo-chiiki/kurashi/kenkotofukushi/kosodate/dantai/torokusedo.html
 source: sendai-d1
 source_id: torokusedo-e1e69635
-source_updated: null
+source_updated: '2024-04-11'
 license: 不明
 attribution: 仙台市「仙台市 各種支援・助成・給付」を加工して作成
 content_sha256: 77eea53e58b017addef8afe0a448cf2fe659a2f5f1a16ae07d78fa5d31276b66

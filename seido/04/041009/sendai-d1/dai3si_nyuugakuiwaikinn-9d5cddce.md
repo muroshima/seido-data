@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sendai.jp/kodomo-kyufu/dai3si_nyuugakuiwaikinn.html
 source: sendai-d1
 source_id: dai3si_nyuugakuiwaikinn-9d5cddce
-source_updated: null
+source_updated: '2026-04-28'
 license: 不明
 attribution: 仙台市「仙台市 各種支援・助成・給付」を加工して作成
 content_sha256: d02f1f47541724684e3a8f41f3a8f72b8b646ca6c52974cc501843fa848e4c4f

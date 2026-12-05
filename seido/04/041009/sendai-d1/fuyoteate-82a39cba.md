@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sendai.jp/kate/kurashi/kenkotofukushi/kosodate/hitorioya/shiensedo/fuyoteate.html
 source: sendai-d1
 source_id: fuyoteate-82a39cba
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 仙台市「仙台市 各種支援・助成・給付」を加工して作成
 content_sha256: 65fa26a4fe18599bc12f381ff6b6989e466302ea2908632f88c1777d60912ff6

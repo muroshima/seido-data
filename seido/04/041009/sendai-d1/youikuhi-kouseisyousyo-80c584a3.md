@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sendai.jp/jidouyougo/youikuhi-kouseisyousyo.html
 source: sendai-d1
 source_id: youikuhi-kouseisyousyo-80c584a3
-source_updated: null
+source_updated: '2026-06-08'
 license: 不明
 attribution: 仙台市「仙台市 各種支援・助成・給付」を加工して作成
 content_sha256: aaf881119bdef67f55123191e0bda920d5a5ff4d7e7db8c23c21273d6865a2ad

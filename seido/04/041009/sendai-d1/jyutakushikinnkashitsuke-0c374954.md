@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sendai.jp/kate/kurashi/kenkotofukushi/kosodate/hitorioya/shienjigyo/jyutakushikinnkashitsuke.html
 source: sendai-d1
 source_id: jyutakushikinnkashitsuke-0c374954
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 仙台市「仙台市 各種支援・助成・給付」を加工して作成
 content_sha256: 6fda0e3619f6008a39db06ffa34f3637f5f91c9ce0c46f2b333e116fb3571001

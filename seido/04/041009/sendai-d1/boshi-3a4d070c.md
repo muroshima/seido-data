@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sendai.jp/kodomo-jigyo/kurashi/kenkotofukushi/kosodate/yogoshisetsu/boshi.html
 source: sendai-d1
 source_id: boshi-3a4d070c
-source_updated: null
+source_updated: '2026-09-17'
 license: 不明
 attribution: 仙台市「仙台市 各種支援・助成・給付」を加工して作成
 content_sha256: 503fae32a2e5304f6281a7f8063e4adf286b66733508978b7d4106ddb5a15ba5

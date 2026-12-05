@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sendai.jp/kate/kurashi/kenkotofukushi/kosodate/hitorioya/shiensedo/kashitsuke.html
 source: sendai-d1
 source_id: kashitsuke-02026209
-source_updated: null
+source_updated: '2026-05-22'
 license: 不明
 attribution: 仙台市「仙台市 各種支援・助成・給付」を加工して作成
 content_sha256: ca0c40e1e72f9d88a7043f8c2f00e05ab36c4e414a836010e7cea79c47672a7c

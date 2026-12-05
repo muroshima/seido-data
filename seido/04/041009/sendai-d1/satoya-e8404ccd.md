@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sendai.jp/kodomo-jigyo/kurashi/kenkotofukushi/kosodate/yogoshisetsu/satoya.html
 source: sendai-d1
 source_id: satoya-e8404ccd
-source_updated: null
+source_updated: '2026-10-07'
 license: 不明
 attribution: 仙台市「仙台市 各種支援・助成・給付」を加工して作成
 content_sha256: e28e4f73fe434519ffe809d1c46dba56311adf8f06f6dab0b7cc0ffe843b0bd0

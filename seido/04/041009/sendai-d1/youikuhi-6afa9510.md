@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sendai.jp/kate/kurashi/kenkotofukushi/kosodate/hitorioya/shiensedo/youikuhi.html
 source: sendai-d1
 source_id: youikuhi-6afa9510
-source_updated: null
+source_updated: '2026-06-08'
 license: 不明
 attribution: 仙台市「仙台市 各種支援・助成・給付」を加工して作成
 content_sha256: c4aa443f69bb3fa9b0ea1a100c34aa0a984206a5a606c8b4dfe7d5cf50f1dd15

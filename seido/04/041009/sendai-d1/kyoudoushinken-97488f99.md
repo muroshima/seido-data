@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sendai.jp/kate/kurashi/kenkotofukushi/kosodate/hitorioya/shiensedo/kyoudoushinken.html
 source: sendai-d1
 source_id: kyoudoushinken-97488f99
-source_updated: null
+source_updated: '2026-05-20'
 license: 不明
 attribution: 仙台市「仙台市 各種支援・助成・給付」を加工して作成
 content_sha256: 4bf222eb52cd8dd44ce7b829f467e0ea3f4a6de0968ee32f16f73338db64f2dc

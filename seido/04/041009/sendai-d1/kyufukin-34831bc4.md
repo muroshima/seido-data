@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sendai.jp/kate/kurashi/kenkotofukushi/kosodate/hitorioya/shiensedo/kyufukin.html
 source: sendai-d1
 source_id: kyufukin-34831bc4
-source_updated: null
+source_updated: '2026-10-23'
 license: 不明
 attribution: 仙台市「仙台市 各種支援・助成・給付」を加工して作成
 content_sha256: 5d8b749e45b476a5fad0aeebd1413a530280af657c63ef96bad3d303e7a5a0bc

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sendai.jp/kodomo-jigyo/kurashi/kenkotofukushi/kosodate/yogoshisetsu/yogo.html
 source: sendai-d1
 source_id: yogo-0ac34adb
-source_updated: null
+source_updated: '2025-03-13'
 license: 不明
 attribution: 仙台市「仙台市 各種支援・助成・給付」を加工して作成
 content_sha256: e75fdfeadcafa34d0b430d8424eb24cc98abd4628a4e2d8107f237ba0bcfa09c

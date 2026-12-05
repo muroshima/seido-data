@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sendai.jp/kodomo-jigyo/kurashi/kenkotofukushi/kosodate/yogoshisetsu/nyujiin.html
 source: sendai-d1
 source_id: nyujiin-91042bd3
-source_updated: null
+source_updated: '2026-04-07'
 license: 不明
 attribution: 仙台市「仙台市 各種支援・助成・給付」を加工して作成
 content_sha256: 42f3815aa0503a3546f2892df79e5dfd3d522e3e2b0ef82db1f0523d5e612985

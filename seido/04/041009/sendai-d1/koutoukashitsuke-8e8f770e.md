@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sendai.jp/kate/kurashi/kenkotofukushi/kosodate/hitorioya/shiensedo/koutoukashitsuke.html
 source: sendai-d1
 source_id: koutoukashitsuke-8e8f770e
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 仙台市「仙台市 各種支援・助成・給付」を加工して作成
 content_sha256: e4d6abd520a23ea5eaa2ac27f3e93de452fffc2cbefa93cb0f8ee038826303d6

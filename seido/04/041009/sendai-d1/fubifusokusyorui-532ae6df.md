@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sendai.jp/kodomo-kyufu/fubifusokusyorui.html
 source: sendai-d1
 source_id: fubifusokusyorui-532ae6df
-source_updated: null
+source_updated: '2026-08-14'
 license: 不明
 attribution: 仙台市「仙台市 各種支援・助成・給付」を加工して作成
 content_sha256: b0eb81325eca4645b197d0338ddbb6be90387e032f3eecae9bb5bcf002a5ff77

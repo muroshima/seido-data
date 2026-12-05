@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sendai.jp/kate/kurashi/kenkotofukushi/kosodate/hitorioya/shiensedo/yoikuhi-oyakokoryu.html
 source: sendai-d1
 source_id: yoikuhi-oyakokoryu-66cbeac2
-source_updated: null
+source_updated: '2026-03-12'
 license: 不明
 attribution: 仙台市「仙台市 各種支援・助成・給付」を加工して作成
 content_sha256: 32bdecc3f0e750309ba159b8c8a3b62994c6a1ed45166fd50d1351dd7094f3d6

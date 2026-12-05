@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sendai.jp/kodomo-chiiki/kurashi/kenkotofukushi/kosodate/teate/kyufu.html
 source: sendai-d1
 source_id: kyufu-32d8a234
-source_updated: null
+source_updated: '2026-06-26'
 license: 不明
 attribution: 仙台市「仙台市 各種支援・助成・給付」を加工して作成
 content_sha256: 01fd49014519b03d235d5aeb90300d123112e22fe7c86eb13bddc378c4d05457

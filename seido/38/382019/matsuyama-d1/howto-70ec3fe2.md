@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/aboutweb/howto/howto.html
 source: matsuyama-d1
 source_id: howto-70ec3fe2
-source_updated: null
+source_updated: '2012-03-01'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
-content_sha256: f30cb955c8932fbd95c4e3972fb59d1b4bbc1820109c9a0a1ef8ff5665a7abb5
+content_sha256: f92146dc9b6e5ad4d2b455dadc5dc138574c1f90d0d002e031e3a76013c80ca7
 facts_sha256: f30cb955c8932fbd95c4e3972fb59d1b4bbc1820109c9a0a1ef8ff5665a7abb5
 ---
 

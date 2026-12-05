@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/shisei/machizukuri/sakanoue/chiikinotakara.html
 source: matsuyama-d1
 source_id: chiikinotakara-fb4c15ff
-source_updated: null
+source_updated: '2026-05-27'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 93a125b46b04eb3bab8aed79339c4aed9bb9cb1312279b8c72bf176b7fff3df4

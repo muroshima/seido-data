@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kurashi/hojokin/kekkonnshinnseikatsu.html
 source: matsuyama-d1
 source_id: kekkonnshinnseikatsu-1c26bea4
-source_updated: null
+source_updated: '2026-09-15'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: f1b8e702123cd5d0230738283f3b5645c612b886847a3fd6e3bf82fa168fbc64

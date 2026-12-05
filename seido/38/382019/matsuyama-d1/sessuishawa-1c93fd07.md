@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kurashi/seikatsu/sessui/sessuishawa.html
 source: matsuyama-d1
 source_id: sessuishawa-1c93fd07
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 699617df348bc38827d30753efe6f1c0b155af2cda80457d91d173804db0ebfc

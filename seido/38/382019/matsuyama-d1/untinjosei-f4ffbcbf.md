@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/iryo/bosikenko/untinjosei.html
 source: matsuyama-d1
 source_id: untinjosei-f4ffbcbf
-source_updated: null
+source_updated: '2026-10-28'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 73336a56618480af6c48a04ecef4449022aeaffb47938beb4efd91dd7593ead3

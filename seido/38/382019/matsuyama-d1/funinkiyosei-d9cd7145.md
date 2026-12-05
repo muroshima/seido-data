@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kurashi/aigo/sien/funinkiyosei.html
 source: matsuyama-d1
 source_id: funinkiyosei-d9cd7145
-source_updated: null
+source_updated: '2026-12-04'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
-content_sha256: 739d22778812bfaba34390eb2cd1393661a43ee03c959710ec6f61161ad8dc63
+content_sha256: 97b9d787149587e57b9bf875ef40cdea962245442b8e9c22d1f63894c2a9e38c
 facts_sha256: 00fcff31ee9d0c21896aa165e666aa7e1ab01386bef161d81388f0ec4a6f4ee6
 ---
 

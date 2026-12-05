@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/sangyo/koyou/jakunen.html
 source: matsuyama-d1
 source_id: jakunen-ab4f8415
-source_updated: null
+source_updated: '2026-03-04'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 194959d843457b66c6b735b24e9fdc9c45aa681726fc8555260cc80548909708

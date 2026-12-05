@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kurashi/seikatsu/jyokasyori/shisuisinyou.html
 source: matsuyama-d1
 source_id: shisuisinyou-6d3ce5c4
-source_updated: null
+source_updated: '2024-11-06'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 075ff7c8e9e5823125c56261263f7f7d9dc17f16f41c837406f4f9b2e352e3fb

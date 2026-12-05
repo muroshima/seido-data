@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kurashi/hojokin/deai-event-hojyo.html
 source: matsuyama-d1
 source_id: deai-event-hojyo-3ba4d0ba
-source_updated: null
+source_updated: '2026-10-26'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: dc49caf7d3d867ed578a3c00af6361cabfc8a26686be46716e9270c3c6b2d03e

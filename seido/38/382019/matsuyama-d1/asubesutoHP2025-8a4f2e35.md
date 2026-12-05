@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kurashi/hojokin/asubesutoHP2025.html
 source: matsuyama-d1
 source_id: asubesutoHP2025-8a4f2e35
-source_updated: null
+source_updated: '2026-11-28'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: bf6134f16e06c9cbe860c56ef1c283bbe55d6f6f8d4064f552fd07c3d674c1fe

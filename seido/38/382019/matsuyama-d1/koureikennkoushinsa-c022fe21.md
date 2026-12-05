@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/fukushi/korei/koiryo/koureikennkoushinsa.html
 source: matsuyama-d1
 source_id: koureikennkoushinsa-c022fe21
-source_updated: null
+source_updated: '2026-10-20'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 23ff51d4f58572160d6b2aa548d36960cf41cab6eb617b41414452bb79023833

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kurashi/hojokin/usuiriyousokusinn.html
 source: matsuyama-d1
 source_id: usuiriyousokusinn-f37242c7
-source_updated: null
+source_updated: '2022-04-01'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 25f715ef20b808a16c18232eadedb53cd58910b30eec49e1e10917b6289319c8

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kurashi/hojokin/chiikihozyo.html
 source: matsuyama-d1
 source_id: chiikihozyo-3f7c2fa0
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: fa82a2f9ba93f6266eb0e8474cb3ff05d61e7f60611074ada706b1b321e4dff4

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/fukushi/shogai/shakaisanka/syousuposidouin.html
 source: matsuyama-d1
 source_id: syousuposidouin-352493ba
-source_updated: null
+source_updated: '2026-10-30'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: e22994138a590de80147dcbf4e38fca3e1dd02523e9b0cfb618baa16eb12e104

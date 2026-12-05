@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/fukushi/shogai/shakaisanka/syougaitaxi.html
 source: matsuyama-d1
 source_id: syougaitaxi-6a1ffdd7
-source_updated: null
+source_updated: '2026-10-30'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 0c8764597031e8d61fe782ee714410c8d9c89c346c383ab4f15ec936f6b2fd3f

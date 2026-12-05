@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/fukushi/jido/hitorioya.html
 source: matsuyama-d1
 source_id: hitorioya-175d27f4
-source_updated: null
+source_updated: '2026-10-23'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: a12500b2feea2f7b8981e466213b04bbf0783d23988c02cd916959b1abd271bd

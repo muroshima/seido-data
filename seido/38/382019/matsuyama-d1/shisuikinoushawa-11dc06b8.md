@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kurashi/seikatsu/sessui/shisuikinoushawa.html
 source: matsuyama-d1
 source_id: shisuikinoushawa-11dc06b8
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
-content_sha256: 0e225803fb18739895feaa2f2082fa7d44b69480ec8c7038e0bc032ee1e296e8
+content_sha256: f9761ab10d0a29ed01f99904dc19c5a6d4586e5fac043e15444031350c036cd6
 facts_sha256: 0e225803fb18739895feaa2f2082fa7d44b69480ec8c7038e0bc032ee1e296e8
 ---
 

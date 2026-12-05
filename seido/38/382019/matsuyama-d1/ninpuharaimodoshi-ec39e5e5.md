@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kurashi/hojokin/ninpuharaimodoshi.html
 source: matsuyama-d1
 source_id: ninpuharaimodoshi-ec39e5e5
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 6abf9fddf6f28e024f3413d9bb0be738f0bca6cc1753ec8c74b67d482417c282

@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/sangyo/noringyo/seisan/kajujigyou.html
 source: matsuyama-d1
 source_id: kajujigyou-57ae0c58
-source_updated: null
+source_updated: '2026-09-17'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
-content_sha256: bc49ae6d1363950d94e26c28a903f38e4876b51a014228215209dff5964ae567
+content_sha256: d04834ffc486012f4e960a80fb76cde1fec7a1daf594c91a574e282deff9d6a2
 facts_sha256: bc49ae6d1363950d94e26c28a903f38e4876b51a014228215209dff5964ae567
 ---
 

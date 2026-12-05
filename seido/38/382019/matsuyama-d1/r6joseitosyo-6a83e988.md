@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kosodate/boshi/r6joseitosyo.html
 source: matsuyama-d1
 source_id: r6joseitosyo-6a83e988
-source_updated: null
+source_updated: '2026-11-27'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
-content_sha256: 18d522487a11fef445136ac127cf05071346a803f10a09bbe55422e209c5c4fa
+content_sha256: 7adab77137369b1e1c61aab2dc8473247b44a9c88b6deaba6da736925eb53ec8
 facts_sha256: 1b942b29ec4b127cf9ca5a1398bedd7a8302dedcf4655d6ce93c193eb8401276
 ---
 

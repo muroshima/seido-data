@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kurashi/seibi/jitensha/tyuurinn-hojyoseido.html
 source: matsuyama-d1
 source_id: tyuurinn-hojyoseido-faf8febc
-source_updated: null
+source_updated: '2026-10-26'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 175352a07f509927f617c1dd974072116c173b6a8797fd20f4141f8d53d285c8

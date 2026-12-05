@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kurashi/josuido/tetuzuki/setuzoku/usuityoryujosei.html
 source: matsuyama-d1
 source_id: usuityoryujosei-23059d52
-source_updated: null
+source_updated: '2025-02-25'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 0e92d57dc63646c2cea3cb5a9f7fd8854050147860c35010fb5c679193699d46

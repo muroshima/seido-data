@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/fukushi/shogai/teate/kaigogekireikin.html
 source: matsuyama-d1
 source_id: kaigogekireikin-d886daf8
-source_updated: null
+source_updated: '2026-06-02'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: d5f56d55c07ab0fd6604d3d9d61017ddee473547ddfc4e8c63c3ebf741411d43

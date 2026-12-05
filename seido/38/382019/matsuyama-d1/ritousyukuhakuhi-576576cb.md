@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/iryo/bosikenko/ritousyukuhakuhi.html
 source: matsuyama-d1
 source_id: ritousyukuhakuhi-576576cb
-source_updated: null
+source_updated: '2026-10-28'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
-content_sha256: b51141dbd2461b39f87c95af9563450e191e7d696d39a27b995c75901609f015
+content_sha256: 50e0de97ed95b448ecd0078ce1fed01719301c8ccaff6b82e7b2da114cfa01b5
 facts_sha256: b51141dbd2461b39f87c95af9563450e191e7d696d39a27b995c75901609f015
 ---
 

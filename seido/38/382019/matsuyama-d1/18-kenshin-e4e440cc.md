@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/iryo/zukuri/kensin/18-kenshin.html
 source: matsuyama-d1
 source_id: 18-kenshin-e4e440cc
-source_updated: null
+source_updated: '2026-10-23'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 8903d6c538cb898d7691bb5763d70001249f68fc92a50337378ca4f9df45599f

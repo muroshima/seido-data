@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kurashi/hojokin/akiyahojokin.html
 source: matsuyama-d1
 source_id: akiyahojokin-228a261a
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 62ac02aa4bb412fbe10de4892154b78708be19475930cdbf96c6af9f3dd65942

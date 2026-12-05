@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/fukushi/hitorioya/bosisienkyouiku.html
 source: matsuyama-d1
 source_id: bosisienkyouiku-e088c22a
-source_updated: null
+source_updated: '2026-10-07'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 4f292d066a1b53eb9df7fae217c3d9ea63822b1fafa09b6af5dfb937341cd345

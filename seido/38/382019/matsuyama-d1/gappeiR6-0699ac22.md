@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kurashi/hojokin/gappeiR6.html
 source: matsuyama-d1
 source_id: gappeiR6-0699ac22
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
-content_sha256: 912f3801441c1504cd3d6fe521809529603e9e5682186e0638c4eb049b226fd9
+content_sha256: d77ded1b13fae095cade6461ab487335a983a9d1e5f11523e4c87e4983212170
 facts_sha256: 912f3801441c1504cd3d6fe521809529603e9e5682186e0638c4eb049b226fd9
 ---
 

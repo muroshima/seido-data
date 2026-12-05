@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kurashi/hojokin/concrete-block.html
 source: matsuyama-d1
 source_id: concrete-block-fa04f139
-source_updated: null
+source_updated: '2026-11-28'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
-content_sha256: 93fcc57c194ae11daca619456f70788e5a6b6e6de97e09db6f3e8b165f9475f8
+content_sha256: 2580c02566fb0543af1589c87747e1ff33de264a96fa8f35b5374abc442c9eea
 facts_sha256: 93fcc57c194ae11daca619456f70788e5a6b6e6de97e09db6f3e8b165f9475f8
 ---
 

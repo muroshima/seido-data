@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/fukushi/jido/syussannouen.html
 source: matsuyama-d1
 source_id: syussannouen-48f139e4
-source_updated: null
+source_updated: '2026-11-09'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 682fc224e9d913d5cf99b4db9cbe0aeefea660b20b43a975766f359f9d42f672

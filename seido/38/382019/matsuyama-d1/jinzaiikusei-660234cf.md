@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/sangyo/chusyoukigyou/jinzaiikusei.html
 source: matsuyama-d1
 source_id: jinzaiikusei-660234cf
-source_updated: null
+source_updated: '2026-10-21'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 0f7771a862b3856d27b48d4ac5b1315566dd04096d2e057a27d61404ca38e888

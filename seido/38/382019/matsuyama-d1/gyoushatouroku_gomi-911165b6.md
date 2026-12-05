@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kurashi/hojokin/gyoushatouroku_gomi.html
 source: matsuyama-d1
 source_id: gyoushatouroku_gomi-911165b6
-source_updated: null
+source_updated: '2021-04-01'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: aeaf3ea5fa5dfe2207c7b21dd9b68a1aa5743b7ed0307ca4fffc14e7dd90271e

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kosodate/gakkokyoiku/syugakuenjyo.html
 source: matsuyama-d1
 source_id: syugakuenjyo-8aef2ad5
-source_updated: null
+source_updated: '2026-10-22'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: daed5b6d62c4d7627f957b055d6aaaff3bf45d1e79d2425b24f220179d00acd9

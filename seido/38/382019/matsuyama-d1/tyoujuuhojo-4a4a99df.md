@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/sangyo/noringyo/choju/tyoujuuhojo.html
 source: matsuyama-d1
 source_id: tyoujuuhojo-4a4a99df
-source_updated: null
+source_updated: '2026-11-19'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 08805e176604599661e4152c81324f6c769578f105320aa1ae103779e7bc2e27

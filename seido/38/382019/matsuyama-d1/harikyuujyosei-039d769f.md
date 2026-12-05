@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/fukushi/korei/koiryo/harikyuujyosei.html
 source: matsuyama-d1
 source_id: harikyuujyosei-039d769f
-source_updated: null
+source_updated: '2026-10-27'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 2e97c2cf20826b3e446b13ad4a11f9ec687b3a883985a95c9d5bbd12ef96ab45

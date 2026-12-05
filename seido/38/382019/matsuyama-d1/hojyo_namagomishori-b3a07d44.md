@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kurashi/hojokin/hojyo_namagomishori.html
 source: matsuyama-d1
 source_id: hojyo_namagomishori-b3a07d44
-source_updated: null
+source_updated: '2026-09-29'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 23ee6d578f6e771ef24a43df1b23f0849253b3d90014b4cdbd80e177c33d3413

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/sangyo/shokogyo/syoutengai.html
 source: matsuyama-d1
 source_id: syoutengai-1c4c223b
-source_updated: null
+source_updated: '2026-04-17'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 19002f532403b7c37fdef276d0fdccb1ce80ad6052f062d1747b064946570132

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/shisei/keikaku/kazahayaretro/hojyo.html
 source: matsuyama-d1
 source_id: hojyo-c1a46079
-source_updated: null
+source_updated: '2025-04-11'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: e1bd8cb0904de607b07adf3e751030964ae3b0c63c8fa7dd67ae4108d90da5be

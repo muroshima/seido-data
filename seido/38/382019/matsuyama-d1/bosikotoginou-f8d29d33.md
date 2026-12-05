@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/fukushi/hitorioya/bosikotoginou.html
 source: matsuyama-d1
 source_id: bosikotoginou-f8d29d33
-source_updated: null
+source_updated: '2026-10-07'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 698be6f8c6ec5991219ca09482e89a81436c9274745a568d7122faef8399152d

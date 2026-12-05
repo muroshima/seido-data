@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/fukushi/jido/syougakukinn.html
 source: matsuyama-d1
 source_id: syougakukinn-a0a45c23
-source_updated: null
+source_updated: '2026-10-20'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
-content_sha256: 3e378f463ae1fa1b8879cc4845fea0eab862df78b5bdae4c3c300f4c5af723b3
+content_sha256: 272647bcde8b8d9a5086a94db5390b8e2f70edfa50e782c83bb913cec2f233ff
 facts_sha256: 3e378f463ae1fa1b8879cc4845fea0eab862df78b5bdae4c3c300f4c5af723b3
 ---
 

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kurashi/josuido/tetuzuki/kouji/kyoudouhaisuisetubi.html
 source: matsuyama-d1
 source_id: kyoudouhaisuisetubi-e8533613
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 67a8800e344762b0e3e03ed9a7a971ffba162cb5308713d8051c3bab522b3f22

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/sangyo/sousyutu/telework.html
 source: matsuyama-d1
 source_id: telework-8ba58748
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 6fe6d7894d39e669aa0df0c20b2b681b7771356423d6f6466202d8726671b8eb

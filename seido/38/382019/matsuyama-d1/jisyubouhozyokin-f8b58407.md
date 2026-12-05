@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kurashi/hojokin/jisyubouhozyokin.html
 source: matsuyama-d1
 source_id: jisyubouhozyokin-f8b58407
-source_updated: null
+source_updated: '2025-04-10'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 7d7a443260db7d67a70f42a77b83cff1d9f669b4d089f17d2a086a398457fc28

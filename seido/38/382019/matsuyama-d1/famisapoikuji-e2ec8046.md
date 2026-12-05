@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kosodate/boshi/famisapoikuji.html
 source: matsuyama-d1
 source_id: famisapoikuji-e2ec8046
-source_updated: null
+source_updated: '2026-10-15'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: df8e02b40e6db43c7e064cedd567ddf09c345a82c6d89aec1d286b1d4b173298

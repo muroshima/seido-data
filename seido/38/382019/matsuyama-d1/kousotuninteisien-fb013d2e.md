@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/fukushi/hitorioya/kousotuninteisien.html
 source: matsuyama-d1
 source_id: kousotuninteisien-fb013d2e
-source_updated: null
+source_updated: '2026-10-07'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 7ffd96254148dd33380ba8b41ae6be7918084e2c418af45c825c620d0f69f919

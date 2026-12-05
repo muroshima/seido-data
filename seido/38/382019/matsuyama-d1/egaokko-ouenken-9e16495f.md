@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/fukushi/jido/egaokko-ouenken.html
 source: matsuyama-d1
 source_id: egaokko-ouenken-9e16495f
-source_updated: null
+source_updated: '2026-10-20'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: b9dd9e2757e052be661c4b1e5881810c2a71f7ce04d0fe17184b1d71d8b88449

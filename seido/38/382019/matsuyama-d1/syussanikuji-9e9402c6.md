@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/tetsuzuki/kokuho/kokuhokyuhu/syussanikuji.html
 source: matsuyama-d1
 source_id: syussanikuji-9e9402c6
-source_updated: null
+source_updated: '2026-12-02'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
-content_sha256: 52bb3deb1bc62bbaa64325f2582ed59d7b22260d0babed13b693f9faca865f94
+content_sha256: 31447a0bdf8f7c86ff2db82b965c894bde15c2c4339d56ed3c10debd8e8e730a
 facts_sha256: 52bb3deb1bc62bbaa64325f2582ed59d7b22260d0babed13b693f9faca865f94
 ---
 

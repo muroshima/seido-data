@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kurashi/hojokin/datsutansohozyokin.html
 source: matsuyama-d1
 source_id: datsutansohozyokin-e33497c8
-source_updated: null
+source_updated: '2026-01-05'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: eddbff427b808c543d47e8eb5bc5f5677ab39cc8f604fba1ac21ab73dda6d3c4

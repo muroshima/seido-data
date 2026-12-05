@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/iryo/bosikenko/funinippan_josei.html
 source: matsuyama-d1
 source_id: funinippan_josei-1da2131c
-source_updated: null
+source_updated: '2026-09-18'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: ede0b15c8055cdf724286b56831ccab677baddb634078edd584f4b43a1434e4f

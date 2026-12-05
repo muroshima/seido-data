@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/bosai/bohan/bouhanntou.html
 source: matsuyama-d1
 source_id: bouhanntou-014c4025
-source_updated: null
+source_updated: '2026-11-28'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
-content_sha256: d22caf06a568277cdebeb145f67314e468404129f8dacafdd5834f476baf43f2
+content_sha256: 533964a234784ffc12f0548233aad095fef37c1adf397cd4fb3ceba1faeb1c48
 facts_sha256: d22caf06a568277cdebeb145f67314e468404129f8dacafdd5834f476baf43f2
 ---
 

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/fukushi/shogai/iryo/juusin.html
 source: matsuyama-d1
 source_id: juusin-18ac35e6
-source_updated: null
+source_updated: '2026-11-02'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 44f24b9167b00749ef4376364279e688ec7ebafddc91ad4ae865534bd738c8f8

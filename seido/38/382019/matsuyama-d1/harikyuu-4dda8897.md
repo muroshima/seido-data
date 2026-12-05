@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/tetsuzuki/kokuho/kokuhojigyo/harikyuu.html
 source: matsuyama-d1
 source_id: harikyuu-4dda8897
-source_updated: null
+source_updated: '2026-09-24'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 6f8a7220d017ffbaf818bd60cbb2a5b6e2ef3236d4a10b8ce68ed7cab2f171e5

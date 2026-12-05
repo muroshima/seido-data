@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kurashi/hojokin/taishinsokushinhojyo.html
 source: matsuyama-d1
 source_id: taishinsokushinhojyo-5af7c1ab
-source_updated: null
+source_updated: '2026-10-21'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 738ce9196645204ff61632066d69a418d44c881f470d57de99f20d2de17eec3f

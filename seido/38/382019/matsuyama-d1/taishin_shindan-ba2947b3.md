@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kurashi/hojokin/taishin_shindan.html
 source: matsuyama-d1
 source_id: taishin_shindan-ba2947b3
-source_updated: null
+source_updated: '2026-11-28'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: dbb521c2a628e519a62fa78e2da910bf28135b17be41fb6f5a4c89b09eaf8471

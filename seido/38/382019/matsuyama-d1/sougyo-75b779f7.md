@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/sangyo/chusyoukigyou/sougyo.html
 source: matsuyama-d1
 source_id: sougyo-75b779f7
-source_updated: null
+source_updated: '2026-11-24'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
-content_sha256: cccdaa1a6236f8c5de9a64dc18a3f2c7eedc9810160fdcb40212fade69783fbf
+content_sha256: 90b014fefaa9195888395484cbb79b9dc0fe425c5630108f79b1d2f057642a6f
 facts_sha256: cccdaa1a6236f8c5de9a64dc18a3f2c7eedc9810160fdcb40212fade69783fbf
 ---
 

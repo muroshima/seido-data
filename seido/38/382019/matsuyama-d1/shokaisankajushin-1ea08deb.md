@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/iryo/bosikenko/shokaisankajushin.html
 source: matsuyama-d1
 source_id: shokaisankajushin-1ea08deb
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 9747bdadbd49100beaf0120325b46ade8ff41439224b74732c3109f09a62636e

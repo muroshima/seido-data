@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/download/kyoikubunka/sports/zyoseikinnseido.html
 source: matsuyama-d1
 source_id: zyoseikinnseido-4ab995ee
-source_updated: null
+source_updated: '2026-10-06'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 2ff567c8d5ac59fb90ad8651a3e5d8c2056d1c201aa4eeb760a9840d11f01ea3

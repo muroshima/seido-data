@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/iryo/bosikenko/preconcheck.html
 source: matsuyama-d1
 source_id: preconcheck-80c9ecdf
-source_updated: null
+source_updated: '2026-09-11'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
-content_sha256: 16a218d9da1f5b9de5063d973afccd2bc40438320245dc652030addfb2f16cd6
+content_sha256: 3f5ef6fc5d2d08acc3a94b5d5aa73c27940fe338b478de744b85a6b60a5c4a8f
 facts_sha256: 16a218d9da1f5b9de5063d973afccd2bc40438320245dc652030addfb2f16cd6
 ---
 

@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/iryo/bosikenko/syussankosodateouen.html
 source: matsuyama-d1
 source_id: syussankosodateouen-c6f693ad
-source_updated: null
+source_updated: '2026-09-11'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
-content_sha256: 60c65feb1a3d243eaef54ec3fab447dbabc2ff85b3c3fff7c23d4a72a44e30af
+content_sha256: bebe7560e8a3361f3efc9812f2239b064688a4c72552724f6118658acb5577b5
 facts_sha256: 60c65feb1a3d243eaef54ec3fab447dbabc2ff85b3c3fff7c23d4a72a44e30af
 ---
 

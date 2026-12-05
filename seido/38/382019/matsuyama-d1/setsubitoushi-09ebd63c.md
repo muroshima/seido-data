@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/sangyo/chusyoukigyou/setsubitoushi.html
 source: matsuyama-d1
 source_id: setsubitoushi-09ebd63c
-source_updated: null
+source_updated: '2026-11-20'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 0cf73bdfc8aa89cdf6dfb423f241715f5e2dd4ba1ff19c5467cc99e655b3ead1

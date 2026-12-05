@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kurashi/kasen-gake/gakebousai/gakekuzure.html
 source: matsuyama-d1
 source_id: gakekuzure-a6799df9
-source_updated: null
+source_updated: '2026-10-22'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 28474a7f1e4b468b2ae819108a8e42a94106776628102fd9bb8b96cbf07a16bf

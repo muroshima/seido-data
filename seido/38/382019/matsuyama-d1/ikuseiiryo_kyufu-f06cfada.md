@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/iryo/bosikenko/ikuseiiryo_kyufu.html
 source: matsuyama-d1
 source_id: ikuseiiryo_kyufu-f06cfada
-source_updated: null
+source_updated: '2026-10-07'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 114c692aa93f3d5130c1b0e538c2f42d1827706976e282f7c554fa7337db6041

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/kaigohoken/sougoujigyou/sa-bisub.html
 source: koshigaya-jigyosha-hojo
 source_id: sa-bisub-ec272dad
-source_updated: null
+source_updated: '2026-06-10'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 補助金のご案内（事業者）」を加工して作成
 content_sha256: 8c6ed51415f011efcf05cc0ea6716b3adaf76e071ad52b3c3a948d9aee8c05a9

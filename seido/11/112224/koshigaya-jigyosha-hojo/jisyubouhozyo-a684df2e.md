@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/anzen_anshin/bosai/jishin_sonae/jisyubouhozyo.html
 source: koshigaya-jigyosha-hojo
 source_id: jisyubouhozyo-a684df2e
-source_updated: null
+source_updated: '2024-04-11'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 補助金のご案内（事業者）」を加工して作成
 content_sha256: 2dc030889cb4aee5dc5dd969e71c2414fcd63dcc6c8f70d7a025140bdfa4494b

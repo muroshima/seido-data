@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/shienyushi/hojokin/koshigaya_contents_buxtukakoutou.html
 source: koshigaya-jigyosha-hojo
 source_id: koshigaya_contents_buxtukakoutou-950b1dce
-source_updated: null
+source_updated: '2026-05-22'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 補助金のご案内（事業者）」を加工して作成
 content_sha256: fe6149523f3d6853b740a48a51d2170af52dc24254d751cd25e08d1e8a2d6d59

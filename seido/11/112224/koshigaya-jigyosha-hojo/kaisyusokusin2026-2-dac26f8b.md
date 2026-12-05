@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/sien/kaisyusokusin2026-2.html
 source: koshigaya-jigyosha-hojo
 source_id: kaisyusokusin2026-2-dac26f8b
-source_updated: null
+source_updated: '2026-11-26'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 補助金のご案内（事業者）」を加工して作成
 content_sha256: 8e853031549ed2a4fb5d7286b858f3131a1bfbd7494e62998a07d3135188ac2d

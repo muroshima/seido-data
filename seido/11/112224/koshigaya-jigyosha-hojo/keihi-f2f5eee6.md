@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/toiawase/shisetsu/koureishafukushi/keihi.html
 source: koshigaya-jigyosha-hojo
 source_id: keihi-f2f5eee6
-source_updated: null
+source_updated: '2026-09-01'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 補助金のご案内（事業者）」を加工して作成
 content_sha256: 23cd2c4d65ab8ada40130b9d1969fe45e5ea5f121949aca56efd48491950d5d6

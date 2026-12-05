@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/shienyushi/hojokin/bpzireisyuu.html
 source: koshigaya-jigyosha-hojo
 source_id: bpzireisyuu-d6bb0aeb
-source_updated: null
+source_updated: '2026-10-28'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 補助金のご案内（事業者）」を加工して作成
 content_sha256: ff7cff91bd9e4a6d13e028c646ea3dd37f530f5adb2ae03daf7bd08a7bb758c0

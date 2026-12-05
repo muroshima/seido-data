@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/shienyushi/hojokin/syougaikoyou-hojyoseido.html
 source: koshigaya-jigyosha-hojo
 source_id: syougaikoyou-hojyoseido-3186264e
-source_updated: null
+source_updated: '2021-06-04'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 補助金のご案内（事業者）」を加工して作成
 content_sha256: 9684bdfeec746e9a10622cd0791c2dcab8456ce2bc9d3ef60b4b20c0bb30257a

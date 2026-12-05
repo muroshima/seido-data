@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minamiawaji.hyogo.jp/soshiki/shakai/gakudouhoiku.html
 source: minamiawaji-kosodate-shien
 source_id: gakudouhoiku-2f325ee1
-source_updated: null
+source_updated: '2025-10-01'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 南あわじ市「南あわじ市 子育て支援」を加工して作成
 content_sha256: efbca83da653944fb05b827eba55ce7a183a64dfad459a7bb67c009e421e6705

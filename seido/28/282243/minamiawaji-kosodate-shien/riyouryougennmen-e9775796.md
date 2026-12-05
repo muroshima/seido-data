@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minamiawaji.hyogo.jp/soshiki/shakai/riyouryougennmen.html
 source: minamiawaji-kosodate-shien
 source_id: riyouryougennmen-e9775796
-source_updated: null
+source_updated: '2025-10-09'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 南あわじ市「南あわじ市 子育て支援」を加工して作成
 content_sha256: de4777e21cd298cefdc33c1a617921129aaf80b67bc68f9cd73058a6927bbaff

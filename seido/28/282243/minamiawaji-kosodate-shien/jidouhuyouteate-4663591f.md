@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minamiawaji.hyogo.jp/site/yumerun/jidouhuyouteate.html
 source: minamiawaji-kosodate-shien
 source_id: jidouhuyouteate-4663591f
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 南あわじ市「南あわじ市 子育て支援」を加工して作成
 content_sha256: d6f59a0ab15bb998c7db8b3f24d285f2629dc9e572b5433c8a5ba2b207ba622c

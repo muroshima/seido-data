@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minamiawaji.hyogo.jp/soshiki/shakai/kyuusyotaisyo.html
 source: minamiawaji-kosodate-shien
 source_id: kyuusyotaisyo-c8bcf661
-source_updated: null
+source_updated: '2025-10-09'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 南あわじ市「南あわじ市 子育て支援」を加工して作成
 content_sha256: cf628ca9b843886a72d70e843a5463191a37cd88823caed5e3eb235f10531d78

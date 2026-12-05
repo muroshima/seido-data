@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/soshiki/shimin-kenko/kotuzuibanku.html
 source: kunisaki-d1
 source_id: kotuzuibanku-562cf6b5
-source_updated: null
+source_updated: '2026-09-08'
 license: 不明
 attribution: 国東市「国東市 医療費助成」を加工して作成
 content_sha256: 01fe7ae080285cdbd6e0f0a938a74075f093baedc5aa355157cfcb5089b3fe4f

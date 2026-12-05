@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/soshiki/shimin-kenko/taijyouhousinnteikisessyu.html
 source: kunisaki-d1
 source_id: taijyouhousinnteikisessyu-7c0ace6b
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 国東市「国東市 医療費助成」を加工して作成
 content_sha256: bc6eae142099e170a50a524634da9c26b3c68168b04675ecad56b0b8d032480b

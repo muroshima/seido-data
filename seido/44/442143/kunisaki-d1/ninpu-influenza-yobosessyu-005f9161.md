@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/kansensho/ninpu-influenza-yobosessyu.html
 source: kunisaki-d1
 source_id: ninpu-influenza-yobosessyu-005f9161
-source_updated: null
+source_updated: '2026-09-29'
 license: 不明
 attribution: 国東市「国東市 医療費助成」を加工して作成
 content_sha256: 8ab81e835354b8870dcea5a1e1b491483f0a80b61fd5d802e36286eec6ec07af

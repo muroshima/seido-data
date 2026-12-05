@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/kosodate/ninsanp-koutuhi.html
 source: kunisaki-d1
 source_id: ninsanp-koutuhi-c49352d6
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 国東市「国東市 医療費助成」を加工して作成
 content_sha256: acc11b6d5ed3331c91353dab639611bcff77079d061d4483f9a45dc64e638764

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/kansensho/koureisyainnhuruennza.html
 source: kunisaki-d1
 source_id: koureisyainnhuruennza-273096cf
-source_updated: null
+source_updated: '2026-09-29'
 license: 不明
 attribution: 国東市「国東市 医療費助成」を加工して作成
 content_sha256: 0e398eed17540b4bba88dbe11b6bcc1398da627f98cf4b100fa2267761a9bfff

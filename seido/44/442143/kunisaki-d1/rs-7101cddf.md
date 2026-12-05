@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/soshiki/shimin-kenko/rs.html
 source: kunisaki-d1
 source_id: rs-7101cddf
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 国東市「国東市 医療費助成」を加工して作成
 content_sha256: ee1a68743d42c6956816aa7a629d649d9671fc74348f75f311fc211b15cb83ca

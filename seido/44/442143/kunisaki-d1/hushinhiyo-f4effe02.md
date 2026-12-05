@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/kansensho/hushinhiyo.html
 source: kunisaki-d1
 source_id: hushinhiyo-f4effe02
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 国東市「国東市 医療費助成」を加工して作成
 content_sha256: b7d7c80dcc23a9a17e3aaad05847d1d52530eb7380e734a9fbf591dedb94211e

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/kansensho/taizyouhousinn.html
 source: kunisaki-d1
 source_id: taizyouhousinn-03aef243
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 国東市「国東市 医療費助成」を加工して作成
 content_sha256: bddde49196033898e67503ae5f1230922e1d2fb0f2d9d6b7a291d3ebbad38edd

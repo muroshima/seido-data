@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/kansensho/korona.html
 source: kunisaki-d1
 source_id: korona-51212c7c
-source_updated: null
+source_updated: '2026-10-06'
 license: 不明
 attribution: 国東市「国東市 医療費助成」を加工して作成
 content_sha256: 458d4b39bca8236894bbc178bbe17145b6be89f4abd4f1f45b83dbecc9332972

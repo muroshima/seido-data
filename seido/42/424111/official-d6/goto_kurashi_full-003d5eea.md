@@ -6,7 +6,7 @@ support: null
 url: https://official.shinkamigoto.net/goto_kurashi_full.php?eid=05298&wcid=i00004x6
 source: official-d6
 source_id: goto_kurashi_full-003d5eea
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 新上五島町「新上五島町 特別児童扶養手当」を加工して作成
 content_sha256: 4fed192c22bb72cc6f08eba395586b335a4d9eed59d7abba458c4b04001a1dd0

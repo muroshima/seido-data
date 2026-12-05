@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 上山市「上山市 補助・支援」を加工して作成
 content_sha256: a92f75b19d5ad482acc80a4db9535f9212b3a6fdffd0fcbd16dd634b7bda1a63
-facts_sha256: 5a4154d18a3488fedde95dd593df5404774268a3f5a1dc5796038cf71cb3794a
+facts_sha256: a92f75b19d5ad482acc80a4db9535f9212b3a6fdffd0fcbd16dd634b7bda1a63
 ---
 
 # 補助申請の受付状況（省エネ家電買い換え促進事業補助金）
@@ -21,6 +21,14 @@ facts_sha256: 5a4154d18a3488fedde95dd593df5404774268a3f5a1dc5796038cf71cb3794a
 
 省エネ家電の買い換えを補助
 
+## 期間
+
+令和8年12月4日現在
+
 ## 利用方法
 
 申請が必要
+
+## 問い合わせ
+
+市民生活課生活環境係（電話：023-672-1111）

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.izunokuni.shizuoka.jp/seisaku/ijuu/otameshi.html
 source: izunokuni-d1
 source_id: otameshi-3ebdcff7
-source_updated: null
+source_updated: '2026-04-10'
 license: 不明
 attribution: 伊豆の国市「伊豆の国市 市民向け補助制度」を加工して作成
 content_sha256: 4fdd1f1afda2ac31f93bb5feff018305de4a07d1dca1e74714b73bb591876e86

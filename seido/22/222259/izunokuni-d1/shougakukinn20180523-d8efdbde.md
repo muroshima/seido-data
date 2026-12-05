@@ -6,7 +6,7 @@ support: null
 url: https://www.city.izunokuni.shizuoka.jp/seisaku/ijuu/shougakukinn20180523.html
 source: izunokuni-d1
 source_id: shougakukinn20180523-d8efdbde
-source_updated: null
+source_updated: '2026-04-19'
 license: 不明
 attribution: 伊豆の国市「伊豆の国市 市民向け補助制度」を加工して作成
 content_sha256: 2be0d54188655ae0a0d5922f5dea32baff6d7625f9cc4c53b9a95ca2204de014

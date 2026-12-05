@@ -6,7 +6,7 @@ support: null
 url: https://www.city.izunokuni.shizuoka.jp/kikaku/kekkonsien.html
 source: izunokuni-d1
 source_id: kekkonsien-677c20ad
-source_updated: null
+source_updated: '2026-07-14'
 license: 不明
 attribution: 伊豆の国市「伊豆の国市 市民向け補助制度」を加工して作成
 content_sha256: 09e169ed27113de3ede0858476b182e8d96067779aef3a8eb876a74309b4de13

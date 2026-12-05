@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kinokawa.lg.jp/020/kodomoiryou.html
 source: kinokawa-kosodate-teate
 source_id: kodomoiryou-779b484e
-source_updated: null
+source_updated: '2024-04-11'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 紀の川市「紀の川市 出産・子育て > 手当・給付」を加工して作成
 content_sha256: 7720b5736a70a32e9e2ec7ad8079801da675cbc158c1d3d17e2021c02df96f67

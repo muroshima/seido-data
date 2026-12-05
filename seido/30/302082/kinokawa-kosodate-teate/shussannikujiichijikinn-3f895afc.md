@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kinokawa.lg.jp/020/shussannikujiichijikinn.html
 source: kinokawa-kosodate-teate
 source_id: shussannikujiichijikinn-3f895afc
-source_updated: null
+source_updated: '2025-01-30'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 紀の川市「紀の川市 出産・子育て > 手当・給付」を加工して作成
 content_sha256: 81173a1726fef2315250ab68a2a44bcba6617c04d3371a430283d641c6fbca94

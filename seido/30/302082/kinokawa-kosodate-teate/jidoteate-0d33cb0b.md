@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kinokawa.lg.jp/026/jidoteate.html
 source: kinokawa-kosodate-teate
 source_id: jidoteate-0d33cb0b
-source_updated: null
+source_updated: '2025-05-27'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 紀の川市「紀の川市 出産・子育て > 手当・給付」を加工して作成
 content_sha256: 6bd33b984a3e17ff9024b8f7c730bf0a4cf837b97f18632497b0080ea9d39ead

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tatebayashi.gunma.jp/s030/kenko/120/020/henko/kouken.html
 source: tatebayashi-koureisha
 source_id: kouken-ae0499c9
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複製・転用・販売を禁止
 attribution: 館林市「館林市 高齢者（高齢者福祉）」を加工して作成
 content_sha256: 417d69f99977cf4d0d8338237e5307026d52920ec3c647f638c5c45bea66ccdc

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tatebayashi.gunma.jp/s030/kenko/120/020/2026kyuhukin/kyuhukin.html
 source: tatebayashi-koureisha
 source_id: kyuhukin-a79c25d1
-source_updated: null
+source_updated: '2026-09-01'
 license: 無断で複製・転用・販売を禁止
 attribution: 館林市「館林市 高齢者（高齢者福祉）」を加工して作成
 content_sha256: 440262dcca38a62d7af2dba6781e683503e4aaba7e2a23380dbd7ff746b3ff68

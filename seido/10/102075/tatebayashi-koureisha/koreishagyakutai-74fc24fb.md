@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tatebayashi.gunma.jp/s030/kenko/120/020/koreishagyakutai/koreishagyakutai.html
 source: tatebayashi-koureisha
 source_id: koreishagyakutai-74fc24fb
-source_updated: null
+source_updated: '2026-09-15'
 license: 無断で複製・転用・販売を禁止
 attribution: 館林市「館林市 高齢者（高齢者福祉）」を加工して作成
 content_sha256: 6f6dbd480f0ac5a2fd9ab7d33c00ee4d0821c6bdf6ea254a1e7d6ae7212b004b

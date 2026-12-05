@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.nosegawa.nara.jp/top/oshirase/609.html
 source: nosegawa-kurashi
 source_id: 609-fd2caafc
-source_updated: null
+source_updated: '2020-10-26'
 license: 不明
 attribution: 野迫川村「野迫川村 くらしの情報」を加工して作成
 content_sha256: 10667521b735fe8efbda576e2c3b133c857cf58fa3d96649c4962330fcf4f28f

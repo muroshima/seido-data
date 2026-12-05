@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ryugasaki.ibaraki.jp/fukushi/fukushi/service/hotyouki.html
 source: ryugasaki-koreisha-service
 source_id: hotyouki-737c9a03
-source_updated: null
+source_updated: '2026-03-19'
 license: 無断使用・転載を禁止（記事紹介時は出典表記を依頼）
 attribution: 龍ケ崎市「龍ケ崎市 高齢者福祉サービスについて」を加工して作成
 content_sha256: 7591dfb97f1356ee5550fa639b6657cf00b5c46ce79ab305dfe4c70f395699fa

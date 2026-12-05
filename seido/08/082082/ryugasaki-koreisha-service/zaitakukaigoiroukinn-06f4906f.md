@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ryugasaki.ibaraki.jp/fukushi/fukushi/service/zaitakukaigoiroukinn.html
 source: ryugasaki-koreisha-service
 source_id: zaitakukaigoiroukinn-06f4906f
-source_updated: null
+source_updated: '2023-05-16'
 license: 無断使用・転載を禁止（記事紹介時は出典表記を依頼）
 attribution: 龍ケ崎市「龍ケ崎市 高齢者福祉サービスについて」を加工して作成
 content_sha256: 967ad25b70b04123b2217314629fd3440493a86ef7aba803c0b6e73f7e726154

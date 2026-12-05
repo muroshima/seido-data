@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ryugasaki.ibaraki.jp/fukushi/fukushi/service/hitorikurasikoureisi.html
 source: ryugasaki-koreisha-service
 source_id: hitorikurasikoureisi-cd7d781b
-source_updated: null
+source_updated: '2026-05-18'
 license: 無断使用・転載を禁止（記事紹介時は出典表記を依頼）
 attribution: 龍ケ崎市「龍ケ崎市 高齢者福祉サービスについて」を加工して作成
 content_sha256: 5443f174139cc76e01aaafa2a22d1c1938350506affc95fa5734c3c7931b7ead

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ryugasaki.ibaraki.jp/fukushi/fukushi/service/koureisixyakaigoyouh.html
 source: ryugasaki-koreisha-service
 source_id: koureisixyakaigoyouh-1fc7e7ae
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断使用・転載を禁止（記事紹介時は出典表記を依頼）
 attribution: 龍ケ崎市「龍ケ崎市 高齢者福祉サービスについて」を加工して作成
 content_sha256: c287f7ba881fe97ef9ae0abc7f180d9246df560e248855fba231ebca9c996ebd

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ryugasaki.ibaraki.jp/fukushi/fukushi/service/sixyokunojiritu.html
 source: ryugasaki-koreisha-service
 source_id: sixyokunojiritu-bf1890b6
-source_updated: null
+source_updated: '2023-05-16'
 license: 無断使用・転載を禁止（記事紹介時は出典表記を依頼）
 attribution: 龍ケ崎市「龍ケ崎市 高齢者福祉サービスについて」を加工して作成
 content_sha256: 1048ab43522729b94fd98d62c979b700881e91696c6553a7494c8f37ddbe4a90

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.wakkanai.hokkaido.jp/fukushi/shogaishashien/iryohijosei/jiritsushieniryo.html
 source: wakkanai-d3
 source_id: jiritsushieniryo-49e5cd43
-source_updated: null
+source_updated: '2026-02-03'
 license: 不明
 attribution: 稚内市「稚内市 医療費助成」を加工して作成
 content_sha256: 33130a3b2e71b4841f4e2a5f7d5ff6098d185aae81e2e25157efe38da22032fa

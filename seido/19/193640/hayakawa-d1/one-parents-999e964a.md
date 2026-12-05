@@ -6,7 +6,7 @@ support: null
 url: https://www.town.hayakawa.yamanashi.jp/people/welfare/expense/one-parents.html
 source: hayakawa-d1
 source_id: one-parents-999e964a
-source_updated: null
+source_updated: '2026-09-17'
 license: 不明
 attribution: 早川町「早川町 医療費助成」を加工して作成
 content_sha256: ba582d07c43a41070027d25647a53501d7731cc0e50de8d56d3add4a15f6e230

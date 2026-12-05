@@ -6,7 +6,7 @@ support: null
 url: https://komae-kosodate.net/article_docs/195.html
 source: komae-kosodate-jidoufukushi
 source_id: 195-2d3ecaee
-source_updated: null
+source_updated: '2020-04-01'
 license: 不明
 attribution: 狛江市「児童福祉の手続き（こまえ子育てねっと）」を加工して作成
 content_sha256: a40f16637eb998c858e085dd7c2dfbb4737d45737aa920644c444c99aee9d6d4

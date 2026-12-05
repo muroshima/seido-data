@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kanonji.kagawa.jp/soshiki/55/870.html
 source: kanonji-d3
 source_id: 870-a6cbf5fd
-source_updated: null
+source_updated: '2016-03-22'
 license: 不明
 attribution: 観音寺市「観音寺市 補助・支援」を加工して作成
 content_sha256: 76e43e31247bbb761e4a5f68cfb9ca7fca6c98f11ffb1e44e5239cba660cd044

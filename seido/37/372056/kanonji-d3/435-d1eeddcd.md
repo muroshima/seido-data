@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kanonji.kagawa.jp/soshiki/29/435.html
 source: kanonji-d3
 source_id: 435-d1eeddcd
-source_updated: null
+source_updated: '2016-03-22'
 license: 不明
 attribution: 観音寺市「観音寺市 補助・支援」を加工して作成
 content_sha256: 222e270cc5dcf10e3cf1b89d5bbab33a9d8db5fa0fd8742eb5120e4a2021a3fa

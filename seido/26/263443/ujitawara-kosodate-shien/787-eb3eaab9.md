@@ -6,7 +6,7 @@ support: null
 url: https://www.town.ujitawara.kyoto.jp/soshiki/kosodateshienka/kosodatejoho/2/787.html
 source: ujitawara-kosodate-shien
 source_id: 787-eb3eaab9
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断転載・複製等を禁止（私的使用・引用を除く）
 attribution: 宇治田原町「宇治田原町 子育て支援 支援・サポート」を加工して作成
 content_sha256: d6ec548dd8cf58b69ae582e36a01c0c3b727ac5a542bc327553e22163c380f42

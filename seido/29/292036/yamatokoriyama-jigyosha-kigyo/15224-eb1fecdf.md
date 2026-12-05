@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yamatokoriyama.lg.jp/sien-josei/kigyou-syuusyoku/15224.html
 source: yamatokoriyama-jigyosha-kigyo
 source_id: 15224-eb1fecdf
-source_updated: null
+source_updated: '2025-03-03'
 license: 営利目的の使用と許可のない複製を禁止
 attribution: 大和郡山市「大和郡山市 起業・就職（支援・助成）」を加工して作成
 content_sha256: 37873198b8920601cd9719ce336a868bdc0f5a838365edb1952b4e9dd979fbdd

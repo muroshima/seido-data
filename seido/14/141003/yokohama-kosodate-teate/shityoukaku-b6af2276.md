@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/kosodate-kyoiku/oyakokenko/teate/shityoukaku.html
 source: yokohama-kosodate-teate
 source_id: shityoukaku-b6af2276
-source_updated: null
+source_updated: '2025-01-17'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 各種手当・助成（親子の健康・福祉）」を加工して作成
 content_sha256: a9e38689d361b3e897326771d7d0b4ab5ff3a3519a4bf146dc07b976b92a48d6

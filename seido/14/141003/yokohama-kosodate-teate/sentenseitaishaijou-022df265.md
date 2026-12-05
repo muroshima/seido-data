@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/kosodate-kyoiku/oyakokenko/teate/sentenseitaishaijou.html
 source: yokohama-kosodate-teate
 source_id: sentenseitaishaijou-022df265
-source_updated: null
+source_updated: '2025-02-05'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 各種手当・助成（親子の健康・福祉）」を加工して作成
 content_sha256: e819a0966db3c2091a48dc5781316f2959df5507cbc4615dcbe0459274ca0677

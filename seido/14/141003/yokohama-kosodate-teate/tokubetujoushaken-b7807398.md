@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/kosodate-kyoiku/oyakokenko/teate/tokubetujoushaken.html
 source: yokohama-kosodate-teate
 source_id: tokubetujoushaken-b7807398
-source_updated: null
+source_updated: '2025-10-01'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 各種手当・助成（親子の健康・福祉）」を加工して作成
 content_sha256: 8f7813e5be2ba5e402ee8d57e46a13c1611a84ac2badd559f618b91d8654b16d

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/kosodate-kyoiku/oyakokenko/teate/teate/jite-genkyo.html
 source: yokohama-kosodate-teate
 source_id: jite-genkyo-00f6632b
-source_updated: null
+source_updated: '2026-07-30'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 各種手当・助成（親子の健康・福祉）」を加工して作成
 content_sha256: 0efcf471d445d707626eb3481d92e46ecbc29eb3ad87d124c4fd54afce2c63da

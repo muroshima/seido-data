@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/kosodate-kyoiku/oyakokenko/teate/kankyokaizen_R8.html
 source: yokohama-kosodate-teate
 source_id: kankyokaizen_R8-457f0110
-source_updated: null
+source_updated: '2026-07-01'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 各種手当・助成（親子の健康・福祉）」を加工して作成
 content_sha256: 508e89c3ef456479c04c604a9e7ec032afabc0b8d512d0e4b64fc26246e8263e

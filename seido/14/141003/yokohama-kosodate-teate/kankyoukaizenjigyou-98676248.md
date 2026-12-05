@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/kosodate-kyoiku/oyakokenko/teate/kankyoukaizenjigyou.html
 source: yokohama-kosodate-teate
 source_id: kankyoukaizenjigyou-98676248
-source_updated: null
+source_updated: '2022-12-19'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 各種手当・助成（親子の健康・福祉）」を加工して作成
 content_sha256: e8c77c53256a58468d45cd106324850734624fd5f6629e4299cda9365f880477

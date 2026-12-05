@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/kosodate-kyoiku/oyakokenko/teate/konnnitiha.html
 source: yokohama-kosodate-teate
 source_id: konnnitiha-e422dfd2
-source_updated: null
+source_updated: '2023-05-18'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 各種手当・助成（親子の健康・福祉）」を加工して作成
 content_sha256: fa92bfbee1cdf58fb57f8526789d2de6058edf7171694b523f459f0ad7809957

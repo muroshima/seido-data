@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/kosodate-kyoiku/oyakokenko/teate/bosibousai.html
 source: yokohama-kosodate-teate
 source_id: bosibousai-8e5343db
-source_updated: null
+source_updated: '2025-09-10'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 各種手当・助成（親子の健康・福祉）」を加工して作成
 content_sha256: 41d9028d2952dd95836cbff7a8493743db973166363816a7c8e8d34a03b4a86e

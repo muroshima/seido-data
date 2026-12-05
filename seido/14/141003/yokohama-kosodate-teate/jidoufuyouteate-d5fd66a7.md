@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/kosodate-kyoiku/oyakokenko/teate/teate/jidoufuyouteate.html
 source: yokohama-kosodate-teate
 source_id: jidoufuyouteate-d5fd66a7
-source_updated: null
+source_updated: '2026-10-21'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 各種手当・助成（親子の健康・福祉）」を加工して作成
 content_sha256: b0c054f0535f698ac4f869fdb6577a44cbaf2888492c77ef297967afde20ef2d

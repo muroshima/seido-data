@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/kosodate-kyoiku/oyakokenko/teate/syussanqa.html
 source: yokohama-kosodate-teate
 source_id: syussanqa-c3867e15
-source_updated: null
+source_updated: '2026-04-01'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 各種手当・助成（親子の健康・福祉）」を加工して作成
 content_sha256: cae38cfe28a14e2bbf51de7c7872b02a35e553dbac77e1234d9b876e50a69a26

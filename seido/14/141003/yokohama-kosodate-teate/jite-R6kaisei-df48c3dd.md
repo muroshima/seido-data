@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/kosodate-kyoiku/oyakokenko/teate/teate/jite-R6kaisei.html
 source: yokohama-kosodate-teate
 source_id: jite-R6kaisei-df48c3dd
-source_updated: null
+source_updated: '2025-05-30'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 各種手当・助成（親子の健康・福祉）」を加工して作成
 content_sha256: 68e694266d887ee34450fc44f4c2ee408ab784d5f16c4eb25592955dcf80570d

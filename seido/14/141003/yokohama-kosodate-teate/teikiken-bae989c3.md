@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/kosodate-kyoiku/oyakokenko/teate/teikiken.html
 source: yokohama-kosodate-teate
 source_id: teikiken-bae989c3
-source_updated: null
+source_updated: '2024-02-05'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 各種手当・助成（親子の健康・福祉）」を加工して作成
 content_sha256: c95140c935f89157872c33a46c4657b062068efeba5797b8fc64919cfd3b0858

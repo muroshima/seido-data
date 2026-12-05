@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kumano.lg.jp/childcare/?content=19
 source: kumano-d1
 source_id: childcare-5a80c5e3
-source_updated: null
+source_updated: '2025-09-03'
 license: 不明
 attribution: 熊野市「熊野市 助成・手当」を加工して作成
 content_sha256: 224834ec526c341a0c6bd4651ce7faa2cf9978ae2db9fabdcb6867e27080544f

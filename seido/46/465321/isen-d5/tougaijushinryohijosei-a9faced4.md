@@ -6,7 +6,7 @@ support: null
 url: https://www.town.isen.kagoshima.jp/kosodate/tougaijushinryohijosei.html
 source: isen-d5
 source_id: tougaijushinryohijosei-a9faced4
-source_updated: null
+source_updated: '2025-05-09'
 license: 不明
 attribution: 伊仙町「伊仙町 伊仙町島外受診旅費助成事業」を加工して作成
 content_sha256: 5bb8711d8f98e96d0e169dcbfa7b6cbeb2307ccdf9a7b22981e133a32ae56234

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ojiya.niigata.jp/soshiki/kensetsu/main-jyutakuhojyo.html
 source: ojiya-d4
 source_id: main-jyutakuhojyo-92504d9e
-source_updated: null
+source_updated: '2026-09-25'
 license: 不明
 attribution: 小千谷市「小千谷市 令和8年度 住宅に関する補助金のご案内」を加工して作成
 content_sha256: 37e268995f69b10780b7fe72ea321531e3d5ff03a46b02e9e66230d86e024e27

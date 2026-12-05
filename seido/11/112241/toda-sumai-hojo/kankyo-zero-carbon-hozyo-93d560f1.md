@@ -10,7 +10,7 @@ source_updated: null
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 住まい」を加工して作成
 content_sha256: ff8f462305caae2ea79d3c98bb3a0e5698106ffdf6a534f780076ce27edcfc53
-facts_sha256: 08fee63e4e9dfa61d4acf806f4a9c6553440cfe271409871cc8c1974a713940d
+facts_sha256: ff8f462305caae2ea79d3c98bb3a0e5698106ffdf6a534f780076ce27edcfc53
 ---
 
 # 2026年度(令和8年度)戸田市ゼロカーボン推進補助金制度について(重点支援地方交付金を活用)
@@ -23,7 +23,7 @@ facts_sha256: 08fee63e4e9dfa61d4acf806f4a9c6553440cfe271409871cc8c1974a713940d
 
 ## 支援内容
 
-再生可能エネルギー設備・省エネルギー設備導入補助
+太陽光発電システム・宅配ボックス・公共用EV充電器の導入支援。金額は一律5万円または2万円。
 
 ## 期間
 
@@ -31,7 +31,7 @@ facts_sha256: 08fee63e4e9dfa61d4acf806f4a9c6553440cfe271409871cc8c1974a713940d
 
 ## 利用方法
 
-設置後申請、窓口またはメール提出
+設備設置後に申請、窓口またはメール提出
 
 ## 問い合わせ
 

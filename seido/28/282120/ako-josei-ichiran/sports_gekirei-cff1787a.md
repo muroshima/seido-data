@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ako.lg.jp/edu/sports/sports_gekirei.html
 source: ako-josei-ichiran
 source_id: sports_gekirei-cff1787a
-source_updated: null
+source_updated: '2026-04-15'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: 5d4a24facf19b8b7206e53c94cb144801ea39c617072f694ceb59e9a34ec290f

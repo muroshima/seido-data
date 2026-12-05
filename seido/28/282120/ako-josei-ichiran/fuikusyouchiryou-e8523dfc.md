@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ako.lg.jp/kenkou/hoken/fuikusyouchiryou.html
 source: ako-josei-ichiran
 source_id: fuikusyouchiryou-e8523dfc
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: 360eafece083de0946cb7f6f8ee93a5a775e6238e8871b7bf2708838d50f2d84

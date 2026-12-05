@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ako.lg.jp/kenkou/hoken/bansou.html
 source: ako-josei-ichiran
 source_id: bansou-c053011a
-source_updated: null
+source_updated: '2026-03-31'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: f008b084872b0687d848e060807f88358487eec40cc354e15f5e7892816fab2b

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ako.lg.jp/kensetsu/kenchiku/akiyakatuyousien.html
 source: ako-josei-ichiran
 source_id: akiyakatuyousien-2acd5b42
-source_updated: null
+source_updated: '2026-10-23'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: 022637c5c9435a45c05731ad5be898b8816a9da28869d56cad638d811e77fede

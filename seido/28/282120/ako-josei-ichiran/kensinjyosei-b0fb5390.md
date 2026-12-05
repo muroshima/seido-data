@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ako.lg.jp/kenkou/hoken/kensinjyosei.html
 source: ako-josei-ichiran
 source_id: kensinjyosei-b0fb5390
-source_updated: null
+source_updated: '2026-03-31'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: 1a4cf5f31184f72dc3b15093cc88a85f0a42def2e825f91e054aaf28beb89388

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ako.lg.jp/kenkou/hoken/kotuzuiisyoku.html
 source: ako-josei-ichiran
 source_id: kotuzuiisyoku-4a3be917
-source_updated: null
+source_updated: '2026-01-05'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: ae2f55221fe20dc68831cc44f03027a66cac70d589c624dfc7cbc9cabf4ad92a

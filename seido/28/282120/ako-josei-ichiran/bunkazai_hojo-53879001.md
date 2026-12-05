@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ako.lg.jp/kanko/bunka/bunkazai/bunkazai_hojo.html
 source: ako-josei-ichiran
 source_id: bunkazai_hojo-53879001
-source_updated: null
+source_updated: '2025-01-31'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: d52886d8b634dfbf5cf25f622be991ccf1f99c2b8416bdeb2af2137329b91557

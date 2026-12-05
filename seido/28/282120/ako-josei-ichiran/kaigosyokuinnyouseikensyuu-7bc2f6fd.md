@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ako.lg.jp/kenkou/kaigo/kaigosyokuinnyouseikensyuu.html
 source: ako-josei-ichiran
 source_id: kaigosyokuinnyouseikensyuu-7bc2f6fd
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: 1393c9ef740d18a88a719cac399a3d177c291bec25c5478430a7ef5b6e38ea9c

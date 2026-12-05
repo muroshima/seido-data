@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ako.lg.jp/kensetsu/shoukou/koujouritti.html
 source: ako-josei-ichiran
 source_id: koujouritti-3da9c396
-source_updated: null
+source_updated: '2025-11-14'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: c6e50f7e9001d4a7e8113e649923386d2aa94aa37fce3f075f57a93b1f014c03

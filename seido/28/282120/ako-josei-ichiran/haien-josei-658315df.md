@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ako.lg.jp/kenkou/hoken/haien-josei.html
 source: ako-josei-ichiran
 source_id: haien-josei-658315df
-source_updated: null
+source_updated: '2026-10-01'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: 15d719e3ed6f1ba8b36280d5e96dda87a456380138de0ac08a48e68efac797a8

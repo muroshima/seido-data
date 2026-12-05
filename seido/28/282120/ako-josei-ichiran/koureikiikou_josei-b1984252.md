@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ako.lg.jp/kenkou/kokuho/koureikiikou_josei.html
 source: ako-josei-ichiran
 source_id: koureikiikou_josei-b1984252
-source_updated: null
+source_updated: '2026-07-01'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: e1a86b174600c1be8b57d10438872e11bb38b8b1f779a5f279d1fca854a300b3

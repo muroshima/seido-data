@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ako.lg.jp/kenkou/hoken/ninkatsuouen.html
 source: ako-josei-ichiran
 source_id: ninkatsuouen-2e71b767
-source_updated: null
+source_updated: '2024-05-20'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: 38ac80083f698156abb8badab103652d93c4a1d485a4e66aefb7fdbb588d400f

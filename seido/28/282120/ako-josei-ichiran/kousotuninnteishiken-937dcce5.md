@@ -6,7 +6,7 @@ support: null
 url: http://www.city.ako.lg.jp/kenkou/kodomo/kousotuninnteishiken.html
 source: ako-josei-ichiran
 source_id: kousotuninnteishiken-937dcce5
-source_updated: null
+source_updated: '2026-05-01'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: 4f1ff11e2ecd4b278634d0a70b711aba23178eb5dfd487037d323cbb6813c13c

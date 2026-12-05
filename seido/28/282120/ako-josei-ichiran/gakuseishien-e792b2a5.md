@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ako.lg.jp/sangyoshinko/kanko/teiju/gakuseishien.html
 source: ako-josei-ichiran
 source_id: gakuseishien-e792b2a5
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: 19e64bb4b2527c8afbebd60c4e414a0dba186339c5915465ee523518e55acfa9

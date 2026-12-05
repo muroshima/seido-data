@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ako.lg.jp/sangyoshinko/norin/akobrand.html
 source: ako-josei-ichiran
 source_id: akobrand-0d371a3b
-source_updated: null
+source_updated: '2025-02-01'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: 0d270020c7fdafe606aee426da33bf4cf678506aa0b0ec365226f37cbad8182c

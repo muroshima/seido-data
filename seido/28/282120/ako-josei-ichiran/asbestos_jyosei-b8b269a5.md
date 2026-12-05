@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ako.lg.jp/kenkou/hoken/asbestos_jyosei.html
 source: ako-josei-ichiran
 source_id: asbestos_jyosei-b8b269a5
-source_updated: null
+source_updated: '2026-01-05'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: 748d9222b7464ee5a0a986dff2a2a2723e786faf53222af895f74c5d11f9c59d

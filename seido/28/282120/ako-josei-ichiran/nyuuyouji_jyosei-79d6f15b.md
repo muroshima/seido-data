@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ako.lg.jp/kenkou/kokuho/nyuuyouji_jyosei.html
 source: ako-josei-ichiran
 source_id: nyuuyouji_jyosei-79d6f15b
-source_updated: null
+source_updated: '2026-07-01'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: c96764cefc5a1c97781af3d502b2892d08af734fe41c937349e15c27b7274a73

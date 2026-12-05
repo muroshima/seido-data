@@ -6,7 +6,7 @@ support: null
 url: http://www.city.ako.lg.jp/shimin/bika/namagomi-josei.html
 source: ako-josei-ichiran
 source_id: namagomi-josei-dee3e3de
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: e360e25476c51eadb9bd0700d3706198ebae44dec15d10ae44aff40d7fc92339

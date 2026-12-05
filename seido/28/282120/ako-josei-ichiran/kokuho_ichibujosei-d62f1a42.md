@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ako.lg.jp/kenkou/kokuho/kokuho_ichibujosei.html
 source: ako-josei-ichiran
 source_id: kokuho_ichibujosei-d62f1a42
-source_updated: null
+source_updated: '2025-02-27'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: 136f388900d0721634113e47fa2b766f9290c5371c5bae7ae0fc8218703fca35

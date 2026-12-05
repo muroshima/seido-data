@@ -6,7 +6,7 @@ support: null
 url: http://www.city.ako.lg.jp/kenkou/kodomo/hahaoyakurabu.html
 source: ako-josei-ichiran
 source_id: hahaoyakurabu-ea0ab627
-source_updated: null
+source_updated: '2025-01-06'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: b4c010c431c6b7eaf90b93a0e22f947cc1385312352d870e3510e3af4cf473e8

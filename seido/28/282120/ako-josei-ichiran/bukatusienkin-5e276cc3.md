@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ako.lg.jp/edu/shidou/bukatusienkin.html
 source: ako-josei-ichiran
 source_id: bukatusienkin-5e276cc3
-source_updated: null
+source_updated: '2026-06-29'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: 325128345097241c6e98bd4cebb6d051d6ee711ccbbe5a9aa7f81119ea29385c

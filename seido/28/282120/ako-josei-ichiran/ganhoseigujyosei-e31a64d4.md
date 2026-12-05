@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ako.lg.jp/kenkou/hoken/ganhoseigujyosei.html
 source: ako-josei-ichiran
 source_id: ganhoseigujyosei-e31a64d4
-source_updated: null
+source_updated: '2025-03-06'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: 5dc91b3f67162dfa724b7e7b666458a8490f2225236e6d1c246fda2c7e265866

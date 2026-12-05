@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ako.lg.jp/kenkou/hoken/funinnchiryoupeakennsa.html
 source: ako-josei-ichiran
 source_id: funinnchiryoupeakennsa-f49982bb
-source_updated: null
+source_updated: '2025-04-01'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: 84e0fc726976bf7655bd85e90e76f2db723d8b44990dc3371b2ed5413996d05d

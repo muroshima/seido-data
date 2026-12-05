@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ako.lg.jp/kensetsu/kenchiku/kominka.html
 source: ako-josei-ichiran
 source_id: kominka-68d1f9a6
-source_updated: null
+source_updated: '2025-12-01'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: e0e7177c924b4f164b85049563e5a11cbfb59a99ddf67219953775dd4c4de16b

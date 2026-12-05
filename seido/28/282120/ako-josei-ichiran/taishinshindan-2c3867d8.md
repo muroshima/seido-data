@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ako.lg.jp/kensetsu/kenchiku/taishinshindan.html
 source: ako-josei-ichiran
 source_id: taishinshindan-2c3867d8
-source_updated: null
+source_updated: '2026-05-11'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: 0bd124791442b33ffda40284dc05e6fb57c803e17fe6a0fddb205094cfc7e2b9

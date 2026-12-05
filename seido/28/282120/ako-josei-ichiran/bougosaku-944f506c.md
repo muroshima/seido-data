@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ako.lg.jp/kensetsu/nourin/bougosaku.html
 source: ako-josei-ichiran
 source_id: bougosaku-944f506c
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: c70d402eec3f93878f0942c70c178df367db4fef87ee7b60a56f1c9aac840223

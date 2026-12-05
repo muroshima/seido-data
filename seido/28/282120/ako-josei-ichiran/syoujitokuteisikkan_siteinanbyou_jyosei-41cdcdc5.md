@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ako.lg.jp/kenkou/kokuho/syoujitokuteisikkan_siteinanbyou_jyosei.html
 source: ako-josei-ichiran
 source_id: syoujitokuteisikkan_siteinanbyou_jyosei-41cdcdc5
-source_updated: null
+source_updated: '2025-12-01'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: ba71922214d32d4aafef82ef067d53ba0a24f158e97bcdce7988a14009c5225b

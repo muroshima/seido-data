@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ako.lg.jp/kenkou/shougai_fukushi/jiritushieniryou.html
 source: ako-josei-ichiran
 source_id: jiritushieniryou-de0ee743
-source_updated: null
+source_updated: '2026-07-01'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: 4a4a409624d92976d5177cbfaea0752f817df71e9706c63af9f391e697b34ee4

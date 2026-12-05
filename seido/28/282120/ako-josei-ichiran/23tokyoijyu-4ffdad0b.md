@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ako.lg.jp/sangyoshinko/kanko/teiju/23tokyoijyu.html
 source: ako-josei-ichiran
 source_id: 23tokyoijyu-4ffdad0b
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: f37f95f714f59076126a1de6a1a27481349c28d91c27e3136f7b686416446679

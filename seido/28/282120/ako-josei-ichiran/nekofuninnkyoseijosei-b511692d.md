@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ako.lg.jp/shimin/kankyou/nekofuninnkyoseijosei.html
 source: ako-josei-ichiran
 source_id: nekofuninnkyoseijosei-b511692d
-source_updated: null
+source_updated: '2026-07-22'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: bf912c414545aa1323ef25cbb94049ce289ae894a99e2e3d588c6f683b7da468

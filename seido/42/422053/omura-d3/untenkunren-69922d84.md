@@ -6,7 +6,7 @@ support: null
 url: https://www.city.omura.nagasaki.jp/seikatsu/kenko/fukushi/shogaisha/fukushijigyo/untenkunren.html
 source: omura-d3
 source_id: untenkunren-69922d84
-source_updated: null
+source_updated: '2020-11-18'
 license: 不明
 attribution: 大村市「大村市 日常生活に関する助成など」を加工して作成
 content_sha256: 6894c85099415662a6c979bd7f5d6217cad67418369c25926cd960acb2455791

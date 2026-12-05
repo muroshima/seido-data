@@ -6,7 +6,7 @@ support: null
 url: https://www.city.omura.nagasaki.jp/seikatsu/kenko/fukushi/shogaisha/fukushijigyo/soudanshien.html
 source: omura-d3
 source_id: soudanshien-90a22096
-source_updated: null
+source_updated: '2026-03-31'
 license: 不明
 attribution: 大村市「大村市 日常生活に関する助成など」を加工して作成
 content_sha256: 160f688d09b71f936139ae74e35e1f8fd9f1669826e4bd7ee99dddb67caf140d

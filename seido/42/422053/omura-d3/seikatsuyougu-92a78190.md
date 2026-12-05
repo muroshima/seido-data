@@ -6,7 +6,7 @@ support: null
 url: https://www.city.omura.nagasaki.jp/seikatsu/kenko/fukushi/shogaisha/fukushijigyo/seikatsuyougu.html
 source: omura-d3
 source_id: seikatsuyougu-92a78190
-source_updated: null
+source_updated: '2025-04-24'
 license: 不明
 attribution: 大村市「大村市 日常生活に関する助成など」を加工して作成
 content_sha256: c97f375d676084c809e06396a36d887c7b08210c60dc57a6aa691fc1f0736719

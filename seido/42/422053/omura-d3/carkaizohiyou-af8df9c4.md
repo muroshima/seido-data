@@ -6,7 +6,7 @@ support: null
 url: https://www.city.omura.nagasaki.jp/seikatsu/kenko/fukushi/shogaisha/fukushijigyo/carkaizohiyou.html
 source: omura-d3
 source_id: carkaizohiyou-af8df9c4
-source_updated: null
+source_updated: '2020-11-18'
 license: 不明
 attribution: 大村市「大村市 日常生活に関する助成など」を加工して作成
 content_sha256: bdb82a1d71fe829a39675f1e5443b42ff808e10899c5667e0a813273425eb7f2

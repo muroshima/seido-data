@@ -6,7 +6,7 @@ support: null
 url: https://www.city.omura.nagasaki.jp/seikatsu/kenko/fukushi/shogaisha/fukushijigyo/denwaonegai.html
 source: omura-d3
 source_id: denwaonegai-5f8d5f05
-source_updated: null
+source_updated: '2026-03-12'
 license: 不明
 attribution: 大村市「大村市 日常生活に関する助成など」を加工して作成
 content_sha256: 1f7902d106942ccfb353680042c6005b1593e07858faceea701e9b3aa518ad32

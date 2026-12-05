@@ -6,7 +6,7 @@ support: null
 url: https://www.town.hachijo.tokyo.jp/kenko-fukushi/k-seikatsu-shien/hofuku-kashidashi/
 source: hachijo-seikatsu-shien
 source_id: hofuku-kashidashi-815d5e88
-source_updated: null
+source_updated: '2026-04-20'
 license: 不明
 attribution: 八丈町「八丈町 生活支援（助成・援助）」を加工して作成
 content_sha256: 92438a7e40de9182f3d0c56cb183b58476fd5e9f02303ea3748133b0e6b4f6e2

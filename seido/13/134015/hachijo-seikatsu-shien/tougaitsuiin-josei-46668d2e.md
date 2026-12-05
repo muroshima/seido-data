@@ -6,7 +6,7 @@ support: null
 url: https://www.town.hachijo.tokyo.jp/kenko-fukushi/k-seikatsu-shien/tougaitsuiin-josei/
 source: hachijo-seikatsu-shien
 source_id: tougaitsuiin-josei-46668d2e
-source_updated: null
+source_updated: '2026-11-18'
 license: 不明
 attribution: 八丈町「八丈町 生活支援（助成・援助）」を加工して作成
 content_sha256: 4530c52e907f8f5c6bd0835c2e2ae34a6b8e5df10cca029943cd9a250e48ea2d

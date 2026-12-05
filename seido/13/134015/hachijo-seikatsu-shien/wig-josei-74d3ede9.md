@@ -6,7 +6,7 @@ support: null
 url: https://www.town.hachijo.tokyo.jp/kenko-fukushi/k-seikatsu-shien/wig-josei/
 source: hachijo-seikatsu-shien
 source_id: wig-josei-74d3ede9
-source_updated: null
+source_updated: '2026-05-12'
 license: 不明
 attribution: 八丈町「八丈町 生活支援（助成・援助）」を加工して作成
 content_sha256: 610c0648f1adbbdb5749d9f51084d0a1610a7fc4f63a564215acf3683bca1df7

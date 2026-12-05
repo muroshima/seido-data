@@ -6,7 +6,7 @@ support: null
 url: https://www.city.hasuda.saitama.jp/shogai/kenko/shogai/reiwagonenndosyuwakousyuukai.html
 source: hasuda-shogai-fukushi
 source_id: reiwagonenndosyuwakousyuukai-264d136e
-source_updated: null
+source_updated: '2026-06-26'
 license: 権利者の許可なく複製・転用・販売等の二次利用を禁止
 attribution: 蓮田市「蓮田市 障がい者福祉」を加工して作成
 content_sha256: 4b3992b6acb4d6d09c90ccb14d3a3f304deced18d6b2a24d7b8752e6b98b47c8

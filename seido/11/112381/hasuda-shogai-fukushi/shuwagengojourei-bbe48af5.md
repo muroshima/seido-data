@@ -6,7 +6,7 @@ support: null
 url: https://www.city.hasuda.saitama.jp/shogai/kenko/shogai/shuwatuuyaku/shuwagengojourei.html
 source: hasuda-shogai-fukushi
 source_id: shuwagengojourei-bbe48af5
-source_updated: null
+source_updated: '2023-12-12'
 license: 権利者の許可なく複製・転用・販売等の二次利用を禁止
 attribution: 蓮田市「蓮田市 障がい者福祉」を加工して作成
 content_sha256: 60de0333095db9e16e8e28fd49118413ffca66b99cc7b63253053b1079aabd75

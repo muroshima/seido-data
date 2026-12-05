@@ -6,7 +6,7 @@ support: null
 url: https://www.city.hasuda.saitama.jp/shogai/saikatukitatiikikatudousiennsennta.html
 source: hasuda-shogai-fukushi
 source_id: saikatukitatiikikatudousiennsennta-d5b7225e
-source_updated: null
+source_updated: '2024-04-17'
 license: 権利者の許可なく複製・転用・販売等の二次利用を禁止
 attribution: 蓮田市「蓮田市 障がい者福祉」を加工して作成
 content_sha256: f6c2ff067836caadca25e3218149f55eba2a2a47f41d399d67fcd4c0401c9eec

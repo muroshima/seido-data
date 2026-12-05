@@ -6,7 +6,7 @@ support: null
 url: https://www.city.itoshima.lg.jp/s017/010/010/020/030/jidou-teate.html
 source: itoshima-d1
 source_id: jidou-teate-1837d460
-source_updated: null
+source_updated: '2025-03-25'
 license: 不明
 attribution: 糸島市「糸島市 手当・助成」を加工して作成
 content_sha256: 7745b13bb2c7a307817dc435e7101c732adc8cda38e0abf589befa5d04942d35

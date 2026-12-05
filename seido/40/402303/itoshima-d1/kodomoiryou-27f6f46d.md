@@ -6,7 +6,7 @@ support: null
 url: https://www.city.itoshima.lg.jp/s017/010/010/020/040/kodomoiryou.html
 source: itoshima-d1
 source_id: kodomoiryou-27f6f46d
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 糸島市「糸島市 手当・助成」を加工して作成
 content_sha256: 4681951f3ac5c9224ae085282e685a389ff7d3f91e44b7a2245f544200d04b19

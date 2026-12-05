@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagato.yamaguchi.jp/site/chiikicommunity/62751.html
 source: nagato-d1
 source_id: 62751-edcde0de
-source_updated: null
+source_updated: '2025-08-26'
 license: 不明
 attribution: 長門市「長門市 補助金・助成金のアイコン補助金・助成金」を加工して作成
 content_sha256: 4a9993711cb52df65c899cc3a69b14db0ce3c4ceafb1d7e55698014a5ac9f62b

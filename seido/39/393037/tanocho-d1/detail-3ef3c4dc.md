@@ -6,7 +6,7 @@ support: null
 url: https://tanocho.jp/life/detail.php?hdnKey=207
 source: tanocho-d1
 source_id: detail-3ef3c4dc
-source_updated: null
+source_updated: '2025-01-27'
 license: 不明
 attribution: 田野町「田野町 障害者福祉医療費助成制度」を加工して作成
 content_sha256: 60b8872b43252476493552ebc0d5bc4f2c8c99da6e9355403634a7a0bb6f2b84

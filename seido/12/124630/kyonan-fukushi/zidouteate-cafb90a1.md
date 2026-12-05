@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kyonan.chiba.jp/soshiki/14/zidouteate.html
 source: kyonan-fukushi
 source_id: zidouteate-cafb90a1
-source_updated: null
+source_updated: '2025-05-09'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 鋸南町「鋸南町 福祉・介護」を加工して作成
 content_sha256: aec618bc40eaf00f7acd08e6d97bc874d1d0c95e3ebe424251959d6c4512fd19

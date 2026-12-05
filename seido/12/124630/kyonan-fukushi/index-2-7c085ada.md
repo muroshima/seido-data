@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kyonan.chiba.jp/life/6/9/index-2.html
 source: kyonan-fukushi
 source_id: index-2-7c085ada
-source_updated: null
+source_updated: '2026-11-20'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 鋸南町「鋸南町 福祉・介護」を加工して作成
 content_sha256: eb95f2645ea0281656e72fff3eed1e1c97e39ca122114ab368d7dd7fec122ab3

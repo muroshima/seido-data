@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sakata.lg.jp/sangyo/kigyo/shienseido/dxhojo.html
 source: sakata-d4
 source_id: dxhojo-f6df0ddd
-source_updated: null
+source_updated: '2026-04-10'
 license: 不明
 attribution: 酒田市「酒田市 支援制度（機関）」を加工して作成
 content_sha256: 2716b593d98922c9102d0c0f5f914ef997750c7f69efb6eecf83b8954150b174

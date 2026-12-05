@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sakata.lg.jp/sangyo/kigyo/shienseido/R8_syoukei.html
 source: sakata-d4
 source_id: R8_syoukei-2f25ac2a
-source_updated: null
+source_updated: '2026-04-21'
 license: 不明
 attribution: 酒田市「酒田市 支援制度（機関）」を加工して作成
 content_sha256: 15a5f5ab118ad4000a46cddd5ae0392cc193dfc6c18065589d37ee9ede740569

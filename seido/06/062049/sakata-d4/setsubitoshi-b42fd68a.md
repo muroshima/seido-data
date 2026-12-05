@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sakata.lg.jp/sangyo/kigyo/shienseido/setsubitoshi.html
 source: sakata-d4
 source_id: setsubitoshi-b42fd68a
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 酒田市「酒田市 支援制度（機関）」を加工して作成
 content_sha256: 4f26f7f2356584f6e5eaf165d6e17faf75313f8227f1eac4b9b02e9e54a8fa68

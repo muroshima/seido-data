@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sakata.lg.jp/sangyo/kigyo/shienseido/kigyouricchisokushin.html
 source: sakata-d4
 source_id: kigyouricchisokushin-4d2ee943
-source_updated: null
+source_updated: '2026-03-06'
 license: 不明
 attribution: 酒田市「酒田市 支援制度（機関）」を加工して作成
 content_sha256: b87beb52551e88e738eaf50220e04555862f1a830f54118cb0f543d565ea7c96

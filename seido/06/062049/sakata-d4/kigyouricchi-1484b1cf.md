@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sakata.lg.jp/sangyo/kigyo/shienseido/kigyouricchi.html
 source: sakata-d4
 source_id: kigyouricchi-1484b1cf
-source_updated: null
+source_updated: '2026-06-08'
 license: 不明
 attribution: 酒田市「酒田市 支援制度（機関）」を加工して作成
 content_sha256: 92cee50d33fba66bcb784b566142cfb4c64744937d1546f56c3ded215a1b7b48

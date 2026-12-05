@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sakata.lg.jp/sangyo/kigyo/shienseido/kyousai-annai.html
 source: sakata-d4
 source_id: kyousai-annai-7a0f8e4e
-source_updated: null
+source_updated: '2016-10-01'
 license: 不明
 attribution: 酒田市「酒田市 支援制度（機関）」を加工して作成
 content_sha256: 2809aae51b732c5b9f0d03d388e1a4caf3a814e0a4a03fa70fa002e73c85e404

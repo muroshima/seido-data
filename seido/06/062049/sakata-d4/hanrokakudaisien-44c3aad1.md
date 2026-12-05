@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sakata.lg.jp/sangyo/kigyo/shienseido/hanrokakudaisien.html
 source: sakata-d4
 source_id: hanrokakudaisien-44c3aad1
-source_updated: null
+source_updated: '2026-04-10'
 license: 不明
 attribution: 酒田市「酒田市 支援制度（機関）」を加工して作成
 content_sha256: b2a83a072c164a1503ea37b2a21dd071b529b60a2eb7f827a882414f07ef1fe0

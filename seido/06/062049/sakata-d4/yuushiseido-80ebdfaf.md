@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sakata.lg.jp/sangyo/kigyo/shienseido/yuushiseido.html
 source: sakata-d4
 source_id: yuushiseido-80ebdfaf
-source_updated: null
+source_updated: '2026-11-02'
 license: 不明
 attribution: 酒田市「酒田市 支援制度（機関）」を加工して作成
 content_sha256: cfb5a8387912022e2c3fc1cc37b44ebc72fae9553c3b8bc100c20e56adbd395b

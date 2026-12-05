@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sakata.lg.jp/sangyo/kigyo/shienseido/kasohou.html
 source: sakata-d4
 source_id: kasohou-2ed1198d
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 酒田市「酒田市 支援制度（機関）」を加工して作成
 content_sha256: 343f8c270e15eb29d65d9d2f13ab708bdf0c677f10d9d38eeef8692e217c5a9c

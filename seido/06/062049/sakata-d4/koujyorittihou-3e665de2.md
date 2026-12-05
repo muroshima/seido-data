@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sakata.lg.jp/sangyo/kigyo/shienseido/koujyorittihou.html
 source: sakata-d4
 source_id: koujyorittihou-3e665de2
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 酒田市「酒田市 支援制度（機関）」を加工して作成
 content_sha256: 7c491643916815f75992e690c50603bf9016f3859163d85c43948aac6a760e35

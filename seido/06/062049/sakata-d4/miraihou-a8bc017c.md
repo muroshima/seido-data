@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sakata.lg.jp/sangyo/kigyo/shienseido/miraihou.html
 source: sakata-d4
 source_id: miraihou-a8bc017c
-source_updated: null
+source_updated: '2026-10-24'
 license: 不明
 attribution: 酒田市「酒田市 支援制度（機関）」を加工して作成
 content_sha256: 545f4114085f368d7a4c3900ce544ea96396af775f0b3c49a12dab8618d2b2ba

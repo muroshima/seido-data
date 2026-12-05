@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/eisei/gomigennryou2.html
 source: saijo-d2
 source_id: gomigennryou2-46e8eaf5
-source_updated: null
+source_updated: '2021-11-05'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: 9a747d8d10dc6f7861f84285a39176169284b1a26ba3b1db1ab49ec450d6884c

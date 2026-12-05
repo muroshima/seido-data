@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/hoikuyochien/hoikushishien.html
 source: saijo-d2
 source_id: hoikushishien-86c51dc1
-source_updated: null
+source_updated: '2026-05-27'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: 3ba506c699cd5365959ecf04b3aef9440ae1bcd1a56ec5e49cd684cc87f1ba8d

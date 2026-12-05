@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/eisei/chiikineko.html
 source: saijo-d2
 source_id: chiikineko-9cdd2b05
-source_updated: null
+source_updated: '2026-09-17'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: ec0a1b5e71d9061b4fbd9903b88f2d4dc876a070f733399f3486ab0589b341c3

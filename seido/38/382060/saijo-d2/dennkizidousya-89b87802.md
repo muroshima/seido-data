@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kankyo/dennkizidousya.html
 source: saijo-d2
 source_id: dennkizidousya-89b87802
-source_updated: null
+source_updated: '2026-09-14'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: 6a00f5aa727ae8446812b8aac438f577fc55e452f68bbc54f00058f0b3d7bbc7

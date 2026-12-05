@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kosodateshien/r5kosodatekyuuhukin-02.html
 source: saijo-d2
 source_id: r5kosodatekyuuhukin-02-885399b8
-source_updated: null
+source_updated: '2024-03-01'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: 1d47acda41c697b4c3148116c3e20d848dcdb545ffdc84a8e9ce4188a5a1d64a

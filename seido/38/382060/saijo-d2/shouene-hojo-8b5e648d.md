@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kankyo/shouene-hojo.html
 source: saijo-d2
 source_id: shouene-hojo-8b5e648d
-source_updated: null
+source_updated: '2026-09-08'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: c26b542f4cb995ec71d36d011c01eb0cbbd3a13023535710cd3669ec77b13b2a

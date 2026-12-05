@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/ringyo/saizyousannzai.html
 source: saijo-d2
 source_id: saizyousannzai-0dd31009
-source_updated: null
+source_updated: '2026-05-12'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: 8ba65bfcd5145562c46a3e292986ab1ef109a6e9d1ffdd38e1fb040d508b6f11

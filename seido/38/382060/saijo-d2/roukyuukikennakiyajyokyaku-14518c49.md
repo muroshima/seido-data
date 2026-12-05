@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/toshi/roukyuukikennakiyajyokyaku.html
 source: saijo-d2
 source_id: roukyuukikennakiyajyokyaku-14518c49
-source_updated: null
+source_updated: '2026-07-17'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: da87ff820f5e6e0720bc4e07140ba922d90e1945d215906419bb35b34cc18788

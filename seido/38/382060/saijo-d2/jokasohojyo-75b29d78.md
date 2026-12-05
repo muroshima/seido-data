@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/eisei/jokasohojyo.html
 source: saijo-d2
 source_id: jokasohojyo-75b29d78
-source_updated: null
+source_updated: '2026-09-11'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: 25711dc1c7472294eda10531ec3feb342973c42a1c9c1aa77888713ca224803f

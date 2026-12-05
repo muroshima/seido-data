@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/hokatsushien/benri19.html
 source: saijo-d2
 source_id: benri19-1da95f78
-source_updated: null
+source_updated: '2025-10-21'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: 35989f8fdcf4a79855a79626a6143b43e12e7c8f345a8b459775ebd3e5c96dce

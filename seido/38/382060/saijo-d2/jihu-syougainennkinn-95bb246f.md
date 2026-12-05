@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kosodateshien/jihu-syougainennkinn.html
 source: saijo-d2
 source_id: jihu-syougainennkinn-95bb246f
-source_updated: null
+source_updated: '2021-04-28'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: f34e828bc71ecde0b4c68c3863e279484c343bee917eb49a80c825ad21d4218a

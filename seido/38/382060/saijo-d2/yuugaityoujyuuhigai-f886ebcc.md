@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/ringyo/yuugaityoujyuuhigai.html
 source: saijo-d2
 source_id: yuugaityoujyuuhigai-f886ebcc
-source_updated: null
+source_updated: '2026-06-01'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: bcd2217d44c51d6daa8f45f22258648d3e5d38e291857ccc2e4f4e1dad57fc11

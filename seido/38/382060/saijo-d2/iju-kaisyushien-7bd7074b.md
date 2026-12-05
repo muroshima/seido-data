@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/ijyusuishin/iju-kaisyushien.html
 source: saijo-d2
 source_id: iju-kaisyushien-7bd7074b
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: c24385e76461e02eb2c5c984f318eb35bc495ea3be1b6bf816d5197d4b4f85e3

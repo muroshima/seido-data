@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/eisei/fooddraive.html
 source: saijo-d2
 source_id: fooddraive-f511df37
-source_updated: null
+source_updated: '2025-06-30'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: 0df98955b92149f6f6c5bc12eada44af6b236c7ab7d746bb312940edfeda3d06

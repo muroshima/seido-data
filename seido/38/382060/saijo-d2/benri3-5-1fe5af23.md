@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kokuhoiryo/benri3-5.html
 source: saijo-d2
 source_id: benri3-5-1fe5af23
-source_updated: null
+source_updated: '2024-12-02'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: 0caaea02c415c6e89fbfc6c60b122394749f7655fe05fdbcbfe294b52e629a7c

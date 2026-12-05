@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kankyo/datsutansojyuutentaisaku-taiyoukouhojo.html
 source: saijo-d2
 source_id: datsutansojyuutentaisaku-taiyoukouhojo-4ce2157a
-source_updated: null
+source_updated: '2026-10-07'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: 449b24e4fe61d68a05f0b5a0df9c8203ccf7872db0379761d66262ee8cc7512c

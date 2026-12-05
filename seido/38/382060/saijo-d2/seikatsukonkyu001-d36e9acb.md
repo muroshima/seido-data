@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/seikatsufukushi/seikatsukonkyu001.html
 source: saijo-d2
 source_id: seikatsukonkyu001-d36e9acb
-source_updated: null
+source_updated: '2025-04-18'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: d58328dde605fafde842acb60be06b9bc3a352c5325884389c1dcd080485e63f

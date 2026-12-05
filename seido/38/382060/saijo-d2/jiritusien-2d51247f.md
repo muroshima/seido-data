@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kosodateshien/jiritusien.html
 source: saijo-d2
 source_id: jiritusien-2d51247f
-source_updated: null
+source_updated: '2020-06-12'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: c5e7916a910d17aefb2aecd11c702ec44c6d68f1ebce0b6d86f7b1c8feed4e55

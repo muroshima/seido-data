@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kenkoiryo/kotsuzuibank.html
 source: saijo-d2
 source_id: kotsuzuibank-b8eb7353
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: cac5fc94ab743fbb6780d2f3dd6e2eaaefefb6c8dad4121ee044d054df4a7f87

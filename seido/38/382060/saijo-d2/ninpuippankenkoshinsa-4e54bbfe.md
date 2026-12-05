@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kodomomirai/ninpuippankenkoshinsa.html
 source: saijo-d2
 source_id: ninpuippankenkoshinsa-4e54bbfe
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: d185fae81204cae0e3889352ed13d338b27a2c2b28c9d07549821dfea2d0f324

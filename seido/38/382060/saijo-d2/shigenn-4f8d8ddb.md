@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/eisei/shigenn.html
 source: saijo-d2
 source_id: shigenn-4f8d8ddb
-source_updated: null
+source_updated: '2025-11-06'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: b0b4ca09a77aede631bbdd7e1c052b63115c4e5e43d9facdddbd54b6e20a7274

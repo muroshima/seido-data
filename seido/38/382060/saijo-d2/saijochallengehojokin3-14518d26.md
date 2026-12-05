@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/sangyoshinko/saijochallengehojokin3.html
 source: saijo-d2
 source_id: saijochallengehojokin3-14518d26
-source_updated: null
+source_updated: '2021-10-08'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: b7616c270c5a29f04e8d207ee074b7be6ad1b5c889490f7643e02cc0d45f3a18

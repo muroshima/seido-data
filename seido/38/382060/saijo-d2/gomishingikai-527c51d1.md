@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/eisei/gomishingikai.html
 source: saijo-d2
 source_id: gomishingikai-527c51d1
-source_updated: null
+source_updated: '2022-02-08'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: 91197ebd4e89dcc750a9ed05dd23c2082255541c966ab47bc34c552f4fa96c99

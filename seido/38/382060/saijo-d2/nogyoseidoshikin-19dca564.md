@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/nosuishinko/nogyoseidoshikin.html
 source: saijo-d2
 source_id: nogyoseidoshikin-19dca564
-source_updated: null
+source_updated: '2021-09-28'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: 0765e4dce15505b56b47d544a84c3b83efa7dd28c9dd9814883ac90416d72120

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/sangyoshinko/sefu-net5.html
 source: saijo-d2
 source_id: sefu-net5-7e649c5d
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: 7bc9817596e4af8957bb29ed2d113f9966f17b526e4c3ded76eff18b9f92d75f

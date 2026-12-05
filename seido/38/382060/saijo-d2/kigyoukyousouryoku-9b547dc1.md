@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/sangyoshinko/kigyoukyousouryoku.html
 source: saijo-d2
 source_id: kigyoukyousouryoku-9b547dc1
-source_updated: null
+source_updated: '2026-11-20'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: c2865aa37d1107a83d2f842899e4e530e7135f09a67e74c1c2fe35f4825eb3e9

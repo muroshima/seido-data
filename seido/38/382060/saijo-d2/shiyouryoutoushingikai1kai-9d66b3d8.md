@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/eisei/shiyouryoutoushingikai1kai.html
 source: saijo-d2
 source_id: shiyouryoutoushingikai1kai-9d66b3d8
-source_updated: null
+source_updated: '2022-05-03'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: 06fadb8f3db26762d6b0a6d36f7514552ff9d71a0e85e30f43677385b09161b7

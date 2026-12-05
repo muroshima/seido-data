@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/sangyoshinko/chusyoukigyo-jyuutennka.html
 source: saijo-d2
 source_id: chusyoukigyo-jyuutennka-c0db2b3c
-source_updated: null
+source_updated: '2022-07-01'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: ab97b715f0fd07a31af1cd40f14dfdc560c35d13e2f6caf05f5d26ed196abd7d

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/sangyoshinko/safe4rinyakasai.html
 source: saijo-d2
 source_id: safe4rinyakasai-b43623e6
-source_updated: null
+source_updated: '2025-07-25'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: 8d37f915a0cb17c6998a640e536ab102f514e1f7aa1d8fed44b53dfc3009652c

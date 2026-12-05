@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kankyo/taiyoukou-consultation.html
 source: saijo-d2
 source_id: taiyoukou-consultation-f549734e
-source_updated: null
+source_updated: '2026-07-22'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: e5b61561c9db56b272c48b2e5374fa4003723738ebf6173c073331c1a9a18933

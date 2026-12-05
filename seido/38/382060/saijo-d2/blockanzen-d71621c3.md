@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kenchiku/blockanzen.html
 source: saijo-d2
 source_id: blockanzen-d71621c3
-source_updated: null
+source_updated: '2026-08-03'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: 9c0f9393427d4a706a6ee14d1bae0394fa608af8f076057c4806f5fd8a1ee646

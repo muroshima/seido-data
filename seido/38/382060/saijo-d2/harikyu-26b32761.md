@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kokuhoiryo/harikyu.html
 source: saijo-d2
 source_id: harikyu-26b32761
-source_updated: null
+source_updated: '2018-11-26'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: 37af926261d2c46b914c57df9d85511d455ba34a718a86a1ad84140c6e540eb4

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kenchiku/taishinshindanhaken.html
 source: saijo-d2
 source_id: taishinshindanhaken-36f4add4
-source_updated: null
+source_updated: '2026-08-03'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: 1c8f899c9b5fa632a87c5606f6d91cd23fe78f9b4b1840642e4ba5967b717e4d

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/eisei/dai2shiyouryoutoushingikaigomi.html
 source: saijo-d2
 source_id: dai2shiyouryoutoushingikaigomi-750b051e
-source_updated: null
+source_updated: '2022-06-03'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: 3578afad0f90e0e8f53ef5710101deb733c6220d6db136387bef9ff48272d327

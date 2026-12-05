@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kankyo/newenergysubsidy.html
 source: saijo-d2
 source_id: newenergysubsidy-9fcb2909
-source_updated: null
+source_updated: '2026-11-20'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: 5d53409603617022bad1680027fe6ec3b1b81fa34775af57d0f451fd53f2ba66

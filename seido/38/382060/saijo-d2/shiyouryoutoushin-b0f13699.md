@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/eisei/shiyouryoutoushin.html
 source: saijo-d2
 source_id: shiyouryoutoushin-b0f13699
-source_updated: null
+source_updated: '2022-06-30'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: 3e7f38b354d123921061e1fdf52845671de71415fadcc3ddb95d9bcac8bf7912

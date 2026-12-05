@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/sangyoshinko/keieianteikahojokin.html
 source: saijo-d2
 source_id: keieianteikahojokin-f9b851df
-source_updated: null
+source_updated: '2025-07-23'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: 6ec50f9859568dade54027580b6dc90be570d7013e5d2b73f720fe393305c591

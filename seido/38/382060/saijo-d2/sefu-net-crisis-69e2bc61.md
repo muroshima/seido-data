@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/sangyoshinko/sefu-net-crisis.html
 source: saijo-d2
 source_id: sefu-net-crisis-69e2bc61
-source_updated: null
+source_updated: '2024-05-27'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: 8513c8bcced9fbc126decf3169fd365dc924d10acb1f4fc47731e3707d6e7ae4

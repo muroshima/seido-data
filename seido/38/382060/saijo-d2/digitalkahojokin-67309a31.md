@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/sangyoshinko/digitalkahojokin.html
 source: saijo-d2
 source_id: digitalkahojokin-67309a31
-source_updated: null
+source_updated: '2026-08-04'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: 02cfbd7e46536572d53e3af547d91abff5cb203dffd3926a818e4c2c58f7f878

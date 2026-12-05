@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/sangyoshinko/chushoshinko.html
 source: saijo-d2
 source_id: chushoshinko-f0d47a6f
-source_updated: null
+source_updated: '2022-10-01'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
 content_sha256: 1683aa949f9240d276d0d6b4648f2a0f58d32e2043dce324ac2c76564d9a9295

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/soshiki/19/plus-coupon2026.html
 source: niiza-jigyosha-shien
 source_id: plus-coupon2026-4e494fd4
-source_updated: null
+source_updated: '2026-12-01'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 企業支援」を加工して作成
 content_sha256: f80560fa8bfc3ef8d8c7d6363bf7ef86cc9e58b26ab54d94649863a4453ebf8a

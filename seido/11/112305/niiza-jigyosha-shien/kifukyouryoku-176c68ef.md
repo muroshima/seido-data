@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/soshiki/6/kifukyouryoku.html
 source: niiza-jigyosha-shien
 source_id: kifukyouryoku-176c68ef
-source_updated: null
+source_updated: '2023-10-10'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 企業支援」を加工して作成
 content_sha256: 3b3c58b86ac46c13244a332ef6b6279d4c902b7947a9fa69f580bf4c5074054c

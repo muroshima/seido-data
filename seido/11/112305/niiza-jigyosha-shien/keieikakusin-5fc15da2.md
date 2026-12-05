@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/site/business-support/keieikakusin.html
 source: niiza-jigyosha-shien
 source_id: keieikakusin-5fc15da2
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 企業支援」を加工して作成
 content_sha256: b373a4c72c39397fae4fc4e80978b63f75597b3abdef90823f186ed8b94e74f1

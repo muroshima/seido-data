@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/site/business-support/syokei.html
 source: niiza-jigyosha-shien
 source_id: syokei-9b00bc2f
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 企業支援」を加工して作成
 content_sha256: 3fc45d1524b839e30fdab6e15e1e45cefe26826a9b150cc306e86e73b8c51897

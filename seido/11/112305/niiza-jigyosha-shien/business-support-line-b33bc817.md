@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/site/business-support/business-support-line.html
 source: niiza-jigyosha-shien
 source_id: business-support-line-b33bc817
-source_updated: null
+source_updated: '2024-05-17'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 企業支援」を加工して作成
 content_sha256: 1a82e00dfe2f13b4eee3dc6ae37f5d82fb5911e3ab4c837ea08d0a24cd51c3eb

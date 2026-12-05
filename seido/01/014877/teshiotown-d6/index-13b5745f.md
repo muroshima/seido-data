@@ -6,7 +6,7 @@ support: null
 url: https://www.teshiotown.hokkaido.jp/?page_id=17646
 source: teshiotown-d6
 source_id: index-13b5745f
-source_updated: null
+source_updated: '2024-01-31'
 license: 不明
 attribution: 天塩町「天塩町 新生児聴覚検査費助成事業」を加工して作成
 content_sha256: f93abd60f17e58585624a25e787d36368786f0f9fce1243490d96b4279176684

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.isen.kagoshima.jp/kosodate/funintiryouryohijosei.html
 source: isen-d4
 source_id: funintiryouryohijosei-71a24f50
-source_updated: null
+source_updated: '2023-09-28'
 license: 不明
 attribution: 伊仙町「伊仙町 伊仙町不妊治療旅費助成事業」を加工して作成
 content_sha256: f6e415fefcfb3c7c19873979589a9220de0221f8e6f28fece525941a9c0bede6

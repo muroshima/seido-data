@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/kenko/syogaifukushi/syogai2/tokubetusyougaisyateate.html
 source: tokorozawa-shogai-teate
 source_id: tokubetusyougaisyateate-4c15fdf3
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 年金・手当（障害者福祉）」を加工して作成
 content_sha256: 18cfaae7304ecfe2ca868551bde6fb8f970fdb4f7db5e32c130ec898f3599558

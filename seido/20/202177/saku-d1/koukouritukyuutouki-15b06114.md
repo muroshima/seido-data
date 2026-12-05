@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: 7aa94592bb3402056dacd9b9fe7d09495196561d388b1f5c638a6d0b459f0d7c
-facts_sha256: bcf5f6293933ce2b83cb806974e1fcc4393efefb1bc4ce5aacd020c70cc8dd4e
+facts_sha256: 7aa94592bb3402056dacd9b9fe7d09495196561d388b1f5c638a6d0b459f0d7c
 ---
 
 # 【高効率給湯機器設置支援事業】佐久市物価高騰対応地球温暖化対策支援事業補助金
@@ -23,7 +23,7 @@ facts_sha256: bcf5f6293933ce2b83cb806974e1fcc4393efefb1bc4ce5aacd020c70cc8dd4e
 
 ## 支援内容
 
-高効率給湯機器の設置経費を補助
+高効率給湯機器設置経費の補助。市内業者なら1/3、市外なら1/5。上限額は機種ごとに18万円～24万円。
 
 ## 期間
 

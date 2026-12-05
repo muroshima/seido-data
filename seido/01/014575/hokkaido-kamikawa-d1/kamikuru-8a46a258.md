@@ -6,7 +6,7 @@ support: null
 url: https://www.town.hokkaido-kamikawa.lg.jp/section/chiikimiryoku/kamikuru.html?cp=h8nafq0000000a6m&cs=c01_10s0
 source: hokkaido-kamikawa-d1
 source_id: kamikuru-8a46a258
-source_updated: null
+source_updated: '2025-06-12'
 license: 不明
 attribution: 上川町「上川町 住宅・土地の助成制度」を加工して作成
 content_sha256: 43ee0f9c212abde49ccfecbc36ec0d0778b23925f19732b0d6ffbc6313e30b64

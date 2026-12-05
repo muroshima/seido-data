@@ -6,7 +6,7 @@ support: null
 url: https://www.town.hokkaido-kamikawa.lg.jp/section/njguvh0000001ub6.html?cp=h8nafq0000000a6m&cs=c01_06s0
 source: hokkaido-kamikawa-d1
 source_id: njguvh0000001ub6-1bb2c4dc
-source_updated: null
+source_updated: '2026-05-22'
 license: 不明
 attribution: 上川町「上川町 住宅・土地の助成制度」を加工して作成
 content_sha256: 06dfd24327aeaf05bc6d745667e8033061cfc62905af49705d2a3683c4aba7c5

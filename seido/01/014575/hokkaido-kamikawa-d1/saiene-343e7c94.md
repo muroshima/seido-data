@@ -6,7 +6,7 @@ support: null
 url: https://www.town.hokkaido-kamikawa.lg.jp/section/chiikimiryoku/saiene.html?cp=h8nafq0000000a6m&cs=c01_10s0
 source: hokkaido-kamikawa-d1
 source_id: saiene-343e7c94
-source_updated: null
+source_updated: '2026-05-26'
 license: 不明
 attribution: 上川町「上川町 住宅・土地の助成制度」を加工して作成
 content_sha256: 9b76099cd27ca8eb87607af7cadc4ec84bc5afd143329e5c6bfed713a4a866c2

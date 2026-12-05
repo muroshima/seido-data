@@ -6,7 +6,7 @@ support: null
 url: https://www.town.hokkaido-kamikawa.lg.jp/section/lidaad0000000fe3.html?cp=h8nafq0000000a6m&cs=c01_02s0
 source: hokkaido-kamikawa-d1
 source_id: lidaad0000000fe3-1f82adfb
-source_updated: null
+source_updated: '2025-04-15'
 license: 不明
 attribution: 上川町「上川町 住宅・土地の助成制度」を加工して作成
 content_sha256: c9dc66ef73f5df1a2a552b0f3881d00b1ef38923924078dd8caaeecb03ef4205

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.hokkaido-kamikawa.lg.jp/section/zeimujuumin/rqqvfj0000000euw.html?cp=h8nafq0000000a6m&cs=c01_01s0
 source: hokkaido-kamikawa-d1
 source_id: rqqvfj0000000euw-aa7661fd
-source_updated: null
+source_updated: '2026-09-11'
 license: 不明
 attribution: 上川町「上川町 住宅・土地の助成制度」を加工して作成
 content_sha256: 0ec6396776885258c72ee8403eed20c86d362988f8a07654fc187c562a53c913

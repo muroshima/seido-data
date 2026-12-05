@@ -6,7 +6,7 @@ support: null
 url: https://www.city.awaji.lg.jp/site/tiikihoukatu/iryousyititaiou.html
 source: awaji-korei-fukushi
 source_id: iryousyititaiou-61c045c1
-source_updated: null
+source_updated: '2026-04-14'
 license: 無断使用・複製・転載を禁止（私的使用・引用を除く）
 attribution: 淡路市「淡路市 高齢者福祉」を加工して作成
 content_sha256: 5d2b32e2f8c6291f3a91b2fad9b5b02721bebc0d2db9845bea4062686745814a

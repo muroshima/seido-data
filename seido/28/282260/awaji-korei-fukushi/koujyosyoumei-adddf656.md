@@ -6,7 +6,7 @@ support: null
 url: https://www.city.awaji.lg.jp/site/kaigohoken/koujyosyoumei.html
 source: awaji-korei-fukushi
 source_id: koujyosyoumei-adddf656
-source_updated: null
+source_updated: '2024-12-09'
 license: 無断使用・複製・転載を禁止（私的使用・引用を除く）
 attribution: 淡路市「淡路市 高齢者福祉」を加工して作成
 content_sha256: d42a965a5b4516dbd451f7af588b4f4ffb4cea5cd17067c600fa13c01db465cd

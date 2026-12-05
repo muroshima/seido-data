@@ -6,7 +6,7 @@ support: null
 url: https://www.city.awaji.lg.jp/site/awajiiki100/hajime.html
 source: awaji-korei-fukushi
 source_id: hajime-a1a357b3
-source_updated: null
+source_updated: '2013-10-01'
 license: 無断使用・複製・転載を禁止（私的使用・引用を除く）
 attribution: 淡路市「淡路市 高齢者福祉」を加工して作成
 content_sha256: ac102e1833078ab25c2d6b62ef2c9ec92329a462703642512991cc5de5eff037

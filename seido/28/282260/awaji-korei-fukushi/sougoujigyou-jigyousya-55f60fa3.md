@@ -6,7 +6,7 @@ support: null
 url: https://www.city.awaji.lg.jp/site/tiikihoukatu/sougoujigyou-jigyousya.html
 source: awaji-korei-fukushi
 source_id: sougoujigyou-jigyousya-55f60fa3
-source_updated: null
+source_updated: '2026-09-10'
 license: 無断使用・複製・転載を禁止（私的使用・引用を除く）
 attribution: 淡路市「淡路市 高齢者福祉」を加工して作成
 content_sha256: 838ffa165388a689553ffd0c628739507afd28d841d4bf0dd3eba7393b5b661a

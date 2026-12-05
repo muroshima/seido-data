@@ -6,7 +6,7 @@ support: null
 url: https://www.city.awaji.lg.jp/site/tiikihoukatu/kazokukaigokouryu.html
 source: awaji-korei-fukushi
 source_id: kazokukaigokouryu-c6f9cb3b
-source_updated: null
+source_updated: '2025-04-01'
 license: 無断使用・複製・転載を禁止（私的使用・引用を除く）
 attribution: 淡路市「淡路市 高齢者福祉」を加工して作成
 content_sha256: 1cf32561422bbaba88476b8758a4c5a46cf49285f847ac8fc971380dadf027b1

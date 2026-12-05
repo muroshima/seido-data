@@ -6,7 +6,7 @@ support: null
 url: https://www.city.awaji.lg.jp/site/koureifukusiservice/gaisyutusien.html
 source: awaji-korei-fukushi
 source_id: gaisyutusien-7e0fd0e8
-source_updated: null
+source_updated: '2015-04-01'
 license: 無断使用・複製・転載を禁止（私的使用・引用を除く）
 attribution: 淡路市「淡路市 高齢者福祉」を加工して作成
 content_sha256: 14ac65970c992964331345101fb0e487c9da4a2ea28a008c4e00bb17feab8f83

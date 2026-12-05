@@ -6,7 +6,7 @@ support: null
 url: https://www.town.karumai.iwate.jp/article/kurashibenricho/tetsudukijosei/entry-basename-1.html
 source: karumai-d1
 source_id: entry-basename-1-82613a76
-source_updated: null
+source_updated: '2017-05-22'
 license: 不明
 attribution: 軽米町「軽米町 医療費助成」を加工して作成
 content_sha256: 01673a0dbad645ad16748ff9cbe1503699ca21ecc716079f9da3c491e6da5865

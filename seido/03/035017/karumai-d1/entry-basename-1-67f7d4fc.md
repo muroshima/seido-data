@@ -6,7 +6,7 @@ support: null
 url: https://www.town.karumai.iwate.jp/article/education/teatejosei/josei/entry-basename-1.html
 source: karumai-d1
 source_id: entry-basename-1-67f7d4fc
-source_updated: null
+source_updated: '2017-05-23'
 license: 不明
 attribution: 軽米町「軽米町 医療費助成」を加工して作成
 content_sha256: 2ff5b036f9c1893458b7af4c81f735ba9e6c48c1c76f0055e11471dd0bf5f775

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.karumai.iwate.jp/article/cat778/entry-basename-5.html
 source: karumai-d1
 source_id: entry-basename-5-308c29b3
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 軽米町「軽米町 医療費助成」を加工して作成
 content_sha256: 439442f541760f28bb2f5014757fc9734279247b1782232cf24a5391d1fa6656

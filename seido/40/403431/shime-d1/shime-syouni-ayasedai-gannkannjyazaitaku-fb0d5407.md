@@ -6,7 +6,7 @@ support: null
 url: https://www.town.shime.lg.jp/soshiki/6/shime-syouni-ayasedai-gannkannjyazaitakuryouyouseikatushienn.html
 source: shime-d1
 source_id: shime-syouni-ayasedai-gannkannjyazaitaku-fb0d5407
-source_updated: null
+source_updated: '2022-04-01'
 license: 不明
 attribution: 志免町「志免町 助成・手当などの一覧を見る」を加工して作成
 content_sha256: f14c91e6312648e76c0f6cf5e94c314a8618d72c9dbee38657186138fadd5331

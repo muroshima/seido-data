@@ -6,7 +6,7 @@ support: null
 url: https://www.town.shime.lg.jp/soshiki/7/kahukoujyominasi.html
 source: shime-d1
 source_id: kahukoujyominasi-9f4cf405
-source_updated: null
+source_updated: '2021-08-16'
 license: 不明
 attribution: 志免町「志免町 助成・手当などの一覧を見る」を加工して作成
 content_sha256: 18874a4b007b56c7462b0528970fc86b88ed2876fdb802346026403392595533

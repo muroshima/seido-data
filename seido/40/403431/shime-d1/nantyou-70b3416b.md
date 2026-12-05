@@ -6,7 +6,7 @@ support: null
 url: https://www.town.shime.lg.jp/soshiki/5/nantyou.html
 source: shime-d1
 source_id: nantyou-70b3416b
-source_updated: null
+source_updated: '2016-12-26'
 license: 不明
 attribution: 志免町「志免町 助成・手当などの一覧を見る」を加工して作成
 content_sha256: 8710a94eb26cc3978f40b07be8bebc9890d77263750206ec2b91ff7d2294ef72

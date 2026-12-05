@@ -6,7 +6,7 @@ support: null
 url: https://www.town.shime.lg.jp/soshiki/6/shime-apiarannsukeasuisinnjigyou.html
 source: shime-d1
 source_id: shime-apiarannsukeasuisinnjigyou-b048b72f
-source_updated: null
+source_updated: '2022-04-01'
 license: 不明
 attribution: 志免町「志免町 助成・手当などの一覧を見る」を加工して作成
 content_sha256: ed6a6bfa69790d1c667d5e67c8dfc9e5cb0fd2844c70c7743b4e43271f1877f7

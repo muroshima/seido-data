@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kuwana.lg.jp/shoko/shigoto/kigyoushien/internshipuneshien.html
 source: kuwana-d3
 source_id: internshipuneshien-81f582b5
-source_updated: null
+source_updated: '2026-10-14'
 license: 不明
 attribution: 桑名市「桑名市 融資・補助金制度」を加工して作成
 content_sha256: 49e1d7cc6914ac3c265ffd203b7dc9077f28c95fc375de5d9ad8567c47cfe4b7

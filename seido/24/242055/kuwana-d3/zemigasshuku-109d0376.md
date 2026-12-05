@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kuwana.lg.jp/shoko/shigoto/kigyoushien/zemigasshuku.html
 source: kuwana-d3
 source_id: zemigasshuku-109d0376
-source_updated: null
+source_updated: '2026-10-14'
 license: 不明
 attribution: 桑名市「桑名市 融資・補助金制度」を加工して作成
 content_sha256: 3eb4fa29958e7fa4a32c8e4283b5d187c3a748b0f7afe6868a2aea27ad17e6f5

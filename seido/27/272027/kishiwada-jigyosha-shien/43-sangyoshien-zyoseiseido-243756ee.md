@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/43-sangyoshien-zyoseiseido.html
 source: kishiwada-jigyosha-shien
 source_id: 43-sangyoshien-zyoseiseido-243756ee
-source_updated: null
+source_updated: '2024-02-21'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 起業・経営支援」を加工して作成
 content_sha256: 6145680e631ca285340e503f73646109aec98bb8c0deeff52a977daae533854e

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/43-jigyosyaanke-to202107.html
 source: kishiwada-jigyosha-shien
 source_id: 43-jigyosyaanke-to202107-8acca791
-source_updated: null
+source_updated: '2021-12-03'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 起業・経営支援」を加工して作成
 content_sha256: d035d460ff7b2a3696524b8fe2f40aacda9cbad08d100863e362ff9d14cd2f49

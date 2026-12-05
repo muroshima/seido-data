@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/43-syouene-setsubi.html
 source: kishiwada-jigyosha-shien
 source_id: 43-syouene-setsubi-ba460fc9
-source_updated: null
+source_updated: '2026-09-14'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 起業・経営支援」を加工して作成
 content_sha256: 58bf25b333e32dea960b6502ef908c04d6fabcb38150ed53584cfe50a0994ac4

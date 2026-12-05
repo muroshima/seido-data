@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/43-kanrenlink.html
 source: kishiwada-jigyosha-shien
 source_id: 43-kanrenlink-b6ce1d79
-source_updated: null
+source_updated: '2019-01-04'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 起業・経営支援」を加工して作成
 content_sha256: 4a7bfc7daccf8f17fc6cb9e2456b7a5c749ae8f97d666db84857c36d1f3a3996

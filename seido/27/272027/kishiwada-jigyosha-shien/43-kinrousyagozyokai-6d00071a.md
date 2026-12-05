@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/43-kinrousyagozyokai.html
 source: kishiwada-jigyosha-shien
 source_id: 43-kinrousyagozyokai-6d00071a
-source_updated: null
+source_updated: '2020-09-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 起業・経営支援」を加工して作成
 content_sha256: 7b48584b46e2359bcc40c1daa6e70fc4cca1845eb8bebcd906978c0c32bed7d3

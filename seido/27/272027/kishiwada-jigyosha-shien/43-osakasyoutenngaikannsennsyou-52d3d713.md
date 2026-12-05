@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/43-osakasyoutenngaikannsennsyou.html
 source: kishiwada-jigyosha-shien
 source_id: 43-osakasyoutenngaikannsennsyou-52d3d713
-source_updated: null
+source_updated: '2020-07-06'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 起業・経営支援」を加工して作成
 content_sha256: 35ea4e6752cf40f22ab2c0524225f350135e8dfe65871045c2bfe6e15a35e9a7

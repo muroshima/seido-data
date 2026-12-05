@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/43-eigyoushoumei.html
 source: kishiwada-jigyosha-shien
 source_id: 43-eigyoushoumei-58c601a4
-source_updated: null
+source_updated: '2019-03-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 起業・経営支援」を加工して作成
 content_sha256: 768cd0aec495743e7372df93e0c5184188adac5e70b7dc142ed2941c167f97ed

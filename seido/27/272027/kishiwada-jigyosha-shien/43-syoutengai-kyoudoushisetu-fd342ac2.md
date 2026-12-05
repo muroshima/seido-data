@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/43-syoutengai-kyoudoushisetu.html
 source: kishiwada-jigyosha-shien
 source_id: 43-syoutengai-kyoudoushisetu-fd342ac2
-source_updated: null
+source_updated: '2023-05-25'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 起業・経営支援」を加工して作成
 content_sha256: 87fe9a4a2255a95201a4601781bfad8666eb657eaae9a7443edef69f2bbc8128

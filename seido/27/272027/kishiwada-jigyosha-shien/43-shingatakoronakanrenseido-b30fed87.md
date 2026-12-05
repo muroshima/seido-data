@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/43-shingatakoronakanrenseido.html
 source: kishiwada-jigyosha-shien
 source_id: 43-shingatakoronakanrenseido-b30fed87
-source_updated: null
+source_updated: '2025-05-20'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 起業・経営支援」を加工して作成
 content_sha256: 953523ade92b73eca6d49639a71878b260ba2d66a29bb2d688f3763a0838d665

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/43-chushou.html
 source: kishiwada-jigyosha-shien
 source_id: 43-chushou-4d0154d7
-source_updated: null
+source_updated: '2012-03-05'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 起業・経営支援」を加工して作成
 content_sha256: ed8fa3b38ef346047dc964329db682eea0100326cd7f560c31b08c844d2193bf

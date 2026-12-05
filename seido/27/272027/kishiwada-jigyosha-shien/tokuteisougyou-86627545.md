@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/tokuteisougyou.html
 source: kishiwada-jigyosha-shien
 source_id: tokuteisougyou-86627545
-source_updated: null
+source_updated: '2026-09-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 起業・経営支援」を加工して作成
 content_sha256: 3cfa15e8614b6ff672a93c7ef402a95659961353ceb321ebe68d883ce8af61b7

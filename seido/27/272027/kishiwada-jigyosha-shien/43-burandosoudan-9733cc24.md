@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/43-burandosoudan.html
 source: kishiwada-jigyosha-shien
 source_id: 43-burandosoudan-9733cc24
-source_updated: null
+source_updated: '2026-03-19'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 起業・経営支援」を加工して作成
 content_sha256: 228470b728afaa6d8e962ed35a31f40525953a7596382176c5d1e0e24a1b1003

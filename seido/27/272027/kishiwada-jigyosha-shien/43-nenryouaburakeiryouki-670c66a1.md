@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/43-nenryouaburakeiryouki.html
 source: kishiwada-jigyosha-shien
 source_id: 43-nenryouaburakeiryouki-670c66a1
-source_updated: null
+source_updated: '2024-05-29'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 起業・経営支援」を加工して作成
 content_sha256: 6b57baea5b1a47c910b624ecd0adbb04f3aa2da2330903cf7e3064a63178933c

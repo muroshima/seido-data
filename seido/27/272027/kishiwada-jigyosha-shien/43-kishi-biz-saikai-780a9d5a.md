@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/43-kishi-biz-saikai.html
 source: kishiwada-jigyosha-shien
 source_id: 43-kishi-biz-saikai-780a9d5a
-source_updated: null
+source_updated: '2025-04-11'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 起業・経営支援」を加工して作成
 content_sha256: a4a51c4a576da28f0912a9ccc8d91c12b9a362d9f8439b20b9c583896041fab8

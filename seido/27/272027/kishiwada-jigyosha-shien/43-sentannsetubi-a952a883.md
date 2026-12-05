@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/43-sentannsetubi.html
 source: kishiwada-jigyosha-shien
 source_id: 43-sentannsetubi-a952a883
-source_updated: null
+source_updated: '2025-07-23'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 起業・経営支援」を加工して作成
 content_sha256: c5dd5ec2fc17f0c9818bf136b88eae9dd009202905db92da27582c8a5e1d8216

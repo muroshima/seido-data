@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/43-cybersecurity.html
 source: kishiwada-jigyosha-shien
 source_id: 43-cybersecurity-937e4b74
-source_updated: null
+source_updated: '2022-08-26'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 起業・経営支援」を加工して作成
 content_sha256: aa0ee06daf65ec115277067192b3d1bf0b2faf4227f2b39bf368ffa31e634c62

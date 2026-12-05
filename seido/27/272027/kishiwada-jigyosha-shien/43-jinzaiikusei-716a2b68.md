@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/43-jinzaiikusei.html
 source: kishiwada-jigyosha-shien
 source_id: 43-jinzaiikusei-716a2b68
-source_updated: null
+source_updated: '2026-09-14'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 起業・経営支援」を加工して作成
 content_sha256: 73ad836a965cf80b92cff675c0ff1ee912bf402513e6a44456322ac7526103c3

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/43-keiryou-hakari.html
 source: kishiwada-jigyosha-shien
 source_id: 43-keiryou-hakari-c97b16a8
-source_updated: null
+source_updated: '2024-05-15'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 起業・経営支援」を加工して作成
 content_sha256: b674b36ba07702fa9bca1471feedbedc0af34c069ad0c0eaeada132d11add83b

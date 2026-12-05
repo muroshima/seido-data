@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/43-syoutengai-denkiryoukin.html
 source: kishiwada-jigyosha-shien
 source_id: 43-syoutengai-denkiryoukin-97921ee8
-source_updated: null
+source_updated: '2023-05-25'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 起業・経営支援」を加工して作成
 content_sha256: 9970097ea156f88a74ba48d581f54cb9e02686d0c0f90be4d4654e51e21e49a5

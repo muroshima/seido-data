@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/43-kyugyouyouseigai.html
 source: kishiwada-jigyosha-shien
 source_id: 43-kyugyouyouseigai-a0ffc4a7
-source_updated: null
+source_updated: '2020-07-02'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 起業・経営支援」を加工して作成
 content_sha256: 7817df2e59a66af15aa4406d34fe4866b9de29feff35b71a261152c6336cd3e0

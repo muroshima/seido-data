@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/43-kishiwadasogyosoudan.html
 source: kishiwada-jigyosha-shien
 source_id: 43-kishiwadasogyosoudan-cbc7d02e
-source_updated: null
+source_updated: '2024-08-13'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 起業・経営支援」を加工して作成
 content_sha256: 3a5c79456d4078ab43ed1541520ebef44204a5152ca1666d6e9137fd936836c9

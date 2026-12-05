@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/43-sangyo.html
 source: kishiwada-jigyosha-shien
 source_id: 43-sangyo-bea8394f
-source_updated: null
+source_updated: '2012-01-30'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 起業・経営支援」を加工して作成
 content_sha256: b4c05b56d0c9675536445893dc3e2aecf659938cc317c3ad4d3e3c6358335672

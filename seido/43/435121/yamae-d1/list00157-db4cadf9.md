@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.yamae.lg.jp/list00157.html
 source: yamae-d1
 source_id: list00157-db4cadf9
-source_updated: null
+source_updated: '2026-11-16'
 license: 不明
 attribution: 山江村「山江村 支援制度・手当・助成」を加工して作成
 content_sha256: c8c75f7937c541d8cf95a0f4b6343629670eaaf3da58608a5212bc1353cb0e7c

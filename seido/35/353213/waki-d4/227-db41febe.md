@@ -6,7 +6,7 @@ support: null
 url: https://www.town.waki.lg.jp/soshiki/4/227.html
 source: waki-d4
 source_id: 227-db41febe
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 和木町「和木町 特別児童扶養手当制度」を加工して作成
 content_sha256: e2d3521038a8d7e6ac77b2f5b644ca3b432397aa63cb57d279ea50acf7b9b065

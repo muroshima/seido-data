@@ -6,7 +6,7 @@ support: null
 url: https://web.pref.hyogo.lg.jp/ks18/skillupworkshop.html
 source: hyogo-pref-kurashi-kankyo-hojo
 source_id: skillupworkshop-7a969c08
-source_updated: null
+source_updated: '2026-08-03'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 兵庫県「兵庫県 補助・融資（くらし・環境）」を加工して作成
 content_sha256: 366e9fb0c9ef365220ac34da7d309e572349a6594f72cd3c3cf5bc3592a46510

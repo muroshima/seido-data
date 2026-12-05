@@ -6,7 +6,7 @@ support: null
 url: https://web.pref.hyogo.lg.jp/hnk09/machinami_ryokka.html
 source: hyogo-pref-kurashi-kankyo-hojo
 source_id: machinami_ryokka-e1e78c3f
-source_updated: null
+source_updated: '2026-10-21'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 兵庫県「兵庫県 補助・融資（くらし・環境）」を加工して作成
 content_sha256: 844c97870efa4a355f1a48aaf5c80327942b8ab686e4fdb972ff555503bae2a9

@@ -6,7 +6,7 @@ support: null
 url: https://web.pref.hyogo.lg.jp/ks08/nwkeikaku.html
 source: hyogo-pref-kurashi-kankyo-hojo
 source_id: nwkeikaku-4ff76dda
-source_updated: null
+source_updated: '2026-02-17'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 兵庫県「兵庫県 補助・融資（くらし・環境）」を加工して作成
 content_sha256: 2cfe86686f28af46bb789d91fe97b1f6623304a4c7643359914250c53ed16751

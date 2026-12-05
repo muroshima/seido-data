@@ -6,7 +6,7 @@ support: null
 url: https://web.pref.hyogo.lg.jp/ks26/machi-saisei/seido-ichiran.html
 source: hyogo-pref-kurashi-kankyo-hojo
 source_id: seido-ichiran-e867af2d
-source_updated: null
+source_updated: '2026-11-06'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 兵庫県「兵庫県 補助・融資（くらし・環境）」を加工して作成
 content_sha256: 14c893946d531b9ccff5873038cb5321ce16a82ca14e69ff91010c0bca33577c

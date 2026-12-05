@@ -6,7 +6,7 @@ support: null
 url: https://web.pref.hyogo.lg.jp/ks04/hyogo_const_support.html
 source: hyogo-pref-kurashi-kankyo-hojo
 source_id: hyogo_const_support-5e4f79a7
-source_updated: null
+source_updated: '2026-10-17'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 兵庫県「兵庫県 補助・融資（くらし・環境）」を加工して作成
 content_sha256: c1a1a69c50dbe1c341e09f6262ae5ec75f4da51477eb49dfcb7f9326aa9ca372

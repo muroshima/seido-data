@@ -6,7 +6,7 @@ support: null
 url: https://web.pref.hyogo.lg.jp/ks29/taishin-jisseki29.html
 source: hyogo-pref-kurashi-kankyo-hojo
 source_id: taishin-jisseki29-6af3c1d9
-source_updated: null
+source_updated: '2026-10-05'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 兵庫県「兵庫県 補助・融資（くらし・環境）」を加工して作成
 content_sha256: e05305b8f1e64b436a4c90e619d75c52e28e71161c6fc1daf14d7af1e73b65d3

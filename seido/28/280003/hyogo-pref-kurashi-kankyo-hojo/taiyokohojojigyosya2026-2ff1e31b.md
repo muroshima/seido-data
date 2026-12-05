@@ -6,7 +6,7 @@ support: null
 url: https://web.pref.hyogo.lg.jp/nk19/taiyokohojojigyosya2026.html
 source: hyogo-pref-kurashi-kankyo-hojo
 source_id: taiyokohojojigyosya2026-2ff1e31b
-source_updated: null
+source_updated: '2026-11-24'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 兵庫県「兵庫県 補助・融資（くらし・環境）」を加工して作成
 content_sha256: bbf8c3c67bf67d8db213be1eebd88c32bc71b3e48d06b77a88238066499b1e11

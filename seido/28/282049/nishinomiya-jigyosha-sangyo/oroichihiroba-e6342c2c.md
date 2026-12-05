@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/kobo/oroichihiroba.html
 source: nishinomiya-jigyosha-sangyo
 source_id: oroichihiroba-e6342c2c
-source_updated: null
+source_updated: '2025-11-20'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: c6e2b5b908f46d654c610f65c91a824fcf889050040b650c6e4af129074bdd8f

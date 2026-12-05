@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/kensho/korosha/R04_jugyouin_hyosyo.html
 source: nishinomiya-jigyosha-sangyo
 source_id: R04_jugyouin_hyosyo-bc3c0c79
-source_updated: null
+source_updated: '2023-12-12'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: e65d5d38ce402d4d06ec1b18936e4cc48430baa1f7a56a44a38f90a93f1948e6

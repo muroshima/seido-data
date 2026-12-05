@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/kensho/korosha/R3hyosyo.html
 source: nishinomiya-jigyosha-sangyo
 source_id: R3hyosyo-4a037c28
-source_updated: null
+source_updated: '2022-04-07'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: e62550bc457c4d54c122d265e2ac94be22ecd37f2f711431147c917391735cb7

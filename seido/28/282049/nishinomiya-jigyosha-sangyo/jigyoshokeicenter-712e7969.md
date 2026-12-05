@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/keieiryoku/jigyoshokeicenter.html
 source: nishinomiya-jigyosha-sangyo
 source_id: jigyoshokeicenter-712e7969
-source_updated: null
+source_updated: '2025-12-05'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: b5cac7f7e5760a1a5648bad72d216b22d19fe97911c89cfce340a8df950d2824

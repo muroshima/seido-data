@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/jinzaikatsuyoushien/2026projinzaiseminar.html
 source: nishinomiya-jigyosha-sangyo
 source_id: 2026projinzaiseminar-0646404f
-source_updated: null
+source_updated: '2026-05-18'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: 07277ba6873268cbcdfa5ca51d819061b8d1df3c95b0a1cc2762378fd7e39697

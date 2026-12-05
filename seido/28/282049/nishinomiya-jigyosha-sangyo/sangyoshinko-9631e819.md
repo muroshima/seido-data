@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/shingikai/sangyoshinko.html
 source: nishinomiya-jigyosha-sangyo
 source_id: sangyoshinko-9631e819
-source_updated: null
+source_updated: '2026-11-05'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: 96201300271652ffdb9368bf37d2f2a7d1dcd22f035ceed84120b8e589b5d810

@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/jinzaikatsuyoushien/2026pro_kettei.html
 source: nishinomiya-jigyosha-sangyo
 source_id: 2026pro_kettei-de210c74
-source_updated: null
+source_updated: '2026-09-15'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: a79fd626f3c85031d7e6a38a7f50027d5ed8a1d7322c08f8ffcb483a4bc9c3b9

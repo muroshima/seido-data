@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/kobo/sentanhenko.html
 source: nishinomiya-jigyosha-sangyo
 source_id: sentanhenko-5e738fe3
-source_updated: null
+source_updated: '2025-05-09'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: 501424f4c0a1a5129880bee7b2e387f62d6675936c38eb9bb118faec31eb22dc

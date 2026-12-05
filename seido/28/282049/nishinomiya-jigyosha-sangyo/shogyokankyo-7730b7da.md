@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/shogyoritchi/shogyokankyo.html
 source: nishinomiya-jigyosha-sangyo
 source_id: shogyokankyo-7730b7da
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: 8abdb986d7ef6d898218642ba5c44af18a9450a787d8118f7c5420e223772cf6

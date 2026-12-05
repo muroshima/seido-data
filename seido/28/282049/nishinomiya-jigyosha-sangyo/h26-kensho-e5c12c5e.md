@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/kensho/kenshojusho/h26-kensho.html
 source: nishinomiya-jigyosha-sangyo
 source_id: h26-kensho-e5c12c5e
-source_updated: null
+source_updated: '2024-04-01'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: 292cb2e1342c306cf3e58a3e25eb793cad481e0898c6079e82df8448fd7b905c

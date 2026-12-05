@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/kobo/sentansetubi2023.html
 source: nishinomiya-jigyosha-sangyo
 source_id: sentansetubi2023-6cfd979b
-source_updated: null
+source_updated: '2025-05-09'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: bb2c17628fecdc92417f2d173df42fc4187c3bc2590c6d9b0e50aca17aeb614a

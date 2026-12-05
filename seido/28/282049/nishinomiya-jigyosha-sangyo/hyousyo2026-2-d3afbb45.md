@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/kensho/korosha/hyousyo2026-2.html
 source: nishinomiya-jigyosha-sangyo
 source_id: hyousyo2026-2-d3afbb45
-source_updated: null
+source_updated: '2026-11-20'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: 03c191d2c418cec3f2757407e10530865091761b68b6fbda2164a471ab3dd0a3

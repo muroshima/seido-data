@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/kinyushisaku/SAFE2GOU.html
 source: nishinomiya-jigyosha-sangyo
 source_id: SAFE2GOU-25128c1e
-source_updated: null
+source_updated: '2026-01-05'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: aea0ac0723fd80267517d61b2ee4659540668eb5169019e12b42ec65c891fb7a

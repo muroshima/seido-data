@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/kensho/korosha/R5hyousyou.html
 source: nishinomiya-jigyosha-sangyo
 source_id: R5hyousyou-edc6e29a
-source_updated: null
+source_updated: '2023-12-12'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: 9df61503a114009213bd958017f8304296fc858b5140bd44bb4fc181cb6992d3

@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/kensho/korosha/h27chusho1.html
 source: nishinomiya-jigyosha-sangyo
 source_id: h27chusho1-5bcd8bc8
-source_updated: null
+source_updated: '2022-04-07'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: 1b32df4b9079035eaaf0a5a83c7ca3b809ed31a7d5b53160db4a4335ed8a9eca

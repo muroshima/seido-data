@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/kobo/ho-seisaku.html
 source: nishinomiya-jigyosha-sangyo
 source_id: ho-seisaku-763c5b10
-source_updated: null
+source_updated: '2026-01-20'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: e8c3a0909397905a652c706547e52a9794db2f7a83574bf1b529db3845933006

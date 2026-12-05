@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/shingikai/publiccomment2024.html
 source: nishinomiya-jigyosha-sangyo
 source_id: publiccomment2024-b88d2a84
-source_updated: null
+source_updated: '2024-03-27'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: 912ec5e7c2651a09b0586e076319a5859d5bd45d2b2ae17d9409ce2747555d7a

@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/keieiryoku/robotstudygroup.html
 source: nishinomiya-jigyosha-sangyo
 source_id: robotstudygroup-fb1f9f80
-source_updated: null
+source_updated: '2026-06-16'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: 1b0b83adbe6357117273e89c670c2cbb05e240a5436d33daf66e62ae270571f6

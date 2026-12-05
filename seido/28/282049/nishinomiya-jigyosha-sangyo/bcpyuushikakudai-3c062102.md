@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/kinyushisaku/bcpyuushikakudai.html
 source: nishinomiya-jigyosha-sangyo
 source_id: bcpyuushikakudai-3c062102
-source_updated: null
+source_updated: '2022-04-07'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: 9655590093ae283994874762e9aef3448c7cc2e43432db09fff4b9c6088e7c99

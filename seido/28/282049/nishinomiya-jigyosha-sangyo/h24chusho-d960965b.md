@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/kensho/korosha/h24chusho.html
 source: nishinomiya-jigyosha-sangyo
 source_id: h24chusho-d960965b
-source_updated: null
+source_updated: '2022-04-07'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: 56f66a721872abedd6944555d91b0dc1fe942fef9191ee6c32572683a7f2e261

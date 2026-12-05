@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/keieiryoku/jigyoukeizokuryoku.html
 source: nishinomiya-jigyosha-sangyo
 source_id: jigyoukeizokuryoku-26f6dd0f
-source_updated: null
+source_updated: '2024-04-17'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: 8e7160899ebffb2e3272dacb2fd0459e27a0d0507624798449c2055b763b281d

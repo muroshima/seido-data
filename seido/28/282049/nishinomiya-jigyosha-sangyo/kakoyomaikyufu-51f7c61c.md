@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/kobo/kakoyomaikyufu.html
 source: nishinomiya-jigyosha-sangyo
 source_id: kakoyomaikyufu-51f7c61c
-source_updated: null
+source_updated: '2026-12-03'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: 748292e11981df52a4ff178f18dac8c919a626d3be68c6057727eb0f00114951

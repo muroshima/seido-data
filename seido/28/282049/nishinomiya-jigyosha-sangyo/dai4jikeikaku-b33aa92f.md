@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/shisei/seisaku/sangyoshinko/jourei_keikaku/dai4jikeikaku.html
 source: nishinomiya-jigyosha-sangyo
 source_id: dai4jikeikaku-b33aa92f
-source_updated: null
+source_updated: '2024-04-16'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: 41aaa88fde999f174af527aeebdcfdeaf61889572d13e19f54276228f21ae8af

@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/shinkisogyo/sougyou.html
 source: nishinomiya-jigyosha-sangyo
 source_id: sougyou-543b1c18
-source_updated: null
+source_updated: '2026-09-15'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: 29ac65c59e2e1c0723f9a863ea19532264ee7039ece141b3ea85b2a42c77cfa6

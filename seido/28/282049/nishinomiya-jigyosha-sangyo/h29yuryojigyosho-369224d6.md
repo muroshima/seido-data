@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/kensho/kenshojusho/h29yuryojigyosho.html
 source: nishinomiya-jigyosha-sangyo
 source_id: h29yuryojigyosho-369224d6
-source_updated: null
+source_updated: '2024-04-01'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: a6ddab8654a849276159f0108d1b9c2216f0feceff0c3219d0ceb0da2408425e

@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/hanrokaitaku/JETROshinki1man.html
 source: nishinomiya-jigyosha-sangyo
 source_id: JETROshinki1man-cf2e4116
-source_updated: null
+source_updated: '2025-09-08'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: 363f9f1cb1377899603ce3b57ca0810aae6309131b4a143176592344ae9a09ba

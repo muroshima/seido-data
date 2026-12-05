@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/bunka/kanko/event/nishinomiya-style.html
 source: nishinomiya-jigyosha-sangyo
 source_id: nishinomiya-style-1cabc494
-source_updated: null
+source_updated: '2017-04-18'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: f787bbaa398a8f4a26773c75329d844dfc6681aa35ef3db438f92534eb5ce317

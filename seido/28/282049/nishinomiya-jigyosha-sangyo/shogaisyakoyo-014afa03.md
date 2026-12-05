@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/keiyaku/sankashikaku/shogaisyakoyo.html
 source: nishinomiya-jigyosha-sangyo
 source_id: shogaisyakoyo-014afa03
-source_updated: null
+source_updated: '2026-11-18'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: 5e14fb59c440b7d1fa8fee9601d6c1e6d4f9b67d03905e71a99be8ca6532db2e

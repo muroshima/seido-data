@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/kinyushisaku/seaftynet5.html
 source: nishinomiya-jigyosha-sangyo
 source_id: seaftynet5-279042ee
-source_updated: null
+source_updated: '2026-11-10'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: 4cacd388ce67641801ee2c8fffacfbcfbf3a677fa821797500fb9e8f868baad8

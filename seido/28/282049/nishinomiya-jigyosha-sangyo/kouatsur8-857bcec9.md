@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/jigyoshajoho/sangyoshinko/kobo/kouatsur8.html
 source: nishinomiya-jigyosha-sangyo
 source_id: kouatsur8-857bcec9
-source_updated: null
+source_updated: '2026-11-17'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: f528ca4b463bfe0d3245dd5fb56b8bee0bf136e11d2e6b12ac36c2a9e14278cf

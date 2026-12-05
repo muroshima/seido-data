@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takahashi.lg.jp/soshiki/15/sinngatacorona.html
 source: takahashi-d1
 source_id: sinngatacorona-819a128b
-source_updated: null
+source_updated: '2026-09-28'
 license: 不明
 attribution: 高梁市「高梁市 医療費助成」を加工して作成
 content_sha256: 1c305d091d7b86c66dba391c748d01a707a8161adcb5677aa6d7034144a8bd2b

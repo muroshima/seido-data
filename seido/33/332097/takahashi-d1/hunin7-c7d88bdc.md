@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takahashi.lg.jp/site/kosodate/hunin7.html
 source: takahashi-d1
 source_id: hunin7-c7d88bdc
-source_updated: null
+source_updated: '2023-12-11'
 license: 不明
 attribution: 高梁市「高梁市 医療費助成」を加工して作成
 content_sha256: 96f19ee613834dc875fd1421b71b4f5e257e505a6963d03a13b61e81f9668f6e

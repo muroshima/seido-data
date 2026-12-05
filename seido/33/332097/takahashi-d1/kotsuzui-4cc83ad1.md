@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takahashi.lg.jp/soshiki/15/kotsuzui.html
 source: takahashi-d1
 source_id: kotsuzui-4cc83ad1
-source_updated: null
+source_updated: '2023-04-26'
 license: 不明
 attribution: 高梁市「高梁市 医療費助成」を加工して作成
 content_sha256: 2d6b843f076bc5fb755df0f88181f996506afcde3196579dc8716cf2da202d17

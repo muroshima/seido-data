@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takahashi.lg.jp/soshiki/15/innfuruennza.html
 source: takahashi-d1
 source_id: innfuruennza-ee11cb96
-source_updated: null
+source_updated: '2026-09-28'
 license: 不明
 attribution: 高梁市「高梁市 医療費助成」を加工して作成
 content_sha256: 9462741346fe6c9e99d1feeb40c6f12d4e8f02f43341f1dfddc52e2ad2249168

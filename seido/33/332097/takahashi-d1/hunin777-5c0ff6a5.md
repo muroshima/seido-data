@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takahashi.lg.jp/soshiki/15/hunin777.html
 source: takahashi-d1
 source_id: hunin777-5c0ff6a5
-source_updated: null
+source_updated: '2023-12-11'
 license: 不明
 attribution: 高梁市「高梁市 医療費助成」を加工して作成
 content_sha256: 548110f679afaf6612a9bbfe928a688f716e8cc66330689e426ee20733529986

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takahashi.lg.jp/soshiki/13/shinryougenbutukakokuho.html
 source: takahashi-d1
 source_id: shinryougenbutukakokuho-856c8ea5
-source_updated: null
+source_updated: '2024-08-01'
 license: 不明
 attribution: 高梁市「高梁市 医療費助成」を加工して作成
 content_sha256: 2cf5dcd48c1761b6beb2a3fa073d1c2a5310ea5531eb4a12c1349c30c0e5999b

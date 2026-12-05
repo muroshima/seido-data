@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kenko/shogai/iryojosei/jiritsushien.html
 source: ono-18-d6
 source_id: jiritsushien-5f3f06e5
-source_updated: null
+source_updated: '2021-04-01'
 license: 不明
 attribution: 大野市「大野市 医療助成」を加工して作成
 content_sha256: 3d2654e357cf8e49419d7a3d6a7bc25c8d7637a71cf96e63b1e6674232b443c4

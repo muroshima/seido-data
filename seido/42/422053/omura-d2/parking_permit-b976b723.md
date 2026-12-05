@@ -6,7 +6,7 @@ support: null
 url: https://www.city.omura.nagasaki.jp/seikatsu/kenko/fukushi/shogaisha/sonohokajigyo/parking_permit.html
 source: omura-d2
 source_id: parking_permit-b976b723
-source_updated: null
+source_updated: '2026-05-11'
 license: 不明
 attribution: 大村市「大村市 自動車に関する助成」を加工して作成
 content_sha256: 2496ce22e32b9cc84694186bfaf7a0263663735d20b32704badf0c99d5627201

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.omura.nagasaki.jp/seikatsu/kenko/fukushi/shogaisha/sonohokajigyo/kurumaisukashi.html
 source: omura-d2
 source_id: kurumaisukashi-2cfad397
-source_updated: null
+source_updated: '2025-10-15'
 license: 不明
 attribution: 大村市「大村市 自動車に関する助成」を加工して作成
 content_sha256: 09fce77e92e6d89d2f9dc935a2d5a49d825de206b89b6691e749c12d451c39a2

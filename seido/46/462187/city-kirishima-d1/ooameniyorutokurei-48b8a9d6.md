@@ -6,7 +6,7 @@ support: null
 url: https://www.city-kirishima.jp/jidou/ooameniyorutokurei.html
 source: city-kirishima-d1
 source_id: ooameniyorutokurei-48b8a9d6
-source_updated: null
+source_updated: '2026-03-31'
 license: 不明
 attribution: 霧島市「霧島市 助成制度・手当」を加工して作成
 content_sha256: 3f3217a32f781b662953737040c4665c8498093a9e2eab1b7b35efb9b19ce382

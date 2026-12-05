@@ -6,7 +6,7 @@ support: null
 url: https://www.city-kirishima.jp/jidou/kosodate/r6-jidouteatekaisei.html
 source: city-kirishima-d1
 source_id: r6-jidouteatekaisei-0ee7a069
-source_updated: null
+source_updated: '2026-03-31'
 license: 不明
 attribution: 霧島市「霧島市 助成制度・手当」を加工して作成
 content_sha256: ae81ec17a8a1da930a5f636f39ba1ef33e067b8c00375a796b5fffb884f444b7

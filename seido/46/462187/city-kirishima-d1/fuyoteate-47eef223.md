@@ -6,7 +6,7 @@ support: null
 url: https://www.city-kirishima.jp/jidou/kosodate/kosodate/josesedo/fuyoteate.html
 source: city-kirishima-d1
 source_id: fuyoteate-47eef223
-source_updated: null
+source_updated: '2026-03-31'
 license: 不明
 attribution: 霧島市「霧島市 助成制度・手当」を加工して作成
 content_sha256: b624487db4e60b6e1436fd9d9651ecfb28d29a71ed85274478f5b39cfdaa7717

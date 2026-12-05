@@ -6,7 +6,7 @@ support: null
 url: https://www.city-kirishima.jp/jidou/kosodate/youikuiryou.html
 source: city-kirishima-d1
 source_id: youikuiryou-60b46aad
-source_updated: null
+source_updated: '2026-03-31'
 license: 不明
 attribution: 霧島市「霧島市 助成制度・手当」を加工して作成
 content_sha256: c8426a758b1b0fd3aab1e0aae8d7b9e27390f1ee71cac176a5dd8fc97a32f355

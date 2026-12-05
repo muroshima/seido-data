@@ -6,7 +6,7 @@ support: null
 url: https://www.city-kirishima.jp/jidou/kosodate/kosodate/josesedo/tokuteshippe.html
 source: city-kirishima-d1
 source_id: tokuteshippe-45c071cd
-source_updated: null
+source_updated: '2026-03-31'
 license: 不明
 attribution: 霧島市「霧島市 助成制度・手当」を加工して作成
 content_sha256: 4ff9787797c1d95d8e503a5120bc740edcd827d083c7a0d50aa9574531dfa1e0

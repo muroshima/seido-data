@@ -6,7 +6,7 @@ support: null
 url: https://www.city-kirishima.jp/jidou/kosodate/kosodate/hitorioyairyo.html
 source: city-kirishima-d1
 source_id: hitorioyairyo-4de67a3a
-source_updated: null
+source_updated: '2026-03-31'
 license: 不明
 attribution: 霧島市「霧島市 助成制度・手当」を加工して作成
 content_sha256: 787d229c840f4fc38481068a28dd6cae4c3c1cb82e2db78763c62b52cd08e826

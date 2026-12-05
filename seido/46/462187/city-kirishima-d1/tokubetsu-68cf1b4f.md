@@ -6,7 +6,7 @@ support: null
 url: https://www.city-kirishima.jp/jidou/kosodate/kosodate/josesedo/tokubetsu.html
 source: city-kirishima-d1
 source_id: tokubetsu-68cf1b4f
-source_updated: null
+source_updated: '2026-04-28'
 license: 不明
 attribution: 霧島市「霧島市 助成制度・手当」を加工して作成
 content_sha256: aa27d980b421a9843a84a95a6bddeccaca62dc2e6016dac38e707b04a01f60f8

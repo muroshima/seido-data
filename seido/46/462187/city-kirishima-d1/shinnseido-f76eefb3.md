@@ -6,7 +6,7 @@ support: null
 url: https://www.city-kirishima.jp/jidou/kosodate/kosodate/josesedo/kodomoiryou/shinnseido.html
 source: city-kirishima-d1
 source_id: shinnseido-f76eefb3
-source_updated: null
+source_updated: '2026-03-31'
 license: 不明
 attribution: 霧島市「霧島市 助成制度・手当」を加工して作成
 content_sha256: 525650bfec39940b9aa179ce7a5bf590689f40366e7fe1b3a0c1431967a75d56

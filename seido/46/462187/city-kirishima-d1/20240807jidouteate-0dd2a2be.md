@@ -6,7 +6,7 @@ support: null
 url: https://www.city-kirishima.jp/jidou/20240807jidouteate.html
 source: city-kirishima-d1
 source_id: 20240807jidouteate-0dd2a2be
-source_updated: null
+source_updated: '2026-03-31'
 license: 不明
 attribution: 霧島市「霧島市 助成制度・手当」を加工して作成
 content_sha256: 8c39e062901eb54432d3ec120472534187ef76a16c81f2389c01a592f37582f1

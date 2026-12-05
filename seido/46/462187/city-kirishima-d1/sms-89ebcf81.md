@@ -6,7 +6,7 @@ support: null
 url: https://www.city-kirishima.jp/jidou/kosodate/kosodate/josesedo/sms.html
 source: city-kirishima-d1
 source_id: sms-89ebcf81
-source_updated: null
+source_updated: '2026-09-04'
 license: 不明
 attribution: 霧島市「霧島市 助成制度・手当」を加工して作成
 content_sha256: 62208ca76088ee7a2890e606a7bd7b68dfa367096c089e93acee5c4347f4e5fb

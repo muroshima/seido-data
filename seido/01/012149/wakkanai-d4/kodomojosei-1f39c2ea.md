@@ -6,7 +6,7 @@ support: null
 url: https://www.city.wakkanai.hokkaido.jp/fukushi/iryohijosei/kodomojosei.html
 source: wakkanai-d4
 source_id: kodomojosei-1f39c2ea
-source_updated: null
+source_updated: '2026-03-24'
 license: 不明
 attribution: 稚内市「稚内市 助成」を加工して作成
 content_sha256: 6df357ab2295a887376f9aac5bdebca61ad7b7afeec5cdcb426d0d621b530e34

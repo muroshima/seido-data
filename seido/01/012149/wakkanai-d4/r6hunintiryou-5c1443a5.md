@@ -6,7 +6,7 @@ support: null
 url: https://www.city.wakkanai.hokkaido.jp/fukushi/ninshinshussan/josei/r6hunintiryou.html
 source: wakkanai-d4
 source_id: r6hunintiryou-5c1443a5
-source_updated: null
+source_updated: '2026-03-30'
 license: 不明
 attribution: 稚内市「稚内市 助成」を加工して作成
 content_sha256: 5b19d2840f7a18c6a2af54a70e9c6c9c41bce51424b9a497c76e832c89d602d2

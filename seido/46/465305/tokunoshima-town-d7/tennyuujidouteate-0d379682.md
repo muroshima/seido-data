@@ -6,7 +6,7 @@ support: null
 url: https://www.tokunoshima-town.org/kaigofukushika/tennyuujidouteate.html
 source: tokunoshima-town-d7
 source_id: tennyuujidouteate-0d379682
-source_updated: null
+source_updated: '2025-06-05'
 license: 不明
 attribution: 徳之島町「徳之島町 転入時の児童手当の手続きについて」を加工して作成
 content_sha256: 21f482211f6b083aa160ce3efa8bd9fcebe7d24235229fc151104f627acd1a78

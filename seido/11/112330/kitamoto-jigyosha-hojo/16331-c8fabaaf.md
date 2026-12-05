@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kitamoto.lg.jp/mokutekikarasagasu/teatekyuhunado/zigyoshamu/16331.html
 source: kitamoto-jigyosha-hojo
 source_id: 16331-c8fabaaf
-source_updated: null
+source_updated: '2024-04-15'
 license: 無断複製・転用を禁止
 attribution: 北本市「北本市 手当・給付など > 事業者」を加工して作成
 content_sha256: 6d67f96ad8e8864c466e8d4baa67d7bbe7c1d4f4b7687d328cd2f6d4613c29d4

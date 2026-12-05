@@ -6,7 +6,7 @@ support: null
 url: https://www.city.aioi.lg.jp/site/aioisihokennsennta/aioikenkousinsa.html
 source: aioi-koreisha-kaigo
 source_id: aioikenkousinsa-cbc96c45
-source_updated: null
+source_updated: '2026-06-17'
 license: 不明
 attribution: 相生市「相生市 高齢者・介護」を加工して作成
 content_sha256: 25ddc36c7219f4cdc195ff34e552bda8d0f48bd7d3025ccc34dd959d0f66fb92

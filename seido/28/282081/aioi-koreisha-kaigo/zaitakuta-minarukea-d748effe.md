@@ -6,7 +6,7 @@ support: null
 url: https://www.city.aioi.lg.jp/soshiki/kosodategenki/zaitakuta-minarukea.html
 source: aioi-koreisha-kaigo
 source_id: zaitakuta-minarukea-d748effe
-source_updated: null
+source_updated: '2022-08-11'
 license: 不明
 attribution: 相生市「相生市 高齢者・介護」を加工して作成
 content_sha256: d304e922ba371154e4178f162ed2e7ac8fbd260cd33f0c589719e98ca1553ea7

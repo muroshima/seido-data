@@ -6,7 +6,7 @@ support: null
 url: https://www.city.aioi.lg.jp/site/aioisihokennsennta/taijyohoushin.html
 source: aioi-koreisha-kaigo
 source_id: taijyohoushin-f1bf2f36
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 相生市「相生市 高齢者・介護」を加工して作成
 content_sha256: 038c6972b656091486eb38183f5ef949bcfbe0daf1f55eda05f8360e2635d761

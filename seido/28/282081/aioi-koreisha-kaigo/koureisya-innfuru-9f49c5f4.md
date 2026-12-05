@@ -6,7 +6,7 @@ support: null
 url: https://www.city.aioi.lg.jp/site/aioisihokennsennta/koureisya-innfuru.html
 source: aioi-koreisha-kaigo
 source_id: koureisya-innfuru-9f49c5f4
-source_updated: null
+source_updated: '2026-09-15'
 license: 不明
 attribution: 相生市「相生市 高齢者・介護」を加工して作成
 content_sha256: 35d4f263ced0777d235a82173b3efda3a7ccd017e1d6ed9e1212293098a71fc1

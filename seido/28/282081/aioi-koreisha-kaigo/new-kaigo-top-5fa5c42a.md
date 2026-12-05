@@ -6,7 +6,7 @@ support: null
 url: https://www.city.aioi.lg.jp/soshiki/chouju/new-kaigo-top.html
 source: aioi-koreisha-kaigo
 source_id: new-kaigo-top-5fa5c42a
-source_updated: null
+source_updated: '2022-08-26'
 license: 不明
 attribution: 相生市「相生市 高齢者・介護」を加工して作成
 content_sha256: f8019684807433839b3e6b618731be5f39fbfc1198a8b40e86691573f15a20cd

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.aioi.lg.jp/soshiki/chouju/seinenkouken.html
 source: aioi-koreisha-kaigo
 source_id: seinenkouken-c6bd5788
-source_updated: null
+source_updated: '2025-01-27'
 license: 不明
 attribution: 相生市「相生市 高齢者・介護」を加工して作成
 content_sha256: 59fd0182096ac09e14033dd5578c3b91521b98c3c89736ce03fc4ce3948c4a84

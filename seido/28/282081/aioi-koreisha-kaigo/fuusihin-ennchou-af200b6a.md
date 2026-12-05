@@ -6,7 +6,7 @@ support: null
 url: https://www.city.aioi.lg.jp/site/aioisihokennsennta/fuusihin-ennchou.html
 source: aioi-koreisha-kaigo
 source_id: fuusihin-ennchou-af200b6a
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 相生市「相生市 高齢者・介護」を加工して作成
 content_sha256: fb2d533fc4cc32f3a24efac6bfca1b1660073505923664ef77120898c9edede8

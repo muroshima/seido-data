@@ -6,7 +6,7 @@ support: null
 url: https://www.city.aioi.lg.jp/soshiki/chouju/yuushouunnsou.html
 source: aioi-koreisha-kaigo
 source_id: yuushouunnsou-2a102dc4
-source_updated: null
+source_updated: '2017-04-01'
 license: 不明
 attribution: 相生市「相生市 高齢者・介護」を加工して作成
 content_sha256: 39dfff495ed7c5745ff7b25efbf3ae0acec25ccea2fc4c4403619186ef90c280

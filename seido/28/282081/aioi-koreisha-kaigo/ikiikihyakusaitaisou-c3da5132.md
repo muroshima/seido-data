@@ -6,7 +6,7 @@ support: null
 url: https://www.city.aioi.lg.jp/soshiki/chouju/ikiikihyakusaitaisou.html
 source: aioi-koreisha-kaigo
 source_id: ikiikihyakusaitaisou-c3da5132
-source_updated: null
+source_updated: '2022-08-11'
 license: 不明
 attribution: 相生市「相生市 高齢者・介護」を加工して作成
 content_sha256: fc86a39917e7ab94efdc67dc27060e11c7700431546f8af749fd7838811b12e4

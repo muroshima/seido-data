@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sagae.yamagata.jp/kurashi/sumai/related_pop/nitiikikurashi.html
 source: sagae-d4
 source_id: nitiikikurashi-b5348c2c
-source_updated: null
+source_updated: '2026-04-15'
 license: 不明
 attribution: 寒河江市「寒河江市 補助金・支援」を加工して作成
 content_sha256: db07c76ec2c2a0dfd01a0f549df337ef6bddc389fa27f42fa0e33ee1b0039af4

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sagae.yamagata.jp/jigyou/hojyoshien/syakaishihonseibi.html
 source: sagae-d4
 source_id: syakaishihonseibi-c08b7ac3
-source_updated: null
+source_updated: '2020-04-01'
 license: 不明
 attribution: 寒河江市「寒河江市 補助金・支援」を加工して作成
 content_sha256: fcfb35d0b9b70a9a4a5185c8998cb4190c2314d6afaaf31e54045470656d31d0

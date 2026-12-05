@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sagae.yamagata.jp/kanko/sports/gekireikin.html
 source: sagae-d4
 source_id: gekireikin-def97dd6
-source_updated: null
+source_updated: '2026-06-08'
 license: 不明
 attribution: 寒河江市「寒河江市 補助金・支援」を加工して作成
 content_sha256: 554be8c9c4ef998b20018060940c7b79d81f55d9c37bfe542ce1b0aca493349d

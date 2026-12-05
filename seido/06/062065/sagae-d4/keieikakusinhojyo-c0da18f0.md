@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sagae.yamagata.jp/jigyou/hojyoshien/kigyou/keieikakusinhojyo.html
 source: sagae-d4
 source_id: keieikakusinhojyo-c0da18f0
-source_updated: null
+source_updated: '2026-04-16'
 license: 不明
 attribution: 寒河江市「寒河江市 補助金・支援」を加工して作成
 content_sha256: 0ab7642a126f5e8bd889414ccfafbc039e931a87fab933e48995525589b61915

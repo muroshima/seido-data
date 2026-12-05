@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sagae.yamagata.jp/jigyou/hojyoshien/ijuwakamono/ijuushienkin.html
 source: sagae-d4
 source_id: ijuushienkin-7b8c20f0
-source_updated: null
+source_updated: '2026-07-06'
 license: 不明
 attribution: 寒河江市「寒河江市 補助金・支援」を加工して作成
 content_sha256: b33aefe1c3defec4c4f40f3896bf4899c22aa929bcb26e203344ce9ed573824a

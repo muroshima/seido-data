@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sagae.yamagata.jp/jigyou/hojyoshien/kigyou/safetynet_hosho.html
 source: sagae-d4
 source_id: safetynet_hosho-611129cf
-source_updated: null
+source_updated: '2026-11-19'
 license: 不明
 attribution: 寒河江市「寒河江市 補助金・支援」を加工して作成
 content_sha256: f2aa91ba188102e658eb5d540733c5c47a058d48370ca531881b5415bc753923

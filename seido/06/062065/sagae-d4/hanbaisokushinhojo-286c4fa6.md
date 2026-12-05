@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sagae.yamagata.jp/jigyou/syogyou/hanbaisokushinhojo.html
 source: sagae-d4
 source_id: hanbaisokushinhojo-286c4fa6
-source_updated: null
+source_updated: '2026-04-24'
 license: 不明
 attribution: 寒河江市「寒河江市 補助金・支援」を加工して作成
 content_sha256: 0d9e355d9c28c0b21f621c24d104d01170ad479a0ef5d99c0c071017fe4cad9e

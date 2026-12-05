@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sagae.yamagata.jp/kurashi/sumai/ijuu/iju_support.html
 source: sagae-d4
 source_id: iju_support-f4887423
-source_updated: null
+source_updated: '2026-06-26'
 license: 不明
 attribution: 寒河江市「寒河江市 補助金・支援」を加工して作成
 content_sha256: 21e3979e96402eb9b52fe11221c97675d2c67ee1bbaca791a6df1e57fe85f99a

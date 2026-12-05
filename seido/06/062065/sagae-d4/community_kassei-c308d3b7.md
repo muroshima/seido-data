@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sagae.yamagata.jp/jigyou/hojyoshien/chiikishien/community_kassei.html
 source: sagae-d4
 source_id: community_kassei-c308d3b7
-source_updated: null
+source_updated: '2026-05-15'
 license: 不明
 attribution: 寒河江市「寒河江市 補助金・支援」を加工して作成
 content_sha256: d3b2db2c3585782e12b0f4bdcb3210fc00d6cb875beb44764858b3393b3084f5

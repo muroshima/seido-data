@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sagae.yamagata.jp/jigyou/hojyoshien/ijuwakamono/uturnshogakukin.html
 source: sagae-d4
 source_id: uturnshogakukin-aaef3edc
-source_updated: null
+source_updated: '2026-05-14'
 license: 不明
 attribution: 寒河江市「寒河江市 補助金・支援」を加工して作成
 content_sha256: 0553bc30c7819c50fb32641ec325a73a63d496000237816d7b0429c1607105c6

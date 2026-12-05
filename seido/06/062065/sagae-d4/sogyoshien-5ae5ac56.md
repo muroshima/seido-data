@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sagae.yamagata.jp/jigyou/syogyou/sogyoshien.html
 source: sagae-d4
 source_id: sogyoshien-5ae5ac56
-source_updated: null
+source_updated: '2026-04-24'
 license: 不明
 attribution: 寒河江市「寒河江市 補助金・支援」を加工して作成
 content_sha256: bdfe117bb54d25291629d1e81c4ecf5ac306257ab679d639fb7e8ee8049aea3b

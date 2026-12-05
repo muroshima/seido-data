@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sagae.yamagata.jp/jigyou/hojyoshien/ijuwakamono/konkatu_support.html
 source: sagae-d4
 source_id: konkatu_support-d87b004a
-source_updated: null
+source_updated: '2026-04-21'
 license: 不明
 attribution: 寒河江市「寒河江市 補助金・支援」を加工して作成
 content_sha256: f56f22d12785f9cb717be3bc527b47656a1f663e5c9dc028d658967fcc9e7655

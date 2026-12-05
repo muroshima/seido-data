@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sagae.yamagata.jp/jigyou/hojyoshien/ijuwakamono/yachinhojo.html
 source: sagae-d4
 source_id: yachinhojo-7370bd9a
-source_updated: null
+source_updated: '2026-05-14'
 license: 不明
 attribution: 寒河江市「寒河江市 補助金・支援」を加工して作成
 content_sha256: 6e3444db656bbfa961d067c27f6dbad4d857c6b4d2d1cd878beacfdd149255c7

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sagae.yamagata.jp/jigyou/hojyoshien/chiikishien/tiiki_comunity.html
 source: sagae-d4
 source_id: tiiki_comunity-9ad28b25
-source_updated: null
+source_updated: '2026-05-19'
 license: 不明
 attribution: 寒河江市「寒河江市 補助金・支援」を加工して作成
 content_sha256: e42d99758b886c15ac416fa146735da17cf33b06b362e1ae13a281e1d1dbc2bc

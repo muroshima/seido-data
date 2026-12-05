@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sagae.yamagata.jp/jigyou/hojyoshien/kigyou/jinzai_ikusei.html
 source: sagae-d4
 source_id: jinzai_ikusei-e554eb99
-source_updated: null
+source_updated: '2026-04-16'
 license: 不明
 attribution: 寒河江市「寒河江市 補助金・支援」を加工して作成
 content_sha256: 9d0138f93dcda02bb9464dd1c0681f213e482103486d7f36c76027b19a2a4913

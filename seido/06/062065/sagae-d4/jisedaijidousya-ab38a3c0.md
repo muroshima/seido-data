@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sagae.yamagata.jp/kurashi/seikatukankyo/jisedaijidousya.html
 source: sagae-d4
 source_id: jisedaijidousya-ab38a3c0
-source_updated: null
+source_updated: '2026-08-20'
 license: 不明
 attribution: 寒河江市「寒河江市 補助金・支援」を加工して作成
 content_sha256: f16223744498744a85c309bc68929431bcb515ec2b0e8b86d4b36dc51a4715b8

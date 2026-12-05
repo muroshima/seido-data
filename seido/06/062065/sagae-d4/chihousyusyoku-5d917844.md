@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sagae.yamagata.jp/jigyou/hojyoshien/ijuwakamono/chihousyusyoku.html
 source: sagae-d4
 source_id: chihousyusyoku-5d917844
-source_updated: null
+source_updated: '2026-07-06'
 license: 不明
 attribution: 寒河江市「寒河江市 補助金・支援」を加工して作成
 content_sha256: 3f259adce923594cbbe513990b48de5a19f92a358e5ca01d537c36f28e10c425

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/site/kosodate-zyouhou/sansedaidokyokinkyosien.html
 source: matsusaka-d2
 source_id: sansedaidokyokinkyosien-c48b0caf
-source_updated: null
+source_updated: '2026-06-01'
 license: 不明
 attribution: 松阪市「松阪市 手当・助成」を加工して作成
 content_sha256: 9d5e2134015fd9739009256bc36ca359fe91d517ac50970f5faa1912b1a179de

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/site/youho/musyoukashisetsu.html
 source: matsusaka-d2
 source_id: musyoukashisetsu-36e090dc
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 松阪市「松阪市 手当・助成」を加工して作成
 content_sha256: 6592a9d3c1940ab9c6fbb5b50fc8d1bf01c18ead303187882a6fb4c20be19af1

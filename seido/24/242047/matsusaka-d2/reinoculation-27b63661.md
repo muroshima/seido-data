@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/site/health-haruru/reinoculation.html
 source: matsusaka-d2
 source_id: reinoculation-27b63661
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 松阪市「松阪市 手当・助成」を加工して作成
 content_sha256: 0cda5657202e4ebd3d56ca5f441e503f2e835442c981f09ac80ee961293c4854

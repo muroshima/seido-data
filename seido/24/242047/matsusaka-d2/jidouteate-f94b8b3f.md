@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/site/kosodate-zyouhou/jidouteate.html
 source: matsusaka-d2
 source_id: jidouteate-f94b8b3f
-source_updated: null
+source_updated: '2026-09-01'
 license: 不明
 attribution: 松阪市「松阪市 手当・助成」を加工して作成
 content_sha256: 05895c883f55bf9aa2b2af24918e311614e8dfa9f65f47ccbd17456f09e03594

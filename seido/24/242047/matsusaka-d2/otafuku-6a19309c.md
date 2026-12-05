@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/site/health-haruru/otafuku.html
 source: matsusaka-d2
 source_id: otafuku-6a19309c
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 松阪市「松阪市 手当・助成」を加工して作成
 content_sha256: 95304bc3ff690a1ac14a1403faaca7e312e73bc84aa66ec6add9c70c041b1881

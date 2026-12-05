@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/soshiki/29/hulamisapohozyo.html
 source: matsusaka-d2
 source_id: hulamisapohozyo-817eb98e
-source_updated: null
+source_updated: '2025-12-01'
 license: 不明
 attribution: 松阪市「松阪市 手当・助成」を加工して作成
 content_sha256: 6ccbe6d214bd7ccd10d3c588f6c144c3c56f398dd4f07741050b3be1c5ca3e53

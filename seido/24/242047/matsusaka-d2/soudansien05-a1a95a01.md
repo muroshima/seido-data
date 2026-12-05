@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/soshiki/95/soudansien05.html
 source: matsusaka-d2
 source_id: soudansien05-a1a95a01
-source_updated: null
+source_updated: '2026-05-25'
 license: 不明
 attribution: 松阪市「松阪市 手当・助成」を加工して作成
 content_sha256: c0eef95b9d8fd6cdcee8aff570c98c5a8b61ae1e7936ec94e0b07526b1b04d80

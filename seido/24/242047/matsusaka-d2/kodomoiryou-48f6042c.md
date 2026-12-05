@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/soshiki/23/kodomoiryou.html
 source: matsusaka-d2
 source_id: kodomoiryou-48f6042c
-source_updated: null
+source_updated: '2025-05-15'
 license: 不明
 attribution: 松阪市「松阪市 手当・助成」を加工して作成
 content_sha256: dbec038b7c0de159fdcc332a92918124159d5cd5de81e711bcef4320079693a3

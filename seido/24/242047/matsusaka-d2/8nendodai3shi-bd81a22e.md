@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/site/hojyoshien/8nendodai3shi.html
 source: matsusaka-d2
 source_id: 8nendodai3shi-bd81a22e
-source_updated: null
+source_updated: '2026-01-09'
 license: 不明
 attribution: 松阪市「松阪市 手当・助成」を加工して作成
 content_sha256: 16537037aa78d8282e0f3c9f0cb8c1c3c92f96bbb6db43048cdf9ee7c3a76bf0

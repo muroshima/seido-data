@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/site/hojyoshien/jidouyougo.html
 source: matsusaka-d2
 source_id: jidouyougo-179bffaa
-source_updated: null
+source_updated: '2026-02-27'
 license: 不明
 attribution: 松阪市「松阪市 手当・助成」を加工して作成
 content_sha256: 33068198352db6f5a5dd01815d15c18cb642109ef0668a22faff112d7571a0f1

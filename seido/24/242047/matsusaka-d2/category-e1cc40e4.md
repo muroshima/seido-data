@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/site/userguide/category.html
 source: matsusaka-d2
 source_id: category-e1cc40e4
-source_updated: null
+source_updated: '2023-02-01'
 license: 不明
 attribution: 松阪市「松阪市 手当・助成」を加工して作成
 content_sha256: f870f6ccdaae3d6fcdf4cf4c5a766e9206332a6445dce57503be4e265fe4892e

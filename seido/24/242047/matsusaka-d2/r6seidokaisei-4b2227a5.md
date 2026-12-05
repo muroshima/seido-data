@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/soshiki/23/r6seidokaisei.html
 source: matsusaka-d2
 source_id: r6seidokaisei-4b2227a5
-source_updated: null
+source_updated: '2024-03-29'
 license: 不明
 attribution: 松阪市「松阪市 手当・助成」を加工して作成
 content_sha256: 12e639f7e0a4e20cee919e3a8c6ebba55087314c7ed221fc1acb811247315f90

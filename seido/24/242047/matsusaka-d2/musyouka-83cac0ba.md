@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/site/youho/musyouka.html
 source: matsusaka-d2
 source_id: musyouka-83cac0ba
-source_updated: null
+source_updated: '2026-09-28'
 license: 不明
 attribution: 松阪市「松阪市 手当・助成」を加工して作成
 content_sha256: 6af0040a7fe80a76a1acb8b31b8cff0073c9e2104a77114c82a2979a02bf3be6

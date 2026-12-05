@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/site/health-haruru/mrsesshumore.html
 source: matsusaka-d2
 source_id: mrsesshumore-3870b8da
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 松阪市「松阪市 手当・助成」を加工して作成
 content_sha256: c8aa7b982ce3d65cd594c371419107ca1c1b232fd21180e0b52796205703ccd3

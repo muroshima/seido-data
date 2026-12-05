@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/soshiki/29/shougainenkin.html
 source: matsusaka-d2
 source_id: shougainenkin-4f825952
-source_updated: null
+source_updated: '2024-03-29'
 license: 不明
 attribution: 松阪市「松阪市 手当・助成」を加工して作成
 content_sha256: fa4e7f9cf6ebe09deb85421c9a4cdc0ee2e34f4ef27f02e3eb2a117e79651227

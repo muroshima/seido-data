@@ -6,7 +6,7 @@ support: null
 url: https://www.city.odawara.kanagawa.jp/field/welfare/plan/shougaitoukyu.html
 source: odawara-shogai-teate
 source_id: shougaitoukyu-c1fb26e9
-source_updated: null
+source_updated: '2024-04-04'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 手当・年金（障がい）」を加工して作成
 content_sha256: 6fb6eb02045423dd061375f1007152839e18181a8181fb686fe661ce02825d1a

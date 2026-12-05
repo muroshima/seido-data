@@ -6,7 +6,7 @@ support: null
 url: https://www.city.odawara.kanagawa.jp/field/welfare/handic-s/pension/tokushou.html
 source: odawara-shogai-teate
 source_id: tokushou-f4a0ca13
-source_updated: null
+source_updated: '2026-03-16'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 手当・年金（障がい）」を加工して作成
 content_sha256: 1215c7e25f37804ba56aa99ab0451eea61a32d08c7e70b0cc649638536c2b8d8

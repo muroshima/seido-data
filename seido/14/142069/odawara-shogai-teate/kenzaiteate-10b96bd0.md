@@ -6,7 +6,7 @@ support: null
 url: https://www.city.odawara.kanagawa.jp/field/welfare/handic-s/pension/kenzaiteate.html
 source: odawara-shogai-teate
 source_id: kenzaiteate-10b96bd0
-source_updated: null
+source_updated: '2017-03-02'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 手当・年金（障がい）」を加工して作成
 content_sha256: a3376eed4dc9269b32b8bd255be9177df43d82f2401409e8cd048f318db98f37

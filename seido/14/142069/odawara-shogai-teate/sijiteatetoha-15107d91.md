@@ -6,7 +6,7 @@ support: null
 url: https://www.city.odawara.kanagawa.jp/field/welfare/handic-s/pension/sijiteatetoha.html
 source: odawara-shogai-teate
 source_id: sijiteatetoha-15107d91
-source_updated: null
+source_updated: '2024-10-23'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 手当・年金（障がい）」を加工して作成
 content_sha256: b25016564500127a035ee09bad7e915803d3dca2e8eb53cafb46205646d9c0ff

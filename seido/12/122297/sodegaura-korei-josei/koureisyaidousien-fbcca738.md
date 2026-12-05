@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/soshiki/koreisha/koureisyaidousien.html
 source: sodegaura-korei-josei
 source_id: koureisyaidousien-fbcca738
-source_updated: null
+source_updated: '2026-07-01'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 高齢者への助成・支援制度」を加工して作成
 content_sha256: 7e859016ff99f34d2bba6362ec3c4f32435c69eafec948fc46fb96810b65e057

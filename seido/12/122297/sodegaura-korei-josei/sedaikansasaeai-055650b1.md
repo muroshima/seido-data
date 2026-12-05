@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/soshiki/koreisha/sedaikansasaeai.html
 source: sodegaura-korei-josei
 source_id: sedaikansasaeai-055650b1
-source_updated: null
+source_updated: '2026-11-18'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 高齢者への助成・支援制度」を加工して作成
 content_sha256: ad52e1771ceb01e2665e431d0c1a50b851bb22a65624d02dc5d50cc51cde6f25

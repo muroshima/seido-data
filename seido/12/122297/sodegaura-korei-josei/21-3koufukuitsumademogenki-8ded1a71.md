@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/soshiki/koreisha/21-3koufukuitsumademogenki.html
 source: sodegaura-korei-josei
 source_id: 21-3koufukuitsumademogenki-8ded1a71
-source_updated: null
+source_updated: '2026-11-13'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 高齢者への助成・支援制度」を加工して作成
 content_sha256: 49f626e6bcb8872c7e4b9a3c13b8a8e7a74d2c6b4c447fcc4115a72a666361e7

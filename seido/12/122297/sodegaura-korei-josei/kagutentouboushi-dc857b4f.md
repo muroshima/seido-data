@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/soshiki/koreisha/kagutentouboushi.html
 source: sodegaura-korei-josei
 source_id: kagutentouboushi-dc857b4f
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 高齢者への助成・支援制度」を加工して作成
 content_sha256: 3f8d9c12a828f8703e79a948792e1a5892aca66a34e8b6e220518c1068d0174f

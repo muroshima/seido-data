@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/soshiki/koreisha/nyuujyouyuutai.html
 source: sodegaura-korei-josei
 source_id: nyuujyouyuutai-c65432b5
-source_updated: null
+source_updated: '2024-04-01'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 高齢者への助成・支援制度」を加工して作成
 content_sha256: 409b3e50d060f62b93135faa03e1bb6007665e67d223c25c02cad3d4ad94d595

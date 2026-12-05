@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/soshiki/koreisha/sedaikann-huratto35kyoutei.html
 source: sodegaura-korei-josei
 source_id: sedaikann-huratto35kyoutei-3c70785d
-source_updated: null
+source_updated: '2026-11-18'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 高齢者への助成・支援制度」を加工して作成
 content_sha256: 0a66a68f9bd513a309e15aa69e7240a42aadb8a8ec11ce2f0ecc4f3c5abcb9c0

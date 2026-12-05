@@ -6,7 +6,7 @@ support: null
 url: http://www.town.izumozaki.niigata.jp/kurashi/fukushi/izumozakimachishougaisha.html
 source: izumozaki-d1
 source_id: izumozakimachishougaisha-a5725ab2
-source_updated: null
+source_updated: '2024-02-09'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 71857f51d453fc73e64629edbb2d5e6f7fac743fb81f6e5518d130a29e8f6625

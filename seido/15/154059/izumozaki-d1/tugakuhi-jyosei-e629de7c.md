@@ -6,7 +6,7 @@ support: null
 url: http://www.town.izumozaki.niigata.jp/kurashi/kyoiku/tugakuhi-jyosei.html
 source: izumozaki-d1
 source_id: tugakuhi-jyosei-e629de7c
-source_updated: null
+source_updated: '2024-03-19'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 1829d4b5ebecf2ce69a80f291a5f07632963aac71c6fd2b36f95e9744678f859

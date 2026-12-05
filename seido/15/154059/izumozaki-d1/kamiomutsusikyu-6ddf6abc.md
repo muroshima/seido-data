@@ -6,7 +6,7 @@ support: null
 url: http://www.town.izumozaki.niigata.jp/kurashi/fukushi/kamiomutsusikyu.html
 source: izumozaki-d1
 source_id: kamiomutsusikyu-6ddf6abc
-source_updated: null
+source_updated: '2024-02-09'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: c0286888703b10b505bbc1551f680b73bd2315bfa475fd71d970e6a6452e74f3

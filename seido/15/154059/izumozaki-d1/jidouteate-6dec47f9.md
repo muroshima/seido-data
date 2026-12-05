@@ -6,7 +6,7 @@ support: null
 url: http://www.town.izumozaki.niigata.jp/kurashi/ninshin/jidouteate.html
 source: izumozaki-d1
 source_id: jidouteate-6dec47f9
-source_updated: null
+source_updated: '2026-06-30'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: c595ba27bdcaa3a2c45a10f4c8be9cf65bd2dce0948592737a98cd840c42e8b6

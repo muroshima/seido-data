@@ -6,7 +6,7 @@ support: null
 url: http://www.town.izumozaki.niigata.jp/chosei/noson/kankyouhozengata.html
 source: izumozaki-d1
 source_id: kankyouhozengata-8301fda9
-source_updated: null
+source_updated: '2020-10-08'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 95a0bdc81662920983cab3f031029fb675356849e3dc31ef11dec3e080a13a66

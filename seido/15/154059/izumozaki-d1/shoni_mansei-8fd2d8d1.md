@@ -6,7 +6,7 @@ support: null
 url: https://www.town.izumozaki.niigata.jp/kurashi/ninshin/shoni_mansei.html
 source: izumozaki-d1
 source_id: shoni_mansei-8fd2d8d1
-source_updated: null
+source_updated: '2023-04-21'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 60e3e49f5c29f02b661d9591cc8e1801650ad88919c2a7a1dba86a63f8f0129e

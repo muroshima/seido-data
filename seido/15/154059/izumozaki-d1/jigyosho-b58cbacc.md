@@ -6,7 +6,7 @@ support: null
 url: http://www.town.izumozaki.niigata.jp/bosai/shobodan/jigyosho.html
 source: izumozaki-d1
 source_id: jigyosho-b58cbacc
-source_updated: null
+source_updated: '2021-04-01'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 7d7dd47313334f9be6b9c4d0c7d88c8afeba09c3a15b67d3f44fb54dfb0d64f6

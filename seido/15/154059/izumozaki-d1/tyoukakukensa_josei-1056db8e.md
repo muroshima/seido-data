@@ -6,7 +6,7 @@ support: null
 url: http://www.town.izumozaki.niigata.jp/kurashi/ninshin/tyoukakukensa_josei.html?node_id=1831
 source: izumozaki-d1
 source_id: tyoukakukensa_josei-1056db8e
-source_updated: null
+source_updated: '2026-06-01'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: d51b0a359c8793535a39b0fba392f27d91c8e7d0bce74b06bcafa6abdc302a22

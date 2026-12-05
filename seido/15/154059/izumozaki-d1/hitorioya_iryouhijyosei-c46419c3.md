@@ -6,7 +6,7 @@ support: null
 url: http://www.town.izumozaki.niigata.jp/kurashi/kosodate/hitorioya_iryouhijyosei.html
 source: izumozaki-d1
 source_id: hitorioya_iryouhijyosei-c46419c3
-source_updated: null
+source_updated: '2026-09-30'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 3a11dab657a40831ce7b150319bc0813b448e198f0b5e95992dc41540ba56f0d

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.izumozaki.niigata.jp/chosei/noson/sinkiengeisisetuseibi.html
 source: izumozaki-d1
 source_id: sinkiengeisisetuseibi-77f7d7ed
-source_updated: null
+source_updated: '2024-02-19'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 565de7017364eeea62ac3a3c90691082a56648acb521e6af146aa514f69f9a73

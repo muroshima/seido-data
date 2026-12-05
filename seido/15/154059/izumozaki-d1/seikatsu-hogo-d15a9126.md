@@ -6,7 +6,7 @@ support: null
 url: https://www.town.izumozaki.niigata.jp/kurashi/fukushi/seikatsu-hogo.html
 source: izumozaki-d1
 source_id: seikatsu-hogo-d15a9126
-source_updated: null
+source_updated: '2018-04-01'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 3e00b6aa6e9746b3153aeb03ec2dcbedafe5554c257244b31ae75815057eb724

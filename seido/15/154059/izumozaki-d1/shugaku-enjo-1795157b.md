@@ -6,7 +6,7 @@ support: null
 url: https://www.town.izumozaki.niigata.jp/kurashi/kyoiku/shugaku-enjo.html
 source: izumozaki-d1
 source_id: shugaku-enjo-1795157b
-source_updated: null
+source_updated: '2015-03-01'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: f8e7f53726cad18a4078a3a6b3bc9b1e1a992e73e1edfb55aad752e18cda23de

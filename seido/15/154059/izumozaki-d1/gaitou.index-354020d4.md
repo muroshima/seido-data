@@ -6,7 +6,7 @@ support: null
 url: http://www.town.izumozaki.niigata.jp/kurashi/seikatsu/gaitou.index.html
 source: izumozaki-d1
 source_id: gaitou.index-354020d4
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 21a075d8739f85300d761fcc0edda2f456f3426d848e33f24715ceb6dd25994a

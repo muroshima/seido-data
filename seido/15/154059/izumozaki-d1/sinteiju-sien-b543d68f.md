@@ -6,7 +6,7 @@ support: null
 url: http://www.town.izumozaki.niigata.jp/kurashi/sumai/sinteiju-sien.html
 source: izumozaki-d1
 source_id: sinteiju-sien-b543d68f
-source_updated: null
+source_updated: '2017-09-11'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: b475e9049bc270fc59603c31811ac78d9992dcf35d4da1f908847c701bc67cea

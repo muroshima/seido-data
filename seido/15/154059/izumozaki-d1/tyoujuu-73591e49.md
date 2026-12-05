@@ -6,7 +6,7 @@ support: null
 url: https://www.town.izumozaki.niigata.jp/chosei/noson/tyoujuu.html
 source: izumozaki-d1
 source_id: tyoujuu-73591e49
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 3f6ab22e76a5e662cd83b9a5fee8508f2dcf1ecd8785ebc24b1c8dc0bea961ef

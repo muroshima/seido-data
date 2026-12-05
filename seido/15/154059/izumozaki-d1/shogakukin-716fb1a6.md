@@ -6,7 +6,7 @@ support: null
 url: https://www.town.izumozaki.niigata.jp/kurashi/kyoiku/shogakukin.html
 source: izumozaki-d1
 source_id: shogakukin-716fb1a6
-source_updated: null
+source_updated: '2023-12-07'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 53db9f462b1656af28594223b3fced5403d8ad37b856f6d48a70e872c9cd5609

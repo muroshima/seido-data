@@ -6,7 +6,7 @@ support: null
 url: https://www.town.izumozaki.niigata.jp/chosei/noson/syoukibototikairyouhojo.html
 source: izumozaki-d1
 source_id: syoukibototikairyouhojo-7633cf9c
-source_updated: null
+source_updated: '2026-06-10'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 6c7b428b1e945506b40369405107e495ce7f09758047c70f18e06b05e3cbe791

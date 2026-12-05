@@ -6,7 +6,7 @@ support: null
 url: http://www.town.izumozaki.niigata.jp/chosei/shokou/nigiwaihojo.html
 source: izumozaki-d1
 source_id: nigiwaihojo-572cab06
-source_updated: null
+source_updated: '2025-03-14'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 561f429fcdf20263c107c073b97656edea59f7631ffae64a3e3ec585bb57e881

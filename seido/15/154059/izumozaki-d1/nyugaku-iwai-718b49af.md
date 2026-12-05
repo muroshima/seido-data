@@ -6,7 +6,7 @@ support: null
 url: https://www.town.izumozaki.niigata.jp/kurashi/kyoiku/nyugaku-iwai.html
 source: izumozaki-d1
 source_id: nyugaku-iwai-718b49af
-source_updated: null
+source_updated: '2015-03-01'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: d9fe0edf5b63e984afb2809ca9bcfbbbfd4e7c59d05abd6cba7552c85b41fbf5

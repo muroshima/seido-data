@@ -6,7 +6,7 @@ support: null
 url: https://www.town.izumozaki.niigata.jp/kurashi/seikatsu/gaitou-denki.html
 source: izumozaki-d1
 source_id: gaitou-denki-b1f251af
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 18a92482b7f36b25709643800ff29bdad62f42d1a94ec293793effadbcb053dd

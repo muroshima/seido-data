@@ -6,7 +6,7 @@ support: null
 url: https://www.town.izumozaki.niigata.jp/chosei/shokou/donyu-keikaku.html
 source: izumozaki-d1
 source_id: donyu-keikaku-22335088
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 585e60d3d07d076e4e7e612d28a5d0384c4be56219c1808023a4d2e74ae023db

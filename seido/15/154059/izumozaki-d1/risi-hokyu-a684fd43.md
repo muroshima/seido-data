@@ -6,7 +6,7 @@ support: null
 url: http://www.town.izumozaki.niigata.jp/kurashi/sumai/risi-hokyu.html
 source: izumozaki-d1
 source_id: risi-hokyu-a684fd43
-source_updated: null
+source_updated: '2023-05-01'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: aab2f041c8b488ae55be150f435a62945bc6d49b781de6f62dfc1deb75be149d

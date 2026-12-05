@@ -6,7 +6,7 @@ support: null
 url: https://www.town.izumozaki.niigata.jp/chosei/noson/tokubetusaibaimaibaisyusien.html
 source: izumozaki-d1
 source_id: tokubetusaibaimaibaisyusien-4753cba4
-source_updated: null
+source_updated: '2024-02-19'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 965a5df675edd423111b6154d31c3d5f346d20eb03ee9cb589c154ca5f6b717d

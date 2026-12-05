@@ -6,7 +6,7 @@ support: null
 url: https://www.town.izumozaki.niigata.jp/bosai/jishu/bosai-hojokin.html
 source: izumozaki-d1
 source_id: bosai-hojokin-c03b20f0
-source_updated: null
+source_updated: '2021-04-01'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 5b23708378032ad0dc2e6cc4e8811527ab4f47e20056a2a54b2bee67fa59436d

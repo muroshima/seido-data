@@ -6,7 +6,7 @@ support: null
 url: https://www.town.izumozaki.niigata.jp/chosei/noson/kofukin.html
 source: izumozaki-d1
 source_id: kofukin-9bfa1de6
-source_updated: null
+source_updated: '2026-06-10'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: f0c62bdff7c2eaea622c644f8204fafbb49104e14f0c223eb5d936564d18fcc1

@@ -6,7 +6,7 @@ support: null
 url: http://www.town.izumozaki.niigata.jp/kurashi/sumai/gaketi-itenjigyo.html
 source: izumozaki-d1
 source_id: gaketi-itenjigyo-15f4c8be
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 5a049edfd688c96cb628673f547bedff87b5efd700de7db00f37fc2841e252b1

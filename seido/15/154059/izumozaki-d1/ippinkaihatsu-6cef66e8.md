@@ -6,7 +6,7 @@ support: null
 url: https://www.town.izumozaki.niigata.jp/chosei/shokou/ippinkaihatsu.html
 source: izumozaki-d1
 source_id: ippinkaihatsu-6cef66e8
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 1883504b8eca5cbb25f8bb6e79d98a19d611f911fddd7b80dece8263212aa0c4

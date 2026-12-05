@@ -6,7 +6,7 @@ support: null
 url: http://www.town.izumozaki.niigata.jp/kurashi/fukushi/seisinshougaishairyouhi.html
 source: izumozaki-d1
 source_id: seisinshougaishairyouhi-ff8561d8
-source_updated: null
+source_updated: '2021-11-01'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: e533fc7785a1e0ac334995ace7dd53aab7207607a055ef7dcb46e8a081e4e5a7

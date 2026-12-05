@@ -6,7 +6,7 @@ support: null
 url: https://www.town.izumozaki.niigata.jp/kurashi/ninshin/mijukuji_youiku.html
 source: izumozaki-d1
 source_id: mijukuji_youiku-b71a4b6a
-source_updated: null
+source_updated: '2023-04-21'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 188d46a3cb47ac08a64b67901e6f44b2b78bff15fae0d0c12917d240532e7592

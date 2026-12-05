@@ -6,7 +6,7 @@ support: null
 url: http://www.town.izumozaki.niigata.jp/kurashi/kosodate/jidoufuyouteate.html
 source: izumozaki-d1
 source_id: jidoufuyouteate-9e8b9cc1
-source_updated: null
+source_updated: '2026-09-30'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: d2520f26c747ede44612603c4eab7f6f812ade666108942d3c90ee9a8e528857

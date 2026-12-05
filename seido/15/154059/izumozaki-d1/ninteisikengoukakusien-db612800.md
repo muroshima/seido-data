@@ -6,7 +6,7 @@ support: null
 url: http://www.town.izumozaki.niigata.jp/kurashi/kosodate/ninteisikengoukakusien.html
 source: izumozaki-d1
 source_id: ninteisikengoukakusien-db612800
-source_updated: null
+source_updated: '2026-09-30'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 3a480e337034b013fa41029cc251b7b268aacf331b429786d028265fba68b88a

@@ -6,7 +6,7 @@ support: null
 url: http://www.town.izumozaki.niigata.jp/kurashi/fukushi/tokubetujidoufuyou.html
 source: izumozaki-d1
 source_id: tokubetujidoufuyou-9d2661d7
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 769f96e3e4387b9c052bf5d9b102057e17526f7e173c38ae9ba1984c434c7f11

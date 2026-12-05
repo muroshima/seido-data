@@ -6,7 +6,7 @@ support: null
 url: http://www.town.izumozaki.niigata.jp/kurashi/fukushi/juudosinsinshougaiiryouhi.html
 source: izumozaki-d1
 source_id: juudosinsinshougaiiryouhi-33e1a994
-source_updated: null
+source_updated: '2020-06-23'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 59dd8459abdbafa5c379fed15efc50a61353aa5d5a93accbe6cfd75646b3c4c5

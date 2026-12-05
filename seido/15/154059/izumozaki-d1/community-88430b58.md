@@ -6,7 +6,7 @@ support: null
 url: https://www.town.izumozaki.niigata.jp/kurashi/seikatsu/community.html
 source: izumozaki-d1
 source_id: community-88430b58
-source_updated: null
+source_updated: '2019-03-28'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 4ca1e0bfd1ee3bee355834ebbcbcee910457ec0388f41d08599e833f66b49384

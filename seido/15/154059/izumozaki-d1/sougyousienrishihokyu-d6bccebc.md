@@ -6,7 +6,7 @@ support: null
 url: http://www.town.izumozaki.niigata.jp/chosei/shokou/sougyousienrishihokyu.html
 source: izumozaki-d1
 source_id: sougyousienrishihokyu-d6bccebc
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 552759debebbd680da6692e46f0a6ce3ea1a300d445e474df1b9590f7b0baa84

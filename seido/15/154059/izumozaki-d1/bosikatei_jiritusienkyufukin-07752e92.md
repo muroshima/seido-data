@@ -6,7 +6,7 @@ support: null
 url: http://www.town.izumozaki.niigata.jp/kurashi/kosodate/bosikatei_jiritusienkyufukin.html
 source: izumozaki-d1
 source_id: bosikatei_jiritusienkyufukin-07752e92
-source_updated: null
+source_updated: '2026-09-30'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: b2003608577bdcb336be1a28b62c6e944e7c10af2e2189d10a272dfe603472ee

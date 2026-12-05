@@ -6,7 +6,7 @@ support: null
 url: http://www.town.izumozaki.niigata.jp/kurashi/sumai/ganbaru-matinami.html
 source: izumozaki-d1
 source_id: ganbaru-matinami-100dc4af
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: ebec6bfe1bea00d45749c62962d34f81841029ca9d0620f6c87390a6687dac75

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.izumozaki.niigata.jp/kurashi/ninshin/nyuji-omutsu.html
 source: izumozaki-d1
 source_id: nyuji-omutsu-55d5e2b2
-source_updated: null
+source_updated: '2024-01-12'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 0edbe99a0d6cf8b411d19493b1bd1a1b3771fe3de882113897fce1661500d3d8

@@ -6,7 +6,7 @@ support: null
 url: http://www.town.izumozaki.niigata.jp/kurashi/kyoiku/shogakukin-henkansien.html
 source: izumozaki-d1
 source_id: shogakukin-henkansien-15dbfd50
-source_updated: null
+source_updated: '2023-04-01'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: dbba8dd74b203e4d6792a6b457797d13f72e39ca826fe141e64607abb2aaa73e

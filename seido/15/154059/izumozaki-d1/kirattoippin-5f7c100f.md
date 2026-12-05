@@ -6,7 +6,7 @@ support: null
 url: https://www.town.izumozaki.niigata.jp/chosei/noson/kirattoippin.html
 source: izumozaki-d1
 source_id: kirattoippin-5f7c100f
-source_updated: null
+source_updated: '2024-02-19'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: c6647546fc162c9758bd006999d1aecea2d010969ef8889de175ea6afb709e73

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.izumozaki.niigata.jp/kurashi/suido/rishi-hokyukin.html
 source: izumozaki-d1
 source_id: rishi-hokyukin-41b98bfb
-source_updated: null
+source_updated: '2021-04-01'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 104544363e548cf23ae64c652a309d38773275778d1221e78880130caebf05f0

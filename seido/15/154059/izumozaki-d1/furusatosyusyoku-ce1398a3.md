@@ -6,7 +6,7 @@ support: null
 url: http://www.town.izumozaki.niigata.jp/kurashi/seikatsu/furusatosyusyoku.html
 source: izumozaki-d1
 source_id: furusatosyusyoku-ce1398a3
-source_updated: null
+source_updated: '2026-09-29'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: a3a2cf2573b8a15879fc622d17227f21e0cde2670787ac85480ab3bf10cc8ac6

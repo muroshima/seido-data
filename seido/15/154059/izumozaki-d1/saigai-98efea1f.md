@@ -6,7 +6,7 @@ support: null
 url: https://www.town.izumozaki.niigata.jp/chosei/noson/saigai.html
 source: izumozaki-d1
 source_id: saigai-98efea1f
-source_updated: null
+source_updated: '2022-03-17'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: df4de3783536ae8040906af68e54b340bec3567f80c051fe60e83d350e698087

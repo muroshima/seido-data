@@ -6,7 +6,7 @@ support: null
 url: http://www.town.izumozaki.niigata.jp/kurashi/sumai/jyutaku-reform.html
 source: izumozaki-d1
 source_id: jyutaku-reform-b80e8c53
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 663bf39dbebbdfb0c672efd23e79377a016d72646e5e080ab8b63f203e78bd7e

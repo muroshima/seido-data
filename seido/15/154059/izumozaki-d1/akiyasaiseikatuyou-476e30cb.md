@@ -6,7 +6,7 @@ support: null
 url: https://www.town.izumozaki.niigata.jp/kurashi/sumai/akiyasaiseikatuyou.html
 source: izumozaki-d1
 source_id: akiyasaiseikatuyou-476e30cb
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 07500486b5d400f32303a668037be920ada14b5bee255b271b383482cdadfe84

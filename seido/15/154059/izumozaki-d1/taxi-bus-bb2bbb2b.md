@@ -6,7 +6,7 @@ support: null
 url: http://www.town.izumozaki.niigata.jp/kurashi/fukushi/taxi-bus.html
 source: izumozaki-d1
 source_id: taxi-bus-bb2bbb2b
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 734e2e1da3c658de7ede8dc7e5127b57b3b291edd61949c7aca4986a053476e1

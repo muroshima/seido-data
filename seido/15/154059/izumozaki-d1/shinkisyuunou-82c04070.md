@@ -6,7 +6,7 @@ support: null
 url: http://www.town.izumozaki.niigata.jp/chosei/noson/shinkisyuunou.html
 source: izumozaki-d1
 source_id: shinkisyuunou-82c04070
-source_updated: null
+source_updated: '2022-11-10'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
 content_sha256: 89d465f81aebaebced6208f38c4e86b322351bd809ce14240964d6f6444bc446

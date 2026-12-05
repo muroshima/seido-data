@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/kankyo-j/kurashi/gomi/shushu/hitokoe.html
 source: fujisawa-koreisha-seikatsu
 source_id: hitokoe-ec10f26f
-source_updated: null
+source_updated: '2026-06-17'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 生活支援サービス（高齢者）」を加工して作成
 content_sha256: e29621f76c8088abcbc311dd20628495f7ce1ccd4a5befb9491649511a7cf358

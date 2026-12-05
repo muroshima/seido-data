@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/kourei-s/kenko/fukushi/kore/sekatsu/sos-network.html
 source: fujisawa-koreisha-seikatsu
 source_id: sos-network-9b5e9932
-source_updated: null
+source_updated: '2026-11-20'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 生活支援サービス（高齢者）」を加工して作成
 content_sha256: 9de49d27e057b8a4364f572c0f4c249b7c7e0a8aa3c3b0d7587588655dba51d0

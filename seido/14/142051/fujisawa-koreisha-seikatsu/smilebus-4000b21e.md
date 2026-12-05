@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/kourei-s/kenko/fukushi/kore/sekatsu/smilebus.html
 source: fujisawa-koreisha-seikatsu
 source_id: smilebus-4000b21e
-source_updated: null
+source_updated: '2026-12-01'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 生活支援サービス（高齢者）」を加工して作成
 content_sha256: d96db54cffa0c977f05ad355692f750ea800c7e3272cadfad9046113c194e229

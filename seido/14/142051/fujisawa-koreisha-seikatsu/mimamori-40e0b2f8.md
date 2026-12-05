@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/chougo-c/chiiki/mimamori.html
 source: fujisawa-koreisha-seikatsu
 source_id: mimamori-40e0b2f8
-source_updated: null
+source_updated: '2025-04-07'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 生活支援サービス（高齢者）」を加工して作成
 content_sha256: f0f83fb21628dd58c688891832eb2302a37ca8a28500756e56b6696d1291cfe5

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/kourei-s/kenko/fukushi/kore/sekatsu/ichijinyusho.html
 source: fujisawa-koreisha-seikatsu
 source_id: ichijinyusho-64fe6164
-source_updated: null
+source_updated: '2026-09-28'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 生活支援サービス（高齢者）」を加工して作成
 content_sha256: 29eb15cc3b1a58715ce0154bbc4c8a836f8e9e7677a5dd33f044d924a79f190e

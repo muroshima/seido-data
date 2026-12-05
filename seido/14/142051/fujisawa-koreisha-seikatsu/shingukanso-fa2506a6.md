@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/kourei-s/kenko/fukushi/kore/sekatsu/shingukanso.html
 source: fujisawa-koreisha-seikatsu
 source_id: shingukanso-fa2506a6
-source_updated: null
+source_updated: '2026-05-11'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 生活支援サービス（高齢者）」を加工して作成
 content_sha256: d7dc8cc2f205e5fbce141ea9484bdbc258fc64d81dfddf0d22fce426ae1df0ea

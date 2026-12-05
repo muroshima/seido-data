@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/kourei-s/kenko/fukushi/kore/sekatsu/gaikokuseki.html
 source: fujisawa-koreisha-seikatsu
 source_id: gaikokuseki-2ba363f8
-source_updated: null
+source_updated: '2025-12-22'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 生活支援サービス（高齢者）」を加工して作成
 content_sha256: ea882d1c69ed1d5b33e8bebe147ed96997b899828f580f0a39517194df48c1c0

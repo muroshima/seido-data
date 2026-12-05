@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.oshino.lg.jp/life/sub/7/index-2.html
 source: oshino-d1
 source_id: index-2-33b500ad
-source_updated: null
+source_updated: '2026-11-16'
 license: 不明
 attribution: 忍野村「忍野村 助成・支援」を加工して作成
 content_sha256: 12db27a21d24a05b6d96daf091d829fb0b7707b2ded5f10cd70892d1bd9c7d19

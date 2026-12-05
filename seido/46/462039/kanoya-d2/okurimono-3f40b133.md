@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kanoya.lg.jp/kokanri/kyoiku/kosodate/sonohoka/okurimono.html
 source: kanoya-d2
 source_id: okurimono-3f40b133
-source_updated: null
+source_updated: '2026-07-10'
 license: 不明
 attribution: 鹿屋市「鹿屋市 支援制度」を加工して作成
 content_sha256: 044f202852461e0956bb653d56a8b7f20a74403cc7875c9b5d61478dc9c63cde

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kanoya.lg.jp/jidou/kyoiku/kosodate/shien/shikin.html
 source: kanoya-d2
 source_id: shikin-7b990ec5
-source_updated: null
+source_updated: '2025-02-20'
 license: 不明
 attribution: 鹿屋市「鹿屋市 支援制度」を加工して作成
 content_sha256: 2d20df58cce6c841a70e4119a9e989535e19fabbead6ba257ec180cd88a07c52

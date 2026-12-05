@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kanoya.lg.jp/kokanri/kyoiku/kosodate/sonohoka/passport.html
 source: kanoya-d2
 source_id: passport-cfd9d7f8
-source_updated: null
+source_updated: '2026-09-07'
 license: 不明
 attribution: 鹿屋市「鹿屋市 支援制度」を加工して作成
 content_sha256: 89adb7943a0bf291d40369bebb852d6976f8e2c70b21e40fece1ee04aae722da

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kanoya.lg.jp/kenkan/kyoiku/kosodate/shien/mijukuji.html
 source: kanoya-d2
 source_id: mijukuji-18b5aafb
-source_updated: null
+source_updated: '2026-06-30'
 license: 不明
 attribution: 鹿屋市「鹿屋市 支援制度」を加工して作成
 content_sha256: 05a7db49a9e19da3d9f4403152a600028e97d212b7728c0fec7c07588cdaa54f

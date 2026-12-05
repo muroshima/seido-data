@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kanoya.lg.jp/kodomo/kosodatesetaihoumonsien.html
 source: kanoya-d2
 source_id: kosodatesetaihoumonsien-8b99e446
-source_updated: null
+source_updated: '2025-08-08'
 license: 不明
 attribution: 鹿屋市「鹿屋市 支援制度」を加工して作成
 content_sha256: 353ed52c0f8a3a161c164f67023123fdfcad32c3ac4c4d3ad7d018fb43700f36

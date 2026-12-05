@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kanoya.lg.jp/kokanri/kyoiku/kosodate/sonohoka/kenkotechoapp.html
 source: kanoya-d2
 source_id: kenkotechoapp-791bdd5d
-source_updated: null
+source_updated: '2026-06-03'
 license: 不明
 attribution: 鹿屋市「鹿屋市 支援制度」を加工して作成
 content_sha256: 2a130cbc06731705a6a59f9afedfb892dead8d1bac3b901f1e3a530442abb8ac

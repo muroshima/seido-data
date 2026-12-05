@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kanoya.lg.jp/jidou/kyoiku/kosodate/shien/hokenfukushi.html
 source: kanoya-d2
 source_id: hokenfukushi-7f1a2dff
-source_updated: null
+source_updated: '2026-03-28'
 license: 不明
 attribution: 鹿屋市「鹿屋市 支援制度」を加工して作成
 content_sha256: 71895c5cb6cfa2fda1bfdeff03c0931e85d13afa3af22a7f85d1de919efe7893

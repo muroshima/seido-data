@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/fukushi/iryou/nyuuyoujikodomo_kakudai0607.html
 source: ashiya-iryohi-josei
 source_id: nyuuyoujikodomo_kakudai0607-4bad395c
-source_updated: null
+source_updated: '2026-11-01'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 医療費助成」を加工して作成
 content_sha256: 529cfdcbf21f90b4f4754b97ef783ce0bf1cefff15430a7d42bf374041db49fa

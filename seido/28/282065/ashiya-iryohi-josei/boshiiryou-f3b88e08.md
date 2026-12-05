@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/fukushi/iryou/boshiiryou.html
 source: ashiya-iryohi-josei
 source_id: boshiiryou-f3b88e08
-source_updated: null
+source_updated: '2026-11-01'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 医療費助成」を加工して作成
 content_sha256: e02439b1b07f063007e855a956a9f2df78df83832ef9f8643a8f2e27d5163d6b

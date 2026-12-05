@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/fukushi/iryou/takouhiheiyou.html
 source: ashiya-iryohi-josei
 source_id: takouhiheiyou-e39fd7e4
-source_updated: null
+source_updated: '2026-06-22'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 医療費助成」を加工して作成
 content_sha256: d1409d992e93dd72ede38b8c3e5b5d1233912f654a32a41c6f3778a9431b84af

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/fukushi/iryou/syougai.html
 source: ashiya-iryohi-josei
 source_id: syougai-dab8ff10
-source_updated: null
+source_updated: '2026-11-01'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 医療費助成」を加工して作成
 content_sha256: 3e187ebd1480b2d2d60b06f140d9d06724ec32010b3a0bee97991b96dd447f53

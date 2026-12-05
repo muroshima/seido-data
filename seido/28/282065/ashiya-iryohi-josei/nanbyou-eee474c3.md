@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/kenkou/nanbyou.html
 source: ashiya-iryohi-josei
 source_id: nanbyou-eee474c3
-source_updated: null
+source_updated: '2024-09-05'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 医療費助成」を加工して作成
 content_sha256: 1f51bb09a5590d937f328ebc68f8c0f120c10a1f119006992870d3cd58d30b32

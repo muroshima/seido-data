@@ -6,7 +6,7 @@ support: null
 url: https://www.town.soeda.fukuoka.jp/site/navi/1096.html
 source: soeda-d1
 source_id: 1096-edeaba1e
-source_updated: null
+source_updated: '2026-07-30'
 license: 不明
 attribution: 添田町「添田町 手当・助成」を加工して作成
 content_sha256: 9eacc373a2530eab83a84e7ac2b7106eae36c9677c5754421dd2d849fd2be964

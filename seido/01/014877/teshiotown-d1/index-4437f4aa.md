@@ -6,7 +6,7 @@ support: null
 url: https://www.teshiotown.hokkaido.jp/?page_id=821
 source: teshiotown-d1
 source_id: index-4437f4aa
-source_updated: null
+source_updated: '2024-04-18'
 license: 不明
 attribution: 天塩町「天塩町 乳幼児等医療費助成制度」を加工して作成
 content_sha256: aced001795cdc92a9e824ff5a6e0f007ff936b2dcb09ca895690bc0012fdfcd2

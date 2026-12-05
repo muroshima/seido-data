@@ -6,7 +6,7 @@ support: null
 url: https://www.town.wakuya.miyagi.jp/kurashi/kyoiku/kyoiku/gakko/shogakukin.html
 source: wakuya-d7
 source_id: shogakukin-4450a7fd
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 涌谷町「涌谷町 交通遺児等教育手当」を加工して作成
 content_sha256: 2058984bd4a00733fcc3c3c5ea73a77717062320825c2bdd63544b7e85682e82

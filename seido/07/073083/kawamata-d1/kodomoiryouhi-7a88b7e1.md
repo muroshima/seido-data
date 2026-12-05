@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kawamata.lg.jp/site/kosodate-iryo/kodomoiryouhi.html
 source: kawamata-d1
 source_id: kodomoiryouhi-7a88b7e1
-source_updated: null
+source_updated: '2015-07-15'
 license: 不明
 attribution: 川俣町「川俣町 子ども医療費助成制度」を加工して作成
 content_sha256: ae4966559735f203c2ef00d0f2dd186a52fcf1c69f7a87b109ef2ae3ee5b4d06

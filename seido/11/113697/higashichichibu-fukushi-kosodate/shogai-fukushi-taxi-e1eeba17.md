@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.higashichichibu.saitama.jp/soshiki/04/shogai-fukushi-taxi.html
 source: higashichichibu-fukushi-kosodate
 source_id: shogai-fukushi-taxi-e1eeba17
-source_updated: null
+source_updated: '2022-01-05'
 license: 無断の複製・転載・改変を禁止
 attribution: 東秩父村「東秩父村 福祉・子育て」を加工して作成
 content_sha256: 143b4605f219eb38381594e7373cfa636256b59093e70701537c0602056c8ff0

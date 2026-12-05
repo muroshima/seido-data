@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.higashichichibu.saitama.jp/soshiki/04/papamamaouen.html
 source: higashichichibu-fukushi-kosodate
 source_id: papamamaouen-80d49e7b
-source_updated: null
+source_updated: '2014-09-01'
 license: 無断の複製・転載・改変を禁止
 attribution: 東秩父村「東秩父村 福祉・子育て」を加工して作成
 content_sha256: b0b688faffd1317e3824549d4ba0e1e850cb95111e04f6dfcec47c2f26af4e9b

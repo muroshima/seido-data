@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.higashichichibu.saitama.jp/soshiki/04/ijiteate.html
 source: higashichichibu-fukushi-kosodate
 source_id: ijiteate-8d970879
-source_updated: null
+source_updated: '2024-12-01'
 license: 無断の複製・転載・改変を禁止
 attribution: 東秩父村「東秩父村 福祉・子育て」を加工して作成
 content_sha256: 232c4041e17b7e2f40484482e31aaf1a291242fda6f7667e908f9a83f02ce25f

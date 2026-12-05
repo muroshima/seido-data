@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.higashichichibu.saitama.jp/soshiki/04/youjiinfuruenzahojo.html
 source: higashichichibu-fukushi-kosodate
 source_id: youjiinfuruenzahojo-b11dbc32
-source_updated: null
+source_updated: '2026-10-01'
 license: 無断の複製・転載・改変を禁止
 attribution: 東秩父村「東秩父村 福祉・子育て」を加工して作成
 content_sha256: 2cfd05c28527e5fac28b7ce0343bedc88158f5f9570eaaaafcb3ee742672ce05

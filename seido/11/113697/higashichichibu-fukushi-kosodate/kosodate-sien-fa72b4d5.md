@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.higashichichibu.saitama.jp/soshiki/04/kosodate-sien.html
 source: higashichichibu-fukushi-kosodate
 source_id: kosodate-sien-fa72b4d5
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断の複製・転載・改変を禁止
 attribution: 東秩父村「東秩父村 福祉・子育て」を加工して作成
 content_sha256: 0420634a6997b553a046e3f46ff5399a711df62587b74d05be2bdbad5f8e9f73

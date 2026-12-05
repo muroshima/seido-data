@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.higashichichibu.saitama.jp/soshiki/04/kodomoiryouhi.html
 source: higashichichibu-fukushi-kosodate
 source_id: kodomoiryouhi-82fa0c07
-source_updated: null
+source_updated: '2024-12-01'
 license: 無断の複製・転載・改変を禁止
 attribution: 東秩父村「東秩父村 福祉・子育て」を加工して作成
 content_sha256: 3e441ae729c9a00c4234bdd75a6d793484d4b0fb8a2bf8f4f33c6ee6e5bced8b

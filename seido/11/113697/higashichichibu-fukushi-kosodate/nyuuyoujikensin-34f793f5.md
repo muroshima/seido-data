@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.higashichichibu.saitama.jp/soshiki/11/nyuuyoujikensin.html
 source: higashichichibu-fukushi-kosodate
 source_id: nyuuyoujikensin-34f793f5
-source_updated: null
+source_updated: '2026-05-01'
 license: 無断の複製・転載・改変を禁止
 attribution: 東秩父村「東秩父村 福祉・子育て」を加工して作成
 content_sha256: 6f6c0b1375f582a535ee641a63e3c3a64501e4aac15410bf2bbe10b1b45e05cd

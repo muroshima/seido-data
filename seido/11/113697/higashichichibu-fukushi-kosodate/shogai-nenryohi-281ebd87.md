@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.higashichichibu.saitama.jp/soshiki/04/shogai-nenryohi.html
 source: higashichichibu-fukushi-kosodate
 source_id: shogai-nenryohi-281ebd87
-source_updated: null
+source_updated: '2022-01-05'
 license: 無断の複製・転載・改変を禁止
 attribution: 東秩父村「東秩父村 福祉・子育て」を加工して作成
 content_sha256: 3e2ba04426bd032b745a41d019485a4976492ba8e294873f567aead699f41c36

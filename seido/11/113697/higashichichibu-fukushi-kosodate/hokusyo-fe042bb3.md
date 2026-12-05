@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.higashichichibu.saitama.jp/soshiki/04/hokusyo.html
 source: higashichichibu-fukushi-kosodate
 source_id: hokusyo-fe042bb3
-source_updated: null
+source_updated: '2024-10-01'
 license: 無断の複製・転載・改変を禁止
 attribution: 東秩父村「東秩父村 福祉・子育て」を加工して作成
 content_sha256: 9761df858f67089d9b0f1ee0bef9c76f07e573aae6d095d41c73e1578ab6e891

@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.higashichichibu.saitama.jp/soshiki/04/seinenkouken.html
 source: higashichichibu-fukushi-kosodate
 source_id: seinenkouken-c405fcdd
-source_updated: null
+source_updated: '2022-09-27'
 license: 無断の複製・転載・改変を禁止
 attribution: 東秩父村「東秩父村 福祉・子育て」を加工して作成
 content_sha256: bee9741607f0e40b33179ff54d0096d9a15a3f713e92a77c293554839640f329

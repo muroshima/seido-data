@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.higashichichibu.saitama.jp/soshiki/04/chukakukikan-secchi.html
 source: higashichichibu-fukushi-kosodate
 source_id: chukakukikan-secchi-54074074
-source_updated: null
+source_updated: '2023-02-01'
 license: 無断の複製・転載・改変を禁止
 attribution: 東秩父村「東秩父村 福祉・子育て」を加工して作成
 content_sha256: e6f7aedfed21e21f21d961c3a88fcfa099b9718764cbf71215a3b5df4820052d

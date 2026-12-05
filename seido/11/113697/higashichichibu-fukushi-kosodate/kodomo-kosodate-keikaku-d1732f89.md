@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.higashichichibu.saitama.jp/soshiki/04/kodomo-kosodate-keikaku.html
 source: higashichichibu-fukushi-kosodate
 source_id: kodomo-kosodate-keikaku-d1732f89
-source_updated: null
+source_updated: '2025-04-01'
 license: 無断の複製・転載・改変を禁止
 attribution: 東秩父村「東秩父村 福祉・子育て」を加工して作成
 content_sha256: 02718e0d48f2a3d8e4286f01f065b9dcbbc3bf82db79b9e81cd23ddffb956f37

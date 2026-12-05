@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.higashichichibu.saitama.jp/soshiki/04/houkago-jidou.html
 source: higashichichibu-fukushi-kosodate
 source_id: houkago-jidou-a1c56443
-source_updated: null
+source_updated: '2022-01-13'
 license: 無断の複製・転載・改変を禁止
 attribution: 東秩父村「東秩父村 福祉・子育て」を加工して作成
 content_sha256: 0cde00a953be41f86597b1e4c066669a2d1eba94fb98ae8edc9e93aa6986727a

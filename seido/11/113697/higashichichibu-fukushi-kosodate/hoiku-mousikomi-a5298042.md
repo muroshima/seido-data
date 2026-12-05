@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.higashichichibu.saitama.jp/soshiki/04/hoiku-mousikomi.html
 source: higashichichibu-fukushi-kosodate
 source_id: hoiku-mousikomi-a5298042
-source_updated: null
+source_updated: '2025-10-01'
 license: 無断の複製・転載・改変を禁止
 attribution: 東秩父村「東秩父村 福祉・子育て」を加工して作成
 content_sha256: 4d592ddd57b6acb18315aa129f7866022ba4bd6626dd374754dd526ba56b3cd5

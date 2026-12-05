@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.higashichichibu.saitama.jp/soshiki/12/iryoutokaigonorenkeiguide.html
 source: higashichichibu-fukushi-kosodate
 source_id: iryoutokaigonorenkeiguide-8e3b856d
-source_updated: null
+source_updated: '2019-12-13'
 license: 無断の複製・転載・改変を禁止
 attribution: 東秩父村「東秩父村 福祉・子育て」を加工して作成
 content_sha256: c26ba3b89b84b2a82995e28c156d0838d43c1e5f74bc4b8a28136e080629e6dd

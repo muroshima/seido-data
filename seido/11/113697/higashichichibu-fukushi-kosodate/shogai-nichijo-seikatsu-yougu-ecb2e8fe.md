@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.higashichichibu.saitama.jp/soshiki/04/shogai-nichijo-seikatsu-yougu.html
 source: higashichichibu-fukushi-kosodate
 source_id: shogai-nichijo-seikatsu-yougu-ecb2e8fe
-source_updated: null
+source_updated: '2022-01-05'
 license: 無断の複製・転載・改変を禁止
 attribution: 東秩父村「東秩父村 福祉・子育て」を加工して作成
 content_sha256: 31bf10ec59a0f2d8cbdd29f9be9b8de25b1f564ffa538c0edeea9a55fcaa896a

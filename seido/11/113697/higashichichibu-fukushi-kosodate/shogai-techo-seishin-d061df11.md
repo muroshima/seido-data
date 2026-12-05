@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.higashichichibu.saitama.jp/soshiki/04/shogai-techo-seishin.html
 source: higashichichibu-fukushi-kosodate
 source_id: shogai-techo-seishin-d061df11
-source_updated: null
+source_updated: '2022-01-05'
 license: 無断の複製・転載・改変を禁止
 attribution: 東秩父村「東秩父村 福祉・子育て」を加工して作成
 content_sha256: 78bbbe77ff5fbd4166cab24d83a2fb007fc365d6a4149fc09f8d87c57c6bd7b0

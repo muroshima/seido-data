@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.higashichichibu.saitama.jp/soshiki/04/fukushi-yusho-unso.html
 source: higashichichibu-fukushi-kosodate
 source_id: fukushi-yusho-unso-9ffa70cf
-source_updated: null
+source_updated: '2023-03-29'
 license: 無断の複製・転載・改変を禁止
 attribution: 東秩父村「東秩父村 福祉・子育て」を加工して作成
 content_sha256: 221e2a2ca82a7e12d306dfcba612840bf7d5ba761c0b42d4dbc0305d42e55aa0

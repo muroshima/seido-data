@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.higashichichibu.saitama.jp/soshiki/04/shougaisyasabetukaisyou-001.html
 source: higashichichibu-fukushi-kosodate
 source_id: shougaisyasabetukaisyou-001-b512ff90
-source_updated: null
+source_updated: '2016-05-02'
 license: 無断の複製・転載・改変を禁止
 attribution: 東秩父村「東秩父村 福祉・子育て」を加工して作成
 content_sha256: f885147bcd4dec08ed4156cb9803f50e96174dc813a1f3fe2b26791e7e794922

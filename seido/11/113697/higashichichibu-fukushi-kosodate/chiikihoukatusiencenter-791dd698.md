@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.higashichichibu.saitama.jp/soshiki/12/chiikihoukatusiencenter.html
 source: higashichichibu-fukushi-kosodate
 source_id: chiikihoukatusiencenter-791dd698
-source_updated: null
+source_updated: '2014-12-01'
 license: 無断の複製・転載・改変を禁止
 attribution: 東秩父村「東秩父村 福祉・子育て」を加工して作成
 content_sha256: 133e7d695b2415b3c5b10812182632382fc744962c25531c73affce306d90334

@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.higashichichibu.saitama.jp/soshiki/04/shogai-techo-ryoiku.html
 source: higashichichibu-fukushi-kosodate
 source_id: shogai-techo-ryoiku-b01e6526
-source_updated: null
+source_updated: '2022-01-05'
 license: 無断の複製・転載・改変を禁止
 attribution: 東秩父村「東秩父村 福祉・子育て」を加工して作成
 content_sha256: de76636410ad35245b061fc45683cbe2baa4973df63f4d2110192f336769826b

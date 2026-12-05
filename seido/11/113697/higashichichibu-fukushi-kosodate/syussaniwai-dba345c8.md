@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.higashichichibu.saitama.jp/soshiki/04/syussaniwai.html
 source: higashichichibu-fukushi-kosodate
 source_id: syussaniwai-dba345c8
-source_updated: null
+source_updated: '2022-01-13'
 license: 無断の複製・転載・改変を禁止
 attribution: 東秩父村「東秩父村 福祉・子育て」を加工して作成
 content_sha256: e4825c55ec90569a710cd616655f51201ab1427bbe19c3387fd9f0b241927722

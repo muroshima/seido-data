@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koriyama.lg.jp/site/kosodate/1421.html
 source: koriyama-d1
 source_id: 1421-edbba8fa
-source_updated: null
+source_updated: '2022-11-01'
 license: 不明
 attribution: 郡山市「郡山市 手当・給付制度」を加工して作成
 content_sha256: 768801b5a02ecfd7c592e8b34e47564cdf945a329641105baea2a6a61e2ad8cc

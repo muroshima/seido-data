@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shiraoka.lg.jp/soshiki/kenkofukushibu/koreikaigoka/koureisyafukushi/benricho.html
 source: shiraoka-koreisha-fukushi
 source_id: benricho-3236d9fd
-source_updated: null
+source_updated: '2023-02-08'
 license: 著作権法上認められた場合を除き無断で転載・複製・改変を禁止
 attribution: 白岡市「白岡市 高齢者福祉」を加工して作成
 content_sha256: 6571ad73a9bd9cd3b85f0160b8ebbc38d231335bf72f0104e13b8621cad9829d

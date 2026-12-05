@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miyagi-osato.lg.jp/soshiki/kodomo/kodomoinhuruenza-yobousessyu.html
 source: miyagi-osato-d2
 source_id: kodomoinhuruenza-yobousessyu-a921bbfc
-source_updated: null
+source_updated: '2026-09-28'
 license: 不明
 attribution: 大郷町「大郷町 助成」を加工して作成
 content_sha256: 54a89aa9018e14aa5ef0d78421d9f6787841dce79dacd1ae33e541fc9299e9bc

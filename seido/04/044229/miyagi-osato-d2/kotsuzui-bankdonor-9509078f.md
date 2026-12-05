@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miyagi-osato.lg.jp/soshiki/hoken/kotsuzui-bankdonor.html
 source: miyagi-osato-d2
 source_id: kotsuzui-bankdonor-9509078f
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 大郷町「大郷町 助成」を加工して作成
 content_sha256: 59624a935aa31610eb3ab84000486134f2e10527f3b5518a17f2a9c34faa87df

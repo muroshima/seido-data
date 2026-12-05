@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miyagi-osato.lg.jp/soshiki/kodomo/funin.html
 source: miyagi-osato-d2
 source_id: funin-7b27fff4
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 大郷町「大郷町 助成」を加工して作成
 content_sha256: cefb75840b85843bcb6201507d41705f7559ba3b75188de37b27a8271f48aa0f

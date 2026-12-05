@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miyagi-osato.lg.jp/soshiki/kodomo/syussankosodateouenkyuuhukin.html
 source: miyagi-osato-d2
 source_id: syussankosodateouenkyuuhukin-cc3d8fe0
-source_updated: null
+source_updated: '2023-01-31'
 license: 不明
 attribution: 大郷町「大郷町 助成」を加工して作成
 content_sha256: 4a408013903bfb2ba0d43ef87d546332bf57a3d77a6ff8c530b0a6addce931d0

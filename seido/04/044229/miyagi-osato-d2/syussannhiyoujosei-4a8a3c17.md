@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miyagi-osato.lg.jp/soshiki/kodomo/syussannhiyoujosei.html
 source: miyagi-osato-d2
 source_id: syussannhiyoujosei-4a8a3c17
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 大郷町「大郷町 助成」を加工して作成
 content_sha256: b9518e71e06b85020b6f088784b2f2a7d3b4002cbdaa4031ef4d9b0fecdfb8c3

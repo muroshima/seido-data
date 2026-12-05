@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 長与町「長与町 原爆被爆者に対する支援制度」を加工して作成
 content_sha256: eccfc81b055ef1043fdc2f79bd3e7970b530cbdbb6724debb60dc1bb3be73774
-facts_sha256: b19a2c5d68acee5e52812fe7c7d0aab1ed0d4f65dda2f030d80482c452ede2f5
+facts_sha256: eccfc81b055ef1043fdc2f79bd3e7970b530cbdbb6724debb60dc1bb3be73774
 ---
 
 # 原爆被爆者に対する支援制度
@@ -21,6 +21,6 @@ facts_sha256: b19a2c5d68acee5e52812fe7c7d0aab1ed0d4f65dda2f030d80482c452ede2f5
 
 原爆被爆者
 
-## 問い合わせ
+## 利用方法
 
-長与町役場
+申請が必要

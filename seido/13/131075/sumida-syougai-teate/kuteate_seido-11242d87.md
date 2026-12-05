@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kenko_fukushi/syougai/teate_nenkin_iryou/kuteate_seido.html
 source: sumida-syougai-teate
 source_id: kuteate_seido-11242d87
-source_updated: null
+source_updated: '2026-08-27'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・年金・医療（障害）」を加工して作成
 content_sha256: 57b57a8bd593c88fbe3be2c2328a372ba53361aeabca74ea8d4dcca17498ddfe

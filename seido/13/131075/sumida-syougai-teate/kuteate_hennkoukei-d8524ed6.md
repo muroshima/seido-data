@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kenko_fukushi/syougai/teate_nenkin_iryou/kuteate_hennkoukei.html
 source: sumida-syougai-teate
 source_id: kuteate_hennkoukei-d8524ed6
-source_updated: null
+source_updated: '2026-02-12'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・年金・医療（障害）」を加工して作成
 content_sha256: 50d576a4164cb1bdf2230173616c02e3b87573d661ab41dbfdba93f75e0d4689

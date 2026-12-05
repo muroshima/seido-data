@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kenko_fukushi/syougai/teate_nenkin_iryou/sikasinryou.html
 source: sumida-syougai-teate
 source_id: sikasinryou-a1cf89ff
-source_updated: null
+source_updated: '2010-04-01'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・年金・医療（障害）」を加工して作成
 content_sha256: 4fb77c9a9f027a028c86cb45713b2d524c0c2cb69cc288c9501bdc2df883d8dc

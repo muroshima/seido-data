@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kenko_fukushi/syougai/teate_nenkin_iryou/kousei_iryouhi.html
 source: sumida-syougai-teate
 source_id: kousei_iryouhi-cdade388
-source_updated: null
+source_updated: '2016-03-22'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・年金・医療（障害）」を加工して作成
 content_sha256: 9bdb0168f0693e89fe2d7a6358f7a8da62b0ad35ce1b11a77338482f9479f05a

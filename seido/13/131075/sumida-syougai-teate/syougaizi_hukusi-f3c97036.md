@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kenko_fukushi/syougai/teate_nenkin_iryou/syougaizi_hukusi.html
 source: sumida-syougai-teate
 source_id: syougaizi_hukusi-f3c97036
-source_updated: null
+source_updated: '2026-04-01'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・年金・医療（障害）」を加工して作成
 content_sha256: 3d7bc426e1a5c8f1c4034f310a156285de6b74c9f0da2a4605422b71b4063e23

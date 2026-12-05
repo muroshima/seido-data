@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kenko_fukushi/syougai/teate_nenkin_iryou/to-zyudo_teate.html
 source: sumida-syougai-teate
 source_id: to-zyudo_teate-11f60eb4
-source_updated: null
+source_updated: '2026-09-09'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・年金・医療（障害）」を加工して作成
 content_sha256: 79babe9fe5a1fd3e6da338cab9ef38d1b822bfcbda50fe85d40db75d63c6df15

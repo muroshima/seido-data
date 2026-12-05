@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kenko_fukushi/syougai/teate_nenkin_iryou/sonota_zidouteate.html
 source: sumida-syougai-teate
 source_id: sonota_zidouteate-4e91db7c
-source_updated: null
+source_updated: '2012-03-14'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・年金・医療（障害）」を加工して作成
 content_sha256: 878f81723d7edf3c17d42728147846fc3ea8733d48cadc33d696ce6751bdb258

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kenko_fukushi/syougai/teate_nenkin_iryou/sinsin_syougaisya.html
 source: sumida-syougai-teate
 source_id: sinsin_syougaisya-ff315659
-source_updated: null
+source_updated: '2025-12-16'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・年金・医療（障害）」を加工して作成
 content_sha256: f0b2e4037a6d9e8a476a28cc307cbe42bb7c8a5380e3471c1468318a4f5d9c24

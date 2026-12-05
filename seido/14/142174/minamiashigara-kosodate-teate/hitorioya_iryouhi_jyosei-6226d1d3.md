@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minamiashigara.kanagawa.jp/kurashi/kosodate/teate/hitorioya_iryouhi_jyosei.html
 source: minamiashigara-kosodate-teate
 source_id: hitorioya_iryouhi_jyosei-6226d1d3
-source_updated: null
+source_updated: '2026-11-19'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 手当・補助（子育て）」を加工して作成
 content_sha256: 17ecf34ee5896a817b9115f5954d390d9fb933740c544296b9fdf240f35380d7

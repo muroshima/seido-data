@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minamiashigara.kanagawa.jp/kurashi/kosodate/teate/jidou_teate.html
 source: minamiashigara-kosodate-teate
 source_id: jidou_teate-a09c5edf
-source_updated: null
+source_updated: '2026-05-01'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 手当・補助（子育て）」を加工して作成
 content_sha256: a2ce08135833e7c318f78003a8ee341c51051c50a53b28c2d25e2bcf712132de

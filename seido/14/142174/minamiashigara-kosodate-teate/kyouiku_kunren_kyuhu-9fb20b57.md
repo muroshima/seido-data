@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minamiashigara.kanagawa.jp/kurashi/kosodate/teate/kyouiku_kunren_kyuhu.html
 source: minamiashigara-kosodate-teate
 source_id: kyouiku_kunren_kyuhu-9fb20b57
-source_updated: null
+source_updated: '2022-04-15'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 手当・補助（子育て）」を加工して作成
 content_sha256: 80af164262844a77e1322effc3745f223c973846d302ac3b7642e1b6d766d31d

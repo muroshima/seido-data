@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minamiashigara.kanagawa.jp/kurashi/kosodate/teate/hukushishikin_kashituke.html
 source: minamiashigara-kosodate-teate
 source_id: hukushishikin_kashituke-3a58ba75
-source_updated: null
+source_updated: '2026-01-16'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 手当・補助（子育て）」を加工して作成
 content_sha256: e4570b9de6e99473ad5598d7e30c30550ba1cffcbc28c65a8d4f2660933881c1

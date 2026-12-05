@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minamiashigara.kanagawa.jp/about/request.html
 source: minamiashigara-kosodate-teate
 source_id: request-b8fe7dc1
-source_updated: null
+source_updated: '2014-01-30'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 手当・補助（子育て）」を加工して作成
 content_sha256: ff36fea4c20851940d585d63054d6c545a85d0f499a00d5194441a525c014293

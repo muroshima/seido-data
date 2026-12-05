@@ -6,7 +6,7 @@ support: null
 url: https://tanocho.jp/life/detail.php?hdnKey=507
 source: tanocho-d7
 source_id: detail-bfc5fe85
-source_updated: null
+source_updated: '2025-06-12'
 license: 不明
 attribution: 田野町「田野町 妊婦のための支援給付」を加工して作成
 content_sha256: 42d4b282370b4c1b79480c500644354546fb7fab754ee4c9451c28645a17ea68

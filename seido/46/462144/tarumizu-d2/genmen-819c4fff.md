@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/shiminzei/kurashi/zeikin/genmen/genmen.html
 source: tarumizu-d2
 source_id: genmen-819c4fff
-source_updated: null
+source_updated: '2025-01-29'
 license: 不明
 attribution: 垂水市「垂水市 税制改正・減免・猶予」を加工して作成
 content_sha256: 4fc9898df041dc7f9248459f5a952f4a338264d9bc0dfefe4927d8e4dd6142d2

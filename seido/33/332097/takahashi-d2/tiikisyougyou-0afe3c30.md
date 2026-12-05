@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takahashi.lg.jp/soshiki/22/tiikisyougyou.html
 source: takahashi-d2
 source_id: tiikisyougyou-0afe3c30
-source_updated: null
+source_updated: '2026-10-22'
 license: 不明
 attribution: 高梁市「高梁市 融資・助成」を加工して作成
 content_sha256: 5148284427b088bb4ff60dc20b0a41ee9385d9514414325366c3580914f34e99

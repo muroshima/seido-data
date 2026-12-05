@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takahashi.lg.jp/soshiki/22/yuushiseido4240131.html
 source: takahashi-d2
 source_id: yuushiseido4240131-0fea074d
-source_updated: null
+source_updated: '2012-02-01'
 license: 不明
 attribution: 高梁市「高梁市 融資・助成」を加工して作成
 content_sha256: 3c904035b8b91757c332de7c72729f303deb9b82a2f4d3497759530a90c43471

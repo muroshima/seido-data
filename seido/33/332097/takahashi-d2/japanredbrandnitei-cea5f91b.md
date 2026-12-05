@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takahashi.lg.jp/soshiki/9/japanredbrandnitei.html
 source: takahashi-d2
 source_id: japanredbrandnitei-cea5f91b
-source_updated: null
+source_updated: '2023-10-17'
 license: 不明
 attribution: 高梁市「高梁市 融資・助成」を加工して作成
 content_sha256: 58e5a4295dc4e91d66b6b149ccbf810546d4835323bcd2dd68d9f6b7c28f0237

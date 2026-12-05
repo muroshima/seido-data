@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takahashi.lg.jp/soshiki/22/koyoukakuho-sien.html
 source: takahashi-d2
 source_id: koyoukakuho-sien-756616c1
-source_updated: null
+source_updated: '2026-04-02'
 license: 不明
 attribution: 高梁市「高梁市 融資・助成」を加工して作成
 content_sha256: 32d6e77fc5f032ff69e7981903212109d6d72ac88d14f84b7e67ebc7a36a8e48

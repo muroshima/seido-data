@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takahashi.lg.jp/soshiki/22/sougyosien.html
 source: takahashi-d2
 source_id: sougyosien-ffc861c0
-source_updated: null
+source_updated: '2026-07-31'
 license: 不明
 attribution: 高梁市「高梁市 融資・助成」を加工して作成
 content_sha256: 7f2adf07eef0b66b904ebfa086cb2ca017ede4a729a79eb1fc0ef958db77adad

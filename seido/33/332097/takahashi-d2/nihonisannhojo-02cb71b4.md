@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takahashi.lg.jp/soshiki/9/nihonisannhojo.html
 source: takahashi-d2
 source_id: nihonisannhojo-02cb71b4
-source_updated: null
+source_updated: '2023-10-17'
 license: 不明
 attribution: 高梁市「高梁市 融資・助成」を加工して作成
 content_sha256: a6b68f24ee7bd5f997ce8a66641b4aa0e8ab4c5c691108853729c74affe855a0

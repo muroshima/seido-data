@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takahashi.lg.jp/soshiki/22/sentansetsubidounyuukeikaku.html
 source: takahashi-d2
 source_id: sentansetsubidounyuukeikaku-800a44b6
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 高梁市「高梁市 融資・助成」を加工して作成
 content_sha256: 5861a805de9555a91d6abf27486d582f1942ecd86c000f44fb64abb68b168848

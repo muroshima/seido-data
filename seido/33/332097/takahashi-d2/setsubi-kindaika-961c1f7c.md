@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takahashi.lg.jp/soshiki/22/setsubi-kindaika.html
 source: takahashi-d2
 source_id: setsubi-kindaika-961c1f7c
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 高梁市「高梁市 融資・助成」を加工して作成
 content_sha256: bc8013bdbf6607895ca927b12fbf558e403e884bd179cbabad0f39577420248b

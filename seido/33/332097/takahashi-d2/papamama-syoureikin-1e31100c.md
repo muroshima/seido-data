@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takahashi.lg.jp/site/kosodate/papamama-syoureikin.html
 source: takahashi-d2
 source_id: papamama-syoureikin-1e31100c
-source_updated: null
+source_updated: '2025-06-11'
 license: 不明
 attribution: 高梁市「高梁市 融資・助成」を加工して作成
 content_sha256: c2b27f96f877e3d7501ea5c633921ddd8c858a40cd6b6bb9d56924fadd430309

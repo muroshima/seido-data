@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takahashi.lg.jp/soshiki/56/korona.html
 source: takahashi-d2
 source_id: korona-dbff268c
-source_updated: null
+source_updated: '2024-07-09'
 license: 不明
 attribution: 高梁市「高梁市 融資・助成」を加工して作成
 content_sha256: e1d57fce6b4e3e1c2c1941ac9b25671d4ced42ed4123e33e2ed180d270ec9d3f

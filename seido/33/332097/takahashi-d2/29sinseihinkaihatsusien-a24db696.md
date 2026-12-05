@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takahashi.lg.jp/soshiki/22/29sinseihinkaihatsusien.html
 source: takahashi-d2
 source_id: 29sinseihinkaihatsusien-a24db696
-source_updated: null
+source_updated: '2026-09-17'
 license: 不明
 attribution: 高梁市「高梁市 融資・助成」を加工して作成
 content_sha256: 40d7e93b0bda531fe13e428525cfb6e27c76ebd61f46c778792459495cac6ea6

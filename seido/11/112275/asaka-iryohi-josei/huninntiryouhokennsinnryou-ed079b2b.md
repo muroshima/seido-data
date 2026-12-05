@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 医療費助成」を加工して作成
 content_sha256: 2d2195863f221b016490db5b5c0f6afd4ce10f78b63de4da625f3831deee264d
-facts_sha256: 8e80ea180262f3695936b6be2bbbf0ef0b92ff9fa7c0a78feea080804fb44a9c
+facts_sha256: 2d2195863f221b016490db5b5c0f6afd4ce10f78b63de4da625f3831deee264d
 ---
 
 # 朝霞市早期不妊治療費助成事業
@@ -24,6 +24,10 @@ facts_sha256: 8e80ea180262f3695936b6be2bbbf0ef0b92ff9fa7c0a78feea080804fb44a9c
 ## 支援内容
 
 不妊治療費の上限10万円を助成
+
+## 期間
+
+年度ごとの予算で実施
 
 ## 問い合わせ
 

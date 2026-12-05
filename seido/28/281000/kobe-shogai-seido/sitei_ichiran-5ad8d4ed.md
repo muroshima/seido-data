@@ -10,7 +10,11 @@ source_updated: null
 license: 政府標準利用規約（第2.0版）準拠（CC BY 4.0互換）
 attribution: 神戸市「神戸市 障害者（児）が利用できる制度」を加工して作成
 content_sha256: fc135189a55101cc64df5ed2bc10571d02febef4e3e0334dac4d1bacc9ab9061
-facts_sha256: e842413c989dc2da8331e80521ef97d9f01cdd3ab588cb7e7d2d8f6419914ee8
+facts_sha256: fc135189a55101cc64df5ed2bc10571d02febef4e3e0334dac4d1bacc9ab9061
 ---
 
 # 指定自立支援医療機関一覧（育成医療・更生医療）
+
+## 利用方法
+
+各都道府県・政令市・中核市が指定した医療機関で受ける

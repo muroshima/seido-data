@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kanonji.kagawa.jp/soshiki/17/869.html
 source: kanonji-d1
 source_id: 869-fffde2fa
-source_updated: null
+source_updated: '2016-03-22'
 license: 不明
 attribution: 観音寺市「観音寺市 手当・助成金」を加工して作成
 content_sha256: 6140623c5d37ec36f03fa2bb98a4b1f0c97ede151640f52a63f9b7e7eb5ec6c3

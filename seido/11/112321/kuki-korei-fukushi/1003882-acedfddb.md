@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kuki.lg.jp/kenko/korei/koreishafukushi/1002197/1003882.html
 source: kuki-korei-fukushi
 source_id: 1003882-acedfddb
-source_updated: null
+source_updated: '2025-03-25'
 license: 無断複製・転用を禁止
 attribution: 久喜市「久喜市 高齢者福祉サービス」を加工して作成
 content_sha256: dccd2ae7b262cf575c2d9f14ef71ab6801bd028b0be63262ba8d0cd121e400c8

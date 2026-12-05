@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/kosodate/shotokunitigu.html
 source: fujisawa-kosodate-teate
 source_id: shotokunitigu-3085bbcf
-source_updated: null
+source_updated: '2026-04-13'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 手当・医療助成（子育て）」を加工して作成
 content_sha256: 6feedc72cd441412f0e9e9947681d351b4bfb53a3f84831d6bbf4619e29a50dd

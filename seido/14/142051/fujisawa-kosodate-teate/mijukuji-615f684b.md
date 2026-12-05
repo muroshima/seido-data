@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/kosodate/kenko/kosodate/teate/mijukuji.html
 source: fujisawa-kosodate-teate
 source_id: mijukuji-615f684b
-source_updated: null
+source_updated: '2026-11-06'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 手当・医療助成（子育て）」を加工して作成
 content_sha256: 09cfaf5beffe24fbc3008cbe57fac80b93fa8ee1fa0172d32a4771bbb03f5d31

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/kodomo-se/guide-kettei.html
 source: fujisawa-kosodate-teate
 source_id: guide-kettei-1d0cb1f3
-source_updated: null
+source_updated: '2026-02-06'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 手当・医療助成（子育て）」を加工して作成
 content_sha256: 9975e93989468824421c25e2b0860b0dd199f2a6ac1d22f91ef0e94a65a8bf12

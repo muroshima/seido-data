@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/kodomo-se/kosodate-guide2027-bosyu.html
 source: fujisawa-kosodate-teate
 source_id: kosodate-guide2027-bosyu-501bca75
-source_updated: null
+source_updated: '2026-06-26'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 手当・医療助成（子育て）」を加工して作成
 content_sha256: 33795b8b05b9f76f8efb20af3c7a75127af51a7eb9e9f46598982114b5e75e18

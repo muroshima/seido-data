@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/kosodate/shise/ouen.html
 source: fujisawa-kosodate-teate
 source_id: ouen-1a3a5f30
-source_updated: null
+source_updated: '2026-10-23'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 手当・医療助成（子育て）」を加工して作成
 content_sha256: 427acf746ea650cea1daae21a4c9678b22e3c0592c5517ea5715a5194baa1354

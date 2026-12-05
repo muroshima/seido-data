@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/shougai/volunteer.html
 source: ashiya-shogai-fukushi
 source_id: volunteer-dde2344b
-source_updated: null
+source_updated: '2016-12-05'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 障がい者福祉」を加工して作成
 content_sha256: 6c7826cdf51a77f97d1df711e21835355ea2e5e7d91d02fb8f1ab97939bdb9f5

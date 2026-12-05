@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/shougai/sabetukaisyou/yasasiiomiseshoukai.html
 source: ashiya-shogai-fukushi
 source_id: yasasiiomiseshoukai-8d70d95f
-source_updated: null
+source_updated: '2026-09-17'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 障がい者福祉」を加工して作成
 content_sha256: 5269593b039ca5b9f917a28e75c33754b20bdaac1ebe86a8e513585265fb8e0e

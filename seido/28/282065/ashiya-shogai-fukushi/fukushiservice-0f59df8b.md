@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/shougai/jigyousyo/fukushiservice.html
 source: ashiya-shogai-fukushi
 source_id: fukushiservice-0f59df8b
-source_updated: null
+source_updated: '2024-11-11'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 障がい者福祉」を加工して作成
 content_sha256: 107d236ceda10fba4d31fb4bb8a67e6de54d60b7a2ba6d6a754f873d53d77322

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/shougai/shuurou.html
 source: ashiya-shogai-fukushi
 source_id: shuurou-e935ac44
-source_updated: null
+source_updated: '2024-06-17'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 障がい者福祉」を加工して作成
 content_sha256: fadcaa5b4244687202038d709bf254ae60426e6fe4147ee243a5710cad2cb955

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/shougai/syuwagengokokusaiday.html
 source: ashiya-shogai-fukushi
 source_id: syuwagengokokusaiday-ef2ba690
-source_updated: null
+source_updated: '2026-10-15'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 障がい者福祉」を加工して作成
 content_sha256: bcd774ffce29abdc89f4464ebe92147686c7fb26d1563f2fd4fe32e65a24620b

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/shougai/sabetukaisyou/gouritekihairyojyosei.html
 source: ashiya-shogai-fukushi
 source_id: gouritekihairyojyosei-940b3f22
-source_updated: null
+source_updated: '2024-10-24'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 障がい者福祉」を加工して作成
 content_sha256: 23c4b9198319d28fb010cfb41e1b68c03feca1f9efa37b46931a23d3343ad63b

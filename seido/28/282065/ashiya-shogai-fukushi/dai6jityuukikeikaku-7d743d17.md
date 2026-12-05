@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/shougai/keikaku/dai6jityuukikeikaku.html
 source: ashiya-shogai-fukushi
 source_id: dai6jityuukikeikaku-7d743d17
-source_updated: null
+source_updated: '2021-07-05'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 障がい者福祉」を加工して作成
 content_sha256: e3200af0543c21cf2f13322564dd76654b2f3c5be88f94fb09cd2c471f539784

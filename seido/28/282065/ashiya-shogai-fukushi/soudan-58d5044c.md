@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/shougai/soudan.html
 source: ashiya-shogai-fukushi
 source_id: soudan-58d5044c
-source_updated: null
+source_updated: '2026-09-01'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 障がい者福祉」を加工して作成
 content_sha256: 2cbbb8cbffa233921e214506e93ff35befff8038478b1fed9bf1b3beee7ea068

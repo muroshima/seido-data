@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/shougai/siminn/seinennkoukenn.html
 source: ashiya-shogai-fukushi
 source_id: seinennkoukenn-a1ab93a0
-source_updated: null
+source_updated: '2026-11-16'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 障がい者福祉」を加工して作成
 content_sha256: bdcb824291e099f2657a6d82abaee7dce7ea6993cfb6dd2f17491498473efa75

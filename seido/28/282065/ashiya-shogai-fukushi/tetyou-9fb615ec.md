@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/shougai/tetyou.html
 source: ashiya-shogai-fukushi
 source_id: tetyou-9fb615ec
-source_updated: null
+source_updated: '2020-05-02'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 障がい者福祉」を加工して作成
 content_sha256: d9239f4854d5632372c3109d00c453f84ab570020bedb53b0460769b516f67c4

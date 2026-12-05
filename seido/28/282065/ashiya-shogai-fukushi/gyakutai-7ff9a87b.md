@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/shougai/gyakutai/gyakutai.html
 source: ashiya-shogai-fukushi
 source_id: gyakutai-7ff9a87b
-source_updated: null
+source_updated: '2022-01-29'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 障がい者福祉」を加工して作成
 content_sha256: 8d4b7c365330432896f886b40674ea41a2610720f379da85961e47d10e2681d9

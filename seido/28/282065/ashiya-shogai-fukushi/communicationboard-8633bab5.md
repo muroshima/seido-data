@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/shougai/communicationboard.html
 source: ashiya-shogai-fukushi
 source_id: communicationboard-8633bab5
-source_updated: null
+source_updated: '2022-12-07'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 障がい者福祉」を加工して作成
 content_sha256: c85e5afe9e9c1385aaadd17b2e8c7eb929e555b1c24de5a59ee77657519f87ab

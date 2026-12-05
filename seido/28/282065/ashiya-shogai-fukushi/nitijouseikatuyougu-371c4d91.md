@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/shougai/jigyousyo/nitijouseikatuyougu.html
 source: ashiya-shogai-fukushi
 source_id: nitijouseikatuyougu-371c4d91
-source_updated: null
+source_updated: '2023-10-18'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 障がい者福祉」を加工して作成
 content_sha256: fedaec305e7a32160e69c6c78241910780e4527dc0ce5d02cd13dd68e9390e74

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/shougai/jigyousyo/hosougu.html
 source: ashiya-shogai-fukushi
 source_id: hosougu-5fe27b88
-source_updated: null
+source_updated: '2024-03-04'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 障がい者福祉」を加工して作成
 content_sha256: bd1ae625f4c50e6502d71491ed21fb68cb070f6c673b61b7c7cdd3cc478ef7ac

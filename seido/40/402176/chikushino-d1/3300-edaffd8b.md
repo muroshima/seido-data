@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chikushino.fukuoka.jp/soshiki/14/3300.html
 source: chikushino-d1
 source_id: 3300-edaffd8b
-source_updated: null
+source_updated: '2025-10-01'
 license: 不明
 attribution: 筑紫野市「筑紫野市 手当・医療費助成・給付金」を加工して作成
 content_sha256: d165ddb4705439ebcb0656f8b947cde6b26440cec73231853e530e02aac39982

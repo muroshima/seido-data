@@ -6,7 +6,7 @@ support: null
 url: https://www.city.joetsu.niigata.jp/soshiki/kokuho-nenkin/tokuteisippei.html
 source: joetsu-d1
 source_id: tokuteisippei-60555e0a
-source_updated: null
+source_updated: '2024-12-02'
 license: 不明
 attribution: 上越市「上越市 医療費助成」を加工して作成
 content_sha256: 52927a865bb926af05129944b0a8d4e229dcc2c330e511e1521495665b47e33f

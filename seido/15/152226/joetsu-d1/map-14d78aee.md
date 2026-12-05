@@ -6,7 +6,7 @@ support: null
 url: https://www.city.joetsu.niigata.jp/soshiki/koho/map.html
 source: joetsu-d1
 source_id: map-14d78aee
-source_updated: null
+source_updated: '2024-03-16'
 license: 不明
 attribution: 上越市「上越市 医療費助成」を加工して作成
 content_sha256: 5247c9fb081f4d4126bdfe1c52143bcbb637dd532f2345d09b800c17947165d5

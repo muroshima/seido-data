@@ -6,7 +6,7 @@ support: null
 url: https://www.city.joetsu.niigata.jp/soshiki/kokuho-nenkin/q-a-hoken1.html
 source: joetsu-d1
 source_id: q-a-hoken1-b7f0d785
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 上越市「上越市 医療費助成」を加工して作成
 content_sha256: 65640adc5edfb36a3d9c34f680bbacd53810ed43ee6031ccd748c36235d9d35a

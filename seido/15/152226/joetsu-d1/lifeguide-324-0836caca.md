@@ -6,7 +6,7 @@ support: null
 url: https://www.city.joetsu.niigata.jp/soshiki/kodomo/lifeguide-324.html
 source: joetsu-d1
 source_id: lifeguide-324-0836caca
-source_updated: null
+source_updated: '2026-01-15'
 license: 不明
 attribution: 上越市「上越市 医療費助成」を加工して作成
 content_sha256: ba7bee1d475790833cbde97ba8618c477b995d93b84c68806f176fe70990c1b6

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.joetsu.niigata.jp/soshiki/kokuho-nenkin/lifeguide-164.html
 source: joetsu-d1
 source_id: lifeguide-164-9fe2eb0a
-source_updated: null
+source_updated: '2026-08-01'
 license: 不明
 attribution: 上越市「上越市 医療費助成」を加工して作成
 content_sha256: d266cc886704261158ad8fd0f9d02d20f9575b6ea23a045b4da8404c3124b40a

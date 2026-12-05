@@ -6,7 +6,7 @@ support: null
 url: https://www.city.joetsu.niigata.jp/site/userguide/exclusion.html
 source: joetsu-d1
 source_id: exclusion-d7d94e2b
-source_updated: null
+source_updated: '2011-02-01'
 license: 不明
 attribution: 上越市「上越市 医療費助成」を加工して作成
 content_sha256: ef995984abb89efb49ce3ff4387796e480d3179bccef082aeb9b226ae14f95d7

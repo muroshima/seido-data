@@ -6,7 +6,7 @@ support: null
 url: https://www.city.joetsu.niigata.jp/soshiki/kodomo/youikuiryou.html
 source: joetsu-d1
 source_id: youikuiryou-271a835b
-source_updated: null
+source_updated: '2024-12-09'
 license: 不明
 attribution: 上越市「上越市 医療費助成」を加工して作成
 content_sha256: c1be03c8bdf560ffec3b1d28896d9e6aba744b50de53180fd50fe2c30af26926

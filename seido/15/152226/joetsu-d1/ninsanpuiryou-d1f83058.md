@@ -6,7 +6,7 @@ support: null
 url: https://www.city.joetsu.niigata.jp/soshiki/kodomo/ninsanpuiryou.html
 source: joetsu-d1
 source_id: ninsanpuiryou-d1f83058
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 上越市「上越市 医療費助成」を加工して作成
 content_sha256: 290f81054c8c375a3bd5db04066ee3dee7a2bb89fabbb8a0c961988d6efbbdaf

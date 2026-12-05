@@ -6,7 +6,7 @@ support: null
 url: https://www.city.joetsu.niigata.jp/site/userguide/sitemap.html
 source: joetsu-d1
 source_id: sitemap-4293bec3
-source_updated: null
+source_updated: '2024-08-06'
 license: 不明
 attribution: 上越市「上越市 医療費助成」を加工して作成
 content_sha256: 88dcef639667b75fc50d6989bba6e6fd4d4a79cf4e32dcca5baa774ea3351abc

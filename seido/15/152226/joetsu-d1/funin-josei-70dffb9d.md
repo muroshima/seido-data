@@ -6,7 +6,7 @@ support: null
 url: https://www.city.joetsu.niigata.jp/soshiki/kodomo/funin-josei.html
 source: joetsu-d1
 source_id: funin-josei-70dffb9d
-source_updated: null
+source_updated: '2025-04-03'
 license: 不明
 attribution: 上越市「上越市 医療費助成」を加工して作成
 content_sha256: b0acc9545e5a45445c902ca838222f2d9672a81125ea7a0a8aa549cba106bb17

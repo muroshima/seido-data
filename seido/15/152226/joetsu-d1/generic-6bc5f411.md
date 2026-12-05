@@ -6,7 +6,7 @@ support: null
 url: https://www.city.joetsu.niigata.jp/soshiki/kokuho-nenkin/generic.html
 source: joetsu-d1
 source_id: generic-6bc5f411
-source_updated: null
+source_updated: '2024-12-02'
 license: 不明
 attribution: 上越市「上越市 医療費助成」を加工して作成
 content_sha256: 929774c9a54953df366686ac513d8f73453b8f312e49e56c02df170aade429c8

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.joetsu.niigata.jp/soshiki/kenkou/nanbyou.html
 source: joetsu-d1
 source_id: nanbyou-cd381992
-source_updated: null
+source_updated: '2025-05-26'
 license: 不明
 attribution: 上越市「上越市 医療費助成」を加工して作成
 content_sha256: f2dd6c67f775074d0b2fe3fd36adefa5f22e125b0f6f95d38b1c4b62714d6011

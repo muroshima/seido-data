@@ -6,7 +6,7 @@ support: null
 url: https://www.city.joetsu.niigata.jp/soshiki/kenkou/kenkoudukuri-gannchiryou-hoseigu.html
 source: joetsu-d1
 source_id: kenkoudukuri-gannchiryou-hoseigu-53036a2c
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 上越市「上越市 医療費助成」を加工して作成
 content_sha256: 50d2655ce7e1dfbe8de0a9cf7b35cffebb4c34a69a3e3369ebb7504935856efd

@@ -6,7 +6,7 @@ support: null
 url: https://www.shibetsutown.jp/business/?content=366
 source: shibetsutown-d2
 source_id: business-96f8bb90
-source_updated: null
+source_updated: '2026-03-03'
 license: 不明
 attribution: 標津町「標津町 事業者向け補助・助成」を加工して作成
 content_sha256: f43cebc48eea7eaeb9bf7e6abc782a488a696468f1f62c79e5480552587a8e57

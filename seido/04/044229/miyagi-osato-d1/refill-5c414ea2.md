@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miyagi-osato.lg.jp/soshiki/chomin/refill.html
 source: miyagi-osato-d1
 source_id: refill-5c414ea2
-source_updated: null
+source_updated: '2023-08-01'
 license: 不明
 attribution: 大郷町「大郷町 医療費助成」を加工して作成
 content_sha256: b2e6ec49e0ee5d97ed9f629c018e2317fab8efe39bcf1691008b67e2103bafb0

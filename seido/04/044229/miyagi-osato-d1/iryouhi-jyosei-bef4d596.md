@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miyagi-osato.lg.jp/soshiki/chomin/iryouhi-jyosei.html
 source: miyagi-osato-d1
 source_id: iryouhi-jyosei-bef4d596
-source_updated: null
+source_updated: '2019-10-01'
 license: 不明
 attribution: 大郷町「大郷町 医療費助成」を加工して作成
 content_sha256: 40ddcfbe8eaa7d543dc418944b14ecc48f13409fc2fa4eb6e525d9cd7b44d0a8

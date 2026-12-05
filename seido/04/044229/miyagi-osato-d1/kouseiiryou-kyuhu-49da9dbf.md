@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miyagi-osato.lg.jp/soshiki/hoken/kouseiiryou-kyuhu.html
 source: miyagi-osato-d1
 source_id: kouseiiryou-kyuhu-49da9dbf
-source_updated: null
+source_updated: '2015-12-11'
 license: 不明
 attribution: 大郷町「大郷町 医療費助成」を加工して作成
 content_sha256: a375be48e37d4f8165b95a991a27f45672f5dd19a7dd9c26bb20b4b2c4eb7985

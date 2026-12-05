@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miyagi-osato.lg.jp/soshiki/chomin/kokuho-kenshinjoseikin-index.html
 source: miyagi-osato-d1
 source_id: kokuho-kenshinjoseikin-index-3c56378a
-source_updated: null
+source_updated: '2024-12-02'
 license: 不明
 attribution: 大郷町「大郷町 医療費助成」を加工して作成
 content_sha256: 7e10c2e5c53f4f811d27c053c888ab29814ac61b249ce539060c62a7623d6a7f

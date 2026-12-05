@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miyagi-osato.lg.jp/soshiki/hoken/seishin-iryouzyosei.html
 source: miyagi-osato-d1
 source_id: seishin-iryouzyosei-d9cbdb28
-source_updated: null
+source_updated: '2025-03-03'
 license: 不明
 attribution: 大郷町「大郷町 医療費助成」を加工して作成
 content_sha256: 00dc43ab499cc68c8a48019ae436b7077bdde8ea4ecfca59fa43667b87aedd9a

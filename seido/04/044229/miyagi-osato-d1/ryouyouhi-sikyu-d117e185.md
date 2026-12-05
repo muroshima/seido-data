@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miyagi-osato.lg.jp/soshiki/chomin/ryouyouhi-sikyu.html
 source: miyagi-osato-d1
 source_id: ryouyouhi-sikyu-d117e185
-source_updated: null
+source_updated: '2015-12-11'
 license: 不明
 attribution: 大郷町「大郷町 医療費助成」を加工して作成
 content_sha256: c367aa9342c0ce428fbc2c7aec3224fda72869e73b13eb6cd2ebc8749e44f04b

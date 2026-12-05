@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miyagi-osato.lg.jp/soshiki/chomin/iryouhi-genmen.html
 source: miyagi-osato-d1
 source_id: iryouhi-genmen-b9263745
-source_updated: null
+source_updated: '2016-04-01'
 license: 不明
 attribution: 大郷町「大郷町 医療費助成」を加工して作成
 content_sha256: 5f9ceac8aa5e290eb794bd7220211a0496ab854ac56e4da9e6a7f0ee5aed45ef

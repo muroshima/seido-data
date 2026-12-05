@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miyagi-osato.lg.jp/soshiki/chomin/kougakuryouyouhi-sikyu.html
 source: miyagi-osato-d1
 source_id: kougakuryouyouhi-sikyu-b145aeb7
-source_updated: null
+source_updated: '2021-08-12'
 license: 不明
 attribution: 大郷町「大郷町 医療費助成」を加工して作成
 content_sha256: 9f34c68113709e4e8cba162d0d0c7d73e36b12748525fe74b29724858bc2bbd4

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.wadomari.lg.jp/tyoumin/kurashi/kosodate/teate/tokubetsujido.html
 source: wadomari-d1
 source_id: tokubetsujido-7132ff6d
-source_updated: null
+source_updated: '2025-10-30'
 license: 不明
 attribution: 和泊町「和泊町 手当・助成」を加工して作成
 content_sha256: b0653cd5f38e1e67cde3e5f70cc53586b04b03caed10665262558ece1cdbdb2d

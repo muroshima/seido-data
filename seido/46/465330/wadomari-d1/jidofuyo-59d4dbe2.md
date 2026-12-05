@@ -6,7 +6,7 @@ support: null
 url: https://www.town.wadomari.lg.jp/tyoumin/kurashi/kosodate/teate/jidofuyo.html
 source: wadomari-d1
 source_id: jidofuyo-59d4dbe2
-source_updated: null
+source_updated: '2025-10-30'
 license: 不明
 attribution: 和泊町「和泊町 手当・助成」を加工して作成
 content_sha256: bfaec03d5baba3d200c2401f7ce8b38010e1d440743758f6847bd8e91783ab33

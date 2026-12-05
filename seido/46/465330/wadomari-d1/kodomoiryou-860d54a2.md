@@ -6,7 +6,7 @@ support: null
 url: https://www.town.wadomari.lg.jp/kodomo/kodomoiryou.html
 source: wadomari-d1
 source_id: kodomoiryou-860d54a2
-source_updated: null
+source_updated: '2025-12-10'
 license: 不明
 attribution: 和泊町「和泊町 手当・助成」を加工して作成
 content_sha256: 2fc55fa876ec989992eb4bd7283deab9c2561c8e28059c30182d40b2e1f4f541

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.wadomari.lg.jp/tyoumin/kurashi/kosodate/teate/togaijushin.html
 source: wadomari-d1
 source_id: togaijushin-988ce65c
-source_updated: null
+source_updated: '2025-10-22'
 license: 不明
 attribution: 和泊町「和泊町 手当・助成」を加工して作成
 content_sha256: a432cb00c370ced60919924561e2b632dd0ce8cf155d7c78dd2542e27c30e973

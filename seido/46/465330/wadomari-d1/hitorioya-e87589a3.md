@@ -6,7 +6,7 @@ support: null
 url: https://www.town.wadomari.lg.jp/tyoumin/kurashi/kosodate/teate/hitorioya.html
 source: wadomari-d1
 source_id: hitorioya-e87589a3
-source_updated: null
+source_updated: '2025-10-30'
 license: 不明
 attribution: 和泊町「和泊町 手当・助成」を加工して作成
 content_sha256: a229317f864c8d2047f81f7c433a5999545612138661d1467bfc4f321d6ba68a

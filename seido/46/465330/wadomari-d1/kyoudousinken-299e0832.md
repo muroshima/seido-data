@@ -6,7 +6,7 @@ support: null
 url: https://www.town.wadomari.lg.jp/kodomo/kyoudousinken.html
 source: wadomari-d1
 source_id: kyoudousinken-299e0832
-source_updated: null
+source_updated: '2026-03-18'
 license: 不明
 attribution: 和泊町「和泊町 手当・助成」を加工して作成
 content_sha256: 6a67a9bc154c415950249f30d0f8d6a02eaa44e68ac247acf31744ec528fba60

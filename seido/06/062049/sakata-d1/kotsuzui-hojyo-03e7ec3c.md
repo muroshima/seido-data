@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sakata.lg.jp/kenko/iryo/hojyo/kotsuzui-hojyo.html
 source: sakata-d1
 source_id: kotsuzui-hojyo-03e7ec3c
-source_updated: null
+source_updated: '2016-10-01'
 license: 不明
 attribution: 酒田市「酒田市 補助・助成制度」を加工して作成
 content_sha256: ac8bab5495b7f5c2e71f407ac388d3b689d3813c7908791c6608dbfd38406426

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sakata.lg.jp/kenko/iryo/hojyo/muryoteigakusinnryo.html
 source: sakata-d1
 source_id: muryoteigakusinnryo-a2f75eba
-source_updated: null
+source_updated: '2022-03-15'
 license: 不明
 attribution: 酒田市「酒田市 補助・助成制度」を加工して作成
 content_sha256: 89b433e071dc061ff19e19fa1a3d74366501dfa971e3e6c7dbc1dc3808c9be2f

@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.tarama.okinawa.jp/kurashi/kosodate/sanhujinka_junkai/
 source: tarama-d1
 source_id: sanhujinka_junkai-cb1ee53b
-source_updated: null
+source_updated: '2021-02-17'
 license: 不明
 attribution: 多良間村「多良間村 子育て 産婦人科巡回制度や児童手当などの子育てに関する情報。」を加工して作成
 content_sha256: 0a26941f4fc87c7ecf477b71d12df177773f67af35d3af130a86ac00a9f94b1b

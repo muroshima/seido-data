@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.yahiko.niigata.jp/news/detail.html?content=1089
 source: yahiko-d2
 source_id: detail-4a61c217
-source_updated: null
+source_updated: '2025-09-25'
 license: 不明
 attribution: 弥彦村「弥彦村 支援・手当」を加工して作成
 content_sha256: 360f723e231f6e323b7d718cb249a2da8c4fab47ce939a577e91f1962dcc6a13

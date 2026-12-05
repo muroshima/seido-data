@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.yahiko.niigata.jp/education/?content=821
 source: yahiko-d2
 source_id: education-9967e10d
-source_updated: null
+source_updated: '2026-02-20'
 license: 不明
 attribution: 弥彦村「弥彦村 支援・手当」を加工して作成
 content_sha256: fcedb881e3c1febca1c955274c7e99dfe91f6ab898122003206c40f89dc4d9a9

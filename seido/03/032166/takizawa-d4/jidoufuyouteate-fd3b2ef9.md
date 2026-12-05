@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takizawa.iwate.jp/kurashi/fukushi/jidou-boshifukushi/jidoufuyouteate
 source: takizawa-d4
 source_id: jidoufuyouteate-fd3b2ef9
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 滝沢市「滝沢市 児童扶養手当」を加工して作成
 content_sha256: 272fc40c8df0c383b95ccf3119d4e63b32a2317218a6c0dde836fd35e0edc7db

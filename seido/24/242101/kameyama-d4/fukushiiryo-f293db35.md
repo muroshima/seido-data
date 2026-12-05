@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kameyama.mie.jp/docs/2014112302561/fukushiiryo.html
 source: kameyama-d4
 source_id: fukushiiryo-f293db35
-source_updated: null
+source_updated: '2026-09-02'
 license: 不明
 attribution: 亀山市「亀山市 福祉医療費の助成制度」を加工して作成
 content_sha256: 367bb7c35a5b5ef1735424ffeaf7e08b6547821d57dadad67bd832178a669713

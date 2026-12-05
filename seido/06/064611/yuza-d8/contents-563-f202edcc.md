@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yuza.yamagata.jp/archive/contents-563
 source: yuza-d8
 source_id: contents-563-f202edcc
-source_updated: null
+source_updated: '2024-01-12'
 license: 不明
 attribution: 遊佐町「遊佐町 遊佐町妊活応援金給付事業」を加工して作成
 content_sha256: 6325c4cde4a55ad3bb223c60c047bd6b1a960f2be0839a16285ddc3eb5bbd28b

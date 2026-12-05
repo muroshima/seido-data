@@ -6,7 +6,7 @@ support: null
 url: https://www.town.mikawa.yamagata.jp/child/teate/ansinkosodate.html
 source: mikawa-d1
 source_id: ansinkosodate-39f89c33
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 三川町「三川町 手当・助成を受けるの画像 手当・助成を受ける」を加工して作成
 content_sha256: fdca292b5249335535ae36c83a7e4c507d6014881cdbc68be46192823aca1ba0

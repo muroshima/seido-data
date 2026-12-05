@@ -6,7 +6,7 @@ support: null
 url: https://www.town.mikawa.yamagata.jp/child/teate/ninkagai-yamagata.html
 source: mikawa-d1
 source_id: ninkagai-yamagata-61960236
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 三川町「三川町 手当・助成を受けるの画像 手当・助成を受ける」を加工して作成
 content_sha256: 2559213bbea8630347ed03e76a46d3020ca1530cc82c0f8c8c6a036e138b9ff5

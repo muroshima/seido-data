@@ -6,7 +6,7 @@ support: null
 url: https://www.town.mikawa.yamagata.jp/child/teate/musyouka-shinsei.html
 source: mikawa-d1
 source_id: musyouka-shinsei-f777511d
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 三川町「三川町 手当・助成を受けるの画像 手当・助成を受ける」を加工して作成
 content_sha256: cd4e170ca24d1b242376619baeb51424938cac0c95de04af3d5e2ca5170284b6

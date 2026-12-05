@@ -6,7 +6,7 @@ support: null
 url: https://www.town.mikawa.yamagata.jp/child/teate/iryou.html
 source: mikawa-d1
 source_id: iryou-9786fbfb
-source_updated: null
+source_updated: '2023-05-10'
 license: 不明
 attribution: 三川町「三川町 手当・助成を受けるの画像 手当・助成を受ける」を加工して作成
 content_sha256: 7e0d8563b22c869f90dbf34ca8b5033ca634a851a1cdc88f1156d15e7e7fdcfd

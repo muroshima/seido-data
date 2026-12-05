@@ -6,7 +6,7 @@ support: null
 url: https://www.town.mikawa.yamagata.jp/child/teate/fuyou-teate.html
 source: mikawa-d1
 source_id: fuyou-teate-53083b6f
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 三川町「三川町 手当・助成を受けるの画像 手当・助成を受ける」を加工して作成
 content_sha256: 33970b28c34d5ba24533151df3170b8f655e17e315dbe45531b4def5a6dc441e

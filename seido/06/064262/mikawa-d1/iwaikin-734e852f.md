@@ -6,7 +6,7 @@ support: null
 url: https://www.town.mikawa.yamagata.jp/child/teate/iwaikin.html
 source: mikawa-d1
 source_id: iwaikin-734e852f
-source_updated: null
+source_updated: '2022-04-01'
 license: 不明
 attribution: 三川町「三川町 手当・助成を受けるの画像 手当・助成を受ける」を加工して作成
 content_sha256: 090c53dba42746b26b971e458033013d39a3f331b617f8cb18627a6f3ec93611

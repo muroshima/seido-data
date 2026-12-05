@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/kodomomirai/yojikyoiku/shien/r4_needs_chosa.html
 source: chiba-city-kosodate-josei
 source_id: r4_needs_chosa-906e2cca
-source_updated: null
+source_updated: '2025-12-08'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 子育てへの助成」を加工して作成
 content_sha256: 99dd8a5ad624bee26b496879d742fa9742ddffa522b82a6cf2a6501aedf8dde8

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/hokenfukushi/kenkofukushi/shien/zensoku.html
 source: chiba-city-kosodate-josei
 source_id: zensoku-7dd28751
-source_updated: null
+source_updated: '2026-11-10'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 子育てへの助成」を加工して作成
 content_sha256: a63ca104b81dcf2ccfa7a1d3673d67bdff5142af8293e49c61e67f3347907da6

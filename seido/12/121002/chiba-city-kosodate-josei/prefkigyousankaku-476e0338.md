@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/kodomomirai/kodomomirai/kikaku/prefkigyousankaku.html
 source: chiba-city-kosodate-josei
 source_id: prefkigyousankaku-476e0338
-source_updated: null
+source_updated: '2025-07-14'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 子育てへの助成」を加工して作成
 content_sha256: 921d120530784ec813232c9c19199f49f7f463791f81d311ab73eda6e0c84db2

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/kodomomirai/yojikyoiku/shien/shinseido_jigyoukeikaku.html
 source: chiba-city-kosodate-josei
 source_id: shinseido_jigyoukeikaku-b3e8d6dd
-source_updated: null
+source_updated: '2025-12-08'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 子育てへの助成」を加工して作成
 content_sha256: 71208debb4d6e167806a2898bc3cb2e7bb5fd716dc3d7c4964550bd261190371

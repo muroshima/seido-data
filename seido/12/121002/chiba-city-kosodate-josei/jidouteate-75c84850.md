@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/kodomomirai/kodomomirai/kateishien/jidouteate.html
 source: chiba-city-kosodate-josei
 source_id: jidouteate-75c84850
-source_updated: null
+source_updated: '2026-07-16'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 子育てへの助成」を加工して作成
 content_sha256: c7497911a1889c6182953e9085801a093a1baf5bf32db2845887e74da1eba1c1

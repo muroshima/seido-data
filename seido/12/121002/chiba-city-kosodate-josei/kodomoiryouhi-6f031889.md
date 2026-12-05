@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/kodomomirai/kodomomirai/kateishien/kodomoiryouhi.html
 source: chiba-city-kosodate-josei
 source_id: kodomoiryouhi-6f031889
-source_updated: null
+source_updated: '2026-07-24'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 子育てへの助成」を加工して作成
 content_sha256: 50fd82ba8981dca28b8c6f07449fa714066d5adefb43c877f4eab30ba6c8ebd4

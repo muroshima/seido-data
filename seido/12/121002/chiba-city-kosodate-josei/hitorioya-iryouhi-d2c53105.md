@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/kodomomirai/kodomomirai/kateishien/hitorioya-iryouhi.html
 source: chiba-city-kosodate-josei
 source_id: hitorioya-iryouhi-d2c53105
-source_updated: null
+source_updated: '2024-12-11'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 子育てへの助成」を加工して作成
 content_sha256: 7b84d6d141d57f91d49a773442cf0bd9aa41ba1a7d999f8f4d1f3f3b96cc2ced

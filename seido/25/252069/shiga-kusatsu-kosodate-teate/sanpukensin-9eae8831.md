@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kusatsu.shiga.jp/kosodate/teatejosei/jyosei/sanpukensin.html
 source: shiga-kusatsu-kosodate-teate
 source_id: sanpukensin-9eae8831
-source_updated: null
+source_updated: '2024-04-03'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 手当・助成（子育て）」を加工して作成
 content_sha256: 5489816a8db2a12a897e0f434da05f426688efd171e803e15e751440e51206bd

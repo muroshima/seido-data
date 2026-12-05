@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kusatsu.shiga.jp/kosodate/teatejosei/yoikuhikakuhosuishin.html
 source: shiga-kusatsu-kosodate-teate
 source_id: yoikuhikakuhosuishin-29f2e284
-source_updated: null
+source_updated: '2026-07-01'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 手当・助成（子育て）」を加工して作成
 content_sha256: 77643d217bd19962d063f07a1a03a966f4bcd692f8966019876c362206c20a6f

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kusatsu.shiga.jp/fukushikenko/hoken/yobosesshu/fushinjosei.html
 source: shiga-kusatsu-kosodate-teate
 source_id: fushinjosei-1df7bf18
-source_updated: null
+source_updated: '2026-04-17'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 手当・助成（子育て）」を加工して作成
 content_sha256: 9c764cac451dee6c0ecd21e020b2b4e5afc40100ea1763b73f2b6a1d1bb622bb

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kusatsu.shiga.jp/kosodate/teatejosei/mijukuji.html
 source: shiga-kusatsu-kosodate-teate
 source_id: mijukuji-885c6c41
-source_updated: null
+source_updated: '2026-06-19'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 手当・助成（子育て）」を加工して作成
 content_sha256: a2f9842405c1e03188f914e5d067b7ab84fa0132897ebf6c113fbe92a86e88cf

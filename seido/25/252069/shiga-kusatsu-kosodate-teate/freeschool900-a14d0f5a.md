@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kusatsu.shiga.jp/kosodate/teatejosei/freeschool900.html
 source: shiga-kusatsu-kosodate-teate
 source_id: freeschool900-a14d0f5a
-source_updated: null
+source_updated: '2026-11-11'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 手当・助成（子育て）」を加工して作成
 content_sha256: 097e78152531fdea50d8ddd73dc60a643103d646c0abe92fc37d6a7dfa6a96f8

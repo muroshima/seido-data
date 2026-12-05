@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kusatsu.shiga.jp/kosodate/teatejosei/hitorioya.html
 source: shiga-kusatsu-kosodate-teate
 source_id: hitorioya-dbae122d
-source_updated: null
+source_updated: '2026-12-01'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 手当・助成（子育て）」を加工して作成
 content_sha256: 59b9bc41158de52f043bce62a1ace1dfb02cba8888af12ff85759a86279e8927

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kusatsu.shiga.jp/kosodate/teatejosei/onestop.html
 source: shiga-kusatsu-kosodate-teate
 source_id: onestop-b781455f
-source_updated: null
+source_updated: '2024-05-30'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 手当・助成（子育て）」を加工して作成
 content_sha256: a2044645a7a60950db7d89756816c2b90324583b2cc00e1a24409396223f7cd2

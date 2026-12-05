@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kusatsu.shiga.jp/kosodate/teatejosei/syouman.html
 source: shiga-kusatsu-kosodate-teate
 source_id: syouman-ff37bc2c
-source_updated: null
+source_updated: '2026-10-29'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 手当・助成（子育て）」を加工して作成
 content_sha256: 09772bd71535dff31038be3ac36f08afa5492bd23dbc70e6831796ffcbcbbd3f

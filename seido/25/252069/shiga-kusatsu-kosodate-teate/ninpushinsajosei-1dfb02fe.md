@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kusatsu.shiga.jp/kosodate/teatejosei/ninpushinsajosei.html
 source: shiga-kusatsu-kosodate-teate
 source_id: ninpushinsajosei-1dfb02fe
-source_updated: null
+source_updated: '2026-04-03'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 手当・助成（子育て）」を加工して作成
 content_sha256: 845a11c61a0605a17cace284c2fc8d91635acd9c43125060d684beb6efe55e92

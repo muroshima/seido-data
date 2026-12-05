@@ -6,7 +6,7 @@ support: null
 url: https://www.town.tatsugo.lg.jp/kikakukanko/kurashi/kankyo/kaitai.html
 source: tatsugo-d7
 source_id: kaitai-06c928af
-source_updated: null
+source_updated: '2026-06-08'
 license: 不明
 attribution: 龍郷町「龍郷町 危険空き家等解体補助金」を加工して作成
 content_sha256: 056fa81de0a7e86db2f08fa2161e916c912c8f9c01d7f2388a4f225baaaa5a7d

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.akashi.lg.jp/kodomo/jidou_fu_ka/kodomo-kyoiku/kosodate/hitorioya/hitorioya.html
 source: akashi-kosodate-teate-josei
 source_id: hitorioya-92ad7052
-source_updated: null
+source_updated: '2026-12-01'
 license: 無断で複製・転用不可
 attribution: 明石市「明石市 児童福祉課（各種手当・助成）」を加工して作成
 content_sha256: 3d91b950a151f17c77e8f43c145dea16f72ac2b0f123a3b0acb8ac9c69833de9

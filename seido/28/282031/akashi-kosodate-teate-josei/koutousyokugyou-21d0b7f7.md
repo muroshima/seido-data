@@ -6,7 +6,7 @@ support: null
 url: https://www.city.akashi.lg.jp/kodomo/jidou_fu_ka/koutousyokugyou.html
 source: akashi-kosodate-teate-josei
 source_id: koutousyokugyou-21d0b7f7
-source_updated: null
+source_updated: '2024-09-05'
 license: 無断で複製・転用不可
 attribution: 明石市「明石市 児童福祉課（各種手当・助成）」を加工して作成
 content_sha256: 0de19fb60fa0633eecf8ce7e56197566c5da2321ae87d9de93192f92eb22e086

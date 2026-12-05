@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/kosodatekyouiku/kosodate/kodomonoteate/jidouteate/jidouteate_gaiyou.html
 source: tokorozawa-kosodate-teate
 source_id: jidouteate_gaiyou-57478997
-source_updated: null
+source_updated: '2025-10-24'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 子どもの各種手当・助成」を加工して作成
 content_sha256: 6340234cf6f010694521943788121bea8db28b97f3e5e270a571d8d149356baf

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/kosodatekyouiku/kosodate/kodomonoteate/famisapozyosei.html
 source: tokorozawa-kosodate-teate
 source_id: famisapozyosei-21ed84ce
-source_updated: null
+source_updated: '2025-09-17'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 子どもの各種手当・助成」を加工して作成
 content_sha256: 71c434412d34309125aabbf8756d65fe0a094fa4f8b84a4b9ad271a51b5b0b6f

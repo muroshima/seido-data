@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/kosodatekyouiku/kosodate/shussan/tokoninpushienkyuhukin.html
 source: tokorozawa-kosodate-teate
 source_id: tokoninpushienkyuhukin-1f206db5
-source_updated: null
+source_updated: '2025-04-01'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 子どもの各種手当・助成」を加工して作成
 content_sha256: 88a16e5a97391167df0bcc29eaaaa9f2e8100ca51fcc9040b7801b1bf34f50da

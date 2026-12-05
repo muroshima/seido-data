@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/kosodatekyouiku/kosodate/kodomonoteate/nyuugakumaesikyuu.html
 source: tokorozawa-kosodate-teate
 source_id: nyuugakumaesikyuu-9526698c
-source_updated: null
+source_updated: '2026-09-25'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 子どもの各種手当・助成」を加工して作成
 content_sha256: 00b92e1dd70610daf314c8209c55ad488c653f1d7262140e70d36af4790d946b

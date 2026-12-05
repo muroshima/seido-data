@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/kosodatekyouiku/kosodate/kodomonoteate/tokugakusyoreihi.html
 source: tokorozawa-kosodate-teate
 source_id: tokugakusyoreihi-5847438a
-source_updated: null
+source_updated: '2026-03-31'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 子どもの各種手当・助成」を加工して作成
 content_sha256: fe33284185300857adc3e6c0b251cd24fd37c280b23a9a5441628dcd64abe205

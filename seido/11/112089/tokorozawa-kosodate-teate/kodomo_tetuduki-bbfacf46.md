@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/kosodatekyouiku/kosodate/kodomonoteate/jidouteate/kodomo_tetuduki.html
 source: tokorozawa-kosodate-teate
 source_id: kodomo_tetuduki-bbfacf46
-source_updated: null
+source_updated: '2026-10-16'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 子どもの各種手当・助成」を加工して作成
 content_sha256: 42dec680d58fc171270d480beaa8e2c1b44a8968010f65780afbdeddffe865dc

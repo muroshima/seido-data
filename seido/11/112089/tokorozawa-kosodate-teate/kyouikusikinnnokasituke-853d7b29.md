@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/kosodatekyouiku/kosodate/kodomonoteate/kyouikusikinnnokasituke.html
 source: tokorozawa-kosodate-teate
 source_id: kyouikusikinnnokasituke-853d7b29
-source_updated: null
+source_updated: '2024-05-14'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 子どもの各種手当・助成」を加工して作成
 content_sha256: c41c5ac8b6b9bb55a127ac2e33d8211537d6f0e92f2be33f3d499408b16e6494

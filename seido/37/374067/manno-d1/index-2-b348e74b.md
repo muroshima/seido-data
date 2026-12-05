@@ -6,7 +6,7 @@ support: null
 url: https://www.town.manno.lg.jp/life/1/14/48/index-2.html
 source: manno-d1
 source_id: index-2-b348e74b
-source_updated: null
+source_updated: '2026-10-28'
 license: 不明
 attribution: まんのう町「まんのう町 補助・助成」を加工して作成
 content_sha256: 061bcf9169e34a20959bce74d822b3fdd4367c7ec17efcbcac17fc1555cf73bc

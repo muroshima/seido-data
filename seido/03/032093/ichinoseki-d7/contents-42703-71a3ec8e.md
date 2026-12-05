@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ichinoseki.iwate.jp/archive/contents-42703
 source: ichinoseki-d7
 source_id: contents-42703-71a3ec8e
-source_updated: null
+source_updated: '2023-06-24'
 license: 不明
 attribution: 一関市「一関市 住居確保給付金」を加工して作成
 content_sha256: fb19c07e3ed0fdddd8cf4905c80401a83d94695503b3e389d5df620434cbcede

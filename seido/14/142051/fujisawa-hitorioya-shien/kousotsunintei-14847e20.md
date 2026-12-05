@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/kosodate/kousotsunintei.html
 source: fujisawa-hitorioya-shien
 source_id: kousotsunintei-14847e20
-source_updated: null
+source_updated: '2026-06-25'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 ひとり親家庭支援」を加工して作成
 content_sha256: a5ae82e4ff40a902e5f3d5462a8ee0f3f3dfd4e0468f94cd63246964995a1520

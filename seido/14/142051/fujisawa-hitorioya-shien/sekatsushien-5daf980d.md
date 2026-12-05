@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/kosodate/kenko/kosodate/hitorioya/sekatsushien.html
 source: fujisawa-hitorioya-shien
 source_id: sekatsushien-5daf980d
-source_updated: null
+source_updated: '2026-03-30'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 ひとり親家庭支援」を加工して作成
 content_sha256: 91aad942996d8f37d493acd49587e6a2cb6e29fc35bc194b48afe114e19683cf

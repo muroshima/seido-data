@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/kosodate/kyodoshinken.html
 source: fujisawa-hitorioya-shien
 source_id: kyodoshinken-bb86870e
-source_updated: null
+source_updated: '2026-02-27'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 ひとり親家庭支援」を加工して作成
 content_sha256: 4920e61402027194b6bf27a1abd43588371ccbafd800cc332a7fca40f445e091

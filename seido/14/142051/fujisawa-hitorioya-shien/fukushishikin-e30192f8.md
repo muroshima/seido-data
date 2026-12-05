@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/kosodate/kenko/kosodate/hitorioya/fukushishikin.html
 source: fujisawa-hitorioya-shien
 source_id: fukushishikin-e30192f8
-source_updated: null
+source_updated: '2026-04-17'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 ひとり親家庭支援」を加工して作成
 content_sha256: cef33c2e4b422825d371cca81c5e39cd8aa220b8d38ee3024e086519cb7d1bf7

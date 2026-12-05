@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/kodomo-se/freeschool.html
 source: fujisawa-hitorioya-shien
 source_id: freeschool-0449cb32
-source_updated: null
+source_updated: '2026-08-10'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 ひとり親家庭支援」を加工して作成
 content_sha256: 5aa3eeb876b42bc9fbaa05d276872df2ff74d74800bdc92565bbad0adce39cd8

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/kodomo-se/kosodateevent.html
 source: fujisawa-hitorioya-shien
 source_id: kosodateevent-05b638e1
-source_updated: null
+source_updated: '2026-09-07'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 ひとり親家庭支援」を加工して作成
 content_sha256: 40760389735f4a411a6577581eae4e26d5be8e5bb39af1c1f08a0482e652ee3a

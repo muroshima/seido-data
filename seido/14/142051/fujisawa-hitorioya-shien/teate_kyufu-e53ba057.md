@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/kodomo-se/teate_kyufu.html
 source: fujisawa-hitorioya-shien
 source_id: teate_kyufu-e53ba057
-source_updated: null
+source_updated: '2026-10-15'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 ひとり親家庭支援」を加工して作成
 content_sha256: 96dcc033c42db4abe7e9227f05d99a1651c6e1531e94715984061ab91fcfad63

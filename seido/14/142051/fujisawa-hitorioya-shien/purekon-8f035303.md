@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/oyako/purekon.html
 source: fujisawa-hitorioya-shien
 source_id: purekon-8f035303
-source_updated: null
+source_updated: '2026-09-04'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 ひとり親家庭支援」を加工して作成
 content_sha256: 5f703367b25164e973d1fb42e05bd18e2a5025d36400547e2e20b30e83fc163a

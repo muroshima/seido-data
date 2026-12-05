@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/kosodate/kenko/kosodate/sodan/hitorioyakateinominasamahe.html
 source: fujisawa-hitorioya-shien
 source_id: hitorioyakateinominasamahe-4927add1
-source_updated: null
+source_updated: '2026-06-01'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 ひとり親家庭支援」を加工して作成
 content_sha256: 65ede25dab8de3b6db977f56a03b589a3d175c5b8a8f753379039eec402d42a0

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ebetsu.hokkaido.jp/soshiki/iryo/171.html
 source: ebetsu-d2
 source_id: 171-bdcab9c3
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 江別市「江別市 医療助成課」を加工して作成
 content_sha256: bbd1fc5877b266b01e45ad9b6dd564f5ee3acf6c8cb657add6a9148b0d1c1c82

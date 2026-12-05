@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ebetsu.hokkaido.jp/soshiki/iryo/index-2.html
 source: ebetsu-d2
 source_id: index-2-4efad8f6
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 江別市「江別市 医療助成課」を加工して作成
 content_sha256: 087c95c7cc3f9be2106f91e39566ce642379e2c75d1dd8bf61b3488b3175657a

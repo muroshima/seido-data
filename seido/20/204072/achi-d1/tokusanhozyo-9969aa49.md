@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.achi.lg.jp/soshiki/33/tokusanhozyo.html
 source: achi-d1
 source_id: tokusanhozyo-9969aa49
-source_updated: null
+source_updated: '2023-04-03'
 license: 不明
 attribution: 阿智村「阿智村 補助制度の一覧」を加工して作成
 content_sha256: ef5cf073c3f6904ebb873d5676016735a06bcd7604462009fe1f5ec33d6dd360

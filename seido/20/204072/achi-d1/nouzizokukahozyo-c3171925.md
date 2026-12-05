@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.achi.lg.jp/soshiki/33/nouzizokukahozyo.html
 source: achi-d1
 source_id: nouzizokukahozyo-c3171925
-source_updated: null
+source_updated: '2023-11-14'
 license: 不明
 attribution: 阿智村「阿智村 補助制度の一覧」を加工して作成
 content_sha256: cb218a59a105100f2edaa3e313177cf04e6023f07e3fb0ef59dc9bdbce74af51

@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.achi.lg.jp/site/muratsukuri-chiikiokoshi/hojo-syukaijo.html
 source: achi-d1
 source_id: hojo-syukaijo-97551544
-source_updated: null
+source_updated: '2025-01-01'
 license: 不明
 attribution: 阿智村「阿智村 補助制度の一覧」を加工して作成
 content_sha256: 8e326be89a9195c3ba57508e1c8d87a121c4bb6bd627f39f79c44ab55489fd88

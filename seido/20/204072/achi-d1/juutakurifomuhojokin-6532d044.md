@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.achi.lg.jp/soshiki/5/juutakurifomuhojokin.html
 source: achi-d1
 source_id: juutakurifomuhojokin-6532d044
-source_updated: null
+source_updated: '2024-10-01'
 license: 不明
 attribution: 阿智村「阿智村 補助制度の一覧」を加工して作成
 content_sha256: 6a5513bbd41c41e300b337abccacf0570ee17fcd3839d9b0656af6bd9686ce59

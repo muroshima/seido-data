@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.achi.lg.jp/site/teiju1/achikazoku-seido-nukumori.html
 source: achi-d1
 source_id: achikazoku-seido-nukumori-745c3a66
-source_updated: null
+source_updated: '2023-03-24'
 license: 不明
 attribution: 阿智村「阿智村 補助制度の一覧」を加工して作成
 content_sha256: 4c86b2e89ca70dc061b8b6a6717eb6bee859f5dc816454e555a24e5d53574fa3

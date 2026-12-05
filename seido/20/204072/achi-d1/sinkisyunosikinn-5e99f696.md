@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.achi.lg.jp/site/teiju/sinkisyunosikinn.html
 source: achi-d1
 source_id: sinkisyunosikinn-5e99f696
-source_updated: null
+source_updated: '2023-10-10'
 license: 不明
 attribution: 阿智村「阿智村 補助制度の一覧」を加工して作成
 content_sha256: c45e7e7e8809ec708adbf3d73917e67f212917e3326f82a2058482623d00f5f9

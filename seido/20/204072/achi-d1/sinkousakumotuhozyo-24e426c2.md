@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.achi.lg.jp/site/teiju/sinkousakumotuhozyo.html
 source: achi-d1
 source_id: sinkousakumotuhozyo-24e426c2
-source_updated: null
+source_updated: '2023-04-03'
 license: 不明
 attribution: 阿智村「阿智村 補助制度の一覧」を加工して作成
 content_sha256: d2a71c5b6a2c5fe7078423b035462b00f2a346861bd5e1d5c1c090dfae6bca2e

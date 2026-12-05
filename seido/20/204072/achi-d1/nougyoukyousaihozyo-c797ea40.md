@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.achi.lg.jp/soshiki/33/nougyoukyousaihozyo.html
 source: achi-d1
 source_id: nougyoukyousaihozyo-c797ea40
-source_updated: null
+source_updated: '2023-04-03'
 license: 不明
 attribution: 阿智村「阿智村 補助制度の一覧」を加工して作成
 content_sha256: bf09a80866572704cfaf85b927a27f6c3feb232ace2fc63c812fb5143fe02a53

@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.achi.lg.jp/site/20170420hozyoseidoitiran/20180419yoboseltusyuhozyo.html
 source: achi-d1
 source_id: 20180419yoboseltusyuhozyo-e3fa2349
-source_updated: null
+source_updated: '2018-04-20'
 license: 不明
 attribution: 阿智村「阿智村 補助制度の一覧」を加工して作成
 content_sha256: ed4d0217ab83ff933225591eaf3286c1527502ea8a239e9a4d91deefceacdc11

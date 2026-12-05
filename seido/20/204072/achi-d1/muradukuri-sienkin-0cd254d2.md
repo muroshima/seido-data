@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.achi.lg.jp/site/muratsukuri-chiikiokoshi/muradukuri-sienkin.html
 source: achi-d1
 source_id: muradukuri-sienkin-0cd254d2
-source_updated: null
+source_updated: '2024-11-29'
 license: 不明
 attribution: 阿智村「阿智村 補助制度の一覧」を加工して作成
 content_sha256: be70edef6b84d099a544dc5159c05904610b082a2737ba968787261bae8a6982

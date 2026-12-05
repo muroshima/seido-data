@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.achi.lg.jp/site/muratsukuri-chiikiokoshi/hojo-bihin.html
 source: achi-d1
 source_id: hojo-bihin-196b8d85
-source_updated: null
+source_updated: '2025-01-01'
 license: 不明
 attribution: 阿智村「阿智村 補助制度の一覧」を加工して作成
 content_sha256: 2b5d3db3dd03faf26f466cefec52e3d81ab53821db042df07dadfb5c0a78079a

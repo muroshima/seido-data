@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.achi.lg.jp/soshiki/3/hotyouki.html
 source: achi-d1
 source_id: hotyouki-fb3776cf
-source_updated: null
+source_updated: '2022-05-17'
 license: 不明
 attribution: 阿智村「阿智村 補助制度の一覧」を加工して作成
 content_sha256: 43bd6a615fa509955ceacf124e667aac028f654268580b3a5b599e681b48dcb4

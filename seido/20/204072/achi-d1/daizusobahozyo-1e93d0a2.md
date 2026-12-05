@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.achi.lg.jp/soshiki/33/daizusobahozyo.html
 source: achi-d1
 source_id: daizusobahozyo-1e93d0a2
-source_updated: null
+source_updated: '2023-04-03'
 license: 不明
 attribution: 阿智村「阿智村 補助制度の一覧」を加工して作成
 content_sha256: f1904a288ab8463fbda63f2bbc07fd7c5fdb5ef9846381cd8164e70789922669

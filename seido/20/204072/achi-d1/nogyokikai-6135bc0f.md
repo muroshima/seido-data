@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.achi.lg.jp/site/teiju/nogyokikai.html
 source: achi-d1
 source_id: nogyokikai-6135bc0f
-source_updated: null
+source_updated: '2023-04-03'
 license: 不明
 attribution: 阿智村「阿智村 補助制度の一覧」を加工して作成
 content_sha256: 6f2bb17ce46f44871b190f78ce47bc82f683debca8d8ac8ffd53f8fcfb12adbd

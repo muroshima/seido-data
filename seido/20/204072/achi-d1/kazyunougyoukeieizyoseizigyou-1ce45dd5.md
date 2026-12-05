@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.achi.lg.jp/soshiki/33/kazyunougyoukeieizyoseizigyou.html
 source: achi-d1
 source_id: kazyunougyoukeieizyoseizigyou-1ce45dd5
-source_updated: null
+source_updated: '2023-04-03'
 license: 不明
 attribution: 阿智村「阿智村 補助制度の一覧」を加工して作成
 content_sha256: 85956d4b4fc15e099b58b46a41c55ce7885312489ea165c50872243804ad4175

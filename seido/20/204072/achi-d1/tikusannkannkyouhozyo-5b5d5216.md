@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.achi.lg.jp/soshiki/33/tikusannkannkyouhozyo.html
 source: achi-d1
 source_id: tikusannkannkyouhozyo-5b5d5216
-source_updated: null
+source_updated: '2023-04-03'
 license: 不明
 attribution: 阿智村「阿智村 補助制度の一覧」を加工して作成
 content_sha256: f9ac4387c4c9c0c7cb049985bc390c94e87183f732529466042215d7d2ae9630

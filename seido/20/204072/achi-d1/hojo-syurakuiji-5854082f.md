@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.achi.lg.jp/site/muratsukuri-chiikiokoshi/hojo-syurakuiji.html
 source: achi-d1
 source_id: hojo-syurakuiji-5854082f
-source_updated: null
+source_updated: '2025-01-01'
 license: 不明
 attribution: 阿智村「阿智村 補助制度の一覧」を加工して作成
 content_sha256: 58517dafd9aacaee42f6c87029ac8b88456a7bc5bbfe3b57c5cb991b4e1a5873

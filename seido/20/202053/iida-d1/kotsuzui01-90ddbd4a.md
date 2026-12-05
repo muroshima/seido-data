@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/site/kenko/kotsuzui01.html
 source: iida-d1
 source_id: kotsuzui01-90ddbd4a
-source_updated: null
+source_updated: '2026-05-29'
 license: 不明
 attribution: 飯田市「飯田市 医療・医療費助成・補助」を加工して作成
 content_sha256: ca6427ee4f6137710fd21f5a88b3775f078f47ac26245c0c38eee26503061184

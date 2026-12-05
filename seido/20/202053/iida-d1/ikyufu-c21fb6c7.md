@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/soshiki/15/ikyufu.html
 source: iida-d1
 source_id: ikyufu-c21fb6c7
-source_updated: null
+source_updated: '2026-06-24'
 license: 不明
 attribution: 飯田市「飯田市 医療・医療費助成・補助」を加工して作成
 content_sha256: 5ec1efd40a3b45c798f5ce68c5bb2e2c86623df70c14e5a001bf421ce8414bbc

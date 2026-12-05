@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/site/kosodate/funinchiryo-ryouritushien.html
 source: iida-d1
 source_id: funinchiryo-ryouritushien-afcc25b1
-source_updated: null
+source_updated: '2026-11-16'
 license: 不明
 attribution: 飯田市「飯田市 医療・医療費助成・補助」を加工して作成
 content_sha256: 61d7a6b453c56a4c26147c77a5f8ab42b03a699fc77d306fab73ad0f6a09bf59

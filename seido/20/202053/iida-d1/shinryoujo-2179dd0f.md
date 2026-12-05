@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/soshiki/15/shinryoujo.html
 source: iida-d1
 source_id: shinryoujo-2179dd0f
-source_updated: null
+source_updated: '2025-09-26'
 license: 不明
 attribution: 飯田市「飯田市 医療・医療費助成・補助」を加工して作成
 content_sha256: 897d5e6076470862cb197a94a03cf12e8067650e58489ebf96606f5b361db694

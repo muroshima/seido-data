@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/soshiki/15/koukikoureihokenryou.html
 source: iida-d1
 source_id: koukikoureihokenryou-25a5dd4c
-source_updated: null
+source_updated: '2026-07-01'
 license: 不明
 attribution: 飯田市「飯田市 医療・医療費助成・補助」を加工して作成
 content_sha256: 0b020f65c9d5e2c8f3d747a40779eda801fae7ae816d8a319a3006c0a2371f03

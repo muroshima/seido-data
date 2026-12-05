@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/soshiki/15/ikyufu-pmh.html
 source: iida-d1
 source_id: ikyufu-pmh-3dbe424c
-source_updated: null
+source_updated: '2026-09-29'
 license: 不明
 attribution: 飯田市「飯田市 医療・医療費助成・補助」を加工して作成
 content_sha256: ae93250758206b718aa65ac99d2f25d63d0e75f1c871d0260c661b6022f8637a

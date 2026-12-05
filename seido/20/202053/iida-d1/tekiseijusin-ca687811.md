@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/soshiki/15/tekiseijusin.html
 source: iida-d1
 source_id: tekiseijusin-ca687811
-source_updated: null
+source_updated: '2026-05-26'
 license: 不明
 attribution: 飯田市「飯田市 医療・医療費助成・補助」を加工して作成
 content_sha256: de40ca5aeb077bd75a2d34e78b0a830410ad8c31e3ef8bd8e1a9723d40ce2b3f

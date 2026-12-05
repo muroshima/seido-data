@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/soshiki/15/kyufu3.html
 source: iida-d1
 source_id: kyufu3-d86cace4
-source_updated: null
+source_updated: '2026-08-01'
 license: 不明
 attribution: 飯田市「飯田市 医療・医療費助成・補助」を加工して作成
 content_sha256: 5de0ac5e6bb4e7678fbfcf7e53de0941eb77c9c3b1fbdaf19725acc6e54db36a

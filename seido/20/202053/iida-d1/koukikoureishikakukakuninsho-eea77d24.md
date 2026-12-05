@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/soshiki/15/koukikoureishikakukakuninsho.html
 source: iida-d1
 source_id: koukikoureishikakukakuninsho-eea77d24
-source_updated: null
+source_updated: '2026-07-01'
 license: 不明
 attribution: 飯田市「飯田市 医療・医療費助成・補助」を加工して作成
 content_sha256: e7f3de6f2a9a7c0d57f10a0a826a0135005f98cadb15babb54b8fec357b8bb21

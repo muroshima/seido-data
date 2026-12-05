@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/soshiki/15/kodomofukushi.html
 source: iida-d1
 source_id: kodomofukushi-c1590dba
-source_updated: null
+source_updated: '2024-08-01'
 license: 不明
 attribution: 飯田市「飯田市 医療・医療費助成・補助」を加工して作成
 content_sha256: c7b4cde5975380dc5e6d7a5e1319e5d9fd0d63ac98f9e8b188999fa9aeaa6ee1

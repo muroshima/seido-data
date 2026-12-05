@@ -6,7 +6,7 @@ support: null
 url: https://www.town.zao.miyagi.jp/kurashi_guide/kenkou_fukushi/assist/assist_cancer.html
 source: zao-d1
 source_id: assist_cancer-d3222cd7
-source_updated: null
+source_updated: '2025-07-28'
 license: 不明
 attribution: 蔵王町「蔵王町 その他助成事業」を加工して作成
 content_sha256: df0a796e02cc56cb241cb3c6f00e2560bbbb7788bfad87ec189801d17d04596e

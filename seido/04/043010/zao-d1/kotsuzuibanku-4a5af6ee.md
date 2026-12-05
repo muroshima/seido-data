@@ -6,7 +6,7 @@ support: null
 url: https://www.town.zao.miyagi.jp/kurashi_guide/kenkou_fukushi/assist/kotsuzuibanku.html
 source: zao-d1
 source_id: kotsuzuibanku-4a5af6ee
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 蔵王町「蔵王町 その他助成事業」を加工して作成
 content_sha256: 1b5abdffde64cbc3e39dfab109d6f335bd6b3d2cce1ed1d6aa5db02d87d1f5a1

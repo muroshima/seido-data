@@ -6,7 +6,7 @@ support: null
 url: https://www.town.zao.miyagi.jp/section/kosodate/sonotajoseijigyou/tokuteihuninchiryou.html
 source: zao-d1
 source_id: tokuteihuninchiryou-5c5a0009
-source_updated: null
+source_updated: '2024-06-13'
 license: 不明
 attribution: 蔵王町「蔵王町 その他助成事業」を加工して作成
 content_sha256: 8bccd2213e7da2ddd7bdacb5930695569fefdbe489e3546f1b3845b265fdfdec

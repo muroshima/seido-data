@@ -6,7 +6,7 @@ support: null
 url: https://www.city.itoigawa.lg.jp/life/sub/3/index-2.html
 source: itoigawa-d2
 source_id: index-2-67f19cab
-source_updated: null
+source_updated: '2026-12-04'
 license: 不明
 attribution: 糸魚川市「糸魚川市 支援・補助」を加工して作成
 content_sha256: f4bcfacfae5def549938826f5f91c11b93529064897f720358889df0c0b0d744

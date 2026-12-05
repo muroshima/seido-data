@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kure.lg.jp/soshiki/40/sangyoutenkan.html
 source: kure-d1
 source_id: sangyoutenkan-12ae6d7e
-source_updated: null
+source_updated: '2023-04-04'
 license: 不明
 attribution: 呉市「呉市 助成・手当」を加工して作成
 content_sha256: 2714850ead1426123b836ba79005c2d8d2c24b3d5b1d8152d2c271a2c764f971

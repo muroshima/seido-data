@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kure.lg.jp/soshiki/22/mokuzoukaisyuu7.html
 source: kure-d1
 source_id: mokuzoukaisyuu7-2d7ec7ca
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 呉市「呉市 助成・手当」を加工して作成
 content_sha256: 1d7c17dac90766683dd23e36b52bfe68831a255ec425e9a43b8f383f5fc935ae

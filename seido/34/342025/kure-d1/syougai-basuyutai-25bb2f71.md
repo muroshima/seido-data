@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kure.lg.jp/soshiki/56/syougai-basuyutai.html
 source: kure-d1
 source_id: syougai-basuyutai-25bb2f71
-source_updated: null
+source_updated: '2026-10-05'
 license: 不明
 attribution: 呉市「呉市 助成・手当」を加工して作成
 content_sha256: cb24bd0b2a0fcdc3a9f663256feb44239dd2b9dc612ba9a433b09ddc58720e27

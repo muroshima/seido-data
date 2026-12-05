@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kure.lg.jp/soshiki/40/saikouchikuuwanose.html
 source: kure-d1
 source_id: saikouchikuuwanose-6d92680e
-source_updated: null
+source_updated: '2024-03-25'
 license: 不明
 attribution: 呉市「呉市 助成・手当」を加工して作成
 content_sha256: 289e10225886badcffb838239d7f77153f2a7ec72c4db4942cba99f3ccb28f92

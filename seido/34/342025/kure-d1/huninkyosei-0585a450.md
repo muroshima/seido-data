@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kure.lg.jp/soshiki/127/huninkyosei.html
 source: kure-d1
 source_id: huninkyosei-0585a450
-source_updated: null
+source_updated: '2026-05-10'
 license: 不明
 attribution: 呉市「呉市 助成・手当」を加工して作成
 content_sha256: f9a34a79f7d9ab87e5a7d241df84bf59078ec72b25cecc42dc596ed044050152

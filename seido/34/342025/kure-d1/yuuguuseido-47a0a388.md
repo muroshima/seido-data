@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kure.lg.jp/soshiki/40/yuuguuseido.html
 source: kure-d1
 source_id: yuuguuseido-47a0a388
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 呉市「呉市 助成・手当」を加工して作成
 content_sha256: abe4d2716aed9a554756089ac60497e426bc7edbb4b1a7c87e019e2d8a7ac547

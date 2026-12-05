@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kure.lg.jp/soshiki/18/chikudenchi-hojo.html
 source: kure-d1
 source_id: chikudenchi-hojo-076c0ca2
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 呉市「呉市 助成・手当」を加工して作成
 content_sha256: d3807d2d5fc62954782fcf5519dfbe9a09ebb9ce3f0f4823ac4825137917c712

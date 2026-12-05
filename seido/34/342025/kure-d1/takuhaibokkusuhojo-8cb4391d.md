@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kure.lg.jp/soshiki/18/takuhaibokkusuhojo.html
 source: kure-d1
 source_id: takuhaibokkusuhojo-8cb4391d
-source_updated: null
+source_updated: '2026-11-30'
 license: 不明
 attribution: 呉市「呉市 助成・手当」を加工して作成
 content_sha256: d064990174b4de0ca585db1634fa332d934ca0b0052075816fc2896d28b81154

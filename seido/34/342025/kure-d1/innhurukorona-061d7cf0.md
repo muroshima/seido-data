@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kure.lg.jp/soshiki/44/innhurukorona.html
 source: kure-d1
 source_id: innhurukorona-061d7cf0
-source_updated: null
+source_updated: '2026-09-09'
 license: 不明
 attribution: 呉市「呉市 助成・手当」を加工して作成
 content_sha256: 825548b02ff15cd943967bf8e12deeb3aa25ce0e9930a1081ee692f423fcdf31

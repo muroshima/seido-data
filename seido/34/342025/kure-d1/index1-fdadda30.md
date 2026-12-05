@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kure.lg.jp/soshiki/46/index1.html
 source: kure-d1
 source_id: index1-fdadda30
-source_updated: null
+source_updated: '2026-10-28'
 license: 不明
 attribution: 呉市「呉市 助成・手当」を加工して作成
 content_sha256: 09d6d562a8690d8df8a17953b11e33b0b21cbbdd311bd76e743b3e6cb2b477e4

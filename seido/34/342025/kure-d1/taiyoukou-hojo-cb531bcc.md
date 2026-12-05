@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kure.lg.jp/soshiki/18/taiyoukou-hojo.html
 source: kure-d1
 source_id: taiyoukou-hojo-cb531bcc
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 呉市「呉市 助成・手当」を加工して作成
 content_sha256: fb4265cc43c45201a3da4db27f39083f1067acd9d4c509cc2f1685b6f652c3c4

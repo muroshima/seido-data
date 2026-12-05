@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kure.lg.jp/soshiki/21/hojo2.html
 source: kure-d1
 source_id: hojo2-f9cc19eb
-source_updated: null
+source_updated: '2024-11-15'
 license: 不明
 attribution: 呉市「呉市 助成・手当」を加工して作成
 content_sha256: 6c38d07d050448e2a6182804f5f21ee9e04ecba4d8a93512d34ad19c9f73c50e

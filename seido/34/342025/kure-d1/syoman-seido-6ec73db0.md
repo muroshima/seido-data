@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kure.lg.jp/soshiki/44/syoman-seido.html
 source: kure-d1
 source_id: syoman-seido-6ec73db0
-source_updated: null
+source_updated: '2026-09-29'
 license: 不明
 attribution: 呉市「呉市 助成・手当」を加工して作成
 content_sha256: d25e3e6141183cb36e92712d37e1216f009bea72a815c48a287cddd6d1492bb7

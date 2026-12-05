@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kure.lg.jp/soshiki/18/dannetsumadohojo.html
 source: kure-d1
 source_id: dannetsumadohojo-df4b4e15
-source_updated: null
+source_updated: '2026-11-30'
 license: 不明
 attribution: 呉市「呉市 助成・手当」を加工して作成
 content_sha256: 3fc5eedb0601a0cbafac62c031e5df6d896bbd8f9d0b59ba7b28d7a2352c8b48

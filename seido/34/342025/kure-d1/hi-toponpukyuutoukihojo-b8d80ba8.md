@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kure.lg.jp/soshiki/18/hi-toponpukyuutoukihojo.html
 source: kure-d1
 source_id: hi-toponpukyuutoukihojo-b8d80ba8
-source_updated: null
+source_updated: '2026-11-26'
 license: 不明
 attribution: 呉市「呉市 助成・手当」を加工して作成
 content_sha256: 6648e40811d7d4348eb7b63bb7ab05a41599f80d9d77e815831ab6db303cd884

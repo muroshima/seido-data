@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kure.lg.jp/soshiki/10/rishihokyu.html
 source: kure-d1
 source_id: rishihokyu-1addc5ab
-source_updated: null
+source_updated: '2015-11-01'
 license: 不明
 attribution: 呉市「呉市 助成・手当」を加工して作成
 content_sha256: cdd7830a5a621f91e5bdaf3f5a742150007b745200b09d4756b447683ded33f2

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.okinawa.lg.jp/kyoiku/kosodate/1008226/1036501/index.html
 source: okinawa-pref-d3
 source_id: index-253b3a75
-source_updated: null
+source_updated: '2026-10-08'
 license: 不明
 attribution: 沖縄県「沖縄県 公募・補助金・支援事業等（子育て）」を加工して作成
 content_sha256: 11ad95b83d7b455edbfb2817d361fc0e8d428d729e851f80c2f94811e1aae36e

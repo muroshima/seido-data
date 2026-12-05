@@ -6,7 +6,7 @@ support: null
 url: https://www.city-yanai.jp/soshiki/73/iryouhizyosei-hitorioya.html
 source: city-yanai-d2
 source_id: iryouhizyosei-hitorioya-9fccc410
-source_updated: null
+source_updated: '2026-08-03'
 license: 不明
 attribution: 柳井市「柳井市 医療費助成」を加工して作成
 content_sha256: 41a4a0f44a5aad976e56e7bc5489e999b368cb3f5d711d0566c52368d9f9e27f

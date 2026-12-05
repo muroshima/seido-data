@@ -6,7 +6,7 @@ support: null
 url: https://www.city-yanai.jp/soshiki/73/youiku-iryou.html
 source: city-yanai-d2
 source_id: youiku-iryou-40946df6
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 柳井市「柳井市 医療費助成」を加工して作成
 content_sha256: d5e13d4713616aabb4c272ffebabd1fbb90ef958ee2308d7beb4384f74a97eb9

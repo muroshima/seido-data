@@ -6,7 +6,7 @@ support: null
 url: https://www.city-yanai.jp/soshiki/73/iryohijoseiseido-kodomo.html
 source: city-yanai-d2
 source_id: iryohijoseiseido-kodomo-c3f95b2a
-source_updated: null
+source_updated: '2025-12-02'
 license: 不明
 attribution: 柳井市「柳井市 医療費助成」を加工して作成
 content_sha256: 86b23c8324fe359d14ebff94f257cd8ba332acea1c36fd02c818445123a20a2d

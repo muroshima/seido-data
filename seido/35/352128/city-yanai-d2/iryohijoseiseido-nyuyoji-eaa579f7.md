@@ -6,7 +6,7 @@ support: null
 url: https://www.city-yanai.jp/soshiki/73/iryohijoseiseido-nyuyoji.html
 source: city-yanai-d2
 source_id: iryohijoseiseido-nyuyoji-eaa579f7
-source_updated: null
+source_updated: '2025-12-02'
 license: 不明
 attribution: 柳井市「柳井市 医療費助成」を加工して作成
 content_sha256: c24e86d46e0054c545ce9efd77d39567d7ea4fe206fb579c3058f709e404a35c

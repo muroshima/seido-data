@@ -6,7 +6,7 @@ support: null
 url: https://www.city-yanai.jp/soshiki/73/saigaikyosaikyufu.html
 source: city-yanai-d2
 source_id: saigaikyosaikyufu-66145a5f
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 柳井市「柳井市 医療費助成」を加工して作成
 content_sha256: 6ade5844bcbc4c596abb1e13eb0926c403025a8dd20a5cc477cb2de2136c6c10

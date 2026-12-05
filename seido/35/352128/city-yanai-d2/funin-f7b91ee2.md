@@ -6,7 +6,7 @@ support: null
 url: https://www.city-yanai.jp/soshiki/73/funin.html
 source: city-yanai-d2
 source_id: funin-f7b91ee2
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 柳井市「柳井市 医療費助成」を加工して作成
 content_sha256: 732a96f35b2d47c1d2d26e36bc7e280f3013d6a2f197fd80027d203ad092ec58

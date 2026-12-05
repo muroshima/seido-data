@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/sangyo/shokogyo/hojokin/fukuinoippinfund.html
 source: ono-18-d7
 source_id: fukuinoippinfund-b166fa94
-source_updated: null
+source_updated: '2026-08-13'
 license: 不明
 attribution: 大野市「大野市 補助金・融資」を加工して作成
 content_sha256: 0d92b6c6d9ecf03d0c9a21652ec2b67d7408ff7d0093465571b8f98dcdf30672

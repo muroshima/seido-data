@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/sangyo/hojokin2/safetynet4.html
 source: ono-18-d7
 source_id: safetynet4-c14bcae4
-source_updated: null
+source_updated: '2024-12-01'
 license: 不明
 attribution: 大野市「大野市 補助金・融資」を加工して作成
 content_sha256: d4d4ecdf06333e99a09f509c01a507a24fbd64369b56f7a70ffb24d06e68c8f6

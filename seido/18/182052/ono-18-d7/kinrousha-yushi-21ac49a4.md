@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/sangyo/hojokin2/kinrousha-yushi.html
 source: ono-18-d7
 source_id: kinrousha-yushi-21ac49a4
-source_updated: null
+source_updated: '2023-04-01'
 license: 不明
 attribution: 大野市「大野市 補助金・融資」を加工して作成
 content_sha256: 5e1909fb92bf0be48cd7f6397889cce84c982874c9d2268c66ad94177afadd7f

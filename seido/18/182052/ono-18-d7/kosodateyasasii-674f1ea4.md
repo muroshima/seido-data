@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/sangyo/shokogyo/kosodateyasasii.html
 source: ono-18-d7
 source_id: kosodateyasasii-674f1ea4
-source_updated: null
+source_updated: '2026-10-28'
 license: 不明
 attribution: 大野市「大野市 補助金・融資」を加工して作成
 content_sha256: 8b0f7586259b3c29a614619d836d81b2f5ce928719fca93e8226264212537709

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/sangyo/shokogyo/kasosyoukyaku.html
 source: ono-18-d7
 source_id: kasosyoukyaku-032959ab
-source_updated: null
+source_updated: '2026-03-26'
 license: 不明
 attribution: 大野市「大野市 補助金・融資」を加工して作成
 content_sha256: 92d6246440a27efe5f1017fc5abd74af5979c026e2f4bc544588ea225b5fc857

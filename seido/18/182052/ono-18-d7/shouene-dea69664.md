@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/sangyo/sonota/shouene.html
 source: ono-18-d7
 source_id: shouene-dea69664
-source_updated: null
+source_updated: '2026-08-17'
 license: 不明
 attribution: 大野市「大野市 補助金・融資」を加工して作成
 content_sha256: 1daf7b5169a697f853dc35a0ad788d6a37651aaea949f392651c1331016d2ef1

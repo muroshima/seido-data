@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kurashi/kankyo-sumai/mizujunkan/hojyokin/mizujyunkanhojyo.html
 source: ono-18-d7
 source_id: mizujyunkanhojyo-c34b58d5
-source_updated: null
+source_updated: '2026-07-02'
 license: 不明
 attribution: 大野市「大野市 補助金・融資」を加工して作成
 content_sha256: 21b1df2f7a19f3976a26a2f0d3f0b3ac0678885b4fe4a89309f1d70b6b45ca14

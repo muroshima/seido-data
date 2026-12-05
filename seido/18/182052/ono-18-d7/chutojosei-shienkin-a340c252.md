@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/sangyo/hojokin2/chutojosei-shienkin.html
 source: ono-18-d7
 source_id: chutojosei-shienkin-a340c252
-source_updated: null
+source_updated: '2026-09-08'
 license: 不明
 attribution: 大野市「大野市 補助金・融資」を加工して作成
 content_sha256: 9f521d691fc6474df39c79637776f4a179d7c1e7526fe9bd0ca0e6c59ff79e33

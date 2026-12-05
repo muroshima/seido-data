@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/sangyo/hojokin2/ikukyuhojo.html
 source: ono-18-d7
 source_id: ikukyuhojo-9be5b984
-source_updated: null
+source_updated: '2025-09-09'
 license: 不明
 attribution: 大野市「大野市 補助金・融資」を加工して作成
 content_sha256: 0d150e85a55ad2900ca214ef591b08dbf7d80451f8e4a338509de68a74e61868

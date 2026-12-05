@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/sangyo/noringyo/josei/mokuzai_syouhin.html
 source: ono-18-d7
 source_id: mokuzai_syouhin-76c7ed36
-source_updated: null
+source_updated: '2022-06-13'
 license: 不明
 attribution: 大野市「大野市 補助金・融資」を加工して作成
 content_sha256: 78cfb4ba755c6fe2aad4b2e11366f20b71f87519634b1e6458bc1f1a12c2ceec

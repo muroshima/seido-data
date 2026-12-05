@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/jigyousya/keiyaku/mizunosato-koukoku.html
 source: katori-jigyosha-shoko
 source_id: mizunosato-koukoku-9eb54f36
-source_updated: null
+source_updated: '2024-11-26'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 商工業の振興」を加工して作成
 content_sha256: ec7149a6ba5059ebb3d75b860c7791f8b92c049f5d68a325e24bf8b6061a017d

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/nogyo_sangyo/shokogyo/sounding_kekka.html
 source: katori-jigyosha-shoko
 source_id: sounding_kekka-c0ceae8c
-source_updated: null
+source_updated: '2023-01-31'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 商工業の振興」を加工して作成
 content_sha256: 488f2c7f826371f375ec3303e2e537c93ef01e69b4f15911994ccbf1df98fe47

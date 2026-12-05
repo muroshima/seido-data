@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/nogyo_sangyo/shokogyo/sougyoujuku.html
 source: katori-jigyosha-shoko
 source_id: sougyoujuku-53817fe9
-source_updated: null
+source_updated: '2026-07-24'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 商工業の振興」を加工して作成
 content_sha256: baf71fc2e55db1ee18385e457bb2b1c08960a0fe08cc96b10bbaa1aca7b594d3

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/kenko_fukushi/kenshin_josei/seieiseigyoujosei.html
 source: katori-jigyosha-shoko
 source_id: seieiseigyoujosei-2cf1f815
-source_updated: null
+source_updated: '2020-01-20'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 商工業の振興」を加工して作成
 content_sha256: 9b4314a308e56434dda636ea5d4c1fb51b89490121ab1cb00af29c93cfea0966

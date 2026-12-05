@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/nogyo_sangyo/shokogyo/mizunosatositeikanri.html
 source: katori-jigyosha-shoko
 source_id: mizunosatositeikanri-807046dc
-source_updated: null
+source_updated: '2024-12-17'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 商工業の振興」を加工して作成
 content_sha256: 9e41f61ce3b9209c25f6dc5a7e893f11619138646e9e3213d3c548f931ae1fcb

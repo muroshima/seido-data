@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/nogyo_sangyo/shokogyo/sennryuu.html
 source: katori-jigyosha-shoko
 source_id: sennryuu-43a3e2c8
-source_updated: null
+source_updated: '2024-10-31'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 商工業の振興」を加工して作成
 content_sha256: 7a94a7adf241388274382ea0b2041595a828944f0d45059d7209b4a854426b59

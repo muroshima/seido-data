@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/nogyo_sangyo/shokogyo/hakkosomurie.html
 source: katori-jigyosha-shoko
 source_id: hakkosomurie-b32bfe4c
-source_updated: null
+source_updated: '2026-05-15'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 商工業の振興」を加工して作成
 content_sha256: 4489ab4658ac5a4f29a19b272f87c83fc3424d7fd67a5fe18ebe17ae18328874

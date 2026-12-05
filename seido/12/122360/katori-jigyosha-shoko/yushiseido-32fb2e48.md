@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/nogyo_sangyo/shokogyo/yushiseido.html
 source: katori-jigyosha-shoko
 source_id: yushiseido-32fb2e48
-source_updated: null
+source_updated: '2026-04-01'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 商工業の振興」を加工して作成
 content_sha256: 1d8a31048740fe68c9cd317177e6af0fbe7a63d4a0cecc58f9a61df7d18ee6f2

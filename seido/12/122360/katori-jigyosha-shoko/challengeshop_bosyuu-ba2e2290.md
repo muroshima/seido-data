@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/nogyo_sangyo/shokogyo/challengeshop_bosyuu.html
 source: katori-jigyosha-shoko
 source_id: challengeshop_bosyuu-ba2e2290
-source_updated: null
+source_updated: '2025-08-21'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 商工業の振興」を加工して作成
 content_sha256: 2981f9712e7a2d8574dc00364d729e697530ad28e8f3be85d38542e7a7ffd5a8

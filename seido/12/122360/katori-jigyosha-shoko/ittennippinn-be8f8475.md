@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/nogyo_sangyo/shokogyo/ittennippinn.html
 source: katori-jigyosha-shoko
 source_id: ittennippinn-be8f8475
-source_updated: null
+source_updated: '2024-06-20'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 商工業の振興」を加工して作成
 content_sha256: 5e892647390315f0f7caa768924d0a39921e565709a467c9f5ad8d88aadf696a

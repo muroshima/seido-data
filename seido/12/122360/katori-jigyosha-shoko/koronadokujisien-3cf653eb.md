@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/nogyo_sangyo/shokogyo/koronadokujisien.html
 source: katori-jigyosha-shoko
 source_id: koronadokujisien-3cf653eb
-source_updated: null
+source_updated: '2023-12-12'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 商工業の振興」を加工して作成
 content_sha256: 25c062584f33937a870b54b9ce626b1d88a9cc2230462e34aab04c062ce68d29

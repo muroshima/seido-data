@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/nogyo_sangyo/shokogyo/tokuteisyoumei.html
 source: katori-jigyosha-shoko
 source_id: tokuteisyoumei-ffd86cc6
-source_updated: null
+source_updated: '2026-07-31'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 商工業の振興」を加工して作成
 content_sha256: 3f08971c7f0aea99f7132c0e4f78aef2c1fe9cc3d33024605e68016b96c8ee1a

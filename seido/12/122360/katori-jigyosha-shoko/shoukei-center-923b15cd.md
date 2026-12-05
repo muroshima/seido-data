@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/nogyo_sangyo/shokogyo/shoukei-center.html
 source: katori-jigyosha-shoko
 source_id: shoukei-center-923b15cd
-source_updated: null
+source_updated: '2023-12-18'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 商工業の振興」を加工して作成
 content_sha256: a8a9f00b74a81a8a33ff9cbc7f51e27dea558a8e622017db7b095ff1731e853e

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/nogyo_sangyo/shokogyo/dai7gou.html
 source: katori-jigyosha-shoko
 source_id: dai7gou-527db0b0
-source_updated: null
+source_updated: '2026-07-09'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 商工業の振興」を加工して作成
 content_sha256: 3daa5a76e32f6543dd086ec83d4e8655a48a0d3c048c1ff9c35f42d6eac1506b

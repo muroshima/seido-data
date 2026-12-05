@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
 content_sha256: 12e133981a57e933700ea5efd9c08811caddaa464cbc85a74e26c274d70a5ca2
-facts_sha256: 9d3ab6e0ee0ce4b4d2e3b8a44a9ce03361c93429865be16928fb561cd542af13
+facts_sha256: 12e133981a57e933700ea5efd9c08811caddaa464cbc85a74e26c274d70a5ca2
 ---
 
 # 子育て支援 お知らせ一覧
@@ -23,11 +23,11 @@ facts_sha256: 9d3ab6e0ee0ce4b4d2e3b8a44a9ce03361c93429865be16928fb561cd542af13
 
 ## 支援内容
 
-健康診査・保育所入所状況・相談支援
+健康診査・保育所入所情報・応援動画
 
 ## 期間
 
-2026年10月～12月
+2026年12月
 
 ## 問い合わせ
 

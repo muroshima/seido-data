@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.osaka.lg.jp/o090135/kateishien/kashitsuke/syoukan.html
 source: osaka-pref-hitorioya-shien
 source_id: syoukan-a72aa7ff
-source_updated: null
+source_updated: '2025-10-01'
 license: 無断転載を禁止
 attribution: 大阪府「大阪府 ひとり親家庭等への支援」を加工して作成
 content_sha256: d0466616c442b9b911931a3a68cc9b73fe55ba85f682a76ba8e63d4ff6772115

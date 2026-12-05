@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.osaka.lg.jp/o090120/kosodateshien2/oyasienkouza-index.html
 source: osaka-pref-hitorioya-shien
 source_id: oyasienkouza-index-35b93585
-source_updated: null
+source_updated: '2026-08-07'
 license: 無断転載を禁止
 attribution: 大阪府「大阪府 ひとり親家庭等への支援」を加工して作成
 content_sha256: 3c2401692ad6227da9071e876f76d5184ac485ac896c396948e9d2d6e95962a5

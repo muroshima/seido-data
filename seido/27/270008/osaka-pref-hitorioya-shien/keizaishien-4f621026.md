@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.osaka.lg.jp/o090120/kateishien/boshikatei/keizaishien.html
 source: osaka-pref-hitorioya-shien
 source_id: keizaishien-4f621026
-source_updated: null
+source_updated: '2025-08-06'
 license: 無断転載を禁止
 attribution: 大阪府「大阪府 ひとり親家庭等への支援」を加工して作成
 content_sha256: cf4ff34fbe33b4b2303f648f5f96c7ab58280b15802ff72dce2b8ee424eaecaf

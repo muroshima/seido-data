@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.osaka.lg.jp/o090135/kateishien/kashitsuke/kashitsuke_hyoka.html
 source: osaka-pref-hitorioya-shien
 source_id: kashitsuke_hyoka-b3197071
-source_updated: null
+source_updated: '2026-03-13'
 license: 無断転載を禁止
 attribution: 大阪府「大阪府 ひとり親家庭等への支援」を加工して作成
 content_sha256: b7363860abf1fe614d068443f32d0b5d4d07e8dee8fa419348c145e85f4e32b1

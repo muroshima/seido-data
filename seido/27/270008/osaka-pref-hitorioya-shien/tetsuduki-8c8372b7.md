@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.osaka.lg.jp/o090135/kateishien/kashitsuke/tetsuduki.html
 source: osaka-pref-hitorioya-shien
 source_id: tetsuduki-8c8372b7
-source_updated: null
+source_updated: '2026-08-19'
 license: 無断転載を禁止
 attribution: 大阪府「大阪府 ひとり親家庭等への支援」を加工して作成
 content_sha256: 7dbcdf2fbd4da242a4ce689933e2d35b17b57a319bfe3977c278e23db4642899

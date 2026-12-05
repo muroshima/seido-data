@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.osaka.lg.jp/o090135/kateishien/kashitsuke/soudanshinsei.html
 source: osaka-pref-hitorioya-shien
 source_id: soudanshinsei-e6689b71
-source_updated: null
+source_updated: '2026-08-19'
 license: 無断転載を禁止
 attribution: 大阪府「大阪府 ひとり親家庭等への支援」を加工して作成
 content_sha256: 289ead53fdd123169b1f68be6d63c8b756a732f12820fb65465313ecf6b2d35f

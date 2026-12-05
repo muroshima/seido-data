@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.osaka.lg.jp/o090120/kosodateshien/youikuhi/zigyoukyouseisikkou.html
 source: osaka-pref-hitorioya-shien
 source_id: zigyoukyouseisikkou-9c1b6b96
-source_updated: null
+source_updated: '2026-06-30'
 license: 無断転載を禁止
 attribution: 大阪府「大阪府 ひとり親家庭等への支援」を加工して作成
 content_sha256: 32a16a14fa056131e4671dff71cadd3437c9135e5d49991134714a7211e4e449

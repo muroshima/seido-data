@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.osaka.lg.jp/o090135/kateishien/boshikatei/kashitsuke.html
 source: osaka-pref-hitorioya-shien
 source_id: kashitsuke-36722051
-source_updated: null
+source_updated: '2026-08-19'
 license: 無断転載を禁止
 attribution: 大阪府「大阪府 ひとり親家庭等への支援」を加工して作成
 content_sha256: 1f68516eee51d6ca10627b281156a4fee2192ab01ae7bd3ddab3b5c8b0473e39

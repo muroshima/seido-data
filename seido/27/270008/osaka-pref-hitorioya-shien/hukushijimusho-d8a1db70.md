@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.osaka.lg.jp/o090120/kateishien/boshikatei/hukushijimusho.html
 source: osaka-pref-hitorioya-shien
 source_id: hukushijimusho-d8a1db70
-source_updated: null
+source_updated: '2026-08-03'
 license: 無断転載を禁止
 attribution: 大阪府「大阪府 ひとり親家庭等への支援」を加工して作成
 content_sha256: b25a2c7484b7372e218cd1a55a6a1bf84e24e324c24212655ab703e664f1aab7

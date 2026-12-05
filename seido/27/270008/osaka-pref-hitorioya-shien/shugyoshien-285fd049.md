@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.osaka.lg.jp/o090120/kateishien/boshikatei/shugyoshien.html
 source: osaka-pref-hitorioya-shien
 source_id: shugyoshien-285fd049
-source_updated: null
+source_updated: '2025-08-06'
 license: 無断転載を禁止
 attribution: 大阪府「大阪府 ひとり親家庭等への支援」を加工して作成
 content_sha256: 4fa85c6214af693f6403237977e4aa625310b6b9e4df76adafe843e36a7e1022

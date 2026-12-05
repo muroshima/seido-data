@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nanao.lg.jp/sangyou-s/sumai/sumai/hojokin/jutakushutoku.html
 source: nanao-d2
 source_id: jutakushutoku-8e67a99c
-source_updated: null
+source_updated: '2026-11-25'
 license: 不明
 attribution: 七尾市「七尾市 住まいに関係する補助金」を加工して作成
 content_sha256: c2849902d43e611a26f8d1bfcd628edad5a6480bf5d6b31fec903995be865bf9

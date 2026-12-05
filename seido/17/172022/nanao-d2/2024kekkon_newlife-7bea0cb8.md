@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nanao.lg.jp/kosodate/2024kekkon_newlife.html
 source: nanao-d2
 source_id: 2024kekkon_newlife-7bea0cb8
-source_updated: null
+source_updated: '2026-06-10'
 license: 不明
 attribution: 七尾市「七尾市 住まいに関係する補助金」を加工して作成
 content_sha256: e4239382ee8ff85cdbdbdee3781decac27f300997c83d8490c5a40040925b392

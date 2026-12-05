@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nanao.lg.jp/toshikenchiku/kurashi/sumai/sumai/mo-taishin.html
 source: nanao-d2
 source_id: mo-taishin-9ce41e4d
-source_updated: null
+source_updated: '2026-02-27'
 license: 不明
 attribution: 七尾市「七尾市 住まいに関係する補助金」を加工して作成
 content_sha256: 9a5c9cbbd8dfefef570cdcb97efe31ddbfbad9ea9e49b76533e59b824a7f66eb

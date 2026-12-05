@@ -6,7 +6,7 @@ support: null
 url: https://www.town.otofuke.hokkaido.jp/keizai/jigyosha/josei/syukuhakuzeisystemhojyokin.html
 source: otofuke-d5
 source_id: syukuhakuzeisystemhojyokin-b303bea7
-source_updated: null
+source_updated: '2025-12-12'
 license: 不明
 attribution: 音更町「音更町 助成・融資制度」を加工して作成
 content_sha256: 93055b491dbc85d4e9bbfbcfd2dfee840d93155c45d778abbf8d149715714c72

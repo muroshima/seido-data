@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ageo.lg.jp/page/48-sindanhojo.html
 source: ageo-hojo
 source_id: 48-sindanhojo-e8decfc7
-source_updated: null
+source_updated: '2026-12-04'
 license: 無断使用・転載・二次利用を禁止
 attribution: 上尾市「上尾市 助成金」を加工して作成
 content_sha256: 42f2e21ec1994f55620310e04b12e67900bae161fe7718c464cf5240db32e953

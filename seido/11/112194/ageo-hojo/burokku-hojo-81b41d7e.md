@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ageo.lg.jp/page/burokku-hojo.html
 source: ageo-hojo
 source_id: burokku-hojo-81b41d7e
-source_updated: null
+source_updated: '2026-12-04'
 license: 無断使用・転載・二次利用を禁止
 attribution: 上尾市「上尾市 助成金」を加工して作成
 content_sha256: 4a26c0cceb6565b16c93032895a78d70b3b3b0fbe88852c2d089ab514fc32f64

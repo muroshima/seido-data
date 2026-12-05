@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ageo.lg.jp/page/48-kaisyuuhojo.html
 source: ageo-hojo
 source_id: 48-kaisyuuhojo-56c68c7f
-source_updated: null
+source_updated: '2026-12-04'
 license: 無断使用・転載・二次利用を禁止
 attribution: 上尾市「上尾市 助成金」を加工して作成
 content_sha256: 24fd7ace85ad51765e820927b6510e0dc752999df501ef3ef8892e581ebcbeb1

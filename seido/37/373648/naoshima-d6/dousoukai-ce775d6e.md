@@ -6,7 +6,7 @@ support: null
 url: https://www.town.naoshima.lg.jp/tetsuduki/machidukuri/dousoukai.html
 source: naoshima-d6
 source_id: dousoukai-ce775d6e
-source_updated: null
+source_updated: '2016-03-31'
 license: 不明
 attribution: 直島町「直島町 同窓会への助成について」を加工して作成
 content_sha256: 59f86613fbcca6a73499ecbd9389bb5c5b4ecb46c1cfee968fa08efb41b7f5e1

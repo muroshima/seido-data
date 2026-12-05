@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tagajo.miyagi.jp/kyuhaisui/shisetsu/usuiryuushutuyokusei.html
 source: tagajo-d2
 source_id: usuiryuushutuyokusei-cb1d7036
-source_updated: null
+source_updated: '2026-05-26'
 license: 不明
 attribution: 多賀城市「多賀城市 各種手続き（給水開始・助成など）」を加工して作成
 content_sha256: 7653653a8a5fdeb9b8ded76603a2a23b09e664bdba94fe8a45da0a0908138365

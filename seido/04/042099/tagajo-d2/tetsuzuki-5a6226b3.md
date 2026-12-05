@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tagajo.miyagi.jp/ryokin/kurashi/suido/suido/tetsuzuki.html
 source: tagajo-d2
 source_id: tetsuzuki-5a6226b3
-source_updated: null
+source_updated: '2026-04-14'
 license: 不明
 attribution: 多賀城市「多賀城市 各種手続き（給水開始・助成など）」を加工して作成
 content_sha256: 62c20399ecdd0afdd2efb8a596a877a2c27bd4adc315e0a88b5b25c91ab3c032

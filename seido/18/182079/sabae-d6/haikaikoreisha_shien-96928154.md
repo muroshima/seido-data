@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/koreishafukushi/shien_josei/shien-josei2/haikaikoreisha_shien.html
 source: sabae-d6
 source_id: haikaikoreisha_shien-96928154
-source_updated: null
+source_updated: '2025-12-17'
 license: 不明
 attribution: 鯖江市「鯖江市 支援・助成」を加工して作成
 content_sha256: b9a5a8519c14de32ae587c5d6c865b7fd10e29853d5f42ecef9ed9554f203cd2

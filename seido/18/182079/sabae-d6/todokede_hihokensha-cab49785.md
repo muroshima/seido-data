@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/koreishafukushi/kaigohoken/todokede_hihokensha.html
 source: sabae-d6
 source_id: todokede_hihokensha-cab49785
-source_updated: null
+source_updated: '2026-10-23'
 license: 不明
 attribution: 鯖江市「鯖江市 支援・助成」を加工して作成
 content_sha256: 95825b908e17ea881f9ae836701f16e551a6000ce7078c2229bcb19f8520069f

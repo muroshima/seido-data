@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/koreishafukushi/kaigohoken/kaigohoken.html
 source: sabae-d6
 source_id: kaigohoken-958207d7
-source_updated: null
+source_updated: '2026-07-11'
 license: 不明
 attribution: 鯖江市「鯖江市 支援・助成」を加工して作成
 content_sha256: 6016cde2f2859cedff95230bb88876aaa7dc75b1f6aa176d5ea1e98fab1a2225

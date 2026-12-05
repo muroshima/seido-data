@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/koreishafukushi/koreishanoseido/roujinhoumon.html
 source: sabae-d6
 source_id: roujinhoumon-a268f10c
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 鯖江市「鯖江市 支援・助成」を加工して作成
 content_sha256: bece376c0c1e1d2f42256d60e468b2e4d0991ce3c357a9f5b6061e0acb43ae0f

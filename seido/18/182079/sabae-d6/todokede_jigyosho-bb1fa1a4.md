@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/koreishafukushi/kaigohoken/todokede_jigyosho.html
 source: sabae-d6
 source_id: todokede_jigyosho-bb1fa1a4
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 鯖江市「鯖江市 支援・助成」を加工して作成
 content_sha256: edb6a8defca04a75daed724eb1d21594d4b50a99d1fc09a911e65129dbce6d9f

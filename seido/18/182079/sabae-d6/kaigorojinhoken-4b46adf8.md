@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/koreishafukushi/shien_josei/shisetsujouhou/kaigorojinhoken.html
 source: sabae-d6
 source_id: kaigorojinhoken-4b46adf8
-source_updated: null
+source_updated: '2024-04-15'
 license: 不明
 attribution: 鯖江市「鯖江市 支援・助成」を加工して作成
 content_sha256: 6437215bfedd7dcaee83b0efdbe82377862b7dcad58465602021c93512b12e13

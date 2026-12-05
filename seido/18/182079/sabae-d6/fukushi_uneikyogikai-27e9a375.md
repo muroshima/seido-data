@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/koreishafukushi/koreishanoseido/fukushi_uneikyogikai.html
 source: sabae-d6
 source_id: fukushi_uneikyogikai-27e9a375
-source_updated: null
+source_updated: '2026-02-13'
 license: 不明
 attribution: 鯖江市「鯖江市 支援・助成」を加工して作成
 content_sha256: f8aa435d3f096e592cb57d6c35a4c24f739f8d148f6f40fd19d5cba192ae45d3

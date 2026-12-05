@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/koreishafukushi/shien_josei/seido-shinsei2/Keisagyo-Shien.html
 source: sabae-d6
 source_id: Keisagyo-Shien-e506efbc
-source_updated: null
+source_updated: '2017-03-24'
 license: 不明
 attribution: 鯖江市「鯖江市 支援・助成」を加工して作成
 content_sha256: 9a96c699e291aebcc21c5cf8495dc72f4e289bca144c02fc2beeb241d001b47a

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/koreishafukushi/shien_josei/shien-josei2/ChojuFukuriyoubiyou.html
 source: sabae-d6
 source_id: ChojuFukuriyoubiyou-17c91e2d
-source_updated: null
+source_updated: '2025-10-03'
 license: 不明
 attribution: 鯖江市「鯖江市 支援・助成」を加工して作成
 content_sha256: a5f04a3ee0549a7cc86285d55aa2f501bc0323de8f2f4bc7c4079fa61aac4114

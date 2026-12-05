@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/koreishafukushi/shien_josei/oshirase/ninnti.html
 source: sabae-d6
 source_id: ninnti-189deb05
-source_updated: null
+source_updated: '2026-11-13'
 license: 不明
 attribution: 鯖江市「鯖江市 支援・助成」を加工して作成
 content_sha256: 653d38fc8dc0d176622ff977c90bf2f584b172859cdf783df699e68c9d939296

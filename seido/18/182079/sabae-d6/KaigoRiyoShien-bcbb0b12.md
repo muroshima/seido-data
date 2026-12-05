@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/koreishafukushi/shien_josei/shien-josei2/KaigoRiyoShien.html
 source: sabae-d6
 source_id: KaigoRiyoShien-bcbb0b12
-source_updated: null
+source_updated: '2017-03-24'
 license: 不明
 attribution: 鯖江市「鯖江市 支援・助成」を加工して作成
 content_sha256: c47290482bbfd757b2c5ba4abacc28faf25a016d635a5b3a7287d30a35daa439

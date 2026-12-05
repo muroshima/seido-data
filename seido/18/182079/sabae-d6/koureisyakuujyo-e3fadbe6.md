@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/koreishafukushi/koreishanoseido/oshirase/koureisyakuujyo.html
 source: sabae-d6
 source_id: koureisyakuujyo-e3fadbe6
-source_updated: null
+source_updated: '2025-01-31'
 license: 不明
 attribution: 鯖江市「鯖江市 支援・助成」を加工して作成
 content_sha256: 3b8cb4c37b2b2a8995976ecb0a097602438a50a0f68d3e7b382c99229b3cfc6f

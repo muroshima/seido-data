@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/koreishafukushi/shien_josei/shisetsujouhou/kaigorojinfukushi.html
 source: sabae-d6
 source_id: kaigorojinfukushi-3939cfc8
-source_updated: null
+source_updated: '2024-04-15'
 license: 不明
 attribution: 鯖江市「鯖江市 支援・助成」を加工して作成
 content_sha256: ff73256b9fb6990a3f490e322064c21202ad5d104d80d41895374955b8322e6d

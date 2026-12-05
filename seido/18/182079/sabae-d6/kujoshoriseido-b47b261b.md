@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/koreishafukushi/kaigohoken/kujoshoriseido.html
 source: sabae-d6
 source_id: kujoshoriseido-b47b261b
-source_updated: null
+source_updated: '2017-03-24'
 license: 不明
 attribution: 鯖江市「鯖江市 支援・助成」を加工して作成
 content_sha256: 07bbec62907dc9db819e6b9a9192afc1336d0191f314c1edadc99db8748561d1

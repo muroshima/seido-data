@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/koreishafukushi/shien_josei/seido-shinsei2/TankiNyusyo.html
 source: sabae-d6
 source_id: TankiNyusyo-b2060bd8
-source_updated: null
+source_updated: '2022-01-20'
 license: 不明
 attribution: 鯖江市「鯖江市 支援・助成」を加工して作成
 content_sha256: 17d9fb021acf08aba2c4988bc06cc2b8e45066816842bd4d39de5b5e8f2f3f8b

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/koreishafukushi/shien_josei/ChojuFukuriha.html
 source: sabae-d6
 source_id: ChojuFukuriha-b730ce3f
-source_updated: null
+source_updated: '2023-11-07'
 license: 不明
 attribution: 鯖江市「鯖江市 支援・助成」を加工して作成
 content_sha256: 6f604901154965393e40260c85ef1f906c622ec1a53aa666dfcedcbf051566b7

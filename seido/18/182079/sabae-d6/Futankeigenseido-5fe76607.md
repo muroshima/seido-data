@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/koreishafukushi/shien_josei/seido-shinsei2/Futankeigenseido.html
 source: sabae-d6
 source_id: Futankeigenseido-5fe76607
-source_updated: null
+source_updated: '2025-06-01'
 license: 不明
 attribution: 鯖江市「鯖江市 支援・助成」を加工して作成
 content_sha256: 28ab038997742e9d6913bc148a55fb09861022cc789796711de15f46ba2285bd

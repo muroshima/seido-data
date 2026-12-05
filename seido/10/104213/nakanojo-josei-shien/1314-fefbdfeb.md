@@ -6,7 +6,7 @@ support: null
 url: https://www.town.nakanojo.gunma.jp/site/covid19-sub/1314.html
 source: nakanojo-josei-shien
 source_id: 1314-fefbdfeb
-source_updated: null
+source_updated: '2022-06-23'
 license: 許可なく使用・複製・転載・改変を禁止
 attribution: 中之条町「中之条町 助成・支援」を加工して作成
 content_sha256: 7f99b3ca485d2bc04138d9528414c3a99a6fc2d5db130417f0107adfe3a39bf8

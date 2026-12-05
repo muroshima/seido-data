@@ -6,7 +6,7 @@ support: null
 url: https://www.town.nakanojo.gunma.jp/soshiki/11/1226.html
 source: nakanojo-josei-shien
 source_id: 1226-cdbce8ac
-source_updated: null
+source_updated: '2022-06-23'
 license: 許可なく使用・複製・転載・改変を禁止
 attribution: 中之条町「中之条町 助成・支援」を加工して作成
 content_sha256: 6da358fa03b939a73cd54bb517b42a1b30db1a6cfd15be3beaa4b5bcb9a6a501

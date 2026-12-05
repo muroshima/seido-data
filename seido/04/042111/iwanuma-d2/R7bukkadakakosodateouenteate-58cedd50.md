@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iwanuma.miyagi.jp/kyoiku-sports/jido-teate/R7bukkadakakosodateouenteate.html
 source: iwanuma-d2
 source_id: R7bukkadakakosodateouenteate-58cedd50
-source_updated: null
+source_updated: '2026-04-20'
 license: 不明
 attribution: 岩沼市「岩沼市 児童の手当」を加工して作成
 content_sha256: 75dc355acd5def8776fede1092d213d453e33662d132a35ba47750aee045b540

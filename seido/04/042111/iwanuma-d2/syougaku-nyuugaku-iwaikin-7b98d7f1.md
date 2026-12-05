@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iwanuma.miyagi.jp/kyoiku-sports/jido-teate/syougaku-nyuugaku-iwaikin.html
 source: iwanuma-d2
 source_id: syougaku-nyuugaku-iwaikin-7b98d7f1
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 岩沼市「岩沼市 児童の手当」を加工して作成
 content_sha256: bd80ce1804a1fffad3b21c80c67f14ad3c813a9c87e19dd3ab66e14c786ee493

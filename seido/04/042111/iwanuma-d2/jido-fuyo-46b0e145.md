@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iwanuma.miyagi.jp/kyoiku-sports/jido-teate/jido-fuyo.html
 source: iwanuma-d2
 source_id: jido-fuyo-46b0e145
-source_updated: null
+source_updated: '2026-03-18'
 license: 不明
 attribution: 岩沼市「岩沼市 児童の手当」を加工して作成
 content_sha256: 8b923e44c5b4ebeec219780c4fb678f0e82bf97459501aeef9eb26fdd2956c5c

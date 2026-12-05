@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iwanuma.miyagi.jp/kyoiku-sports/jido-teate/jido-tokubetsu.html
 source: iwanuma-d2
 source_id: jido-tokubetsu-6f50cce5
-source_updated: null
+source_updated: '2026-03-18'
 license: 不明
 attribution: 岩沼市「岩沼市 児童の手当」を加工して作成
 content_sha256: abb3e572d007cd5668195c85bb76700d3dcc504294cd63142152b2cfe218566b

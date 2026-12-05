@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iwanuma.miyagi.jp/shisei/soshiki/contact/kodomofukushi.html
 source: iwanuma-d2
 source_id: kodomofukushi-e250d1df
-source_updated: null
+source_updated: '2017-03-30'
 license: 不明
 attribution: 岩沼市「岩沼市 児童の手当」を加工して作成
 content_sha256: 68ecf906839d6d48262c05f571c2f73b5e30187c337464d737b68337f55455c2

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kuwana.lg.jp/kosodatekyouiku/kosodate/links.html
 source: kuwana-d1
 source_id: links-c12462a5
-source_updated: null
+source_updated: '2022-02-01'
 license: 不明
 attribution: 桑名市「桑名市 各種手当・医療費などの助成」を加工して作成
 content_sha256: 43871267bf835b6e66072860d7a492b2a083d6d5364b259f9d007564c6938740

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kuwana.lg.jp/kodomo/bukkadakataioukosodateouenteate_20260105.html
 source: kuwana-d1
 source_id: bukkadakataioukosodateouenteate_20260105-d74a3f90
-source_updated: null
+source_updated: '2026-07-01'
 license: 不明
 attribution: 桑名市「桑名市 各種手当・医療費などの助成」を加工して作成
 content_sha256: 92cb5399f13b5aee69dc0dc8bf6a05c4ae67f259f122b7ff080dbcbb541dd9cc

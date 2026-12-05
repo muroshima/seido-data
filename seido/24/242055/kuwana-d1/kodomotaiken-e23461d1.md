@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kuwana.lg.jp/sdgs/kodomotaiken.html
 source: kuwana-d1
 source_id: kodomotaiken-e23461d1
-source_updated: null
+source_updated: '2026-07-08'
 license: 不明
 attribution: 桑名市「桑名市 各種手当・医療費などの助成」を加工して作成
 content_sha256: e4b13d876ba42235a512e9d39528d8e7e71d2de3502012f67452fd64b0c44a72

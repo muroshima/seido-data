@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kuwana.lg.jp/kodomo/sinmaihaifu.html
 source: kuwana-d1
 source_id: sinmaihaifu-9f169179
-source_updated: null
+source_updated: '2026-01-14'
 license: 不明
 attribution: 桑名市「桑名市 各種手当・医療費などの助成」を加工して作成
 content_sha256: 763ed028e647d78a0fe5409977d5e2a21454014c188676543f767304f56a1105

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kuwana.lg.jp/kodomosogo/kodomoouenkikin.html
 source: kuwana-d1
 source_id: kodomoouenkikin-eace09e6
-source_updated: null
+source_updated: '2023-03-16'
 license: 不明
 attribution: 桑名市「桑名市 各種手当・医療費などの助成」を加工して作成
 content_sha256: 79507d5912167631513d9f43b6806ef0d6a45b23736e4e5f3b265b433437fece

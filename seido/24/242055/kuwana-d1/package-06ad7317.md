@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kuwana.lg.jp/hoiku/package.html
 source: kuwana-d1
 source_id: package-06ad7317
-source_updated: null
+source_updated: '2025-09-08'
 license: 不明
 attribution: 桑名市「桑名市 各種手当・医療費などの助成」を加工して作成
 content_sha256: ea2a32b239436e13aaec5d61c1af474c0b01b789dc1a27144e5ba512b416df84

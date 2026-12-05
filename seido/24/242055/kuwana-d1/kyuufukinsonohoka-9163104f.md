@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kuwana.lg.jp/kodomo/kyuufukinsonohoka.html
 source: kuwana-d1
 source_id: kyuufukinsonohoka-9163104f
-source_updated: null
+source_updated: '2024-03-01'
 license: 不明
 attribution: 桑名市「桑名市 各種手当・医療費などの助成」を加工して作成
 content_sha256: 7aa6f1c86e7c3ae589234403c923ed02ea310356d9c17eb2ddc2df6710c46c0a

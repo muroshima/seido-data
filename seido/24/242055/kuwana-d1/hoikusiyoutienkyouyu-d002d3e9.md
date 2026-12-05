@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kuwana.lg.jp/hoiku/hoikusiyoutienkyouyu.html
 source: kuwana-d1
 source_id: hoikusiyoutienkyouyu-d002d3e9
-source_updated: null
+source_updated: '2026-11-04'
 license: 不明
 attribution: 桑名市「桑名市 各種手当・医療費などの助成」を加工して作成
 content_sha256: 771f2cc3d12de8ec69d7aa4c40bd14e66c159208fd2ae97acb1ef9131da44188

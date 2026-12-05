@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kuwana.lg.jp/kirakira/kosodatekyouiku/kosodate/kuwamago.html
 source: kuwana-d1
 source_id: kuwamago-8f0d1e9f
-source_updated: null
+source_updated: '2025-07-02'
 license: 不明
 attribution: 桑名市「桑名市 各種手当・医療費などの助成」を加工して作成
 content_sha256: 390db289bf3c48e638e22b06761920252a56bfb962112dd65a44f3f7378834e8

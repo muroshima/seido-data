@@ -6,7 +6,7 @@ support: null
 url: https://www.city.akashi.lg.jp/sangyou/sangyou_ka/machizukuri/shokogyo/kee/taisakujigyo/kogyoshinko/sougyousien.html
 source: akashi-jigyosha-shokogyo
 source_id: sougyousien-544f885d
-source_updated: null
+source_updated: '2026-07-01'
 license: 無断で複製・転用不可
 attribution: 明石市「明石市 商工業」を加工して作成
 content_sha256: 47d3cc7a17a6398f49c7ee006af42a1e915b9d5ea4cdb0f5afc32566dab905ba

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.akashi.lg.jp/sangyou/sangyou_ka/shuttennhojo.html
 source: akashi-jigyosha-shokogyo
 source_id: shuttennhojo-96aef876
-source_updated: null
+source_updated: '2026-09-24'
 license: 無断で複製・転用不可
 attribution: 明石市「明石市 商工業」を加工して作成
 content_sha256: 9c487699d03db716916da00e3e46ef7f73939101af9c416715eaaf9b61344c9c

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.akashi.lg.jp/sangyou/sangyou_ka/machizukuri/shokogyo/kee/taisakujigyo/kogyoshinko/ryokukaguideline.html
 source: akashi-jigyosha-shokogyo
 source_id: ryokukaguideline-28a29400
-source_updated: null
+source_updated: '2024-04-01'
 license: 無断で複製・転用不可
 attribution: 明石市「明石市 商工業」を加工して作成
 content_sha256: 53aa3ffe01522a2ea6e6fe0daf97c42b57beb8250d23274c4e06e841d9928931

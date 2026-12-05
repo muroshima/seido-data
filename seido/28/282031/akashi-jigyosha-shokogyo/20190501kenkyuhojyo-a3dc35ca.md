@@ -6,7 +6,7 @@ support: null
 url: https://www.city.akashi.lg.jp/sangyou/sangyou_ka/20190501kenkyuhojyo.html
 source: akashi-jigyosha-shokogyo
 source_id: 20190501kenkyuhojyo-a3dc35ca
-source_updated: null
+source_updated: '2026-06-01'
 license: 無断で複製・転用不可
 attribution: 明石市「明石市 商工業」を加工して作成
 content_sha256: db66f510aca26d80fd37c1314b226c79e44ff6cb92365612fb74fa254f19f299

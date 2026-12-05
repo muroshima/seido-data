@@ -6,7 +6,7 @@ support: null
 url: https://www.city.akashi.lg.jp/sangyou/sangyou_ka/kihonkeikaku.html
 source: akashi-jigyosha-shokogyo
 source_id: kihonkeikaku-427c0ea4
-source_updated: null
+source_updated: '2026-04-08'
 license: 無断で複製・転用不可
 attribution: 明石市「明石市 商工業」を加工して作成
 content_sha256: 83fe834189f5ac453497e71f8bb046f474585ff675efef7186e6d92b311c43c5

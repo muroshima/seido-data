@@ -6,7 +6,7 @@ support: null
 url: https://www.city.akashi.lg.jp/hokensyo/h-yobou/kansen/hassei/corona-roudousoudan.html
 source: akashi-jigyosha-shokogyo
 source_id: corona-roudousoudan-a4d9a92c
-source_updated: null
+source_updated: '2026-08-06'
 license: 無断で複製・転用不可
 attribution: 明石市「明石市 商工業」を加工して作成
 content_sha256: e0f78158fb165b084f1c803de3cac14965c38d6368f3cc92f7e18aa0c702c9c7

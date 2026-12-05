@@ -6,7 +6,7 @@ support: null
 url: https://www.city.akashi.lg.jp/sangyou/sangyou_ka/2023sentansetubi.html
 source: akashi-jigyosha-shokogyo
 source_id: 2023sentansetubi-e0ed9018
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複製・転用不可
 attribution: 明石市「明石市 商工業」を加工して作成
 content_sha256: c7ce69244f20d7e1f21c250196ac54cbb607ba9689408b9897085e77bd381a26

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.akashi.lg.jp/sangyou/sangyou_ka/machizukuri/shokogyo/kee/kigyorichi.html
 source: akashi-jigyosha-shokogyo
 source_id: kigyorichi-8cae2044
-source_updated: null
+source_updated: '2025-05-14'
 license: 無断で複製・転用不可
 attribution: 明石市「明石市 商工業」を加工して作成
 content_sha256: 3ade6fde0f5497a3068dbdc7f9c70b9785f5abe8b1ab2188ddb1a348db784e79

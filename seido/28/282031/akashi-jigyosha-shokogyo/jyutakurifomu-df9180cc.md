@@ -6,7 +6,7 @@ support: null
 url: https://www.city.akashi.lg.jp/sangyou/sangyou_ka/jyutakurifomu.html
 source: akashi-jigyosha-shokogyo
 source_id: jyutakurifomu-df9180cc
-source_updated: null
+source_updated: '2026-06-16'
 license: 無断で複製・転用不可
 attribution: 明石市「明石市 商工業」を加工して作成
 content_sha256: 0bf2137a632ceb3bc307c99d610457479bbf1f3c798f835d0dc31e3ac844370c

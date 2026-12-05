@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takizawa.iwate.jp/kurashi/todokede-tetsuzuki/iryohikyufu
 source: takizawa-d1
 source_id: iryohikyufu-ecdf6c2b
-source_updated: null
+source_updated: '2024-08-06'
 license: 不明
 attribution: 滝沢市「滝沢市 乳幼児の医療費の助成」を加工して作成
 content_sha256: 8b9806abcdc142f8f36421af8dca943c16f6bbef4644da193089bffa1ed5cf33

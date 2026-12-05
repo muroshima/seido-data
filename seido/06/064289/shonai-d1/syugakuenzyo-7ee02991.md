@@ -6,7 +6,7 @@ support: null
 url: https://www.town.shonai.lg.jp/kurashi/kosodate/syugaku/syugakuenzyo.html
 source: shonai-d1
 source_id: syugakuenzyo-7ee02991
-source_updated: null
+source_updated: '2023-04-01'
 license: 不明
 attribution: 庄内町「庄内町 就学補助」を加工して作成
 content_sha256: 4dbb7592ba6dad66c87a859819269360587111150dd9dcd0f48f5b5cc58aefa8

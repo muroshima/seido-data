@@ -6,7 +6,7 @@ support: null
 url: https://www.town.urausu.hokkaido.jp/kurashi/sangyo/hojyo-jigyo/jigyoukeizoku.html
 source: urausu-d2
 source_id: jigyoukeizoku-bbb696eb
-source_updated: null
+source_updated: '2024-04-22'
 license: 不明
 attribution: 浦臼町「浦臼町 農業者補助事業等」を加工して作成
 content_sha256: 2c1f5a9246f85691ecd54325afbd3babdcae10273794a7f506b3c662e71e826c

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.urausu.hokkaido.jp/kurashi/sangyo/hojyo-jigyo/keieikaishishikin.html
 source: urausu-d2
 source_id: keieikaishishikin-7c54b7c9
-source_updated: null
+source_updated: '2024-04-22'
 license: 不明
 attribution: 浦臼町「浦臼町 農業者補助事業等」を加工して作成
 content_sha256: 45e906ce37ae9a30f72dc4b72d7e8d1e912c7e26701a45ce5f2770d5ed797715

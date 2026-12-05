@@ -6,7 +6,7 @@ support: null
 url: https://www.town.urausu.hokkaido.jp/kurashi/sangyo/hojyo-jigyo/hiryoukoutou.html
 source: urausu-d2
 source_id: hiryoukoutou-35d6294c
-source_updated: null
+source_updated: '2024-04-22'
 license: 不明
 attribution: 浦臼町「浦臼町 農業者補助事業等」を加工して作成
 content_sha256: b321a0387ba6b75afb37967f88f962ae734ed72b726e31b71b3a59130716759c

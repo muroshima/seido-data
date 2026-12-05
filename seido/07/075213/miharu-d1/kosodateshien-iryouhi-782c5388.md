@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miharu.fukushima.jp/soshiki/25/kosodateshien-iryouhi.html
 source: miharu-d1
 source_id: kosodateshien-iryouhi-782c5388
-source_updated: null
+source_updated: '2025-02-07'
 license: 不明
 attribution: 三春町「三春町 子どもの医療・助成・手当」を加工して作成
 content_sha256: f1c893b0415a3abeea5d0dfd589e0a17eeecb5fcb819a590ed791205bbd16ac3

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miharu.fukushima.jp/soshiki/25/koukousei.html
 source: miharu-d1
 source_id: koukousei-73934135
-source_updated: null
+source_updated: '2025-01-20'
 license: 不明
 attribution: 三春町「三春町 子どもの医療・助成・手当」を加工して作成
 content_sha256: 0ec05c8e70c2a3fe4dbd894e3e0a17bbad27338482de37a9bcca252acc677719

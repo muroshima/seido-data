@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miharu.fukushima.jp/soshiki/25/hitorioyakateiiryouhizyosei.html
 source: miharu-d1
 source_id: hitorioyakateiiryouhizyosei-572728e3
-source_updated: null
+source_updated: '2024-10-08'
 license: 不明
 attribution: 三春町「三春町 子どもの医療・助成・手当」を加工して作成
 content_sha256: 19f9f20c3587d2d4c0111f60f86076a12653915d95cd0ed2ba5527c5742cd7c9

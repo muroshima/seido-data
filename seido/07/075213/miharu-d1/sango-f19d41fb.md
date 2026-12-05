@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miharu.fukushima.jp/soshiki/25/sango.html
 source: miharu-d1
 source_id: sango-f19d41fb
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 三春町「三春町 子どもの医療・助成・手当」を加工して作成
 content_sha256: 9d2f0c64b48e39d7b94246c669ed03a6c549f83463954333022e5e5ca8be2e53

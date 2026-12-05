@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miharu.fukushima.jp/soshiki/25/ouenteate.html
 source: miharu-d1
 source_id: ouenteate-7af1bb57
-source_updated: null
+source_updated: '2026-01-29'
 license: 不明
 attribution: 三春町「三春町 子どもの医療・助成・手当」を加工して作成
 content_sha256: 2eeec6f6bd103e25953e6622134ac663b572a115e729670cd6268f744910431e

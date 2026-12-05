@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miharu.fukushima.jp/soshiki/25/zidouhuyouteate.html
 source: miharu-d1
 source_id: zidouhuyouteate-a4c44f45
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 三春町「三春町 子どもの医療・助成・手当」を加工して作成
 content_sha256: 6e5c4fbed39e49e3ce927ec466af2f28558c953daf9f27ace783a51315011d93

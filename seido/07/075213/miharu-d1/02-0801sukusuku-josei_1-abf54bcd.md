@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miharu.fukushima.jp/soshiki/25/02-0801sukusuku-josei_1.html
 source: miharu-d1
 source_id: 02-0801sukusuku-josei_1-abf54bcd
-source_updated: null
+source_updated: '2023-09-13'
 license: 不明
 attribution: 三春町「三春町 子どもの医療・助成・手当」を加工して作成
 content_sha256: f396a52168d4d28a017f5bfb214ab49f1fbd04b72e13ce259c886d54bae181c7

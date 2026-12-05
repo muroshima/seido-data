@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miharu.fukushima.jp/soshiki/25/jidouteatekaisei.html
 source: miharu-d1
 source_id: jidouteatekaisei-cb194c48
-source_updated: null
+source_updated: '2024-10-01'
 license: 不明
 attribution: 三春町「三春町 子どもの医療・助成・手当」を加工して作成
 content_sha256: 1010def8e96c125d419964f8491899d84a6f72c7b6fe3846822411d226d3159a

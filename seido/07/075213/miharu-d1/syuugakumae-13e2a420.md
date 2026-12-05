@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miharu.fukushima.jp/soshiki/25/syuugakumae.html
 source: miharu-d1
 source_id: syuugakumae-13e2a420
-source_updated: null
+source_updated: '2025-11-17'
 license: 不明
 attribution: 三春町「三春町 子どもの医療・助成・手当」を加工して作成
 content_sha256: c9ade6fc5b238aa048e7b96d38d55b65f066af6b6e82ab9abc86d79c3f968586

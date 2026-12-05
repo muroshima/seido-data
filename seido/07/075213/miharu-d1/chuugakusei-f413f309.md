@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miharu.fukushima.jp/soshiki/25/chuugakusei.html
 source: miharu-d1
 source_id: chuugakusei-f413f309
-source_updated: null
+source_updated: '2025-01-20'
 license: 不明
 attribution: 三春町「三春町 子どもの医療・助成・手当」を加工して作成
 content_sha256: cae97ba04a2c25dd35ca6cae1f5a33830cce6b6d42242f2c2a790516efe1a154

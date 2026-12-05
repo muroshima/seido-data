@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sagae.yamagata.jp/kenko_fukushi/iryou/iryouhishien/hijihatu.html
 source: sagae-d1
 source_id: hijihatu-8b03912e
-source_updated: null
+source_updated: '2024-12-02'
 license: 不明
 attribution: 寒河江市「寒河江市 医療費助成・がん患者支援」を加工して作成
 content_sha256: 5f290e21a2070235b07c0161201f6f9fa12e3d616c653edf184403b856a01f39

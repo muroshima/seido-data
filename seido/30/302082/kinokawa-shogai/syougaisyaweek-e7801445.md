@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kinokawa.lg.jp/025/syougaisyaweek.html
 source: kinokawa-shogai
 source_id: syougaisyaweek-e7801445
-source_updated: null
+source_updated: '2019-12-05'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 紀の川市「紀の川市 障害福祉課」を加工して作成
 content_sha256: 7d89b1ccefea7303e3f0fd93ac0f5c38f056c84d76484dc7eecd90b52c5478fd

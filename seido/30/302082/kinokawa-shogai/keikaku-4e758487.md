@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kinokawa.lg.jp/025/keikaku.html
 source: kinokawa-shogai
 source_id: keikaku-4e758487
-source_updated: null
+source_updated: '2026-05-26'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 紀の川市「紀の川市 障害福祉課」を加工して作成
 content_sha256: 4c4b4b22b968192a7346a50e45a578d0253a1cd32901f1a7a134c6f110ad5d04

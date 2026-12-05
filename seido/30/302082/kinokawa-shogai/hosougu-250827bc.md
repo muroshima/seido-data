@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kinokawa.lg.jp/025/hosougu.html
 source: kinokawa-shogai
 source_id: hosougu-250827bc
-source_updated: null
+source_updated: '2026-04-02'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 紀の川市「紀の川市 障害福祉課」を加工して作成
 content_sha256: cd4a58bfce07f0f8ec19de7de9c3449d6f2c13c430e32eb9be78d403f8677c68

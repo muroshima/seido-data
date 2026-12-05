@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kinokawa.lg.jp/025/hirogare-network.html
 source: kinokawa-shogai
 source_id: hirogare-network-8906f835
-source_updated: null
+source_updated: '2026-10-01'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 紀の川市「紀の川市 障害福祉課」を加工して作成
 content_sha256: 0f62186a09762880c303cb9ad6552f277061d6e87352dfeacfb114e6231219f9

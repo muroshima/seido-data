@@ -6,7 +6,7 @@ support: null
 url: https://www.city.omihachiman.lg.jp/kosodate/mishugaku/1/16303.html
 source: omihachiman-kosodate-support
 source_id: 16303-acadb5aa
-source_updated: null
+source_updated: '2026-03-09'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 近江八幡市「近江八幡市 サポート（未就学児）」を加工して作成
 content_sha256: 43c2f81f3aa6dce8a00eb25adef2eb2cd926e31d9b62809d9a3cc706caf1daf8

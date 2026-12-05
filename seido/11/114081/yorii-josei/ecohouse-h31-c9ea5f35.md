@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yorii.saitama.jp/soshiki/11/ecohouse-h31.html
 source: yorii-josei
 source_id: ecohouse-h31-c9ea5f35
-source_updated: null
+source_updated: '2026-12-01'
 license: 無断使用・転載を禁止
 attribution: 寄居町「寄居町 助成・制度」を加工して作成
 content_sha256: 768aeec6642feced34793893cc75e18f8e9cd33544c4c14e05020dae903d4df3

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yorii.saitama.jp/soshiki/15/kyutaisin-jokyaku.html
 source: yorii-josei
 source_id: kyutaisin-jokyaku-ffebc9e4
-source_updated: null
+source_updated: '2026-08-10'
 license: 無断使用・転載を禁止
 attribution: 寄居町「寄居町 助成・制度」を加工して作成
 content_sha256: 687428bb161818baee7070c3203e6f14855b49ef39fb4866c00e831c18379baf

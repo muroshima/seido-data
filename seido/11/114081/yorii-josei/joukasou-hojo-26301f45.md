@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yorii.saitama.jp/soshiki/11/joukasou-hojo.html
 source: yorii-josei
 source_id: joukasou-hojo-26301f45
-source_updated: null
+source_updated: '2026-07-17'
 license: 無断使用・転載を禁止
 attribution: 寄居町「寄居町 助成・制度」を加工して作成
 content_sha256: b9a98403e1ecb9e8f107e347284646b0eb8485a0bc6f75aabc273a0bba4bb00d

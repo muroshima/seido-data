@@ -6,7 +6,7 @@ support: null
 url: https://www.city.moriyama.lg.jp/kosodatekyouiku/kodsodate/1002254/kajisapouto.html
 source: moriyama-kosodate-shien
 source_id: kajisapouto-a4ec9b52
-source_updated: null
+source_updated: '2026-10-06'
 license: 私的使用等法律の範囲を超える複製・転用は禁止
 attribution: 守山市「守山市 子育て支援」を加工して作成
 content_sha256: 2e3cdd705d3f83abd920a4d6006a91d3e12cd040b9bd56d092753f207d90f946

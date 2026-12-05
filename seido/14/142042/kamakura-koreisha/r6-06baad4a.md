@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/kaigo/seniorguide/r6.html
 source: kamakura-koreisha
 source_id: r6-06baad4a
-source_updated: null
+source_updated: '2026-11-30'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 高齢者福祉・介護保険」を加工して作成
 content_sha256: c0b8eb65d253fd6be920121f5fab2a0a1b3a083621758d81c7f2cc0bc8dd2510

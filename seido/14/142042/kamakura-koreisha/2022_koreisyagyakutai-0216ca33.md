@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/koureisya/2022_koreisyagyakutai.html
 source: kamakura-koreisha
 source_id: 2022_koreisyagyakutai-0216ca33
-source_updated: null
+source_updated: '2022-05-16'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 高齢者福祉・介護保険」を加工して作成
 content_sha256: 63ae63ff34f5d2d8a82192a8f091f00a76696657e859cdfe96e5b6893afdda6d

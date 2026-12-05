@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/kaigo/kamiomutu.html
 source: kamakura-koreisha
 source_id: kamiomutu-8c2876d2
-source_updated: null
+source_updated: '2026-03-24'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 高齢者福祉・介護保険」を加工して作成
 content_sha256: 10e1284c44d7a951e9dba526a54ce55b076e0fcb5ca6bbb5cdb26254760b6bac

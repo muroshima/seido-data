@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/kaigo/04kaigohokensabisu.html
 source: kamakura-koreisha
 source_id: 04kaigohokensabisu-78dbfae0
-source_updated: null
+source_updated: '2026-10-23'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 高齢者福祉・介護保険」を加工して作成
 content_sha256: 44377959a399b88d67ccc539a10d160a7e1d769af3a6999f0cdfc53203a74740

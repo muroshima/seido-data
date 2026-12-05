@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/koureisya/zaitaku_seinen.html
 source: kamakura-koreisha
 source_id: zaitaku_seinen-dcb74abc
-source_updated: null
+source_updated: '2026-07-29'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 高齢者福祉・介護保険」を加工して作成
 content_sha256: 6c8379ecd987eaa9051d1c78b8e0e3bfda1d341b316070012700b34d9879050a

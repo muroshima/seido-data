@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/kaigo/kaigosisetukoubo2015.html
 source: kamakura-koreisha
 source_id: kaigosisetukoubo2015-ea3c56bc
-source_updated: null
+source_updated: '2026-06-02'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 高齢者福祉・介護保険」を加工して作成
 content_sha256: 9b1f7ffd6336a2878439456a0caace37f31fb01ba257a882794425c571cf7b30

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/kenchiku/jyutaku_soudan_jyosei.html
 source: kamakura-koreisha
 source_id: jyutaku_soudan_jyosei-8f28a57a
-source_updated: null
+source_updated: '2026-06-02'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 高齢者福祉・介護保険」を加工して作成
 content_sha256: a37c4389cdee914b9918b8725e02aeb2f53ed52a34891a63265aade54089576b

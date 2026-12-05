@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/kaigo/manage2108.html
 source: kamakura-koreisha
 source_id: manage2108-bcf44d24
-source_updated: null
+source_updated: '2026-04-21'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 高齢者福祉・介護保険」を加工して作成
 content_sha256: b7843b0f4e84262cd2ada5518b3fe1a1acc311432a621b0b9b88604df2d8716d

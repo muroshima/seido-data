@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/kaigo/nintei-elearning.html
 source: kamakura-koreisha
 source_id: nintei-elearning-efb6b9c2
-source_updated: null
+source_updated: '2026-02-13'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 高齢者福祉・介護保険」を加工して作成
 content_sha256: 52190b55fc8b806730726edca11b611a5d81032ed791387e03b3d86d8cd4f88e

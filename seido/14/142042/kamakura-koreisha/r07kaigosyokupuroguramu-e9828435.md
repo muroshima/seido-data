@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/kaigo/r07kaigosyokupuroguramu.html
 source: kamakura-koreisha
 source_id: r07kaigosyokupuroguramu-e9828435
-source_updated: null
+source_updated: '2026-05-19'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 高齢者福祉・介護保険」を加工して作成
 content_sha256: 3fa3e51374f00919284f27907e8eb0d5b5e987812c3ebf63856842fc412ed02e

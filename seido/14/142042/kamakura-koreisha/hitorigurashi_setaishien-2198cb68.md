@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/koureisya/hitorigurashi_setaishien.html
 source: kamakura-koreisha
 source_id: hitorigurashi_setaishien-2198cb68
-source_updated: null
+source_updated: '2026-09-10'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 高齢者福祉・介護保険」を加工して作成
 content_sha256: 35d3d79bfd2f4f07db4138be1497adce3cd14d6a70ae279e7a9f3fade4abfcda

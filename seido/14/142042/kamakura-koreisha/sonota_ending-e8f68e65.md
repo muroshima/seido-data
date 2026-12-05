@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/koureisya/sonota_ending.html
 source: kamakura-koreisha
 source_id: sonota_ending-e8f68e65
-source_updated: null
+source_updated: '2026-11-13'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 高齢者福祉・介護保険」を加工して作成
 content_sha256: dbfc2efcb47c1f7548ac450d8f5e26618688002324bad9bc4f5cb7ff4ab5ae7c

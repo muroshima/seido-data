@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/koureisya/ikigai_shurou.html
 source: kamakura-koreisha
 source_id: ikigai_shurou-df18ef3a
-source_updated: null
+source_updated: '2025-03-31'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 高齢者福祉・介護保険」を加工して作成
 content_sha256: 0e76e7de40ed0ffef2c5cca5f7c243c3afb851bfdc35a91100a68abc7e394b3b

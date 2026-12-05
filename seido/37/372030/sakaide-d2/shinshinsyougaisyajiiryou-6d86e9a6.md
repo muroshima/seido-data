@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sakaide.lg.jp/soshiki/kenkou/shinshinsyougaisyajiiryou.html
 source: sakaide-d2
 source_id: shinshinsyougaisyajiiryou-6d86e9a6
-source_updated: null
+source_updated: '2026-08-01'
 license: 不明
 attribution: 坂出市「坂出市 医療費に関するもの」を加工して作成
 content_sha256: e594d1ab9fac5cc17e2eb6116b217e4b8dc68537ee4c24c4a51d7e8d87340a53

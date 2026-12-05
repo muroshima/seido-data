@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sakaide.lg.jp/site/fukushi-syougaifukushi/seisinntuuinn.html
 source: sakaide-d2
 source_id: seisinntuuinn-7e7ef73d
-source_updated: null
+source_updated: '2021-06-01'
 license: 不明
 attribution: 坂出市「坂出市 医療費に関するもの」を加工して作成
 content_sha256: c7dd723ec0e0b4f94ba00ca97d29b6a537dbec9f08c72d455e56c80f896f9e8a

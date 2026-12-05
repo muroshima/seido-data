@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sakaide.lg.jp/site/fukushi-syougaifukushi/kouseiiryou.html
 source: sakaide-d2
 source_id: kouseiiryou-70760f52
-source_updated: null
+source_updated: '2022-07-13'
 license: 不明
 attribution: 坂出市「坂出市 医療費に関するもの」を加工して作成
 content_sha256: 509cb067d582a59e85fa7a2db4307360c62802335d681897cba86596e47e324d

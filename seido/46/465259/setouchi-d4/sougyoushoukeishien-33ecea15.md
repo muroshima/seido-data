@@ -6,7 +6,7 @@ support: null
 url: https://www.town.setouchi.lg.jp/shokoukoutu/sougyoushoukeishien.html
 source: setouchi-d4
 source_id: sougyoushoukeishien-33ecea15
-source_updated: null
+source_updated: '2026-06-04'
 license: 不明
 attribution: 瀬戸内町「瀬戸内町 瀬戸内町創業・事業承継等支援補助金」を加工して作成
 content_sha256: d0d1f641512ceb75180ce17369a544776cdfa6b818977c5cef23ffa9ad6bf7f5

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kenko_fukushi/syougai/waribiki/sonota.html
 source: sumida-syougai-waribiki
 source_id: sonota-004d3c87
-source_updated: null
+source_updated: '2020-05-11'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「割引・減免（障害）」を加工して作成
 content_sha256: 68821edd82e69fa5f479e08a6e171ba65c0844ecf552acf76b405341eb4cb9b2

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kenko_fukushi/syougai/waribiki/tyusya-kinshi-jogai.html
 source: sumida-syougai-waribiki
 source_id: tyusya-kinshi-jogai-67fba131
-source_updated: null
+source_updated: '2018-02-19'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「割引・減免（障害）」を加工して作成
 content_sha256: 526ab433e09ec4016eb3d5c9f06dde62d531d6c61fcf74caf5b4bf3c64701b77

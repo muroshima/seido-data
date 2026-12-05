@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kenko_fukushi/syougai/waribiki/keihi_hozyo.html
 source: sumida-syougai-waribiki
 source_id: keihi_hozyo-1345a763
-source_updated: null
+source_updated: '2018-09-05'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「割引・減免（障害）」を加工して作成
 content_sha256: 698f19dc686a0080e53a9116e3f9fd85e8719099b8f0c1e6ec573d0eac69a699

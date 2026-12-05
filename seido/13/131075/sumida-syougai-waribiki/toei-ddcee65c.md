@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kenko_fukushi/syougai/waribiki/toei.html
 source: sumida-syougai-waribiki
 source_id: toei-ddcee65c
-source_updated: null
+source_updated: '2016-03-22'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「割引・減免（障害）」を加工して作成
 content_sha256: 669b82510c3d415b70eaef3947e3b8af67ed55fcb2c80359d399daa560fdcfa7

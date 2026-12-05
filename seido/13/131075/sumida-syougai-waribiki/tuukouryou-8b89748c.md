@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kenko_fukushi/syougai/waribiki/tuukouryou.html
 source: sumida-syougai-waribiki
 source_id: tuukouryou-8b89748c
-source_updated: null
+source_updated: '2023-10-24'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「割引・減免（障害）」を加工して作成
 content_sha256: 42fd35e8c08cf83b04e391908129110883c670001dead41cebc71d6e29cfed26

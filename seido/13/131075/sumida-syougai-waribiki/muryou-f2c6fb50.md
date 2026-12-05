@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kenko_fukushi/syougai/waribiki/muryou.html
 source: sumida-syougai-waribiki
 source_id: muryou-f2c6fb50
-source_updated: null
+source_updated: '2018-09-05'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「割引・減免（障害）」を加工して作成
 content_sha256: f7ee0ae2219a25d2a8939d609da79e157110641b1515b5b98201ea57145de7ad

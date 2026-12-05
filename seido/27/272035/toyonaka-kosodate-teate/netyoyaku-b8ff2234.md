@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/kurashi/shimin/netyoyaku.html
 source: toyonaka-kosodate-teate
 source_id: netyoyaku-b8ff2234
-source_updated: null
+source_updated: '2026-09-29'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当て・助成・支援（子育て）」を加工して作成
 content_sha256: 32b2fe498ee7299cee9f3f0d1654f15e2a1a080dfd04e7cc2a9dcf907c2ea3be

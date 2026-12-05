@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/kosodate/teate_josei/hitorioya/ziritusienpuroguramu.html
 source: toyonaka-kosodate-teate
 source_id: ziritusienpuroguramu-2f1ad9ba
-source_updated: null
+source_updated: '2026-09-03'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当て・助成・支援（子育て）」を加工して作成
 content_sha256: 09bd64ccea421db6891ddf3b9923a0029eddad830b8780c9460f764d63abd9ae

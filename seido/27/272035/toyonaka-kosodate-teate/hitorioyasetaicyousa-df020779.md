@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/kosodate/teate_josei/hitorioya/hitorioyasetaicyousa.html
 source: toyonaka-kosodate-teate
 source_id: hitorioyasetaicyousa-df020779
-source_updated: null
+source_updated: '2026-10-30'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当て・助成・支援（子育て）」を加工して作成
 content_sha256: e24d7148ff520e3f706594c2b6927b13b4b038088e80cc4c8e8de3baa4e00550

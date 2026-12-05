@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/aboutweb/search.html
 source: toyonaka-kosodate-teate
 source_id: search-bbf0cd2a
-source_updated: null
+source_updated: '2024-12-11'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当て・助成・支援（子育て）」を加工して作成
 content_sha256: 198b89bdf06353acc0df4224776feb6d58cb5ed3dfbe7b189391bfb70dc9da97

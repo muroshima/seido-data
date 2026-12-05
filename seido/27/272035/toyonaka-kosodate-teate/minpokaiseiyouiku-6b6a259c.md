@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/kosodate/teate_josei/hitorioya/minpokaiseiyouiku.html
 source: toyonaka-kosodate-teate
 source_id: minpokaiseiyouiku-6b6a259c
-source_updated: null
+source_updated: '2026-04-17'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当て・助成・支援（子育て）」を加工して作成
 content_sha256: 418f026c23b02d0bc3ee3245e5682be285fcd91fc721eec1321210a0370e9432

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/shisetsu/annai.html
 source: toyonaka-kosodate-teate
 source_id: annai-e37ae87a
-source_updated: null
+source_updated: '2026-05-11'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当て・助成・支援（子育て）」を加工して作成
 content_sha256: aa53cf355285911ec6b28ab75e56a606c9428cc0dbc2fddb97b1d46bfa838518

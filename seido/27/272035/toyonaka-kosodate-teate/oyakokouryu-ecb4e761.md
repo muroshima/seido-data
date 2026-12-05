@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/kosodate/teate_josei/hitorioya/oyakokouryu.html
 source: toyonaka-kosodate-teate
 source_id: oyakokouryu-ecb4e761
-source_updated: null
+source_updated: '2025-06-09'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当て・助成・支援（子育て）」を加工して作成
 content_sha256: c43205325c6d2e137526142051cd0abf1a1741a60c42b9dc64305b4dab916942

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/kosodate/teate_josei/kosodate/syouitipointo.html
 source: toyonaka-kosodate-teate
 source_id: syouitipointo-372f55b2
-source_updated: null
+source_updated: '2026-06-18'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当て・助成・支援（子育て）」を加工して作成
 content_sha256: e933155132606d4bcae2b9ffdc89034bd4fe1e1d3272bb677108d5d2e71c19a9

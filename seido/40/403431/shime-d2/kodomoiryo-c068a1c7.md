@@ -6,7 +6,7 @@ support: null
 url: https://www.town.shime.lg.jp/soshiki/4/kodomoiryo.html
 source: shime-d2
 source_id: kodomoiryo-c068a1c7
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 志免町「志免町 助成・手当などの一覧を見る」を加工して作成
 content_sha256: e32cf07711349ecdee9498371923bec74e9026f74b9c4bc619d5d3b77bb4b67d

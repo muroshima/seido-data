@@ -6,7 +6,7 @@ support: null
 url: https://www.town.shime.lg.jp/soshiki/4/hitorioya.html
 source: shime-d2
 source_id: hitorioya-59d4f0d9
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 志免町「志免町 助成・手当などの一覧を見る」を加工して作成
 content_sha256: 218afbea5431d9abb202787311cb2f5dab7058c23ea0796b957af73d5eabceeb

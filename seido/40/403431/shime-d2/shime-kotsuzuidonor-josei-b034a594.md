@@ -6,7 +6,7 @@ support: null
 url: https://www.town.shime.lg.jp/soshiki/6/shime-kotsuzuidonor-josei.html
 source: shime-d2
 source_id: shime-kotsuzuidonor-josei-b034a594
-source_updated: null
+source_updated: '2023-04-01'
 license: 不明
 attribution: 志免町「志免町 助成・手当などの一覧を見る」を加工して作成
 content_sha256: b796e27bf4922f0d8816b6ad2ca3e8e42c912840d418fd6a3cd9fd4762eddaa7

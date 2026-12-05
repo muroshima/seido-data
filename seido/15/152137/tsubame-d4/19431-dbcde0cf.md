@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tsubame.niigata.jp/life/2/9/19431.html
 source: tsubame-d4
 source_id: 19431-dbcde0cf
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 燕市「燕市 手当・助成」を加工して作成
 content_sha256: ed080a75cedacde1d2aca73ba7deb808ba34932b5cfa5e669707f73e04c95468

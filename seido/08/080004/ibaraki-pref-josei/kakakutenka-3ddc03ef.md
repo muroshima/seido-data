@@ -10,7 +10,7 @@ source_updated: null
 license: 著作権法上の例外を除き無断転用不可
 attribution: 茨城県「茨城県 助成・支援金」を加工して作成
 content_sha256: 5dd37f6089a5f87db6efbebc31228d1eca10a93544d29fdd4af08ef287f695f2
-facts_sha256: b0d88706409ba43ddeeffb2c76b9ed19294e31006ebf66dde9a0f9a19413a299
+facts_sha256: 5dd37f6089a5f87db6efbebc31228d1eca10a93544d29fdd4af08ef287f695f2
 ---
 
 # 適切な価格転嫁に向けた取組について
@@ -27,7 +27,7 @@ facts_sha256: b0d88706409ba43ddeeffb2c76b9ed19294e31006ebf66dde9a0f9a19413a299
 
 ## 利用方法
 
-電話・WEBフォーム
+電話またはWEBフォームで問い合わせ
 
 ## 問い合わせ
 

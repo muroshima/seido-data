@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nerima.tokyo.jp/kosodatekyoiku/kodomo/teateiryo/jido/teategaku.html
 source: nerima-kodomo-teate
 source_id: teategaku-7c1bc7a2
-source_updated: null
+source_updated: '2026-04-01'
 license: 法令で認められる場合等を除き無断転載・複製禁止
 attribution: 練馬区「子どもの手当・医療費助成」を加工して作成
 content_sha256: 21cc3c9be17f7dc4f761e714b96e2787729304e41d857c243b7f6badbc13b54a

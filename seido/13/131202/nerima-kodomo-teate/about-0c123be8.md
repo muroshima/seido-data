@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nerima.tokyo.jp/shisetsu/ku/ku/about.html
 source: nerima-kodomo-teate
 source_id: about-0c123be8
-source_updated: null
+source_updated: '2019-06-06'
 license: 法令で認められる場合等を除き無断転載・複製禁止
 attribution: 練馬区「子どもの手当・医療費助成」を加工して作成
 content_sha256: e7afea586cbe8161223faccebc0d2802c252fe0722d23ec0f7dbfc2a2b343a3d

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nerima.tokyo.jp/kosodatekyoiku/kodomo/teateiryo/josei.html
 source: nerima-kodomo-teate
 source_id: josei-c101c0c2
-source_updated: null
+source_updated: '2026-11-02'
 license: 法令で認められる場合等を除き無断転載・複製禁止
 attribution: 練馬区「子どもの手当・医療費助成」を加工して作成
 content_sha256: 86f13271e5af1e579c33004a56981cb633450966a988009a7f116d7deac42c5a

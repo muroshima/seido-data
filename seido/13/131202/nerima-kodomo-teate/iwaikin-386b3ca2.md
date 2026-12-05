@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nerima.tokyo.jp/kosodatekyoiku/shussan/iwaikin.html
 source: nerima-kodomo-teate
 source_id: iwaikin-386b3ca2
-source_updated: null
+source_updated: '2025-04-01'
 license: 法令で認められる場合等を除き無断転載・複製禁止
 attribution: 練馬区「子どもの手当・医療費助成」を加工して作成
 content_sha256: 8a954cf5ba141695d3758d753ae3b398526e5c6adfe815ba7852da841c2a418e

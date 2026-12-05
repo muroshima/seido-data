@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nerima.tokyo.jp/aboutweb/mitsukaranaitoki.html
 source: nerima-kodomo-teate
 source_id: mitsukaranaitoki-1b9869ba
-source_updated: null
+source_updated: '2021-11-29'
 license: 法令で認められる場合等を除き無断転載・複製禁止
 attribution: 練馬区「子どもの手当・医療費助成」を加工して作成
 content_sha256: df5e3e7fb5de259d7485825c78ec0234a58630e7120911ab7ef749f1a34f9333

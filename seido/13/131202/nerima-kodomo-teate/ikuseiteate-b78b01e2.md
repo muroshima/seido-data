@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nerima.tokyo.jp/kosodatekyoiku/kodomo/teateiryo/ikuseiteate.html
 source: nerima-kodomo-teate
 source_id: ikuseiteate-b78b01e2
-source_updated: null
+source_updated: '2026-11-02'
 license: 法令で認められる場合等を除き無断転載・複製禁止
 attribution: 練馬区「子どもの手当・医療費助成」を加工して作成
 content_sha256: 90f587b7ca5d873029fc0184db53dee20a1d2a3dc7bfeae7da9f5879466626fd

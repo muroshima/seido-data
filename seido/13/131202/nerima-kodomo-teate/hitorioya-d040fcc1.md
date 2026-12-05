@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nerima.tokyo.jp/hokenfukushi/iryo/iryojosei/hitorioya.html
 source: nerima-kodomo-teate
 source_id: hitorioya-d040fcc1
-source_updated: null
+source_updated: '2026-12-07'
 license: 法令で認められる場合等を除き無断転載・複製禁止
 attribution: 練馬区「子どもの手当・医療費助成」を加工して作成
 content_sha256: fc177da6b409f88380bc63ff1d708dcdb544d3b538768c7534609c25732d01e3

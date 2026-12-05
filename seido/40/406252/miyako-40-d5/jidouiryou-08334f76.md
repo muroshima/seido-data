@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miyako.lg.jp/hokennfukushika3/iryou/jidouiryou.html
 source: miyako-40-d5
 source_id: jidouiryou-08334f76
-source_updated: null
+source_updated: '2025-11-21'
 license: 不明
 attribution: みやこ町「みやこ町 青少年医療費の助成」を加工して作成
 content_sha256: 3f2ecec50efe06b8f4df639bd0e762b6899974fd160cbcde586a91b5424251aa

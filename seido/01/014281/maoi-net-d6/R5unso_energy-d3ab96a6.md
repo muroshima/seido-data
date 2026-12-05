@@ -6,7 +6,7 @@ support: null
 url: https://www.maoi-net.jp/kurashi/shigoto/dokujishien/R5unso_energy.html
 source: maoi-net-d6
 source_id: R5unso_energy-d3ab96a6
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 長沼町「長沼町 長沼町の独自支援制度」を加工して作成
 content_sha256: 9bab02f71dd25d3ac5435eb9b5d632f420abd91d0b50e8041289392c65f9389a

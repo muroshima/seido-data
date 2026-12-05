@@ -6,7 +6,7 @@ support: null
 url: https://web.pref.hyogo.lg.jp/kf12/r6minkansien.html
 source: hyogo-pref-kosodate-hojo
 source_id: r6minkansien-53d9790d
-source_updated: null
+source_updated: '2026-04-13'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 兵庫県「兵庫県 補助・融資（子育て・教育）」を加工して作成
 content_sha256: 9d0b9e0755034254bf9a9d2056b98504379e2f84dbe270666747cc97e5ff861a

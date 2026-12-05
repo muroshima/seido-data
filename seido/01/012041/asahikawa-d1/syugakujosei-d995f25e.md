@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asahikawa.hokkaido.jp/kurashi/218/228/230/syugakujosei.html
 source: asahikawa-d1
 source_id: syugakujosei-d995f25e
-source_updated: null
+source_updated: '2026-08-13'
 license: 不明
 attribution: 旭川市「旭川市 手当・助成金など」を加工して作成
 content_sha256: 94f0381c9534ddb0d67209ddd631d1b4a7943b1a6549638c13894bdb3d3db5cd

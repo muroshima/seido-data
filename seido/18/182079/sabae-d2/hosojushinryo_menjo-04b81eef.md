@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/shogaishafukushi/shogaisha_shienseido/hosojushinryo_menjo.html
 source: sabae-d2
 source_id: hosojushinryo_menjo-04b81eef
-source_updated: null
+source_updated: '2017-08-09'
 license: 不明
 attribution: 鯖江市「鯖江市 障がい者に関する支援制度・助成」を加工して作成
 content_sha256: 99e506343a60b67e214436e6def30bf8fcda847fd6c2990000b69a86101ae9e0

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/shogaishafukushi/shogaisha_shienseido/hochokikonyu.html
 source: sabae-d2
 source_id: hochokikonyu-f2fda5ff
-source_updated: null
+source_updated: '2017-03-24'
 license: 不明
 attribution: 鯖江市「鯖江市 障がい者に関する支援制度・助成」を加工して作成
 content_sha256: 83293063249cb21e4bf6a731563834c3879c1198d78c1bf2a38842ce8d0b6c7f

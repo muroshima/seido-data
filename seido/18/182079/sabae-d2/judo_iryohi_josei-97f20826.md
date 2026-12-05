@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/shogaishafukushi/shogaisha_shienseido/judo_iryohi_josei.html
 source: sabae-d2
 source_id: judo_iryohi_josei-97f20826
-source_updated: null
+source_updated: '2022-02-21'
 license: 不明
 attribution: 鯖江市「鯖江市 障がい者に関する支援制度・助成」を加工して作成
 content_sha256: ace19da95dc9ce78c26f42fc7aa6350ec3bbdef64415f0f1389886707e77035b

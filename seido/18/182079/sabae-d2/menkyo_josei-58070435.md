@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/shogaishafukushi/shogaisha_shienseido/menkyo_josei.html
 source: sabae-d2
 source_id: menkyo_josei-58070435
-source_updated: null
+source_updated: '2017-03-24'
 license: 不明
 attribution: 鯖江市「鯖江市 障がい者に関する支援制度・助成」を加工して作成
 content_sha256: a5ef8a645f042942ad298ed694752666836012f025d7913b8423078b9a8e417a

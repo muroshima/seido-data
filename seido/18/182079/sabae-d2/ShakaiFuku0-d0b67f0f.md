@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/shogaishafukushi/shogaisha_shienseido/ShakaiFuku0.html
 source: sabae-d2
 source_id: ShakaiFuku0-d0b67f0f
-source_updated: null
+source_updated: '2026-03-02'
 license: 不明
 attribution: 鯖江市「鯖江市 障がい者に関する支援制度・助成」を加工して作成
 content_sha256: fccef910a3099e65fbd1ca62d2b7a31b17636d2a9553a6af1752916aa1c6a86a

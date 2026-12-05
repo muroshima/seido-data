@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/shogaishafukushi/shogaisha_shienseido/jiritsushieniryo.html
 source: sabae-d2
 source_id: jiritsushieniryo-81b61bff
-source_updated: null
+source_updated: '2017-03-24'
 license: 不明
 attribution: 鯖江市「鯖江市 障がい者に関する支援制度・助成」を加工して作成
 content_sha256: 66a2ced59c1dcd14eee1adc7957362017523b7de92d0dedb1888e4d9aaad638c

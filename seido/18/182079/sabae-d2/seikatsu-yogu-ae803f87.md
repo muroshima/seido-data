@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/shogaishafukushi/shogaisha_shienseido/seikatsu-yogu.html
 source: sabae-d2
 source_id: seikatsu-yogu-ae803f87
-source_updated: null
+source_updated: '2017-08-09'
 license: 不明
 attribution: 鯖江市「鯖江市 障がい者に関する支援制度・助成」を加工して作成
 content_sha256: 8428da485f124fee881d63492c05655f2c78135cb9c412f6233ca280c4222535

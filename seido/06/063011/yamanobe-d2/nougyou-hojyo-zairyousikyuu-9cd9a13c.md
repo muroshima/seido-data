@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yamanobe.yamagata.jp/soshiki/9/nougyou-hojyo-zairyousikyuu.html
 source: yamanobe-d2
 source_id: nougyou-hojyo-zairyousikyuu-9cd9a13c
-source_updated: null
+source_updated: '2016-04-01'
 license: 不明
 attribution: 山辺町「山辺町 農地、農業用施設の補助金、原材料支給制度」を加工して作成
 content_sha256: e853d8bcc02a72ec81066307a905e12117398d3f511106ecee42d0c2951e553d

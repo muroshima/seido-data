@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nara.lg.jp/life/4/29/index-2.html
 source: nara-iryohi-josei
 source_id: index-2-52eacc0b
-source_updated: null
+source_updated: '2026-12-01'
 license: 無断で複製・転用を禁止（著作権法上認められた場合を除く）
 attribution: 奈良市「奈良市 医療費の助成、支援など」を加工して作成
 content_sha256: df6160ff39dfd9bf89784b79e0b74a622015da32badcc36d407fd413cef7df03

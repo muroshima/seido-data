@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minamiashigara.kanagawa.jp/kurashi/fukushi/teate/sinsin_kyosaiseido.html
 source: minamiashigara-shogai-teate
 source_id: sinsin_kyosaiseido-ef61c5b8
-source_updated: null
+source_updated: '2014-03-11'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 障害者への手当・年金」を加工して作成
 content_sha256: 7ec38984440e108f738529f3f604fd59d9959069bb8d925078619aba76e57b83

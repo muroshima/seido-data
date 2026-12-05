@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minamiashigara.kanagawa.jp/kurashi/fukushi/teate/shougaiji_hukushi_teate.html
 source: minamiashigara-shogai-teate
 source_id: shougaiji_hukushi_teate-afcaba1f
-source_updated: null
+source_updated: '2026-07-13'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 障害者への手当・年金」を加工して作成
 content_sha256: 400b2d7c9f5d8f9ade9e152f51548695aaa3d074e295f242fca72ca033efa403

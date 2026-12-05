@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minamiawaji.hyogo.jp/soshiki/fukushi/syogaisya-tetyo.html
 source: minamiawaji-shogai
 source_id: syogaisya-tetyo-04f02af8
-source_updated: null
+source_updated: '2013-06-05'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 南あわじ市「南あわじ市 障害者」を加工して作成
 content_sha256: 2999b3f08b30172fc89cb0967b4bcbe6da20168859c517568bd31c4d39be03e8

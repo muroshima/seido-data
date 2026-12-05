@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minamiawaji.hyogo.jp/soshiki/fukushi/iryoutekikeaji-mitisirube.html
 source: minamiawaji-shogai
 source_id: iryoutekikeaji-mitisirube-58169a53
-source_updated: null
+source_updated: '2024-10-10'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 南あわじ市「南あわじ市 障害者」を加工して作成
 content_sha256: 20e6d8b4ef452dad824d3e1a58dd750179d095189005b60b4a19f288f359e660

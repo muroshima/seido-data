@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minamiawaji.hyogo.jp/soshiki/fukushi/syougaifukusikeikaku-iken.html
 source: minamiawaji-shogai
 source_id: syougaifukusikeikaku-iken-17c214e9
-source_updated: null
+source_updated: '2026-12-01'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 南あわじ市「南あわじ市 障害者」を加工して作成
 content_sha256: 44ae3463d085d5b343867d705f797b03abf8a892c1d9c8b72a9e2ab40d317ef0

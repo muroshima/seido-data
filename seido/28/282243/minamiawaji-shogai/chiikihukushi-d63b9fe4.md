@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minamiawaji.hyogo.jp/soshiki/fukushi/chiikihukushi.html
 source: minamiawaji-shogai
 source_id: chiikihukushi-d63b9fe4
-source_updated: null
+source_updated: '2026-12-01'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 南あわじ市「南あわじ市 障害者」を加工して作成
 content_sha256: a06a6b6ed8cc8d7f857f57844b47075c60b1bcc71b0a4304fb0e50a218de5af6

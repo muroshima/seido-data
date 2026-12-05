@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minamiawaji.hyogo.jp/site/shougaikatsuyaku/dec10th11th.html
 source: minamiawaji-shogai
 source_id: dec10th11th-c6e764de
-source_updated: null
+source_updated: '2026-11-25'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 南あわじ市「南あわじ市 障害者」を加工して作成
 content_sha256: f529b3a635078a39adeff6810ae74d2b7bdf39a88919f3be1d5a0b36bfaf7ec0

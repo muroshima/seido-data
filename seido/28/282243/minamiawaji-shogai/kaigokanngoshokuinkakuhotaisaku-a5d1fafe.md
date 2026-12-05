@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minamiawaji.hyogo.jp/soshiki/fukushi/kaigokanngoshokuinkakuhotaisaku.html
 source: minamiawaji-shogai
 source_id: kaigokanngoshokuinkakuhotaisaku-a5d1fafe
-source_updated: null
+source_updated: '2026-03-18'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 南あわじ市「南あわじ市 障害者」を加工して作成
 content_sha256: b506fdfdcf33498873b21e61757afbb7b24cade3afb1033c4480f6bfa61c27ea

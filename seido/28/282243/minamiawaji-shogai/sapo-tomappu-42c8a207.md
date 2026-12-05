@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minamiawaji.hyogo.jp/soshiki/fukushi/sapo-tomappu.html
 source: minamiawaji-shogai
 source_id: sapo-tomappu-42c8a207
-source_updated: null
+source_updated: '2022-06-10'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 南あわじ市「南あわじ市 障害者」を加工して作成
 content_sha256: f5d6d540bd6dfa9350302415d8737d1eea35b098257a64a8ef1d64e05d340bcc

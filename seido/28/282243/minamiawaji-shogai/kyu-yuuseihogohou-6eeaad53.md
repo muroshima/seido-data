@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minamiawaji.hyogo.jp/soshiki/fukushi/kyu-yuuseihogohou.html
 source: minamiawaji-shogai
 source_id: kyu-yuuseihogohou-6eeaad53
-source_updated: null
+source_updated: '2026-12-01'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 南あわじ市「南あわじ市 障害者」を加工して作成
 content_sha256: f391027283a5fd28f6cb1bfcedd183b00641dcf67191617fdad9351c3634470b

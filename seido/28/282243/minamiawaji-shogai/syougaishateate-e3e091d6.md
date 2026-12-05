@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minamiawaji.hyogo.jp/soshiki/fukushi/syougaishateate.html
 source: minamiawaji-shogai
 source_id: syougaishateate-e3e091d6
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 南あわじ市「南あわじ市 障害者」を加工して作成
 content_sha256: e9067bdb3cbe2cdf45b5716290585b610ab9e4b7e44170a2665465b19427d159

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.mihara.hiroshima.jp/soshiki/16/kokuho-kyufu.html
 source: mihara-d1
 source_id: kokuho-kyufu-553f788b
-source_updated: null
+source_updated: '2026-06-01'
 license: 不明
 attribution: 三原市「三原市 医療費助成」を加工して作成
 content_sha256: d2b958c433a9b35fe1ebe5bbb09721d0c6fb67f6ba0c4b42d9626be998af24d4

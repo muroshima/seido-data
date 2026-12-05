@@ -6,7 +6,7 @@ support: null
 url: https://www.city.mihara.hiroshima.jp/site/kosodate/tokuteifunintiryou.html
 source: mihara-d1
 source_id: tokuteifunintiryou-cda0edc1
-source_updated: null
+source_updated: '2024-11-11'
 license: 不明
 attribution: 三原市「三原市 医療費助成」を加工して作成
 content_sha256: 9f99ad94ff2048e929c2fad9306549660740298cc0989b411319f5c55990d4d7

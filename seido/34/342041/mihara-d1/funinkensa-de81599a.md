@@ -6,7 +6,7 @@ support: null
 url: https://www.city.mihara.hiroshima.jp/site/kosodate/funinkensa.html
 source: mihara-d1
 source_id: funinkensa-de81599a
-source_updated: null
+source_updated: '2025-01-15'
 license: 不明
 attribution: 三原市「三原市 医療費助成」を加工して作成
 content_sha256: 635c8dd90b84deb8b95586502cd0b7a3fccf34b6e2d6bf33f47a4516320e2a9b

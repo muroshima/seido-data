@@ -6,7 +6,7 @@ support: null
 url: https://www.city.mihara.hiroshima.jp/soshiki/16/kokuho-enmen.html
 source: mihara-d1
 source_id: kokuho-enmen-a854819a
-source_updated: null
+source_updated: '2025-08-01'
 license: 不明
 attribution: 三原市「三原市 医療費助成」を加工して作成
 content_sha256: b3619c87cb979f6e48f21c961b211927f63d216d37bd02aa3f7b20bbb900b71d

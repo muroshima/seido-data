@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujinomiya.lg.jp/1023500000/sikakukakuninnsho.html
 source: fujinomiya-d2
 source_id: sikakukakuninnsho-72cfec65
-source_updated: null
+source_updated: '2026-06-01'
 license: 不明
 attribution: 富士宮市「富士宮市 支援・給付金」を加工して作成
 content_sha256: c7cd2c4f3ebc2baede6eed71316bafbc0cdafbb30cb35741056df4e253818c40

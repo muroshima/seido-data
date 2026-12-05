@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujinomiya.lg.jp/1023500000/mainahokennshoukaijo.html
 source: fujinomiya-d2
 source_id: mainahokennshoukaijo-363c3edf
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 富士宮市「富士宮市 支援・給付金」を加工して作成
 content_sha256: d4131ba76761ea28c903fd648a222caf26a96def6c9bf75d532d7ca36af27175

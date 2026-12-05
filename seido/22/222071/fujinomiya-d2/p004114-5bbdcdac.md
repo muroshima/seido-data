@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujinomiya.lg.jp/1035100000/p004114.html
 source: fujinomiya-d2
 source_id: p004114-5bbdcdac
-source_updated: null
+source_updated: '2026-08-17'
 license: 不明
 attribution: 富士宮市「富士宮市 支援・給付金」を加工して作成
 content_sha256: a44f8ace274fb3e323150b6dccc5c4a815e426f210e5ac987dd10aa78356e6d6

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaizuka.lg.jp/kakuka/kodomo/kodomo/menu/jidofukushi/iryouhi.html
 source: kaizuka-kosodate-jido
 source_id: iryouhi-7f8a3461
-source_updated: null
+source_updated: '2026-09-14'
 license: 著作権法上認められる範囲で出典明示により転載・複製可
 attribution: 貝塚市「貝塚市 児童の福祉」を加工して作成
 content_sha256: 0789e40ad7a8af25c55ee7c1284270382cf6143853854ec657d456bc8dd95c0b

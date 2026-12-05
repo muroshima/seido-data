@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaizuka.lg.jp/kakuka/kodomo/kodomo/menu/jidofukushi/zidouteate.html
 source: kaizuka-kosodate-jido
 source_id: zidouteate-ef904c41
-source_updated: null
+source_updated: '2026-06-25'
 license: 著作権法上認められる範囲で出典明示により転載・複製可
 attribution: 貝塚市「貝塚市 児童の福祉」を加工して作成
 content_sha256: 0883a4864cf3552d5146169ff57665daa32ba4508087ad69d6da3b3482a209cb

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/soshiki/233/syogaifuku-techo-app.html
 source: toda-shogai-teate
 source_id: syogaifuku-techo-app-b26a8c96
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 障がい者手帳・各種手続き」を加工して作成
 content_sha256: 54aaae79dbd82167100ffa5f9357f70c0602caeb6d7a278348a3a77e73bf44d8

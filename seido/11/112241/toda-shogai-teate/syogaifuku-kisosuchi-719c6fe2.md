@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/soshiki/233/syogaifuku-kisosuchi.html
 source: toda-shogai-teate
 source_id: syogaifuku-kisosuchi-719c6fe2
-source_updated: null
+source_updated: '2026-05-20'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 障がい者手帳・各種手続き」を加工して作成
 content_sha256: 02a7c45ee7d481457389814cdcc9ce281e50880ac0cd06ceaa83a71f53649f69

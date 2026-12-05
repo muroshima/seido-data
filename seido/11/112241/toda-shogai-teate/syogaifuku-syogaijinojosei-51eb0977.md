@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/soshiki/233/syogaifuku-syogaijinojosei.html
 source: toda-shogai-teate
 source_id: syogaifuku-syogaijinojosei-51eb0977
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 障がい者手帳・各種手続き」を加工して作成
 content_sha256: 97dff1b09cb8c494e8ce1ce16ee46ee580c807f531615a7583a460a092f9af0b

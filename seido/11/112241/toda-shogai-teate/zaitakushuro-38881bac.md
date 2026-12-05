@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/soshiki/233/zaitakushuro.html
 source: toda-shogai-teate
 source_id: zaitakushuro-38881bac
-source_updated: null
+source_updated: '2026-08-03'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 障がい者手帳・各種手続き」を加工して作成
 content_sha256: c8605de7797bdbfd3722c0506c948d3d9ae0c99e62ef331801630a60447f1b34

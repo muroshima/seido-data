@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/soshiki/234/chojukaigo-seinenkouken.html
 source: toda-shogai-teate
 source_id: chojukaigo-seinenkouken-cf836807
-source_updated: null
+source_updated: '2025-10-01'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 障がい者手帳・各種手続き」を加工して作成
 content_sha256: 9440258de4bcfb5fd22d727b4f41ac4d43107e32aefa7bb03f1df6b6c89c21b6

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/soshiki/233/syogaifuku-ryouiku.html
 source: toda-shogai-teate
 source_id: syogaifuku-ryouiku-57d19047
-source_updated: null
+source_updated: '2026-11-30'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 障がい者手帳・各種手続き」を加工して作成
 content_sha256: 63760b145d35dc265b97ab805923501187af2cc9f47db567ac7ab2a623d7ea26

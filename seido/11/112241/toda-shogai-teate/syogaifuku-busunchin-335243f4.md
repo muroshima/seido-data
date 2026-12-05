@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/soshiki/233/syogaifuku-busunchin.html
 source: toda-shogai-teate
 source_id: syogaifuku-busunchin-335243f4
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 障がい者手帳・各種手続き」を加工して作成
 content_sha256: e0f4a23dd3557a0e77dda02f64f92e4d0b52d434cebf8a768019f66b6eb488ca

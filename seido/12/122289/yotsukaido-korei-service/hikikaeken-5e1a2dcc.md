@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yotsukaido.chiba.jp/kenkofukushi/koreifukushi/shien/hikikaeken.html
 source: yotsukaido-korei-service
 source_id: hikikaeken-5e1a2dcc
-source_updated: null
+source_updated: '2026-10-20'
 license: 無断複製・転用を禁止（私的利用・引用を除く）
 attribution: 四街道市「四街道市 高齢者 福祉サービス」を加工して作成
 content_sha256: ee9d2e68e68dc0a23cc7e7c23a24ce6840d56320d898bf421dfad1821cda23f8

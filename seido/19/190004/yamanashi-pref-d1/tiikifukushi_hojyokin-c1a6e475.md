@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.yamanashi.jp/hokensom/fukushi_kikaku/tiikifukushi_hojyokin.html
 source: yamanashi-pref-d1
 source_id: tiikifukushi_hojyokin-c1a6e475
-source_updated: null
+source_updated: '2026-03-30'
 license: 不明
 attribution: 山梨県「山梨県 給付・助成制度」を加工して作成
 content_sha256: c05c4c1c57d707363093f62083bbca925a3a85134b1b79aeb5a707e27d052696

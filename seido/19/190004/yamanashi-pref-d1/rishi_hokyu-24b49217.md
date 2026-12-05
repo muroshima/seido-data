@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.yamanashi.jp/hokensom/fukushi_kikaku/rishi_hokyu.html
 source: yamanashi-pref-d1
 source_id: rishi_hokyu-24b49217
-source_updated: null
+source_updated: '2025-01-09'
 license: 不明
 attribution: 山梨県「山梨県 給付・助成制度」を加工して作成
 content_sha256: 477f66ce4f180d809f5b344a5c36994e9ffbaba21510808286b0af7f0c2ff786

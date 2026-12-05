@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.yamanashi.jp/kodomo-fukushi/kosodatesetai-kyufukin_hitorioya_sichoson-itiran.html
 source: yamanashi-pref-d1
 source_id: kosodatesetai-kyufukin_hitorioya_sichoso-76d0407f
-source_updated: null
+source_updated: '2023-06-06'
 license: 不明
 attribution: 山梨県「山梨県 給付・助成制度」を加工して作成
 content_sha256: 0b7ef3b63b27b30a11e8cca8e468e437695b2ae267fe4da5d5806ef7c4b7a79f

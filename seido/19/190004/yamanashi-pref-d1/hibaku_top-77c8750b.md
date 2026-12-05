@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.yamanashi.jp/kenko-zsn/gennbakutechou/hibaku_top.html
 source: yamanashi-pref-d1
 source_id: hibaku_top-77c8750b
-source_updated: null
+source_updated: '2026-02-04'
 license: 不明
 attribution: 山梨県「山梨県 給付・助成制度」を加工して作成
 content_sha256: 1e2ee7947641538e55a5c308b65a4366fdc128aa4b3e741fc3578c43cc1715bc

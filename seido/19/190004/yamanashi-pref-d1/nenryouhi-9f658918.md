@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.yamanashi.jp/kn-hokenf/nenryouhi.html
 source: yamanashi-pref-d1
 source_id: nenryouhi-9f658918
-source_updated: null
+source_updated: '2026-10-08'
 license: 不明
 attribution: 山梨県「山梨県 給付・助成制度」を加工して作成
 content_sha256: c066a5de79dc82a078a45458e1bc7e4e0062f87a7328970329986d406514468a

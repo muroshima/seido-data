@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.yamanashi.jp/kenko-zsn/gennbakutechou/techou.html
 source: yamanashi-pref-d1
 source_id: techou-bd2b2955
-source_updated: null
+source_updated: '2026-02-09'
 license: 不明
 attribution: 山梨県「山梨県 給付・助成制度」を加工して作成
 content_sha256: 5cbe49109d33429e4286431d945a69c557171b35694024012861ae83d9ed43f4

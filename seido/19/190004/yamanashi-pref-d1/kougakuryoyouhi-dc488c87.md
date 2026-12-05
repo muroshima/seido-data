@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.yamanashi.jp/kokuho/kougakuryoyouhi.html
 source: yamanashi-pref-d1
 source_id: kougakuryoyouhi-dc488c87
-source_updated: null
+source_updated: '2022-03-09'
 license: 不明
 attribution: 山梨県「山梨県 給付・助成制度」を加工して作成
 content_sha256: 3da38161efcad9e3b2cd9e712d7109930ff29824069d48114d333bd17261fba3

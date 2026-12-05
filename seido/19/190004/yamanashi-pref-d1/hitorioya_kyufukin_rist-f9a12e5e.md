@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.yamanashi.jp/kodomo-fukushi/hitorioya_kyufukin_rist.html
 source: yamanashi-pref-d1
 source_id: hitorioya_kyufukin_rist-f9a12e5e
-source_updated: null
+source_updated: '2020-09-09'
 license: 不明
 attribution: 山梨県「山梨県 給付・助成制度」を加工して作成
 content_sha256: dc82b5cc81c3a9ee28f5cfb61eebf538b508599229460ca9d4b016e53eeda3dd

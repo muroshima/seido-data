@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.yamanashi.jp/kenko-zsn/hibaku_kenshin.html
 source: yamanashi-pref-d1
 source_id: hibaku_kenshin-ee2e38d6
-source_updated: null
+source_updated: '2026-02-04'
 license: 不明
 attribution: 山梨県「山梨県 給付・助成制度」を加工して作成
 content_sha256: 13248d2c3324f1bcd99d2407a89ebb9d20053e8c13f95d31859155aba87c6c3a

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.yamanashi.jp/kenko-zsn/gennbakutechou/iryoukaigo.html
 source: yamanashi-pref-d1
 source_id: iryoukaigo-a355e8ec
-source_updated: null
+source_updated: '2026-02-04'
 license: 不明
 attribution: 山梨県「山梨県 給付・助成制度」を加工して作成
 content_sha256: b1740fe3304c2b59614e498585d5c01570de527abfe6cead32467db9c453e6f7

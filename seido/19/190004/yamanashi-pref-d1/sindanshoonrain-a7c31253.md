@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.yamanashi.jp/kenko-zsn/sindanshoonrain.html
 source: yamanashi-pref-d1
 source_id: sindanshoonrain-a7c31253
-source_updated: null
+source_updated: '2025-06-24'
 license: 不明
 attribution: 山梨県「山梨県 給付・助成制度」を加工して作成
 content_sha256: f880dd3a081c4b847471c04b0a6815dd0465a65071e599391c804ae4927d562a

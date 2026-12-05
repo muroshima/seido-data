@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.yamanashi.jp/kansensho/kansensyou/kangan-kankouhen.html
 source: yamanashi-pref-d1
 source_id: kangan-kankouhen-eba8ed04
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 山梨県「山梨県 給付・助成制度」を加工して作成
 content_sha256: d040fc1abe094f99c563ebce7ae9a765471ffc9fe67eb2eea82b8e56cfc8886d

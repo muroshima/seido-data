@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.yamanashi.jp/kt-hokenf/nenryou_josei.html
 source: yamanashi-pref-d1
 source_id: nenryou_josei-1e766cf0
-source_updated: null
+source_updated: '2026-10-15'
 license: 不明
 attribution: 山梨県「山梨県 給付・助成制度」を加工して作成
 content_sha256: 99281e6dbb4dd1bd4f863dd887326c470d287ff1977b0e579a13d5d48261aacd

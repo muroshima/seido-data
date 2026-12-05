@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.yamanashi.jp/kt-hokenf/zaitaku_kyositu.html
 source: yamanashi-pref-d1
 source_id: zaitaku_kyositu-503beefd
-source_updated: null
+source_updated: '2019-11-05'
 license: 不明
 attribution: 山梨県「山梨県 給付・助成制度」を加工して作成
 content_sha256: 31e7905426ef5ba5577f77666eb077edb656b6fe46e14bc10733671ae4b05a99

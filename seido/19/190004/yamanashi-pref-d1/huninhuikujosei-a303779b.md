@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.yamanashi.jp/kosodate/huninhuikujosei.html
 source: yamanashi-pref-d1
 source_id: huninhuikujosei-a303779b
-source_updated: null
+source_updated: '2025-10-27'
 license: 不明
 attribution: 山梨県「山梨県 給付・助成制度」を加工して作成
 content_sha256: abecd1fbd865e56e4839e1d5fa4dcf07fdfd9705d2e2aa9e02e6e66b20f62933

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.yamanashi.jp/kenko-zsn/gennbakutechou/shiteiiryoukikankuni.html
 source: yamanashi-pref-d1
 source_id: shiteiiryoukikankuni-ced69924
-source_updated: null
+source_updated: '2026-02-04'
 license: 不明
 attribution: 山梨県「山梨県 給付・助成制度」を加工して作成
 content_sha256: 248f34160e1bc576c0d567c8bf855a8b31f14dbce84a5d224967746a243d9a8d

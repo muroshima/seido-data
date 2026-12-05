@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.yamanashi.jp/kokuho/sennbotuduma.html
 source: yamanashi-pref-d1
 source_id: sennbotuduma-93bf6c32
-source_updated: null
+source_updated: '2025-05-29'
 license: 不明
 attribution: 山梨県「山梨県 給付・助成制度」を加工して作成
 content_sha256: f11bb5a5c9e6e47079ae0ea15f7591a00eae216bcf5439f920935b8911df091a

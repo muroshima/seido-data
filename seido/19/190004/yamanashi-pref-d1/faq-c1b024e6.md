@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.yamanashi.jp/kenko-zsn/gennbakutechou/faq.html
 source: yamanashi-pref-d1
 source_id: faq-c1b024e6
-source_updated: null
+source_updated: '2021-06-30'
 license: 不明
 attribution: 山梨県「山梨県 給付・助成制度」を加工して作成
 content_sha256: a040c308e617b0bb2922b9c91c92db3fdcf26fbb70c6d62e315a185a25ee7806

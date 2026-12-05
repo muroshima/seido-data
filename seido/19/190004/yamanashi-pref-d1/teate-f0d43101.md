@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.yamanashi.jp/kenko-zsn/gennbakutechou/teate.html
 source: yamanashi-pref-d1
 source_id: teate-f0d43101
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 山梨県「山梨県 給付・助成制度」を加工して作成
 content_sha256: 2b71b8e2fd273e265750907fd65b2074ee4a99b7b7ce9656081f199e58c5fbf3

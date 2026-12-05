@@ -6,7 +6,7 @@ support: null
 url: https://www.town.sayo.lg.jp/cms-sypher/www/service/detail.jsp?id=1934
 source: sayo-shogai-tetsuzuki
 source_id: detail-431eb413
-source_updated: null
+source_updated: '2026-06-19'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 佐用町「佐用町 障害の手続き・申請・業務一覧」を加工して作成
 content_sha256: 54ad60150595787eb5a2f19636e2bd3eb256040cff857c110d55048245240e80

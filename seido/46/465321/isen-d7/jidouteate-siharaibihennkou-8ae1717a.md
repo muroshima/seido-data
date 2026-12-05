@@ -6,7 +6,7 @@ support: null
 url: https://www.town.isen.kagoshima.jp/kosodate/zidouteate/jidouteate-siharaibihennkou.html
 source: isen-d7
 source_id: jidouteate-siharaibihennkou-8ae1717a
-source_updated: null
+source_updated: '2025-11-10'
 license: 不明
 attribution: 伊仙町「伊仙町 児童手当の支払日が変更になります」を加工して作成
 content_sha256: 689a7fbcae5246ba9ce791a60e8aa12122ed58d56c7b2ef435b7f8aab168c322

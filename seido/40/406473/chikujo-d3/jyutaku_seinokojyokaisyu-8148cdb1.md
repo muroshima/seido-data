@@ -6,7 +6,7 @@ support: null
 url: https://www.town.chikujo.fukuoka.jp/s007/010/050/050/jyutaku_seinokojyokaisyu.html
 source: chikujo-d3
 source_id: jyutaku_seinokojyokaisyu-8148cdb1
-source_updated: null
+source_updated: '2026-05-22'
 license: 不明
 attribution: 築上町「築上町 補助・助成」を加工して作成
 content_sha256: 4f9c41c960bdd36c9faf22493986039eac36ffc6a27c3d94a8519661304183bf

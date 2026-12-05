@@ -6,7 +6,7 @@ support: null
 url: https://www.town.chikujo.fukuoka.jp/s038/010/120/020/shoenekaden-kaikaesokushin.html
 source: chikujo-d3
 source_id: shoenekaden-kaikaesokushin-7681f595
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 築上町「築上町 補助・助成」を加工して作成
 content_sha256: daf00af2bd0cc673ad850d58313c66e12bdc979ae756c80eeebe366bf32a420a

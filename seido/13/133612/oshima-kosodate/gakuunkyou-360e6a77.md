@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oshima.tokyo.jp/soshiki/kyouiku/gakuunkyou.html
 source: oshima-kosodate
 source_id: gakuunkyou-360e6a77
-source_updated: null
+source_updated: '2025-07-28'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 大島町「大島町 保育・子育て・家庭」を加工して作成
 content_sha256: 6357873a93bbfa69e90901a63ccf9c071a5b4500f4d5c694af7c519cc0078140

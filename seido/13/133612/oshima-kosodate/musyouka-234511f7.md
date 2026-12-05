@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oshima.tokyo.jp/soshiki/kenkou/musyouka.html
 source: oshima-kosodate
 source_id: musyouka-234511f7
-source_updated: null
+source_updated: '2019-09-26'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 大島町「大島町 保育・子育て・家庭」を加工して作成
 content_sha256: 1e529795619674f8a991ffa190d48e523e6dac668c2024d543754677ed0fe2fd

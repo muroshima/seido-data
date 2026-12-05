@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oshima.tokyo.jp/soshiki/kenkou/koukouseitou.html
 source: oshima-kosodate
 source_id: koukouseitou-1d812549
-source_updated: null
+source_updated: '2023-04-01'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 大島町「大島町 保育・子育て・家庭」を加工して作成
 content_sha256: 798282315ca813503d8c5a5fce199796c722efaa440f159e56e504665a0c83d2

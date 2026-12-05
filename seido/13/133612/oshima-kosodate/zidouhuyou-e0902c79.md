@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oshima.tokyo.jp/soshiki/kenkou/zidouhuyou.html
 source: oshima-kosodate
 source_id: zidouhuyou-e0902c79
-source_updated: null
+source_updated: '2026-04-01'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 大島町「大島町 保育・子育て・家庭」を加工して作成
 content_sha256: cc6bd610f548eb21a6076608aecfa01b5fd2cf87329805610e35e94bb4f9ee42

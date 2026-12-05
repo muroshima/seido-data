@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oshima.tokyo.jp/soshiki/kenkou/shikyunintei-sodan.html
 source: oshima-kosodate
 source_id: shikyunintei-sodan-11b711ac
-source_updated: null
+source_updated: '2015-05-12'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 大島町「大島町 保育・子育て・家庭」を加工して作成
 content_sha256: 15d85c04185378a18ec68924cc088ffecbd0ccc4f9be4ce8fda5c4aef03aa869

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oshima.tokyo.jp/soshiki/kenkou/tokubetu-zidouhuyou.html
 source: oshima-kosodate
 source_id: tokubetu-zidouhuyou-d3be2638
-source_updated: null
+source_updated: '2026-04-01'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 大島町「大島町 保育・子育て・家庭」を加工して作成
 content_sha256: 318e2b98f69dfd3ff8f592e5dad8185549a948e7f77d20b3f27368919fd135d6

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oshima.tokyo.jp/soshiki/kodomo-c/wawaclub-202511.html
 source: oshima-kosodate
 source_id: wawaclub-202511-99dcd1e8
-source_updated: null
+source_updated: '2026-12-01'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 大島町「大島町 保育・子育て・家庭」を加工して作成
 content_sha256: 8f7b3493c66768da0339c381bf2ff176ec371418e65ea5f55052fc626835c8d6

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oshima.tokyo.jp/soshiki/kenkou/hoikuen-outline.html
 source: oshima-kosodate
 source_id: hoikuen-outline-08d08439
-source_updated: null
+source_updated: '2014-11-18'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 大島町「大島町 保育・子育て・家庭」を加工して作成
 content_sha256: 0870bc878770e1f2b8b9c084161f696bf2fae2b05a53a7cccff6b7f5c306c3c2

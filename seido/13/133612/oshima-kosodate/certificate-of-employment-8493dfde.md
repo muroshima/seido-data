@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oshima.tokyo.jp/soshiki/kenkou/certificate-of-employment.html
 source: oshima-kosodate
 source_id: certificate-of-employment-8493dfde
-source_updated: null
+source_updated: '2024-11-29'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 大島町「大島町 保育・子育て・家庭」を加工して作成
 content_sha256: d60a99a8bec4e43e611fdfe693297f7c546c4aee40a8ddd544263b9f7a596020

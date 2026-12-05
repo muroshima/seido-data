@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oshima.tokyo.jp/soshiki/kenkou/toukyoutosyussannouennjigyou.html
 source: oshima-kosodate
 source_id: toukyoutosyussannouennjigyou-fd72a46a
-source_updated: null
+source_updated: '2021-05-06'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 大島町「大島町 保育・子育て・家庭」を加工して作成
 content_sha256: 25b3596159b3acf82f07a419a1ae09f2eace729f54e0b950c0b8f15ae981c155

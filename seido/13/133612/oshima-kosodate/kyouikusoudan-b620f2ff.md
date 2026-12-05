@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oshima.tokyo.jp/soshiki/kyouiku/kyouikusoudan.html
 source: oshima-kosodate
 source_id: kyouikusoudan-b620f2ff
-source_updated: null
+source_updated: '2025-07-28'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 大島町「大島町 保育・子育て・家庭」を加工して作成
 content_sha256: 5ffdbd64b42314f9466816b6507f3c59563fb43b3e1865951681f4f7e7cc63fd

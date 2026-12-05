@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oshima.tokyo.jp/soshiki/kenkou/jidoteate.html
 source: oshima-kosodate
 source_id: jidoteate-a56e18a0
-source_updated: null
+source_updated: '2024-10-01'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 大島町「大島町 保育・子育て・家庭」を加工して作成
 content_sha256: 4810fd6e650a761d8a2e52464946025cfb9329907f84bcfd7e38ca9590d82d7c

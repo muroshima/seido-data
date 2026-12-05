@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oshima.tokyo.jp/soshiki/kodomo-c/kateishien.html
 source: oshima-kosodate
 source_id: kateishien-08df1851
-source_updated: null
+source_updated: '2026-04-01'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 大島町「大島町 保育・子育て・家庭」を加工して作成
 content_sha256: afe2d957bbc617c037b719643c7ddb553ebcf6a32a7f271627e65d5092001420

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oshima.tokyo.jp/soshiki/kenkou/r8nyuusho.html
 source: oshima-kosodate
 source_id: r8nyuusho-3f294330
-source_updated: null
+source_updated: '2026-12-01'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 大島町「大島町 保育・子育て・家庭」を加工して作成
 content_sha256: 432c207abdb48cdaab64d3b0eb7e61074c5579b2592b566f0ddac1cc63441a67

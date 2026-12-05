@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oshima.tokyo.jp/soshiki/kenkou/minnanohukushi.html
 source: oshima-kosodate
 source_id: minnanohukushi-95e4e2f7
-source_updated: null
+source_updated: '2019-06-02'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 大島町「大島町 保育・子育て・家庭」を加工して作成
 content_sha256: b578d158a897ccaff8ab133ccd67904860c359301e0f6cace6fbfacc7836e8cc

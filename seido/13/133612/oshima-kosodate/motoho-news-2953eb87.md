@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oshima.tokyo.jp/soshiki/kenkou/motoho-news.html
 source: oshima-kosodate
 source_id: motoho-news-2953eb87
-source_updated: null
+source_updated: '2026-11-30'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 大島町「大島町 保育・子育て・家庭」を加工して作成
 content_sha256: 179e49ed5ffda5e9c656e8557236c21d442990659c14e41b58543b58eabaacc0

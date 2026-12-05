@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oshima.tokyo.jp/soshiki/kenkou/iryouhi-marunyuu-maruko1.html
 source: oshima-kosodate
 source_id: iryouhi-marunyuu-maruko1-6b44e771
-source_updated: null
+source_updated: '2025-01-17'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 大島町「大島町 保育・子育て・家庭」を加工して作成
 content_sha256: fb8b1a063a4d375ccf9585d044ca4dfc8b206f740471d48f3c47eaedfeae6d30

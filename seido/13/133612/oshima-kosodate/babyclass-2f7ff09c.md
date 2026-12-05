@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oshima.tokyo.jp/soshiki/kenkou/babyclass.html
 source: oshima-kosodate
 source_id: babyclass-2f7ff09c
-source_updated: null
+source_updated: '2017-04-01'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 大島町「大島町 保育・子育て・家庭」を加工して作成
 content_sha256: 9c68fb2213737cc0134825c3b761339cbd110af65063d184e1aa55658ef4dffb

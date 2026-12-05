@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oshima.tokyo.jp/soshiki/jumin/konoyouiku.html
 source: oshima-kosodate
 source_id: konoyouiku-4e9a6888
-source_updated: null
+source_updated: '2026-01-23'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 大島町「大島町 保育・子育て・家庭」を加工して作成
 content_sha256: 3269ff087e443850630a40f8de035f086a86de5869d307537433d2bb1052a845

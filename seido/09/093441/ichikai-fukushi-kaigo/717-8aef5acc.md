@@ -6,7 +6,7 @@ support: null
 url: https://www.town.ichikai.tochigi.jp/info/717
 source: ichikai-fukushi-kaigo
 source_id: 717-8aef5acc
-source_updated: null
+source_updated: '2017-06-15'
 license: 無断で複製・転用することを禁止
 attribution: 市貝町「市貝町 福祉・介護」を加工して作成
 content_sha256: ab3a73f6764d4d4d4ed96e60916c430231c302c6995640fa0cc2d0d1ba6efc69

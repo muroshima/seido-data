@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/shiensaku20220608.html
 source: fukuoka-pref-d3
 source_id: shiensaku20220608-7f55bcd2
-source_updated: null
+source_updated: '2026-04-16'
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: 5c5b6ef9da1ba3ea305509019663b4f1cfdaccd86fa3168083a2358b618fb247

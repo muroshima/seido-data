@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/kaizen-kihon.html
 source: fukuoka-pref-d3
 source_id: kaizen-kihon-0b922666
-source_updated: null
+source_updated: '2026-08-20'
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: 7852f6dc70ad6dac087f426c9e2547635a83633d4026a6d9447981a5c8feee03

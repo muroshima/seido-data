@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/hisaishashien-nourinsuisan202508.html
 source: fukuoka-pref-d3
 source_id: hisaishashien-nourinsuisan202508-328d2699
-source_updated: null
+source_updated: '2025-08-14'
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: cbd2097b5810e0307786cf0e842b02e2ef5d7b65f004cdcfab6729b2d35a709b

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/kyokashien-jigohyoka.html
 source: fukuoka-pref-d3
 source_id: kyokashien-jigohyoka-5f9cf637
-source_updated: null
+source_updated: '2025-08-25'
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: 1f2b3f249fd7258be0799257080e9f6a64e1f8816ca585859946ca8574351914

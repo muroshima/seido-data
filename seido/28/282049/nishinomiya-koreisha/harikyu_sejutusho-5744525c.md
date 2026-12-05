@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/hayabikiindex/koreisha/kenko/harikyu_sejutusho.html
 source: nishinomiya-koreisha
 source_id: harikyu_sejutusho-5744525c
-source_updated: null
+source_updated: '2026-03-04'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 高齢者（早引きインデックス）」を加工して作成
 content_sha256: 8e12f71f66ee619ebd01ef97c5b33d3c69adea23449405cae604e6454ba86475

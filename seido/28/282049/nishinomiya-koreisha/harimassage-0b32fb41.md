@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/hayabikiindex/koreisha/kenko/harimassage.html
 source: nishinomiya-koreisha
 source_id: harimassage-0b32fb41
-source_updated: null
+source_updated: '2026-11-05'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 高齢者（早引きインデックス）」を加工して作成
 content_sha256: 539385fa5c39df079d9553a92e0fa43d559fd2efbf82d2f240ca27fd03128a13

@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/hayabikiindex/koreisha/sodan/end-stage.html
 source: nishinomiya-koreisha
 source_id: end-stage-68e9a9f9
-source_updated: null
+source_updated: '2026-06-11'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 高齢者（早引きインデックス）」を加工して作成
 content_sha256: 580ce954e52f141efb7ab15ffa1b7d40aff0651573e04ad5c59acf330c18ae30

@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/hayabikiindex/koreisha/sodan/keizaiteki-sodan.html
 source: nishinomiya-koreisha
 source_id: keizaiteki-sodan-e920f3da
-source_updated: null
+source_updated: '2022-05-25'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 高齢者（早引きインデックス）」を加工して作成
 content_sha256: 3a5ffbaca0e78d47330ea02702a701c60092eeefec4bf5c310519778625152fa

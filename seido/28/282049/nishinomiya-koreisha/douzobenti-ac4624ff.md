@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/kotsu/kotsu/doro/doro_oshirase/douzobenti.html
 source: nishinomiya-koreisha
 source_id: douzobenti-ac4624ff
-source_updated: null
+source_updated: '2026-01-07'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 高齢者（早引きインデックス）」を加工して作成
 content_sha256: b7052fc3dd1b90ac23e60b0a9d8f96367d66b08d3c58ab22a9cbd16571257ae6

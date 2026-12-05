@@ -6,7 +6,7 @@ support: null
 url: https://www.chatan.jp/kosodate/mokutekibetsu/teate_shien.html
 source: chatan-d1
 source_id: teate_shien-8506f6fc
-source_updated: null
+source_updated: '2026-02-09'
 license: 不明
 attribution: 北谷町「北谷町 手当・助成・子育て支援」を加工して作成
 content_sha256: 5ee9c78cb376c829edc5e652077d2e92c307c7d1df50345aa21d5f32697c4eda

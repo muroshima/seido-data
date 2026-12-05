@@ -6,7 +6,7 @@ support: null
 url: https://www.town.shichinohe.lg.jp/kurashi/kosodateshien/jyosei/post-131.html
 source: shichinohe-d3
 source_id: post-131-18e59abe
-source_updated: null
+source_updated: '2023-05-09'
 license: 不明
 attribution: 七戸町「七戸町 助成・給付事業」を加工して作成
 content_sha256: fc411013ec549854e24a8d9d721aa95f175cd11ac0ff2f21ab3b0d5bca96e60e

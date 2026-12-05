@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/36210a/zorin.html
 source: fukushima-pref-d1
 source_id: zorin-c7d395bc
-source_updated: null
+source_updated: '2018-07-03'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: b03b261ce2f5115aa714064aea107aadd4b69eb599de8dba9c814134e0944239

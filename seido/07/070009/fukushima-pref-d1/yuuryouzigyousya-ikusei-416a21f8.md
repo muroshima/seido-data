@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/16045b/yuuryouzigyousya-ikusei.html
 source: fukushima-pref-d1
 source_id: yuuryouzigyousya-ikusei-416a21f8
-source_updated: null
+source_updated: '2026-05-01'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: d8d0024940e61402431a3ac0270c1a877e88fd68c3cc646d622956eb307adf24

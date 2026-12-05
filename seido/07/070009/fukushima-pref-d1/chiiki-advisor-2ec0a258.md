@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/11025a/chiiki-advisor.html
 source: fukushima-pref-d1
 source_id: chiiki-advisor-2ec0a258
-source_updated: null
+source_updated: '2025-08-08'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 2bb12b7c041e58326b1df6efadd27ed985258d0b9a73e3b0f5bf7df5bb6bb3fa

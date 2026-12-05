@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/32021f/r8robotrenkei.html
 source: fukushima-pref-d1
 source_id: r8robotrenkei-2b97f24f
-source_updated: null
+source_updated: '2026-07-03'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: e31e567cfe5632f9c83e4a985efd2344f18008b76814089d82dfa27266a63c70

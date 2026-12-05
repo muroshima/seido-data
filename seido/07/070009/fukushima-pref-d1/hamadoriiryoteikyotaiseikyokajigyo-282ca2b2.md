@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/21045d/hamadoriiryoteikyotaiseikyokajigyo.html
 source: fukushima-pref-d1
 source_id: hamadoriiryoteikyotaiseikyokajigyo-282ca2b2
-source_updated: null
+source_updated: '2026-12-03'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: cbfb4b0f048c2cf04240fe722fb2f07ab77c4ff80bae46ff8b452576fe526a10

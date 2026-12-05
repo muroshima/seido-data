@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/32021f/r8sanngakuutyuu-result.html
 source: fukushima-pref-d1
 source_id: r8sanngakuutyuu-result-cca0cd9e
-source_updated: null
+source_updated: '2026-08-26'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: efae10ed46b18fdb6948723e798ef7922cd4f124bdbb6afc85e164433f19adba

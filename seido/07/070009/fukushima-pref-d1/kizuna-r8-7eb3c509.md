@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/11055a/kizuna-r8.html
 source: fukushima-pref-d1
 source_id: kizuna-r8-7eb3c509
-source_updated: null
+source_updated: '2026-06-11'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 1d2307725092718f822f1908e16fbf9bdf34a97746fd6ce8e8ca9ffdf1e8a3c3

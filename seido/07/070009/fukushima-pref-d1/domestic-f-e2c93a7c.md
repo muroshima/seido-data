@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/32031b/domestic-f.html
 source: fukushima-pref-d1
 source_id: domestic-f-e2c93a7c
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: a2ef04cde63dd231746fe5821495d75dfa22206622cacaec0337a0bd40f410b8

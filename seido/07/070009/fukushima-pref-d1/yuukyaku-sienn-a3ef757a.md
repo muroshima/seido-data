@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/32031b/yuukyaku-sienn.html
 source: fukushima-pref-d1
 source_id: yuukyaku-sienn-a3ef757a
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 014d0d5095720b9684ed1af6b892e83de52cf509d7bf47ad67590082ca4f762d

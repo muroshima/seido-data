@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/32021d/shogyoukinoukaifuku.html
 source: fukushima-pref-d1
 source_id: shogyoukinoukaifuku-bcd968c3
-source_updated: null
+source_updated: '2024-06-24'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 3b42844fe829bce09c53703a3f9fcfdd99c5f2ad67c05aba0ca3e9baed793147

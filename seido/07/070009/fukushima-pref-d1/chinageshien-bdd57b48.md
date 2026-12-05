@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/32011c/chinageshien.html
 source: fukushima-pref-d1
 source_id: chinageshien-bdd57b48
-source_updated: null
+source_updated: '2026-05-27'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 0ede0d48ab034a09efa018839cbcf62192cb8c9890359b3dc16cea655045c487

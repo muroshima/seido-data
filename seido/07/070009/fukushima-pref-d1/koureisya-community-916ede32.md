@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/21045a/koureisya-community.html
 source: fukushima-pref-d1
 source_id: koureisya-community-916ede32
-source_updated: null
+source_updated: '2026-06-30'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: b7f649cd32131eec6f9db09de013aa791f2ae44a644cbb7a9f27e65acdbeaed3

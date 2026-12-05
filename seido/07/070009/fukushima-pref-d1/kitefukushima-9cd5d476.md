@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/41065a/kitefukushima.html
 source: fukushima-pref-d1
 source_id: kitefukushima-9cd5d476
-source_updated: null
+source_updated: '2026-08-31'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 5c2780d768e86406bafdcd3d431a0b73265787a836e314abc3241ac8d663fb09

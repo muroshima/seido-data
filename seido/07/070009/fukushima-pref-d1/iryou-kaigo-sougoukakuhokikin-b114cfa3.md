@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/21045c/iryou-kaigo-sougoukakuhokikin.html
 source: fukushima-pref-d1
 source_id: iryou-kaigo-sougoukakuhokikin-b114cfa3
-source_updated: null
+source_updated: '2026-11-09'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 5596c66d08fad566cb68d53d216d7dad93fff6611c9a4d87676986c9e6274ff3

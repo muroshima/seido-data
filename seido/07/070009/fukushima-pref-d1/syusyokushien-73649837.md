@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/11025b/syusyokushien.html
 source: fukushima-pref-d1
 source_id: syusyokushien-73649837
-source_updated: null
+source_updated: '2026-09-29'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 7bfd0e11d791eaa66e3ba20425fb33a0ac9596ebb0c5ac604783830691c40fb4

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/21025c/kaigoiroukin.html
 source: fukushima-pref-d1
 source_id: kaigoiroukin-7f1c916d
-source_updated: null
+source_updated: '2021-07-01'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: fcffc44e5206d6c7677816f2cc792c777a0c66f44dad79e8eec4c6207e1e9889

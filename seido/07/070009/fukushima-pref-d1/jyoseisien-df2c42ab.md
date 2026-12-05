@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/01010e/jyoseisien.html
 source: fukushima-pref-d1
 source_id: jyoseisien-df2c42ab
-source_updated: null
+source_updated: '2026-04-09'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 3cefc4656e65c93cc015bbcca65510eba3343a0a1d1271e12e43ba892089e47c

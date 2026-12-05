@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/21055a/fukusimanokodomotaikennkatudou.html
 source: fukushima-pref-d1
 source_id: fukusimanokodomotaikennkatudou-f2c3010b
-source_updated: null
+source_updated: '2026-09-15'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: ab4983fa51be66d646f93332c424f01d5379162a79c66949aef6ce7cd9526afd

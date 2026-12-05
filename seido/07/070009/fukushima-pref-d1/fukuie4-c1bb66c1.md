@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/41065b/fukuie4.html
 source: fukushima-pref-d1
 source_id: fukuie4-c1bb66c1
-source_updated: null
+source_updated: '2026-09-24'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 3bcb6d25168494aa5cb0049979526abf1ccf814e1a086008bbd1308e79bf01be

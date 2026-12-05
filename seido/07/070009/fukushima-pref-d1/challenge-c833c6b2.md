@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/site/edu/challenge.html
 source: fukushima-pref-d1
 source_id: challenge-c833c6b2
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 6536248256c2703d5abf7c477ab375f75d9ff60baa6a6f593952e1d8a9b15f02

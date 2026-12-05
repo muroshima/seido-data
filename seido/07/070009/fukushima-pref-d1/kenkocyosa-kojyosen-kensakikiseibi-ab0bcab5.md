@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/21045b/kenkocyosa-kojyosen-kensakikiseibi.html
 source: fukushima-pref-d1
 source_id: kenkocyosa-kojyosen-kensakikiseibi-ab0bcab5
-source_updated: null
+source_updated: '2024-05-31'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: d9165e7bcc383fb1f9823b701251ff8e83d5e9e2561b86439b8e94b19a1096f3

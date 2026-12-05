@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/36055b/shinrinseibi3.html
 source: fukushima-pref-d1
 source_id: shinrinseibi3-5d755de6
-source_updated: null
+source_updated: '2025-12-17'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: e6e4bf990c7cde5ce4c772aa41348aae38ce1d7ce9df8b66e1c16938ab294559

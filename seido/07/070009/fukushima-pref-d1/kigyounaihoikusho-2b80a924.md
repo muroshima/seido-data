@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/32011c/kigyounaihoikusho.html
 source: fukushima-pref-d1
 source_id: kigyounaihoikusho-2b80a924
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 12b67620ca84011fd3a7512c5d77a0b9ee60a58b771a6b75cf9d95619914f1be

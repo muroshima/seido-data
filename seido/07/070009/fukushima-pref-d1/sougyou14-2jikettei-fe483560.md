@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/32021b/sougyou14-2jikettei.html
 source: fukushima-pref-d1
 source_id: sougyou14-2jikettei-fe483560
-source_updated: null
+source_updated: '2026-12-03'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 3217fa79c3382f9189fba7a522d45c51a8dd2e34e79b8cb5d82aa4b3c401bc27

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/41065b/proposal.html
 source: fukushima-pref-d1
 source_id: proposal-825b6d17
-source_updated: null
+source_updated: '2026-10-16'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: fc786674bdb2b3087570491715b8fcf64c03afb012d7aff49ba6b6b94cc12a6e

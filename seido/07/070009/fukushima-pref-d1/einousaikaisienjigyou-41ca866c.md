@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/36021a/einousaikaisienjigyou.html
 source: fukushima-pref-d1
 source_id: einousaikaisienjigyou-41ca866c
-source_updated: null
+source_updated: '2026-07-30'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: dd9f06b1980326d1b288817554110ba9e26dbd266d599dc70812f468bd48abbe

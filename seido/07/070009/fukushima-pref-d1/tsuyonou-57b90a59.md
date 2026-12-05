@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/36035c/tsuyonou.html
 source: fukushima-pref-d1
 source_id: tsuyonou-57b90a59
-source_updated: null
+source_updated: '2026-05-08'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: ea85dda61a984c951a3ef524c342c8ecc031b3ae3fc06357dc8556078471812b

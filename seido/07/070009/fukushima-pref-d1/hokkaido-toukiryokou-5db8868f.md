@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/32031b/hokkaido-toukiryokou.html
 source: fukushima-pref-d1
 source_id: hokkaido-toukiryokou-5db8868f
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 2e52c92d8ae206e562baaca8f48af184bc76457a695ec07097b578cb43e51599

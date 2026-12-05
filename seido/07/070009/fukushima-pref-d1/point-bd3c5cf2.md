@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/41065b/point.html
 source: fukushima-pref-d1
 source_id: point-bd3c5cf2
-source_updated: null
+source_updated: '2026-07-01'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 268ca1ffeef0aa53fbdf7c3f7c1ef753fc5759da5d8c561da601a232009b6a21

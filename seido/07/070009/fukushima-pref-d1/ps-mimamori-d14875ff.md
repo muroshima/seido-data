@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/site/portal/ps-mimamori.html
 source: fukushima-pref-d1
 source_id: ps-mimamori-d14875ff
-source_updated: null
+source_updated: '2018-07-03'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: fac3ec2c65b4ee4052a096b55b59a2ba1220753dcc26f7080e20b7d34b255433

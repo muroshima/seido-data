@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/32011c/shougakukin05-3.html
 source: fukushima-pref-d1
 source_id: shougakukin05-3-8f05a97d
-source_updated: null
+source_updated: '2026-11-02'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 204dcc3d2188cb3288fca0a2e651908828fe531721a7023ca973a8f78a5053c6

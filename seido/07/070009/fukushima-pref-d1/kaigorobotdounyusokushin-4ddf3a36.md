@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/21025c/kaigorobotdounyusokushin.html
 source: fukushima-pref-d1
 source_id: kaigorobotdounyusokushin-4ddf3a36
-source_updated: null
+source_updated: '2026-11-13'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 8a9f2911be242941982bc5abf459750364b58c93ba0b96d831efc7efc6087dbc

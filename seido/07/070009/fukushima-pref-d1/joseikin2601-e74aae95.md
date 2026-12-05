@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/site/portal/joseikin2601.html
 source: fukushima-pref-d1
 source_id: joseikin2601-e74aae95
-source_updated: null
+source_updated: '2026-09-30'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 571abca99972c068273fe3eecb01472e41b3b0835590f0998c58e4ee2de37e21

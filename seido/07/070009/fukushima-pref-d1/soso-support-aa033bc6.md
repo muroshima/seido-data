@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/01260a/soso-support.html
 source: fukushima-pref-d1
 source_id: soso-support-aa033bc6
-source_updated: null
+source_updated: '2026-02-04'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 222efde88b35686afacdc03e0d6edd4267ed491a9c625db24b738fa963782372

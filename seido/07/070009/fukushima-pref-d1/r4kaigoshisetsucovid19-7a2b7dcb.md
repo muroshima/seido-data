@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/21025c/r4kaigoshisetsucovid19.html
 source: fukushima-pref-d1
 source_id: r4kaigoshisetsucovid19-7a2b7dcb
-source_updated: null
+source_updated: '2025-07-04'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 93b7b7c8a23a709d0a4a6d34a889762aba1e899bd1d11c1523619b6a5ed25e50

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/32031b/soukyakusienn.html
 source: fukushima-pref-d1
 source_id: soukyakusienn-9d6b6da0
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 33439c09d8b4df2afa74a919cfd7be73615c7f46670080e1c99f6692a03d3c3c

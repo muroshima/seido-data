@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/21025d/kaigbunnyanotinage.html
 source: fukushima-pref-d1
 source_id: kaigbunnyanotinage-18da5bf1
-source_updated: null
+source_updated: '2026-09-02'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: f608953c350d5df283fd030bc914f5a735782aa5179bd09c0a0f77ca8aede059

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/21035a/hotyouki.html
 source: fukushima-pref-d1
 source_id: hotyouki-35cae718
-source_updated: null
+source_updated: '2023-11-08'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 4f6865cb1649b6b510e1ed20f0b4cf2c5f49b994336060475aa72876bde9d9f2

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/41065b/mokuzoutaisinkasiennjigyou.html
 source: fukushima-pref-d1
 source_id: mokuzoutaisinkasiennjigyou-ed248855
-source_updated: null
+source_updated: '2026-04-06'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 4ead1c6e11bc02fc846d0266f9df49ad226e889b26f3dbaf3d4bb9f5ab8e8835

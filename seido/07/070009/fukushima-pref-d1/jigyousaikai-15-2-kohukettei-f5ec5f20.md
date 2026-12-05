@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/32021b/jigyousaikai-15-2-kohukettei.html
 source: fukushima-pref-d1
 source_id: jigyousaikai-15-2-kohukettei-f5ec5f20
-source_updated: null
+source_updated: '2026-11-06'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: bb850ef8e8e33dc3d09503eefdb5bb0a50d63dd4e0272ead16e00c631862bb5f

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/21025a/shakaifukushikikin.html
 source: fukushima-pref-d1
 source_id: shakaifukushikikin-f92de5c4
-source_updated: null
+source_updated: '2026-04-16'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 5eb4fb357c4ef0903dfda9c9390ba8ca2a0ed254d22096aacad78516e9d3c56b

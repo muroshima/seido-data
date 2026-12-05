@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/41065b/sundefukushima.html
 source: fukushima-pref-d1
 source_id: sundefukushima-3f8853eb
-source_updated: null
+source_updated: '2026-10-28'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 659d7f8e012c333f868dcbdfef613ee72bd68ccf73e319959de8749cd865d621

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/21025d/kaigo-index.html
 source: fukushima-pref-d1
 source_id: kaigo-index-ab63230b
-source_updated: null
+source_updated: '2024-03-21'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: b2993cf49f7757a56546c9d38e42b2788dfaf6b5d5fb04f06300aa78cef2c24a

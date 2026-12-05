@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/32011c/shourei.html
 source: fukushima-pref-d1
 source_id: shourei-6f6fb017
-source_updated: null
+source_updated: '2026-07-13'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 5983946c7f1e72bec96ed64f4ef62f743892026acdb690c0900b100b0f005465

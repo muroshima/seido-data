@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/21025a/shisetuseibi-hogo.html
 source: fukushima-pref-d1
 source_id: shisetuseibi-hogo-77088e96
-source_updated: null
+source_updated: '2025-10-21'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 5068455aec0f262d7294038ef8c2dcb6bf3bcf5fd5ff4f53a85a59639d2c65b0

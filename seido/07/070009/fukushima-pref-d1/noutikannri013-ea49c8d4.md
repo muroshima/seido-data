@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/36045d/noutikannri013.html
 source: fukushima-pref-d1
 source_id: noutikannri013-ea49c8d4
-source_updated: null
+source_updated: '2026-11-18'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 4b357c83fa6bda1c27b07964a05b2e46c1189239209a7b5c411835a950a795df

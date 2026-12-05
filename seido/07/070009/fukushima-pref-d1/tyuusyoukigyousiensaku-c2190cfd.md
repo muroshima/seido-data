@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/site/portal/tyuusyoukigyousiensaku.html
 source: fukushima-pref-d1
 source_id: tyuusyoukigyousiensaku-c2190cfd
-source_updated: null
+source_updated: '2023-06-19'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 1b61da49cbdc8dd949d5e542fca14b5dbc240a5a2a4542e2c07a06608242d703

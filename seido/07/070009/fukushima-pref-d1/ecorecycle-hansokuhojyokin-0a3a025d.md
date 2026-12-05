@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/16035a/ecorecycle-hansokuhojyokin.html
 source: fukushima-pref-d1
 source_id: ecorecycle-hansokuhojyokin-0a3a025d
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 66948dd0199a394582e6729056689fe0e8d7989c1aed20dc5f81dbf362969e7e

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/21025c/r8kaigorobot.html
 source: fukushima-pref-d1
 source_id: r8kaigorobot-969da1f9
-source_updated: null
+source_updated: '2026-09-07'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 8f4b41abf85d6a5ce6db049f685fdfa6a02f1b7469b8b86853fbd743a3cb039f

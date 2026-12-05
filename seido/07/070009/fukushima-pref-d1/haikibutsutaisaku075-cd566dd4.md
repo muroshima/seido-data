@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/site/sanpai-portal/haikibutsutaisaku075.html
 source: fukushima-pref-d1
 source_id: haikibutsutaisaku075-cd566dd4
-source_updated: null
+source_updated: '2026-09-30'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: e9e1b5b952a1cc03d684b9d39b6d5c56cd5d2805df76b184171c32c394d117d6

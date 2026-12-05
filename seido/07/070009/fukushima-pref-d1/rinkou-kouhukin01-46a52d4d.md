@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/36055c/rinkou-kouhukin01.html
 source: fukushima-pref-d1
 source_id: rinkou-kouhukin01-46a52d4d
-source_updated: null
+source_updated: '2024-06-12'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: aacedf2c396ef60f8402d4a25952fa4f063e506c035a6aba6324b628091073cc

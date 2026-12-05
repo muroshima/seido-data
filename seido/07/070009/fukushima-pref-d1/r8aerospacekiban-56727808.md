@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/32021f/r8aerospacekiban.html
 source: fukushima-pref-d1
 source_id: r8aerospacekiban-56727808
-source_updated: null
+source_updated: '2026-05-19'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 9813b824983816f67cd2cce4404b1d74f53c2882f04956f83eeae409678aa9e2

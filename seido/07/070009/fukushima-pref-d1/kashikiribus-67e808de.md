@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/32031b/kashikiribus.html
 source: fukushima-pref-d1
 source_id: kashikiribus-67e808de
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: b7cf8c0167ed957583f961606de80a4287bafc61f07b9d59abf91f3f6c924f56

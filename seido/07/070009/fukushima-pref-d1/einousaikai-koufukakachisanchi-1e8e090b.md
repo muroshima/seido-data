@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/36021a/einousaikai-koufukakachisanchi.html
 source: fukushima-pref-d1
 source_id: einousaikai-koufukakachisanchi-1e8e090b
-source_updated: null
+source_updated: '2026-11-18'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 2b6286a8a4646ddef5b27f3fc80a5f7b16177ab97f78d1c6233da9d51ff0eb60

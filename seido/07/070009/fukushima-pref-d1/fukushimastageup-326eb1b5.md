@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/41065a/fukushimastageup.html
 source: fukushima-pref-d1
 source_id: fukushimastageup-326eb1b5
-source_updated: null
+source_updated: '2026-08-31'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 1f6636989e20c9b2206b5304f40abc7858db744c6ac65c81421a9f466541d69e

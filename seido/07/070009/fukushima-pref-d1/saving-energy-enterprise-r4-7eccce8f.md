@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/site/ontai/saving-energy-enterprise-r4.html
 source: fukushima-pref-d1
 source_id: saving-energy-enterprise-r4-7eccce8f
-source_updated: null
+source_updated: '2022-05-25'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 7a98e7ff4e8e9986f7b9b84227ff67de85f48322266113bbfa23299edd52b855

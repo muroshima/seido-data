@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/32011c/wlb-joseikin.html
 source: fukushima-pref-d1
 source_id: wlb-joseikin-41b42d00
-source_updated: null
+source_updated: '2026-05-15'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 267df71a6f8d9f4ed33c47352802de90e835ef37aeed590b19f3d0b554e1959d

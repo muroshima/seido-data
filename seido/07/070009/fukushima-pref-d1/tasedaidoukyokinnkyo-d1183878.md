@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/41065b/tasedaidoukyokinnkyo.html
 source: fukushima-pref-d1
 source_id: tasedaidoukyokinnkyo-d1183878
-source_updated: null
+source_updated: '2026-10-15'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: b2542e92e300c27e693c5f1a6ac31aa59ab1c0900b2e917022595c58a4c36622

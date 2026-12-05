@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/21045d/juten-ishi-syoukeikaigyou.html
 source: fukushima-pref-d1
 source_id: juten-ishi-syoukeikaigyou-a90f3115
-source_updated: null
+source_updated: '2026-10-05'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 2822f83f2f9050319fc72ce253373af6f92cfc7ed7e46c900e74dbd7e4a23019

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/32021f/made-in-fukushima-robo-dounyu8.html
 source: fukushima-pref-d1
 source_id: made-in-fukushima-robo-dounyu8-10ed4d0e
-source_updated: null
+source_updated: '2026-06-18'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 5c96f8749550c7c09b99cae6dcf504f771df9b56ef06d59a852ffcf1663f2678

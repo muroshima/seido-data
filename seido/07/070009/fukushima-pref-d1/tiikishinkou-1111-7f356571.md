@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/11025a/tiikishinkou-1111.html
 source: fukushima-pref-d1
 source_id: tiikishinkou-1111-7f356571
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: b0da1fc9b2bfe1d39eff49b41a58dde23a89e0306abd5e94f3be5e608b367661

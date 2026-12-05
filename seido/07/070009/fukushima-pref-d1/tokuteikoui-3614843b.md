@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/21045d/tokuteikoui.html
 source: fukushima-pref-d1
 source_id: tokuteikoui-3614843b
-source_updated: null
+source_updated: '2026-11-24'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 10783d51ae7c7f81c0a798025ba55acac7f874221901729f57c9dbb35f16c52f

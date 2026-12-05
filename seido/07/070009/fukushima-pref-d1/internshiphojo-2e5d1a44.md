@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/32011c/internshiphojo.html
 source: fukushima-pref-d1
 source_id: internshiphojo-2e5d1a44
-source_updated: null
+source_updated: '2026-09-07'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 2c5d079e4f71c35e936c315c5b252785aff6b91f4fb6d1bf3b3a4f24e8bf1794

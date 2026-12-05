@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/21035c/syougaisyarikaisokushinkatsudouhojokin.html
 source: fukushima-pref-d1
 source_id: syougaisyarikaisokushinkatsudouhojokin-885c25ce
-source_updated: null
+source_updated: '2026-06-05'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 451539256cfed2e2677aae02bb2e8466c26be97d47282f253b426eceb9f44aef

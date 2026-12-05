@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/site/portal/r2kegaihojyobosyukaishi.html
 source: fukushima-pref-d1
 source_id: r2kegaihojyobosyukaishi-550c6ac1
-source_updated: null
+source_updated: '2026-11-06'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: e289b3677fd0f082f730b9dcdc753a4ceef564954b518e2e84c7e9704fdb0325

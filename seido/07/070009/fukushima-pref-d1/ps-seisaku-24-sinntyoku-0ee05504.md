@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/site/portal/ps-seisaku-24-sinntyoku.html
 source: fukushima-pref-d1
 source_id: ps-seisaku-24-sinntyoku-0ee05504
-source_updated: null
+source_updated: '2023-11-17'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 1a590f789e420568bad3d2c3497926a4cddded0833eafd6259f744bf7035a540

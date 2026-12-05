@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/21055a/kodomonoibasyohojokin.html
 source: fukushima-pref-d1
 source_id: kodomonoibasyohojokin-e7ea4f4d
-source_updated: null
+source_updated: '2026-11-05'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: adaf80c788fa66b4338c8f26b7b316501a7258338cbf1cde97d37b8c7f7ff4f2

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/36021a/hisaitiikikoubo.html
 source: fukushima-pref-d1
 source_id: hisaitiikikoubo-22bfccd3
-source_updated: null
+source_updated: '2026-09-15'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 56b6a0d136e893caca293ca084b50542f86229fc4488168f13cb59ccbea0e1ca

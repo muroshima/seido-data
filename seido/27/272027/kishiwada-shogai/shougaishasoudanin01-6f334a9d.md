@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/shougaishasoudanin01.html
 source: kishiwada-shogai
 source_id: shougaishasoudanin01-6f334a9d
-source_updated: null
+source_updated: '2026-06-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 859dce89531585504faf6b16daf5261e1bb66792e1b81a77054a4e329b7ca852

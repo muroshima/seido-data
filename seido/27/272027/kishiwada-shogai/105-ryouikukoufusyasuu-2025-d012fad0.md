@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-ryouikukoufusyasuu-2025.html
 source: kishiwada-shogai
 source_id: 105-ryouikukoufusyasuu-2025-d012fad0
-source_updated: null
+source_updated: '2025-11-12'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 6f77ab4a606a7559fec486ff7ec35a8855d3ce82b8904223e522b408ac15989e

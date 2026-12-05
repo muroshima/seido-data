@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-siennseido.html
 source: kishiwada-shogai
 source_id: 105-siennseido-2507a0b9
-source_updated: null
+source_updated: '2016-04-06'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 4eb57782fc5416ac51c7725fac842310a86e17cbece4142d7d11755cd7bbb006

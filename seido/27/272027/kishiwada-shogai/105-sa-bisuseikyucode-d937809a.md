@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-sa-bisuseikyucode.html
 source: kishiwada-shogai
 source_id: 105-sa-bisuseikyucode-d937809a
-source_updated: null
+source_updated: '2025-05-07'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 3ed862d25630dd1229a3b8cc593cc80bcd80cb56a5c02ba5a83a423a3cd08596

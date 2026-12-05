@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/31-sawayakaribiyo.html
 source: kishiwada-shogai
 source_id: 31-sawayakaribiyo-04f0cfb5
-source_updated: null
+source_updated: '2026-09-29'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: ec85719129b102aefb6ea2b7d93f8ba37736d0d1610cf6f69528ed067147f33b

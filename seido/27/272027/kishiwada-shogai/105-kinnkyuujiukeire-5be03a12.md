@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-kinnkyuujiukeire.html
 source: kishiwada-shogai
 source_id: 105-kinnkyuujiukeire-5be03a12
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 5c0e5b0d6cfb183ed4a496caefc2081b1d32af718a947a48c0a1e443e66026e0

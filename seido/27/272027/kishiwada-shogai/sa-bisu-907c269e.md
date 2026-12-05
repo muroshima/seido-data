@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/sa-bisu.html
 source: kishiwada-shogai
 source_id: sa-bisu-907c269e
-source_updated: null
+source_updated: '2026-01-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 6b9cb6e165a7d06333f9e35eecdc0087878c908617c680242cb945608d3e5947

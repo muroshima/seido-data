@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-osakashougaishashuuroushisetugaido.html
 source: kishiwada-shogai
 source_id: 105-osakashougaishashuuroushisetugaido-d4cd8efa
-source_updated: null
+source_updated: '2015-03-14'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: e16be326d0827ae8be99ec8c57cbd3406f4d3293d5f1d3710dd36316957de60d

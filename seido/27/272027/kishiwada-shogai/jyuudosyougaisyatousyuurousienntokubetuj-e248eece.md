@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/site/sub-sitei-idousien/jyuudosyougaisyatousyuurousienntokubetujigyou.html
 source: kishiwada-shogai
 source_id: jyuudosyougaisyatousyuurousienntokubetuj-e248eece
-source_updated: null
+source_updated: '2026-10-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 0ec29c6977add4d5d7870fe93ed8b7d6544e9b39ca8bf56dd6667f17e332e1ce

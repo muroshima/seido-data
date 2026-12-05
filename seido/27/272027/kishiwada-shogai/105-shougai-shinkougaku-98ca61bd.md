@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-shougai-shinkougaku.html
 source: kishiwada-shogai
 source_id: 105-shougai-shinkougaku-98ca61bd
-source_updated: null
+source_updated: '2025-12-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 3020881bc1147b32b0d946a18450f7d42a665b747ad0cd801e789191a3c1af35

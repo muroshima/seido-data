@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/site/dementiacarepage/worldalzheimers-monthly.html
 source: kishiwada-shogai
 source_id: worldalzheimers-monthly-753eba66
-source_updated: null
+source_updated: '2026-08-24'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: f950e01760d22b05e5499d272f8064bb7a99fe45cad84d305b4cfc28bbfdd405

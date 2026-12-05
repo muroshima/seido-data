@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/121-musyouka.html
 source: kishiwada-shogai
 source_id: 121-musyouka-537e11cb
-source_updated: null
+source_updated: '2019-09-11'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 41966cba08b3a5dd2ca27844cf89f4de88d2779224416dc503aa358ac16ac3a5

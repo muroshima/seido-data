@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-nitizyouseikatuyougu.html
 source: kishiwada-shogai
 source_id: 105-nitizyouseikatuyougu-27c8d0f7
-source_updated: null
+source_updated: '2025-09-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 68fe647cea0a0f3fd85b816826cf26bb89553367a06a5fa310251e9399a626dc

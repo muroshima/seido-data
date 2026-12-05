@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/gh-yatinhojyo.html
 source: kishiwada-shogai
 source_id: gh-yatinhojyo-2633d372
-source_updated: null
+source_updated: '2026-03-23'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 6da07a74a987f39c080d22b9176f8db0ef22b9bb2113e991f692bc7eeb9d41fc

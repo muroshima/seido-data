@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-keikaku-piblic-kaitou5.html
 source: kishiwada-shogai
 source_id: 105-keikaku-piblic-kaitou5-8f62f69a
-source_updated: null
+source_updated: '2024-03-26'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 131294920ff1a91d017fd377c6f6564491ad893638ce0c42110bd5a41e89e3c9

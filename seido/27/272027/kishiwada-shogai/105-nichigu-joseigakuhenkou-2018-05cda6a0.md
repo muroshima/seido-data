@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-nichigu-joseigakuhenkou-2018.html
 source: kishiwada-shogai
 source_id: 105-nichigu-joseigakuhenkou-2018-05cda6a0
-source_updated: null
+source_updated: '2018-04-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: b61ea0c0791b78fa6edfcf0db1b7940e4f4915b9e2b03c79bde1d29a6263e7c7

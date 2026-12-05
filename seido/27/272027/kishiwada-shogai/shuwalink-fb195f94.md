@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/shuwalink.html
 source: kishiwada-shogai
 source_id: shuwalink-fb195f94
-source_updated: null
+source_updated: '2026-02-09'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: c6062f9a95c27a1d4b4ddee41219613fe48acc40fa90e4ff50726bad301e2265

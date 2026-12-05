@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-lightup.html
 source: kishiwada-shogai
 source_id: 105-lightup-9f6188db
-source_updated: null
+source_updated: '2026-09-17'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 9ca78611e20e6469d0dad58858cb70d7446d82d15a25a54794724c34f5234373

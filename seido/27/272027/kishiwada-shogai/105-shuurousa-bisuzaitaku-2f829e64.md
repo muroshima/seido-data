@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-shuurousa-bisuzaitaku.html
 source: kishiwada-shogai
 source_id: 105-shuurousa-bisuzaitaku-2f829e64
-source_updated: null
+source_updated: '2023-04-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 327b8ef18c02a99e3f09e3e607baddfb12392b48e667c0e537702035caef3892

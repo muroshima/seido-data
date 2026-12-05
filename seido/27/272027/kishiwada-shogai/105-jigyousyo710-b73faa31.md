@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-jigyousyo710.html
 source: kishiwada-shogai
 source_id: 105-jigyousyo710-b73faa31
-source_updated: null
+source_updated: '2025-10-09'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 5cbfd1eda8abbbcb92ed22ea4b9aec34098deb70a3d9b68a89e4065e5e631fc0

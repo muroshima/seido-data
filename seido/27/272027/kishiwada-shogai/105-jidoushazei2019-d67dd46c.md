@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-jidoushazei2019.html
 source: kishiwada-shogai
 source_id: 105-jidoushazei2019-d67dd46c
-source_updated: null
+source_updated: '2019-01-18'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: bcfa59c2e336ecf1d95133dfe781016118e790b155db22d589820d0912019784

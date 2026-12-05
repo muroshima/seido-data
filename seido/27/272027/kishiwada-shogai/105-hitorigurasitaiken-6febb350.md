@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-hitorigurasitaiken.html
 source: kishiwada-shogai
 source_id: 105-hitorigurasitaiken-6febb350
-source_updated: null
+source_updated: '2024-06-17'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 30beab5287020f0eec0112243e8ac7721197e554170ff04b10ef16b9c636127a

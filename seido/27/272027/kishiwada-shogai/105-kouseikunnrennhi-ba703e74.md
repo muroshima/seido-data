@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-kouseikunnrennhi.html
 source: kishiwada-shogai
 source_id: 105-kouseikunnrennhi-ba703e74
-source_updated: null
+source_updated: '2024-04-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: eb671f8ae4d50df4a0fc072b56c93f2aaf795d369a3aef22143adedf373476b6

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-r6zuikeimitoshi01.html
 source: kishiwada-shogai
 source_id: 105-r6zuikeimitoshi01-cb0498a6
-source_updated: null
+source_updated: '2024-10-02'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: c430d5b00bbff72b9b55ba3c532dac4b52235762c2aece881c12110104571a56

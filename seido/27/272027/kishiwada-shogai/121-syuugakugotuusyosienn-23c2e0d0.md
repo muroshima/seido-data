@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/121-syuugakugotuusyosienn.html
 source: kishiwada-shogai
 source_id: 121-syuugakugotuusyosienn-23c2e0d0
-source_updated: null
+source_updated: '2024-09-19'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: f3bcfc271b7163b93937e0530c2e382724b3d9f5f366291c184ef90fd9b2b885

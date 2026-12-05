@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/housyuujosei01.html
 source: kishiwada-shogai
 source_id: housyuujosei01-0b523e06
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 94db0ae45688d10fd02d1286a829e47041dcbd6b7fd6efd9dd4c2f8fea356c0e

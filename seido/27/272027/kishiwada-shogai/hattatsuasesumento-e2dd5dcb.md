@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/hattatsuasesumento.html
 source: kishiwada-shogai
 source_id: hattatsuasesumento-e2dd5dcb
-source_updated: null
+source_updated: '2026-11-20'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: f51f8bef33ab48ae17cbd949d960dcfe121305faf72c3ceb71830bde3d2239f6

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/31-tyuukakukikann.html
 source: kishiwada-shogai
 source_id: 31-tyuukakukikann-8bf68b3f
-source_updated: null
+source_updated: '2022-09-26'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 7156fecf017c08e881b9302735843309b291d1c39543a3aae0424d17e3c9325c

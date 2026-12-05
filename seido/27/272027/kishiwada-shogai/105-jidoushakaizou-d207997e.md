@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-jidoushakaizou.html
 source: kishiwada-shogai
 source_id: 105-jidoushakaizou-d207997e
-source_updated: null
+source_updated: '2013-04-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: cc5d60bac4a7ea7d870b244d686e46685ee83daf3826f5bfb6c4f75d4ca540cc

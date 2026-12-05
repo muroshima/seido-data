@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/31-carepass.html
 source: kishiwada-shogai
 source_id: 31-carepass-c2035f89
-source_updated: null
+source_updated: '2024-03-28'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 33a0c237161be3dfaf7e705c92d164158ba9d89249d536d9bb1c19ec1462de2d

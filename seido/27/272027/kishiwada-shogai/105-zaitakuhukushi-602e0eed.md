@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-zaitakuhukushi.html
 source: kishiwada-shogai
 source_id: 105-zaitakuhukushi-602e0eed
-source_updated: null
+source_updated: '2015-04-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 8b1d591a4802f317bad490f62cd0c5b8e573066307336550ca80e0a3b3ec7198

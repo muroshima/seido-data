@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/site/syuwatago/syuwa-meishi.html
 source: kishiwada-shogai
 source_id: syuwa-meishi-153e4d66
-source_updated: null
+source_updated: '2026-01-19'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 2d738daa01485a1f2bf4f59335a19fc96e6d1267993dda8d11dfac545feb2551

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-2021seidokaitei.html
 source: kishiwada-shogai
 source_id: 105-2021seidokaitei-ccaef286
-source_updated: null
+source_updated: '2021-09-15'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: d0e3b92aef4c653b215f7ab3ccb34646bef2aa20987df6425320653c4eff6ec9

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/site/dementiacarepage/05kishiwadadementiacare.html
 source: kishiwada-shogai
 source_id: 05kishiwadadementiacare-205697d1
-source_updated: null
+source_updated: '2024-04-17'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: e7c1ffacbc5b8f60e97168642529dcd7fc22ff0cd957b473ba1a2e714fa53635

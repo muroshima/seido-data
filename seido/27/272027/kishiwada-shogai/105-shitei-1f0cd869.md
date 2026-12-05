@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-shitei.html
 source: kishiwada-shogai
 source_id: 105-shitei-1f0cd869
-source_updated: null
+source_updated: '2026-01-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 76c344cea36fc3924e00d40a48c96b0004dffde67e954c951e7acb3c597e6bbe

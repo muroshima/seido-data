@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-h29herupuka-do.html
 source: kishiwada-shogai
 source_id: 105-h29herupuka-do-9b8cb6b0
-source_updated: null
+source_updated: '2017-11-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: bc379ecceca53c57a31446e370151d6202e267c9ef46ae984874bfcb89ef9c7c

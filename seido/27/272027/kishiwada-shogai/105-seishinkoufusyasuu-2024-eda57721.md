@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-seishinkoufusyasuu-2024.html
 source: kishiwada-shogai
 source_id: 105-seishinkoufusyasuu-2024-eda57721
-source_updated: null
+source_updated: '2025-11-07'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 56ca5fed5d3043073b63c6f651deae0333a19de06d53651d4d461c51f7f48ebd

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/site/dementiacarepage/worldalzheimers-kishiwada.html
 source: kishiwada-shogai
 source_id: worldalzheimers-kishiwada-0ca9ee9b
-source_updated: null
+source_updated: '2026-10-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 9fe52176a7648c78e3fdd6ce54d00a623ff7c38a297c142d41cae4e28517b1a3

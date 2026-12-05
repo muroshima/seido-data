@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/r8-itakusoudan-proposal.html
 source: kishiwada-shogai
 source_id: r8-itakusoudan-proposal-ed58e5ba
-source_updated: null
+source_updated: '2026-11-04'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 95160cfa1f1388dc4d53609a06207ed91db3a79a683925a4659d591e6659eb7f

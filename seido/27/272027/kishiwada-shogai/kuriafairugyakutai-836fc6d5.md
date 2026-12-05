@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/kuriafairugyakutai.html
 source: kishiwada-shogai
 source_id: kuriafairugyakutai-836fc6d5
-source_updated: null
+source_updated: '2026-09-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: c69cd840f092508e375a70b9928ff19d2aab2ec304fe27685a2a9a970d4629fb

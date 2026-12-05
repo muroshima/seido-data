@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-jiritsusienkyougikai.html
 source: kishiwada-shogai
 source_id: 105-jiritsusienkyougikai-62ce376f
-source_updated: null
+source_updated: '2024-06-04'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: f5259c169f5529c9e9b05cdfafc2b2a77b0a0c77964cc4c05d684d20ab9e4db8

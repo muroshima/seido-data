@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-huyoukyousai.html
 source: kishiwada-shogai
 source_id: 105-huyoukyousai-1d764b00
-source_updated: null
+source_updated: '2013-04-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: b856b61119f68620272ac0e9acbb41578501ef982c7f3d6d38f5ebff525f4040

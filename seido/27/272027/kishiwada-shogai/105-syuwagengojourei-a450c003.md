@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-syuwagengojourei.html
 source: kishiwada-shogai
 source_id: 105-syuwagengojourei-a450c003
-source_updated: null
+source_updated: '2019-03-27'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 37a11b47a943257fc12164bda04e85665928aea8ef73503deb1794b2a61ac242

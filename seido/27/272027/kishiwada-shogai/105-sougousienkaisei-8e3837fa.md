@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-sougousienkaisei.html
 source: kishiwada-shogai
 source_id: 105-sougousienkaisei-8e3837fa
-source_updated: null
+source_updated: '2014-04-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: c88d2d0f07678c40fe659897ac77178735133be7d46ced39b472fa6a53a743b0

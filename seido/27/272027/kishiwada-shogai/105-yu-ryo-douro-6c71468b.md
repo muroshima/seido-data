@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-yu-ryo-douro.html
 source: kishiwada-shogai
 source_id: 105-yu-ryo-douro-6c71468b
-source_updated: null
+source_updated: '2013-04-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 731f67baa5614ae4d7f2a6e8c25d6bdaa353d8e3a7db102b692427345e7c52db

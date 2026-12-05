@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-hosougu-kariuke.html
 source: kishiwada-shogai
 source_id: 105-hosougu-kariuke-3c1517e4
-source_updated: null
+source_updated: '2025-12-11'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: aa3424d0bf7d1806ce8d4e53aadf7a4d131f7fd414035c25526ec28042f5cef5

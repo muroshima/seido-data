@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/34-kyuuyuuseihogohouitijikinn.html
 source: kishiwada-shogai
 source_id: 34-kyuuyuuseihogohouitijikinn-04b606f1
-source_updated: null
+source_updated: '2025-01-17'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 8b157cb63787c4c6198b0a5b1d90cbc55ff338923fffbd99fc8e2560711fdaef

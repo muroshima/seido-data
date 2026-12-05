@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-kaigoteate.html
 source: kishiwada-shogai
 source_id: 105-kaigoteate-2aa2c87a
-source_updated: null
+source_updated: '2016-04-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 9082ae06734eb603551d48587af03c35c93edffac1017d19ca92d13ee295ea16

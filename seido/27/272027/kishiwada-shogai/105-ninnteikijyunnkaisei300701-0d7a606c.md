@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-ninnteikijyunnkaisei300701.html
 source: kishiwada-shogai
 source_id: 105-ninnteikijyunnkaisei300701-0d7a606c
-source_updated: null
+source_updated: '2018-06-14'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 2300a17d58ac703b43c8fba38c0d1b6cd97ae75c1784e32c01ad74c8ab5fd94c

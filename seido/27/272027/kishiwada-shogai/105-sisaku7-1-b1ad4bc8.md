@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-sisaku7-1.html
 source: kishiwada-shogai
 source_id: 105-sisaku7-1-b1ad4bc8
-source_updated: null
+source_updated: '2025-10-29'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: baabb80f86a826d7017a0ee9325d599721087ab74d77b17fe0f19bd531afef37

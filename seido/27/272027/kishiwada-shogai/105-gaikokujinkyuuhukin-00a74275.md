@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-gaikokujinkyuuhukin.html
 source: kishiwada-shogai
 source_id: 105-gaikokujinkyuuhukin-00a74275
-source_updated: null
+source_updated: '2016-04-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 6960fae84bbe88b7703f0eeeb5e2ec81c52c464e7d986c76cb8c1ceee5724f09

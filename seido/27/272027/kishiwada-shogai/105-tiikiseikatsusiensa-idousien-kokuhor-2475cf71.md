@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-tiikiseikatsusiensa-idousien-kokuhorenseikyu-2.html
 source: kishiwada-shogai
 source_id: 105-tiikiseikatsusiensa-idousien-kokuhor-2475cf71
-source_updated: null
+source_updated: '2025-10-22'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: d903339aecfdc26b777f782432ba851cff4edda4b223aaabf90b7ae529e8069a

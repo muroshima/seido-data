@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-jiritusieniryou.html
 source: kishiwada-shogai
 source_id: 105-jiritusieniryou-1d66adc3
-source_updated: null
+source_updated: '2025-12-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: b0e87cceadb9f4f8714a6131a20062b673414806018c54c80b9f6e024638b7ac

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-itakusoudan-shougai.html
 source: kishiwada-shogai
 source_id: 105-itakusoudan-shougai-a2923af9
-source_updated: null
+source_updated: '2021-07-13'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 79be048702cdf3957ca0c58c8c1d843817a76549678ff5d1fca9db20da72dc09

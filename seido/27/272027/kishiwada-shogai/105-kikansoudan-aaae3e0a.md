@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-kikansoudan.html
 source: kishiwada-shogai
 source_id: 105-kikansoudan-aaae3e0a
-source_updated: null
+source_updated: '2024-06-04'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 5bc1a641567c801a552e4ac7c15d926d2354707e97a33da84383378a7a619e36

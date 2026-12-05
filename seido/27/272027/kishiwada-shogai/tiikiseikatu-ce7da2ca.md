@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/tiikiseikatu.html
 source: kishiwada-shogai
 source_id: tiikiseikatu-ce7da2ca
-source_updated: null
+source_updated: '2026-01-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 31ed91ebac0474ff63217dee42ec3ff8251e083c47ee15d94b57e27863ba8e25

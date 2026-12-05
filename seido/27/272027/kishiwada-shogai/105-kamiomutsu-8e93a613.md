@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-kamiomutsu.html
 source: kishiwada-shogai
 source_id: 105-kamiomutsu-8e93a613
-source_updated: null
+source_updated: '2024-10-25'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 79c07fabed9dc9794d8aa98e808c9a31cea1fe5ef17edf603f17ca3dfd9bf00f

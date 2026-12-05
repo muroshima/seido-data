@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/site/dementiacarepage/ninchisyocafe-midori.html
 source: kishiwada-shogai
 source_id: ninchisyocafe-midori-41d13118
-source_updated: null
+source_updated: '2026-07-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: c69c2dc743e0b1ebe14a24175e376ae3f842b1872d1251a17de36d61a28cc711

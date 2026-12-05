@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/hattatusiensyuurou.html
 source: kishiwada-shogai
 source_id: hattatusiensyuurou-4092b599
-source_updated: null
+source_updated: '2026-11-27'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 003c8ba46cd591c35b36b86332db519f0c5cde31d3c5dae10e84965a592a7dd6

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-6-shougaishasabetu.html
 source: kishiwada-shogai
 source_id: 105-6-shougaishasabetu-416d5e9f
-source_updated: null
+source_updated: '2025-02-21'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 15154878148002e230cd4c707ddbc7f4b32ff7592e888bee842232ef1f0fad92

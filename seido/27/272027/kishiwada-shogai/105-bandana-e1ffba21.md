@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-bandana.html
 source: kishiwada-shogai
 source_id: 105-bandana-e1ffba21
-source_updated: null
+source_updated: '2017-10-10'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 677a126d3987ffebef05c906c434a03ea74ed4ec3988a6794af110cf2d5d0a8c

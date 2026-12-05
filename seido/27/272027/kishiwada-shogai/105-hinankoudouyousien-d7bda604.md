@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-hinankoudouyousien.html
 source: kishiwada-shogai
 source_id: 105-hinankoudouyousien-d7bda604
-source_updated: null
+source_updated: '2015-11-04'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: a608a9d5f9d305c07a4f49f211d1c81cf83d5e967c738e8e8e0c8c61b1b919ec

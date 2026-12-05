@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/31-shiminkoken.html
 source: kishiwada-shogai
 source_id: 31-shiminkoken-fc15fda4
-source_updated: null
+source_updated: '2024-05-22'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 151f58ab34b15af0fd805040e988f240f9b67b3cac1da653b3485c906444c8ad

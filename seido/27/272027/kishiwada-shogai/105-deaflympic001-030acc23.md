@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-deaflympic001.html
 source: kishiwada-shogai
 source_id: 105-deaflympic001-030acc23
-source_updated: null
+source_updated: '2025-09-26'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: c3feb9fa24061926f8302604d0534326d6e11074320276b4e77a6b89bc585494

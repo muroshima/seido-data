@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-choutatsujisseki.html
 source: kishiwada-shogai
 source_id: 105-choutatsujisseki-faea2e97
-source_updated: null
+source_updated: '2026-07-31'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 26dc0819423099691864d338ff3fcb61ea8998b621e92d40bd561e2147ae3937

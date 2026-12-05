@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/ikiikinet-mita.html
 source: kishiwada-shogai
 source_id: ikiikinet-mita-71a41f99
-source_updated: null
+source_updated: '2026-08-17'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 57460c8be2e8cd6d92764a4abb72351b16549f8e15d8d7408af57bf31fa8a8ab

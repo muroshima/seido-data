@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/105-kishiwadashougaishashika.html
 source: kishiwada-shogai
 source_id: 105-kishiwadashougaishashika-fd9ad02c
-source_updated: null
+source_updated: '2025-07-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 7ed5d02c097a8002f1cfa1a80e62aa8e28233a3a890d7f160c7b7848c6e2d854

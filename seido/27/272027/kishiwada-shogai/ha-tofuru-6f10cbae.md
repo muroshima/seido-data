@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/ha-tofuru.html
 source: kishiwada-shogai
 source_id: ha-tofuru-6f10cbae
-source_updated: null
+source_updated: '2026-11-30'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 0c1788a15a504b4b1ae3f71e2a5152674b7786bf003e192db361e805334c2121

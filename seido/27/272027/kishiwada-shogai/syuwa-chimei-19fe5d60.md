@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/site/syuwatago/syuwa-chimei.html
 source: kishiwada-shogai
 source_id: syuwa-chimei-19fe5d60
-source_updated: null
+source_updated: '2026-01-19'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 障害」を加工して作成
 content_sha256: 8e6b79f217f63b2b08b9fdb1569263a6f209a7d0d6c79552980adfd314318b0d

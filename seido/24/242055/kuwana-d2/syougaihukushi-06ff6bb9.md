@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kuwana.lg.jp/kodomo/kennkou/iryou/iryouhi/syougaihukushi.html
 source: kuwana-d2
 source_id: syougaihukushi-06ff6bb9
-source_updated: null
+source_updated: '2026-06-23'
 license: 不明
 attribution: 桑名市「桑名市 医療費助成」を加工して作成
 content_sha256: 9eda75a67372cc2d40d6838b574afa181f07d70b5338b1324d3c19e76582888c

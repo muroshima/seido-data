@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.mihara.kochi.jp/life/detail.php?hdnKey=227
 source: mihara-39-d5
 source_id: detail-3edc15b2
-source_updated: null
+source_updated: '2025-04-22'
 license: 不明
 attribution: 三原村「三原村 子宝助成金の支給について」を加工して作成
 content_sha256: 06370df4f25c288c0c2b05ac7b184ce4aeaf3df2a29ea9a37b5b6b09866287dd

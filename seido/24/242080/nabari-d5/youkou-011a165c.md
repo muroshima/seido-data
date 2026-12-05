@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nabari.lg.jp/s037/challenge/youkou.html
 source: nabari-d5
 source_id: youkou-011a165c
-source_updated: null
+source_updated: '2026-08-03'
 license: 不明
 attribution: 名張市「名張市 補助金等のご案内（事業者向け）」を加工して作成
 content_sha256: 28330f9e7d3a62175721256b80ba9743b630346304c440e610963538c6d5a14f

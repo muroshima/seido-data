@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ryugasaki.ibaraki.jp/jigyosha/sangyo/kigyoyushi/douyu_sokushin.html
 source: ryugasaki-jigyosha-yushi
 source_id: douyu_sokushin-4377bfb4
-source_updated: null
+source_updated: '2026-07-15'
 license: 無断使用・転載を禁止（記事紹介時は出典表記を依頼）
 attribution: 龍ケ崎市「龍ケ崎市 企業融資・支援」を加工して作成
 content_sha256: bfadbe1d95e86bd42b6d2ac318fe11f8f5897aad9f78b999a7ca4254e94f3675

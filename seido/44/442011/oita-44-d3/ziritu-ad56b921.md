@@ -6,7 +6,7 @@ support: null
 url: https://www.city.oita.oita.jp/o089/ziritu.html
 source: oita-44-d3
 source_id: ziritu-ad56b921
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 大分市「大分市 在宅福祉サービス（補助・助成等）」を加工して作成
 content_sha256: efcaa44369c4c67c277e14a924b1bfe6e28f1fe561e2c0cfc4c0b82a35d521b2

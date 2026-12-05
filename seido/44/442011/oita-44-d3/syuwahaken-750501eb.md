@@ -6,7 +6,7 @@ support: null
 url: https://www.city.oita.oita.jp/o089/kenko/fukushi/syuwahaken.html
 source: oita-44-d3
 source_id: syuwahaken-750501eb
-source_updated: null
+source_updated: '2023-01-24'
 license: 不明
 attribution: 大分市「大分市 在宅福祉サービス（補助・助成等）」を加工して作成
 content_sha256: 06bff398f4af7fb0898b870ce3c3ace9c0fa5fc28ff3023caa2b21808a0d56b7

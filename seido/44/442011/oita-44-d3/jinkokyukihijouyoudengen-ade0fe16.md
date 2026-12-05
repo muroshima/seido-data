@@ -6,7 +6,7 @@ support: null
 url: https://www.city.oita.oita.jp/o089/kenko/fukushi/jinkokyukihijouyoudengen.html
 source: oita-44-d3
 source_id: jinkokyukihijouyoudengen-ade0fe16
-source_updated: null
+source_updated: '2026-06-16'
 license: 不明
 attribution: 大分市「大分市 在宅福祉サービス（補助・助成等）」を加工して作成
 content_sha256: 325fc19344b5fdb48ba34e73694f28dc227771ed5da3f09f5d4484732660b574

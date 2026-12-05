@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sakaide.lg.jp/soshiki/kenkou/kodomoiryouhi.html
 source: sakaide-d1
 source_id: kodomoiryouhi-4f2858ed
-source_updated: null
+source_updated: '2025-12-02'
 license: 不明
 attribution: 坂出市「坂出市 福祉医療費助成」を加工して作成
 content_sha256: 2cacfc31eda5d329e49a804f44d7ab9877c39f129c698fb8f8cf0656763b6082

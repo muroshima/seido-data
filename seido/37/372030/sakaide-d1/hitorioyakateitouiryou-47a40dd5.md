@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sakaide.lg.jp/soshiki/kenkou/hitorioyakateitouiryou.html
 source: sakaide-d1
 source_id: hitorioyakateitouiryou-47a40dd5
-source_updated: null
+source_updated: '2026-08-01'
 license: 不明
 attribution: 坂出市「坂出市 福祉医療費助成」を加工して作成
 content_sha256: d84203f14690ba1c7a546e10e00dd205dce8ecf32876bf9f3f8783ae57c555d0

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kikugawa.shizuoka.jp/fukushi/2012jidouteate.html
 source: kikugawa-d3
 source_id: 2012jidouteate-4fc35ed2
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 菊川市「菊川市 児童手当」を加工して作成
 content_sha256: 58e10424713021d4dd1d1f60e617c00de99c23b329b368de64f6a67dd59e0cd1

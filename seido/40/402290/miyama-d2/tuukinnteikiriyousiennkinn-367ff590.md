@@ -6,7 +6,7 @@ support: null
 url: https://www.city.miyama.lg.jp/s067/kurashi/090/030/tuukinnteikiriyousiennkin/tuukinnteikiriyousiennkinn.html
 source: miyama-d2
 source_id: tuukinnteikiriyousiennkinn-367ff590
-source_updated: null
+source_updated: '2026-04-06'
 license: 不明
 attribution: みやま市「みやま市 補助・支援制度」を加工して作成
 content_sha256: 1316473cc1f7142136ee5b02e9c6cb84afbd50945c2a6798e0ab74d70dc5c787

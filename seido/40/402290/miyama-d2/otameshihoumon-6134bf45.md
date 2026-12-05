@@ -6,7 +6,7 @@ support: null
 url: https://www.city.miyama.lg.jp/s067/kurashi/090/030/otameshihoumon/otameshihoumon.html
 source: miyama-d2
 source_id: otameshihoumon-6134bf45
-source_updated: null
+source_updated: '2026-04-22'
 license: 不明
 attribution: みやま市「みやま市 補助・支援制度」を加工して作成
 content_sha256: 69e262c6898b08a0c9512842911667dcc84ffae5a31623e3fc11859e6e6e7144

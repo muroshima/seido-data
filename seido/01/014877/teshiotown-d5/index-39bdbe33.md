@@ -6,7 +6,7 @@ support: null
 url: https://www.teshiotown.hokkaido.jp/?page_id=7460
 source: teshiotown-d5
 source_id: index-39bdbe33
-source_updated: null
+source_updated: '2026-03-30'
 license: 不明
 attribution: 天塩町「天塩町 フッ素塗布受診助成事業」を加工して作成
 content_sha256: 062c4bf52307c1ebb263362451c41e6a6806d2bec63287fe92fd9fbb76eb4702

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.misato.akita.jp/genre/kosodate-kyouiku/kosodate/mokutekibetsu/teate-kyuuhukin
 source: misato-05-d1
 source_id: teate-kyuuhukin-5c575820
-source_updated: null
+source_updated: '2026-01-15'
 license: 不明
 attribution: 美郷町「美郷町 手当・給付金等」を加工して作成
 content_sha256: 1cc931c30507077de656e35a744635f6b6a9ee0ca9ce67b2f44dcb0f7a761f81

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takatsuki.osaka.jp/soshiki/42/3028.html
 source: takatsuki-iryo-hojo
 source_id: 3028-9fffccad
-source_updated: null
+source_updated: '2025-03-31'
 license: 無断使用・無断転載を禁止
 attribution: 高槻市「高槻市 医療・健康に関する補助・助成」を加工して作成
 content_sha256: 3c0cb79896167da43cbee27da1529cc5095349ca9e27a8ac05794cf7ce750967

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tagajo.miyagi.jp/shogai/kenko/shogaisha/kakusyuteate/gasutaku.html
 source: tagajo-d1
 source_id: gasutaku-bea8e472
-source_updated: null
+source_updated: '2025-11-13'
 license: 不明
 attribution: 多賀城市「多賀城市 各種手当・助成」を加工して作成
 content_sha256: 3421864c2a3f64f071f4944db08cd1ae2aa40963fbf153ef104dcc469b029340

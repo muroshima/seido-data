@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tagajo.miyagi.jp/shogai/kenko/shogaisha/kakusyuteate/teate.html
 source: tagajo-d1
 source_id: teate-4aa30a7f
-source_updated: null
+source_updated: '2025-04-04'
 license: 不明
 attribution: 多賀城市「多賀城市 各種手当・助成」を加工して作成
 content_sha256: 9757c2bb998155a902b86c4c547d7a0b0c4409e1e7e7880ce0914476e8257d7c

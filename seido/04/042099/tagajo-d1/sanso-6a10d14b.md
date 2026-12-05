@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tagajo.miyagi.jp/shogai/kenko/shogaisha/kakusyuteate/sanso.html
 source: tagajo-d1
 source_id: sanso-6a10d14b
-source_updated: null
+source_updated: '2025-11-20'
 license: 不明
 attribution: 多賀城市「多賀城市 各種手当・助成」を加工して作成
 content_sha256: d41c7289576492cdb28f499e130d3a6c9df4599b5d592dcca4140a9e4c676450

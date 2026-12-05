@@ -6,7 +6,7 @@ support: null
 url: https://www.city.uji.kyoto.jp/site/bunkakatsudou/29193.html
 source: uji-josei-shien
 source_id: 29193-cfbbfdf0
-source_updated: null
+source_updated: '2020-06-01'
 license: 無断複製・転用禁止（私的使用・引用を除く）
 attribution: 宇治市「宇治市 助成・支援（全分野）」を加工して作成
 content_sha256: f7a8a8d2700be5444e732679b35abe970a43e5179defac5babd162a20ed22bdb

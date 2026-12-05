@@ -6,7 +6,7 @@ support: null
 url: https://www.city.choshi.chiba.jp/about/accessibility.html
 source: choshi-shogai-fukushi
 source_id: accessibility-d4d248ac
-source_updated: null
+source_updated: '2023-03-31'
 license: 出所を明示すれば引用・転載可（営利目的の使用は不可）
 attribution: 銚子市「銚子市 障害者福祉」を加工して作成
 content_sha256: 2161dca9237c3e8452637bc821833bc56f56f880bbfe8a677ed13a39e531e8f8

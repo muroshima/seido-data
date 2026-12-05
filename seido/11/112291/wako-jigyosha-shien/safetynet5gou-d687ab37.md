@@ -6,7 +6,7 @@ support: null
 url: https://www.city.wako.lg.jp/jigyosha/kigyo-shien/1003419/safetynet/safetynet5gou.html
 source: wako-jigyosha-shien
 source_id: safetynet5gou-d687ab37
-source_updated: null
+source_updated: '2025-01-07'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 和光市「和光市 中小企業向け支援制度」を加工して作成
 content_sha256: 3a85a406009389567f4c1caabd0815ae6d9ab1ecadcccc1a5d8c9e0d26673cbb

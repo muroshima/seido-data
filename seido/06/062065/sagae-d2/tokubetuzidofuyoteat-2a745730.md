@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sagae.yamagata.jp/kosodatekyoiku/kosodatehoiku/teatekyufukin/teate/tokubetuzidofuyoteat.html
 source: sagae-d2
 source_id: tokubetuzidofuyoteat-2a745730
-source_updated: null
+source_updated: '2026-06-22'
 license: 不明
 attribution: 寒河江市「寒河江市 手当・給付金の画像 手当・給付金」を加工して作成
 content_sha256: cb105b90d25d6d2160a8bddaf97ad14c402764bfdc92e92598dfc062b18c60d4

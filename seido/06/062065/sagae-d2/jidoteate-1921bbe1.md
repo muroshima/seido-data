@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sagae.yamagata.jp/kosodatekyoiku/kosodatehoiku/teatekyufukin/teate/jidoteate.html
 source: sagae-d2
 source_id: jidoteate-1921bbe1
-source_updated: null
+source_updated: '2025-05-30'
 license: 不明
 attribution: 寒河江市「寒河江市 手当・給付金の画像 手当・給付金」を加工して作成
 content_sha256: b102addb074e16dbacd2056204edabe053b2cae1f9aeaa61bf72ad3c5e23a549

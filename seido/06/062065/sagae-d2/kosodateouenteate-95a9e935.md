@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sagae.yamagata.jp/kosodatekyoiku/kosodatehoiku/teatekyufukin/kyufukin/kosodateouenteate.html
 source: sagae-d2
 source_id: kosodateouenteate-95a9e935
-source_updated: null
+source_updated: '2026-01-29'
 license: 不明
 attribution: 寒河江市「寒河江市 手当・給付金の画像 手当・給付金」を加工して作成
 content_sha256: 13e2edd1d7f0a781494a279e29e75c83db00ea3f98c037eced8005158816bc5f

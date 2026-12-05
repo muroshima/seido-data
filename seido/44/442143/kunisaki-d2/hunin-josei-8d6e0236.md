@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/kosodate/hunin-josei.html
 source: kunisaki-d2
 source_id: hunin-josei-8d6e0236
-source_updated: null
+source_updated: '2025-09-30'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: 048d1f099efb68a568caea189e7c720291852fb12113b8bdc70887ab07d6d808

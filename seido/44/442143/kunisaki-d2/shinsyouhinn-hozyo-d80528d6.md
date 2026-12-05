@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/soshiki/shinko/shinsyouhinn-hozyo.html
 source: kunisaki-d2
 source_id: shinsyouhinn-hozyo-d80528d6
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: 2edfafe5639a44243faef64abb8041aacc03f201722031afee3b8fe3a6af52d5

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/soshiki/kankyo-eisei/noraneko-syuzyutsu-hozyokin.html
 source: kunisaki-d2
 source_id: noraneko-syuzyutsu-hozyokin-cacbaeed
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: a24a00bd83bb0a8cff1801c6bfac1090861cfe86a5994bb48160c5b8b43f216c

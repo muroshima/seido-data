@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/soshiki/fukushi/kaigosyougai.html
 source: kunisaki-d2
 source_id: kaigosyougai-ca067291
-source_updated: null
+source_updated: '2021-01-28'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: 2bb53490bda9bd3a21604352ec50541a4a83e18f3a05820c353ce5664d1fc817

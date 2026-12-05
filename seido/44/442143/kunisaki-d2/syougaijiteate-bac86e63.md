@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/soshiki/fukushi/syougaijiteate.html
 source: kunisaki-d2
 source_id: syougaijiteate-bac86e63
-source_updated: null
+source_updated: '2025-05-08'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: 44c301ed4d01d49ffa97aa3d1728127638413b9abdd257b6d4d0418a1b87dc10

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/kansensho/koureisyahaiennkyuukinnteiki.html
 source: kunisaki-d2
 source_id: koureisyahaiennkyuukinnteiki-c0085176
-source_updated: null
+source_updated: '2026-11-09'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: d4245972d852138abb27c73cb14e679702907ef1a7a2828aff8059dbff9ee308

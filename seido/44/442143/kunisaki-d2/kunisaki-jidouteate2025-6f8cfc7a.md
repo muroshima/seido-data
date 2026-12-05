@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/kosodate/kunisaki-jidouteate2025.html
 source: kunisaki-d2
 source_id: kunisaki-jidouteate2025-6f8cfc7a
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: efc62ffda7f1791575046a53a4ff099743b605e115e8db9bc6b07906f8bf8344

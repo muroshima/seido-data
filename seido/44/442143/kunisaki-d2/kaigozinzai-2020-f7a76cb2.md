@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/soshiki/fukushi/kaigozinzai-2020.html
 source: kunisaki-d2
 source_id: kaigozinzai-2020-f7a76cb2
-source_updated: null
+source_updated: '2026-06-05'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: c734aa5ca6d5d6ff01f7da4f0c68937987a6bb6d77709a346663bffc632345fd

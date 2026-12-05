@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/kosodate/hoikusikakuho.html
 source: kunisaki-d2
 source_id: hoikusikakuho-c7fbae75
-source_updated: null
+source_updated: '2026-05-11'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: 71401f82d3c257394450da1150c994d678c805d80b3c82ad78947104816581fc

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/soshiki/shinko/shougakukin2021.html
 source: kunisaki-d2
 source_id: shougakukin2021-7cffda81
-source_updated: null
+source_updated: '2026-01-05'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: bcacf72afc9b2cbd972a83206cc161a24cfd307f6574f0f5e0b114d619b6b29a

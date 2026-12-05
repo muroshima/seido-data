@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/soshiki/norinsuisan/tyuusankan-zissi.html
 source: kunisaki-d2
 source_id: tyuusankan-zissi-4a33f231
-source_updated: null
+source_updated: '2026-08-31'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: bf0548cd9801ae2d783cf2bd3d7131bc4346fe6925c364cfb322e044d25bd090

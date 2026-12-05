@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/kansensho/kunisakisinyuuyoujininniwakuchinnjyosei.html
 source: kunisaki-d2
 source_id: kunisakisinyuuyoujininniwakuchinnjyosei-ebcd7747
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: 02f9dba0462dbf1b3c7d3dece0f90373f3746e289de5786c5771776c927b9c43

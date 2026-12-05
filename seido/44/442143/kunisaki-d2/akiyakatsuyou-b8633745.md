@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/ijyu/akiyakatsuyou.html
 source: kunisaki-d2
 source_id: akiyakatsuyou-b8633745
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: f30fc0ca3eba7ae729bad221b489f2da241eb318a20c2ab582b42aff0a5c0d11

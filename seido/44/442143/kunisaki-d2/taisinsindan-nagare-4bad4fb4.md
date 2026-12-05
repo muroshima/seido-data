@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/soshiki/kikikanri/taisinsindan-nagare.html
 source: kunisaki-d2
 source_id: taisinsindan-nagare-4bad4fb4
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: 4cc21ff3c040cad63137880881b2ec94ccb74d8a47d744265cd52e5bfc4a7238

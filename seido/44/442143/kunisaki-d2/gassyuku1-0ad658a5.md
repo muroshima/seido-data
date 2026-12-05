@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/soshiki/shogai-gakushu/gassyuku1.html
 source: kunisaki-d2
 source_id: gassyuku1-0ad658a5
-source_updated: null
+source_updated: '2026-10-27'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: 08023d8f5b330354f0f7e905f5fc4ce668b95e0ba0881c831c6b33587017c307

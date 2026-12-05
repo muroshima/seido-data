@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/shinko/satelite-office-welcomekunisaki.html
 source: kunisaki-d2
 source_id: satelite-office-welcomekunisaki-2937fd98
-source_updated: null
+source_updated: '2026-09-01'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: 8ac3340e22842dd9da9fc1b43295edf1b947cfa17b76d7e8f387c431dd63a5e9

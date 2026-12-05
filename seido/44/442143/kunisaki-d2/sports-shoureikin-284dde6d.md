@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/soshiki/shogai-gakushu/sports-shoureikin.html
 source: kunisaki-d2
 source_id: sports-shoureikin-284dde6d
-source_updated: null
+source_updated: '2023-04-01'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: f9a60d8f6828acd1daa73a2c67c62a30e19114dacaf5f4fe22a51088cf220814

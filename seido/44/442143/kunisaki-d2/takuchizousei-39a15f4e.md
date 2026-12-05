@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/soshiki/machizukuri/takuchizousei.html
 source: kunisaki-d2
 source_id: takuchizousei-39a15f4e
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: a6122076ec38e09f1bf25ab7d46ddf4313044ef99839ef4de5fb371002fe6781

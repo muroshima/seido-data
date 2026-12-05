@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/soshiki/kankyo-eisei/dendo-hidendo-namagomi.html
 source: kunisaki-d2
 source_id: dendo-hidendo-namagomi-afeaeecf
-source_updated: null
+source_updated: '2026-12-02'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: 38016fc47a42310a0fa78c60cd3cfc8898b98d08bf4f6bbd21779053e9282790

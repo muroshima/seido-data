@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/soshiki/shimin-kenko/syougakukin.html
 source: kunisaki-d2
 source_id: syougakukin-6f1108ee
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: 95af51035a036fd24da71de0df314268d16fe09ecc083b54e22f37c016b73492

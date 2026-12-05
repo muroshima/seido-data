@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/shinko/r8-sougyou-hojyokin.html
 source: kunisaki-d2
 source_id: r8-sougyou-hojyokin-9938dc2b
-source_updated: null
+source_updated: '2026-04-06'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: 65a51c58df71e5d59fd01e8479735bdc2b19e1783e42ee5e072d1a9c70e3b53c

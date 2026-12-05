@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/ijyu/menkyo-josei.html
 source: kunisaki-d2
 source_id: menkyo-josei-ee8aacb1
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: eaca7726534f71a0ad1374027cd36eb729d3806dcb0403c2d5133c9259f15598

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/kosodate/sanpukensin.html
 source: kunisaki-d2
 source_id: sanpukensin-41d38462
-source_updated: null
+source_updated: '2025-09-30'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: 92a6658f614ec43b7633c24349f996803cf84452447f8ce9d6e57fd4f99a234a

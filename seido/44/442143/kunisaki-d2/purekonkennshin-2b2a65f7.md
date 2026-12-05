@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/kosodate/purekonkennshin.html
 source: kunisaki-d2
 source_id: purekonkennshin-2b2a65f7
-source_updated: null
+source_updated: '2026-11-05'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: 7e870b2473cca3608e1014bc7eff10ee84b9b9f20aeebfa059ad5c61ddfdea02

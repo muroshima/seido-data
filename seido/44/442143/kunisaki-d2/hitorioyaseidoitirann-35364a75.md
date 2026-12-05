@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/kosodate/hitorioyaseidoitirann.html
 source: kunisaki-d2
 source_id: hitorioyaseidoitirann-35364a75
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: ae232ea972885623c1ccdfc83a1579a4c01c93a70693230dfe509a2defe886b4

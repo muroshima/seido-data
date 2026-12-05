@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/shinko/kunisaki-yugu.html
 source: kunisaki-d2
 source_id: kunisaki-yugu-e0751456
-source_updated: null
+source_updated: '2026-11-16'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: 01861648d2f7f042f37f59402c807e5574fe4508a97f925915e4ddc5bc632ec8

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/soshiki/kikikanri/kaisyuunagare.html
 source: kunisaki-d2
 source_id: kaisyuunagare-9587827e
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: a71801e5b732ef33dd4b9de83e21b2811c7dae7ca17123e720b579f2bb14bd10

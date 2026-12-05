@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/kosodate/renovation2020.html
 source: kunisaki-d2
 source_id: renovation2020-e24fe869
-source_updated: null
+source_updated: '2026-05-01'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: 4a1751adc408c9fe5224222497118c952c30d7b156963bcce0b966ef3d41bca5

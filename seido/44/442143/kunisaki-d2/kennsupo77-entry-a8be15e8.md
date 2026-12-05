@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/soshiki/shogai-gakushu/kennsupo77-entry.html
 source: kunisaki-d2
 source_id: kennsupo77-entry-a8be15e8
-source_updated: null
+source_updated: '2026-06-15'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: 9d90dc77b2e2ffb37042e3e5dd2795426f46602a2433f41b5c8ff6fa3ce1c764

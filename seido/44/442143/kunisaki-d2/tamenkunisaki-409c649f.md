@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/soshiki/norinsuisan/tamenkunisaki.html
 source: kunisaki-d2
 source_id: tamenkunisaki-409c649f
-source_updated: null
+source_updated: '2026-11-24'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: e01e539dcfe4f065ea4fe3c0fbb6a018fdc796e1df7fe9b6c31e8b7735a39f52

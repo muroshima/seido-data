@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/shinko/kigyo-joseikin.html
 source: kunisaki-d2
 source_id: kigyo-joseikin-b23645f2
-source_updated: null
+source_updated: '2026-11-16'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: 02c029fc228c8a4fdb308eb9fcf959d230e7b0bb3d570f708907813a140609ea

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/kosodate/jiritusiennkyuuhukinn.html
 source: kunisaki-d2
 source_id: jiritusiennkyuuhukinn-0bf0fd0e
-source_updated: null
+source_updated: '2025-09-30'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: cc6b0141eca16de3ca87eaadf143a33bc8dade0b3aacdcb9441d807b44098ca7

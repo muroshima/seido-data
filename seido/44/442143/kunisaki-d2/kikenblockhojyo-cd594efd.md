@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/soshiki/kikikanri/kikenblockhojyo.html
 source: kunisaki-d2
 source_id: kikenblockhojyo-cd594efd
-source_updated: null
+source_updated: '2020-03-11'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: a3d5355c683aeaf57d1126ee3d9180ca7e938b17655e4bbbda546798178d2137

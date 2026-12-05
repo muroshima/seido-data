@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/soshiki/machizukuri/r5matidukurikekka.html
 source: kunisaki-d2
 source_id: r5matidukurikekka-e27954b0
-source_updated: null
+source_updated: '2023-08-28'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: 945f5955358cb949f858e5fe2b9af45cbb4f44f473ff92bc86126f2b3ed6f336

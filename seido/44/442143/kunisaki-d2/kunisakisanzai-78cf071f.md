@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/soshiki/norinsuisan/kunisakisanzai.html
 source: kunisaki-d2
 source_id: kunisakisanzai-78cf071f
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: dba2c0b7e5805a46c55112149d5b99cbde3f0832719117a0b82782c422eef1e3

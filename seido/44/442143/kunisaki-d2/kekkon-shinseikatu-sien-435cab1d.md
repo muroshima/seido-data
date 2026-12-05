@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/soshiki/machizukuri/kekkon-shinseikatu-sien.html
 source: kunisaki-d2
 source_id: kekkon-shinseikatu-sien-435cab1d
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: c9b633266996b64353ab1b1d120159f22cc8d26481df5781f64b5710add9a751

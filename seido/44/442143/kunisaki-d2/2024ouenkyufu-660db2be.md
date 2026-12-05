@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/ijyu/2024ouenkyufu.html
 source: kunisaki-d2
 source_id: 2024ouenkyufu-660db2be
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: 7615058ba72d2e95fa4a46a6dfd9a252858a6f448eab34c22b513c25cec96109

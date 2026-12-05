@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/ijyu/paper-drive-kosyu.html
 source: kunisaki-d2
 source_id: paper-drive-kosyu-f11b2ec2
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
 content_sha256: 1c79c32278a2f5282147320bf7167320f5b43b0f132eaee3c6cee5a2c99d6f03

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kinko.lg.jp/seisaku-h/kurashi/tochi/shisaku/jutakushutoku.html
 source: kinko-d2
 source_id: jutakushutoku-733313d5
-source_updated: null
+source_updated: '2026-05-28'
 license: 不明
 attribution: 錦江町「錦江町 住宅取得促進補助金について」を加工して作成
 content_sha256: 39462cd37aa5be8788ead8896475a05f47af829573609492b6f25853894cfc61

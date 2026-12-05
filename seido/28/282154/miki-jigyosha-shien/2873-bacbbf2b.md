@@ -6,7 +6,7 @@ support: null
 url: https://www.city.miki.lg.jp/soshiki/31/2873.html
 source: miki-jigyosha-shien
 source_id: 2873-bacbbf2b
-source_updated: null
+source_updated: '2025-04-03'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 三木市「三木市 中小企業支援」を加工して作成
 content_sha256: 1064465266a55a3a649645866121a0783001b4c5d0f712bbed2dc06d70e19b8c

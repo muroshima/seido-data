@@ -6,7 +6,7 @@ support: null
 url: https://www.town.isen.kagoshima.jp/kosodate/hairisuku.html
 source: isen-d6
 source_id: hairisuku-f7c94e16
-source_updated: null
+source_updated: '2023-11-01'
 license: 不明
 attribution: 伊仙町「伊仙町 伊仙町ハイリスク妊産婦旅費助成金」を加工して作成
 content_sha256: 73fdd660747191d5ddac971e59038f9fc3b786a3a87fec3f8f0ce52372ebf8fc

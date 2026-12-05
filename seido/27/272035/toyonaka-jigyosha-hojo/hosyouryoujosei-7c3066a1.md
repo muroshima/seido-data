@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/machi/sangyoushinkou/kigyoshien/hosyouryoujosei.html
 source: toyonaka-jigyosha-hojo
 source_id: hosyouryoujosei-7c3066a1
-source_updated: null
+source_updated: '2023-04-01'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 補助金・助成制度（産業振興）」を加工して作成
 content_sha256: 85dcbb6f77a8790f93739b1cc5cd1efb8389df2feb8aeee7197ff7d5e246cae3

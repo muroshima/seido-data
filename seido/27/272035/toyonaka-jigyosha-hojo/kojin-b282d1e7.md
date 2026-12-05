@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/aboutweb/kojin.html
 source: toyonaka-jigyosha-hojo
 source_id: kojin-b282d1e7
-source_updated: null
+source_updated: '2023-05-15'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 補助金・助成制度（産業振興）」を加工して作成
 content_sha256: ef28966fe5280494f61cc2468f2a2ea8dcdabec4ab7b715fca8b9443c65325e6

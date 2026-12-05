@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/machi/sangyoushinkou/hojokin/R7startupshien.html
 source: toyonaka-jigyosha-hojo
 source_id: R7startupshien-fe6eae42
-source_updated: null
+source_updated: '2026-02-05'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 補助金・助成制度（産業振興）」を加工して作成
 content_sha256: 901a67c3ac789542ebdb2b91671b337cecb39f3d1d5b0c8d703e4da92ccc42df

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/machi/sangyoushinkou/hojokin/R7challenge.html
 source: toyonaka-jigyosha-hojo
 source_id: R7challenge-12ee647d
-source_updated: null
+source_updated: '2025-10-31'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 補助金・助成制度（産業振興）」を加工して作成
 content_sha256: 120412b6948205b19abaf5ebc43d7a5b69a3df48c3a9fb7ab79637ff21464ddb

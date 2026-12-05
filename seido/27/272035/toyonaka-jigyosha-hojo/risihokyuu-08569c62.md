@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/machi/sangyoushinkou/kigyoshien/risihokyuu.html
 source: toyonaka-jigyosha-hojo
 source_id: risihokyuu-08569c62
-source_updated: null
+source_updated: '2024-07-04'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 補助金・助成制度（産業振興）」を加工して作成
 content_sha256: d121da0b062342a1b33008b97819f4cdf333bc811e453bebf0e4847e0cc0ce9d

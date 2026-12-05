@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/machi/sangyoushinkou/hojokin/R7itkasokushin.html
 source: toyonaka-jigyosha-hojo
 source_id: R7itkasokushin-799be5a1
-source_updated: null
+source_updated: '2026-02-02'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 補助金・助成制度（産業振興）」を加工して作成
 content_sha256: 5f43305b3730c586f0160bbfd0389d351700d499ce5a6735356c64ee48a6bd8a

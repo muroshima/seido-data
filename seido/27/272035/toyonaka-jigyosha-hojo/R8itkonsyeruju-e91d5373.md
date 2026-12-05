@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/machi/sangyoushinkou/hojokin/R8itkonsyeruju.html
 source: toyonaka-jigyosha-hojo
 source_id: R8itkonsyeruju-e91d5373
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 補助金・助成制度（産業振興）」を加工して作成
 content_sha256: 74914f399dc0d19b1c4ac5a9d7c251f9e20ed23a2db42a5f88af95c019b3c1a1

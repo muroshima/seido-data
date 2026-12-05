@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/machi/sangyoushinkou/kigyoricchi/syoureikin.html
 source: toyonaka-jigyosha-hojo
 source_id: syoureikin-d0b5cc1b
-source_updated: null
+source_updated: '2025-08-07'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 補助金・助成制度（産業振興）」を加工して作成
 content_sha256: 6c4d5689b199d1adef1e058036d3889e770ce918d629e41fd727e038145af9af

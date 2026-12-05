@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ueda.nagano.jp/life/8/68/index-2.html
 source: ueda-d1
 source_id: index-2-f5569a0b
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 上田市「上田市 手当・助成・補助金のアイコン手当・助成・補助金」を加工して作成
 content_sha256: 84e92b976ef44117b1f6d26611546a86d1acf1803d98331385a65e3832a55ad2

@@ -10,7 +10,7 @@ source_updated: null
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 エコに関する助成」を加工して作成
 content_sha256: 84d9233fe474877ae3592011ed696c6838c7251640c4db46dc2fffbb5db8bee3
-facts_sha256: 962020dd3d1c0f11cfb98391dde03de1bc0ec4ddbb6a64456a51550bbc44dd06
+facts_sha256: 84d9233fe474877ae3592011ed696c6838c7251640c4db46dc2fffbb5db8bee3
 ---
 
 # 【終了しました】狭山市中小企業等温室効果ガス排出量可視化補助金
@@ -23,8 +23,8 @@ facts_sha256: 962020dd3d1c0f11cfb98391dde03de1bc0ec4ddbb6a64456a51550bbc44dd06
 
 ## 支援内容
 
-温室効果ガス排出量可視化ツール導入費用を補助
+可視化ツール導入費用を25万円まで補助
 
 ## 期間
 
-2026年4月1日から2027年3月19日
+2026年4月1日〜2027年3月19日

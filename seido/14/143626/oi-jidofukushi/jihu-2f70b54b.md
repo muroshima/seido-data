@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oi.kanagawa.jp/soshiki/8/jihu.html
 source: oi-jidofukushi
 source_id: jihu-2f70b54b
-source_updated: null
+source_updated: '2018-01-04'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 大井町「大井町 児童福祉」を加工して作成
 content_sha256: 366a4b88ce3aaed59c231622f7b98682f4d15211d64e984be6a0f653a512e0b9

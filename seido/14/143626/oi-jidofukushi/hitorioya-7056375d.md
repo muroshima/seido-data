@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oi.kanagawa.jp/soshiki/8/hitorioya.html
 source: oi-jidofukushi
 source_id: hitorioya-7056375d
-source_updated: null
+source_updated: '2026-04-01'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 大井町「大井町 児童福祉」を加工して作成
 content_sha256: 94b34e8e7aa58d915956c06c2acfb8aa3661ef02646d6c33f3b838cc186c7ef3

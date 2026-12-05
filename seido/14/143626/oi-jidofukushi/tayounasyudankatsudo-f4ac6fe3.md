@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oi.kanagawa.jp/soshiki/8/tayounasyudankatsudo.html
 source: oi-jidofukushi
 source_id: tayounasyudankatsudo-f4ac6fe3
-source_updated: null
+source_updated: '2026-06-03'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 大井町「大井町 児童福祉」を加工して作成
 content_sha256: 531a3a782bfbbcca81f6292b425ac2ddd957290148fbe14408f0f7e222e778b8

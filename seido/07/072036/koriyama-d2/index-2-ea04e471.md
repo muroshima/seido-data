@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koriyama.lg.jp/life/sub/8/index-2.html
 source: koriyama-d2
 source_id: index-2-ea04e471
-source_updated: null
+source_updated: '2026-12-04'
 license: 不明
 attribution: 郡山市「郡山市 助成・支援」を加工して作成
 content_sha256: f66c02b9b86851d0fb6ddb7d9ea2f35d8c188e21f1bdd71c3b81471dd9e4e4e2

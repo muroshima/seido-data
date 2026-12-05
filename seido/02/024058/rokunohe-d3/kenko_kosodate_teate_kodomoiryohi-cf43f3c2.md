@@ -6,7 +6,7 @@ support: null
 url: https://www.town.rokunohe.aomori.jp/docs/2022041100012/kenko_kosodate_teate_kodomoiryohi.html
 source: rokunohe-d3
 source_id: kenko_kosodate_teate_kodomoiryohi-cf43f3c2
-source_updated: null
+source_updated: '2025-03-31'
 license: 不明
 attribution: 六戸町「六戸町 ひとり親家庭等医療費給付制度」を加工して作成
 content_sha256: c4a5607b4ea37209275abe6590abe350b04ed4a031f7217267684ea0c75a7862

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/kankyou/kurashi/kankyo/juten-hozyo.html
 source: fukui-sakai-d3
 source_id: juten-hozyo-ee0c4e98
-source_updated: null
+source_updated: '2026-05-26'
 license: 不明
 attribution: 坂井市「坂井市 補助・助成」を加工して作成
 content_sha256: 3e402c336a3f1ec7ddb7767d69a25a0917096dc20854c280b1727d5bc63276d9

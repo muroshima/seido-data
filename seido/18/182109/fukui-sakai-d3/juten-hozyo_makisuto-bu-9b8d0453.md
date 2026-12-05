@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/kankyou/kurashi/kankyo/juten-hozyo_makisuto-bu.html
 source: fukui-sakai-d3
 source_id: juten-hozyo_makisuto-bu-9b8d0453
-source_updated: null
+source_updated: '2026-11-18'
 license: 不明
 attribution: 坂井市「坂井市 補助・助成」を加工して作成
 content_sha256: a840b49b4269a6c5fab365884728932e2f0f8d978d97f55e200a2ea45ae97d74

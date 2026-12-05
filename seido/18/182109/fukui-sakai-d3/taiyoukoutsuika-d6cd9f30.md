@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/kankyou/kurashi/kankyo/taiyoukoutsuika.html
 source: fukui-sakai-d3
 source_id: taiyoukoutsuika-d6cd9f30
-source_updated: null
+source_updated: '2024-11-08'
 license: 不明
 attribution: 坂井市「坂井市 補助・助成」を加工して作成
 content_sha256: 5b2c50329696252ce3675bbb1e2e499ad3ea7b03da4029e96c15591aa5de4a4f

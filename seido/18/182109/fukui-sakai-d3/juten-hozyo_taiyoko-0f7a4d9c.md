@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/kankyou/kurashi/kankyo/juten-hozyo_taiyoko.html
 source: fukui-sakai-d3
 source_id: juten-hozyo_taiyoko-0f7a4d9c
-source_updated: null
+source_updated: '2026-11-26'
 license: 不明
 attribution: 坂井市「坂井市 補助・助成」を加工して作成
 content_sha256: 8c6e5836fa60804601e06ba69c2dd7937a22f98d3e4e92158c72cdb32b70f85f

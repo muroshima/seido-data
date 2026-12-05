@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/kankyou/kurashi/kankyo/r7taiyoukou.html
 source: fukui-sakai-d3
 source_id: r7taiyoukou-1fc00274
-source_updated: null
+source_updated: '2025-11-04'
 license: 不明
 attribution: 坂井市「坂井市 補助・助成」を加工して作成
 content_sha256: 9ef1cf66554b10d13ad93639f415038187d4b673a78060b4c03ccd4c4111a56a

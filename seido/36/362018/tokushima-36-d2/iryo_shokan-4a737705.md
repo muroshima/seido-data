@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/kosodate/ikuji/kodomoiryohi_josei/iryo_shokan.html
 source: tokushima-36-d2
 source_id: iryo_shokan-4a737705
-source_updated: null
+source_updated: '2025-12-04'
 license: 不明
 attribution: 徳島市「徳島市 乳幼児等医療費の助成」を加工して作成
 content_sha256: 7b8d15b52b7ffef3e634b109cb30470f1079dc9075fba1780ec0fbfea488d5d5

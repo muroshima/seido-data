@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/kosodate/ikuji/kodomoiryohi_josei/saikofu.html
 source: tokushima-36-d2
 source_id: saikofu-da860ab6
-source_updated: null
+source_updated: '2025-12-04'
 license: 不明
 attribution: 徳島市「徳島市 乳幼児等医療費の助成」を加工して作成
 content_sha256: 9352765b3ac82aa737cfdaaa06754a34189b204d7c26b9a9070eb06b49812aa7

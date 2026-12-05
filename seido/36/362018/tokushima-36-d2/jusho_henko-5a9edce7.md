@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/kosodate/ikuji/kodomoiryohi_josei/jusho_henko.html
 source: tokushima-36-d2
 source_id: jusho_henko-5a9edce7
-source_updated: null
+source_updated: '2025-04-23'
 license: 不明
 attribution: 徳島市「徳島市 乳幼児等医療費の助成」を加工して作成
 content_sha256: 20bc11a3878094899a27c74fde210eb5cecc26a17a7a871b6a38d41d626ead4b

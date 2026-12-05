@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/kosodate/ikuji/kodomoiryohi_josei/yuusou_kodomoiryo.html
 source: tokushima-36-d2
 source_id: yuusou_kodomoiryo-cdb11e4a
-source_updated: null
+source_updated: '2025-12-04'
 license: 不明
 attribution: 徳島市「徳島市 乳幼児等医療費の助成」を加工して作成
 content_sha256: 3927906a175e6b205855676ac30dbad3c0819cf073154b96a2cd888f62fe1e91

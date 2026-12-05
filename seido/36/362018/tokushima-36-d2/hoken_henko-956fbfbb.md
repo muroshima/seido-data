@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/kosodate/ikuji/kodomoiryohi_josei/hoken_henko.html
 source: tokushima-36-d2
 source_id: hoken_henko-956fbfbb
-source_updated: null
+source_updated: '2026-05-21'
 license: 不明
 attribution: 徳島市「徳島市 乳幼児等医療費の助成」を加工して作成
 content_sha256: 9555bfad624cb90013818e5794188e05fcd5047f0a7a624e77bde828ef2f1216

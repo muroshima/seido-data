@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/kosodate/ikuji/kodomoiryohi_josei/hitorioya_chousei.html
 source: tokushima-36-d2
 source_id: hitorioya_chousei-58573324
-source_updated: null
+source_updated: '2026-06-26'
 license: 不明
 attribution: 徳島市「徳島市 乳幼児等医療費の助成」を加工して作成
 content_sha256: 73d9b541d22931976e527ecff562203fdd34ffce33f48c81d9b414c6d0608fe6

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/kosodate/ikuji/kodomoiryohi_josei/youiku_henko.html
 source: tokushima-36-d2
 source_id: youiku_henko-9c45b28c
-source_updated: null
+source_updated: '2023-06-21'
 license: 不明
 attribution: 徳島市「徳島市 乳幼児等医療費の助成」を加工して作成
 content_sha256: 17ffbb63b7a9b36cd05585e1e35dd09a1a7d17a9552b4c4af7c107f201b2a203

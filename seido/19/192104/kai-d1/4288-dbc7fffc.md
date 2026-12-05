@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kai.yamanashi.jp/page/4288.html
 source: kai-d1
 source_id: 4288-dbc7fffc
-source_updated: null
+source_updated: '2026-03-10'
 license: 不明
 attribution: 甲斐市「甲斐市 手当・助成」を加工して作成
 content_sha256: 08c984fb45b49b4ba8f79e7126a2c88cb945043c0b1f91d9a2b23d5c47dc175b

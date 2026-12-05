@@ -6,7 +6,7 @@ support: null
 url: https://town.kotake.lg.jp/hpkiji/pub/detail.aspx?c_id=3&id=180&class_set_id=1&class_id=511
 source: kotake-d2
 source_id: detail-14d99dc1
-source_updated: null
+source_updated: '2026-10-28'
 license: 不明
 attribution: 小竹町「小竹町 特別児童扶養手当について」を加工して作成
 content_sha256: 52cccddaef3112664be460ac5be6d437976a3a18386adc59ad684c2799a91b05

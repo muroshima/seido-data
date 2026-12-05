@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kosodate/ninshin/kosodateouen-kyufu.html
 source: ono-18-d4
 source_id: kosodateouen-kyufu-d3e5619c
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 大野市「大野市 手当・助成金・支援」を加工して作成
 content_sha256: 37dec9f2800536e4cd0f21231387cb14bdba04ff2922e6d2b5da3ef2a8a29299

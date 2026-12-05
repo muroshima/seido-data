@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kosodate/kosodate_pakkeji/yojiki/ikujiteate.html
 source: ono-18-d4
 source_id: ikujiteate-a1c50ceb
-source_updated: null
+source_updated: '2025-05-08'
 license: 不明
 attribution: 大野市「大野市 手当・助成金・支援」を加工して作成
 content_sha256: feaffdfc3ad959cddffcb6040998055f2165b548d519a185c7632b217a34bb51

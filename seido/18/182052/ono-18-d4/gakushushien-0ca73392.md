@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kosodate/kosodate/josei/gakushushien.html
 source: ono-18-d4
 source_id: gakushushien-0ca73392
-source_updated: null
+source_updated: '2026-03-16'
 license: 不明
 attribution: 大野市「大野市 手当・助成金・支援」を加工して作成
 content_sha256: b53a301c4d7243aea8d934164c070951b1096964d09f9930796ae4b827e4a1ea

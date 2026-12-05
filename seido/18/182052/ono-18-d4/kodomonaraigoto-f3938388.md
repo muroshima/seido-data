@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kosodate/kosodate/josei/kodomonaraigoto.html
 source: ono-18-d4
 source_id: kodomonaraigoto-f3938388
-source_updated: null
+source_updated: '2026-08-13'
 license: 不明
 attribution: 大野市「大野市 手当・助成金・支援」を加工して作成
 content_sha256: e605a1eadaf58d1a713572a3352a2a58af8bd4ae0f76ccd45864b24eeb69ad7f

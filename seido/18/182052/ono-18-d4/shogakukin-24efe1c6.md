@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kosodate/kyoikuiinkai/shogakukin.html
 source: ono-18-d4
 source_id: shogakukin-24efe1c6
-source_updated: null
+source_updated: '2025-03-18'
 license: 不明
 attribution: 大野市「大野市 手当・助成金・支援」を加工して作成
 content_sha256: eea9b2767695c58fea93e1b7cbb61b7efbb72be1802766ded30e9ff63f3b5a72

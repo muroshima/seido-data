@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kosodate/kosodate/josei/kosodatelife.html
 source: ono-18-d4
 source_id: kosodatelife-8fe79da3
-source_updated: null
+source_updated: '2026-11-01'
 license: 不明
 attribution: 大野市「大野市 手当・助成金・支援」を加工して作成
 content_sha256: 04ffaed2aac9d7467ba67dbb42995925fefa46c9c241f100324fdafcfc8a53f4

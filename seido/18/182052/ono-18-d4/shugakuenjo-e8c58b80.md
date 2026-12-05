@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kosodate/kosodate/josei/shugakuenjo.html
 source: ono-18-d4
 source_id: shugakuenjo-e8c58b80
-source_updated: null
+source_updated: '2026-03-01'
 license: 不明
 attribution: 大野市「大野市 手当・助成金・支援」を加工して作成
 content_sha256: f6fd6b7e8a449c003f5c0980a0cdfa255116dc5e864c2a52009db945537bc3ea

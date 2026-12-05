@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kosodate/sho-chugakkou/clubactivities-josei.html
 source: ono-18-d4
 source_id: clubactivities-josei-b4b9cf1a
-source_updated: null
+source_updated: '2026-11-17'
 license: 不明
 attribution: 大野市「大野市 手当・助成金・支援」を加工して作成
 content_sha256: 14ce12b36ab837fd9162f1fb3368ae1b960276f1f6f6a54f7d80f7b2fd7b6a3f

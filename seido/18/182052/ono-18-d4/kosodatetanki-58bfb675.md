@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kosodate/kosodate/josei/kosodatetanki.html
 source: ono-18-d4
 source_id: kosodatetanki-58bfb675
-source_updated: null
+source_updated: '2026-06-17'
 license: 不明
 attribution: 大野市「大野市 手当・助成金・支援」を加工して作成
 content_sha256: 2a198e4338bb820396f58fb2b8163c8e7400c9cb0d9ef25ff3ae9c2ace039afc

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kosodate/kosodate/josei/chiikisoshiki.html
 source: ono-18-d4
 source_id: chiikisoshiki-ebc22e00
-source_updated: null
+source_updated: '2026-04-22'
 license: 不明
 attribution: 大野市「大野市 手当・助成金・支援」を加工して作成
 content_sha256: 4c329a1aec8f685c956e668aa6ec01d71198bd0d65bc6230b9894005e2e5c825

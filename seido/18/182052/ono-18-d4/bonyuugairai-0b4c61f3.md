@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kosodate/ninshin/bonyuugairai.html
 source: ono-18-d4
 source_id: bonyuugairai-0b4c61f3
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 大野市「大野市 手当・助成金・支援」を加工して作成
 content_sha256: 7d121887d3ee0ce96b1db414fb580c209713167b667ddd23c8c1cd61f083f5cb

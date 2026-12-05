@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kurashi/kankyo-sumai/teijushien/kurashi_sumai.html
 source: ono-18-d4
 source_id: kurashi_sumai-63fab524
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 大野市「大野市 手当・助成金・支援」を加工して作成
 content_sha256: efca2635e1c45586e159f0fc284942164904b1606b0e69800ab27083ebafb26b

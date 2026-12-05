@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kosodate/ninshin/ninpunyuyojikenshin.html
 source: ono-18-d4
 source_id: ninpunyuyojikenshin-d612d679
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 大野市「大野市 手当・助成金・支援」を加工して作成
 content_sha256: 938eb1a0868a3364afabf48c7735dc343f9ab2a9786b82dcdeb8159c33019499

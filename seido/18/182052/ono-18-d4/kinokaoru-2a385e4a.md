@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/sangyo/hojokin2/kinokaoru.html
 source: ono-18-d4
 source_id: kinokaoru-2a385e4a
-source_updated: null
+source_updated: '2024-04-12'
 license: 不明
 attribution: 大野市「大野市 手当・助成金・支援」を加工して作成
 content_sha256: 88194b3cb5c816e8f1d235ebf75f353db0b7db8f44fca948b376872edbf3d886

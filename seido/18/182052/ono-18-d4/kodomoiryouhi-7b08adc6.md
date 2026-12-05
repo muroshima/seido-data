@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kosodate/kodomo-iryou/kyukyu-iryou/kodomoiryouhi.html
 source: ono-18-d4
 source_id: kodomoiryouhi-7b08adc6
-source_updated: null
+source_updated: '2026-06-15'
 license: 不明
 attribution: 大野市「大野市 手当・助成金・支援」を加工して作成
 content_sha256: 0bdf99de02663927b12741749c966f8892823896474dd8ba873f109e3d51c4b6

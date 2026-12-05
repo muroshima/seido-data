@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kosodate/kosodate/josei/jido-teate.html
 source: ono-18-d4
 source_id: jido-teate-b439b51a
-source_updated: null
+source_updated: '2026-01-05'
 license: 不明
 attribution: 大野市「大野市 手当・助成金・支援」を加工して作成
 content_sha256: 662949749eaceb09d0f8620209b08163e821b2e4bd826e919fd8f559c1ebf903

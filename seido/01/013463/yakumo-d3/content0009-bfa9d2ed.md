@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yakumo.lg.jp/soshiki/hoken/content0009.html
 source: yakumo-d3
 source_id: content0009-bfa9d2ed
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 八雲町「八雲町 各種助成事業」を加工して作成
 content_sha256: fd2245210bcd52240a223009d44a4248e2bd6816d54fed5ff5cae62c34838e4f

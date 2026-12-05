@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/kosodate/youiku.html
 source: kamakura-kosodate-teate
 source_id: youiku-3b5fa0e7
-source_updated: null
+source_updated: '2026-04-01'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 手当・助成（子育て）」を加工して作成
 content_sha256: baf3d270934e41837c3518f1ec39fd2f048fc3515540c0ade9d3f4ae7f3847cb

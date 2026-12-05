@@ -6,7 +6,7 @@ support: null
 url: https://www.city.imizu.toyama.jp/guide/svGuideDtl.aspx?servno=3387
 source: imizu-d6
 source_id: svGuideDtl-39f3a950
-source_updated: null
+source_updated: '2026-09-01'
 license: 不明
 attribution: 射水市「射水市 子ども医療費助成制度ってなあに？」を加工して作成
 content_sha256: 451309fe820097d672d9769ab2dce7b78a9ecc8167f0729cd419f1ec610b88fb

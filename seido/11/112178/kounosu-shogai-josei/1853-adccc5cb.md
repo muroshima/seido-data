@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kounosu.saitama.jp/site/shogaihukushi/1853.html
 source: kounosu-shogai-josei
 source_id: 1853-adccc5cb
-source_updated: null
+source_updated: '2026-08-01'
 license: 著作権者の許諾なく複製・転載・改変不可
 attribution: 鴻巣市「鴻巣市 障がい者福祉 支援・助成の一覧」を加工して作成
 content_sha256: f890b3dc3b132677098b0d7e0b99f2f3eadd2eeae81ea888c8f195e1dc5341ec

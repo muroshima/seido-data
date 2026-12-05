@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shiroishi.miyagi.jp/soshiki/16/12759.html
 source: shiroishi-d2
 source_id: 12759-fbfdbcc0
-source_updated: null
+source_updated: '2026-11-13'
 license: 不明
 attribution: 白石市「白石市 融資・支援制度」を加工して作成
 content_sha256: 37192f26cb41e64b9caf267f968adecc4fb24cfdbd75ffef37685befd748d225

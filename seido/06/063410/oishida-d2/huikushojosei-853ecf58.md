@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oishida.yamagata.jp/life/kekkokosodatekyouiku/jyosei/huikushojosei.html
 source: oishida-d2
 source_id: huikushojosei-853ecf58
-source_updated: null
+source_updated: '2026-04-17'
 license: 不明
 attribution: 大石田町「大石田町 各種助成」を加工して作成
 content_sha256: 9371f9958bc0f25b0515f08cc9565414b6aa8b05193daea65b87482fdb37a3b3

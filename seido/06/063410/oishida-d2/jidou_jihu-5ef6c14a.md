@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oishida.yamagata.jp/life/kekkokosodatekyouiku/jyosei/jidou_jihu.html
 source: oishida-d2
 source_id: jidou_jihu-5ef6c14a
-source_updated: null
+source_updated: '2023-04-12'
 license: 不明
 attribution: 大石田町「大石田町 各種助成」を加工して作成
 content_sha256: 965596742aa3ad73e445755ebafa7ecbfd475d414767a3f66657733751eadf16

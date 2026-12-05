@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oishida.yamagata.jp/life/kekkokosodatekyouiku/jyosei/jidouteate.html
 source: oishida-d2
 source_id: jidouteate-2b7cb6c9
-source_updated: null
+source_updated: '2025-06-10'
 license: 不明
 attribution: 大石田町「大石田町 各種助成」を加工して作成
 content_sha256: d8f5b99ba5ff6c9cec8c9db3481225b8636eb49504d5337564cdf4fc4c58325c

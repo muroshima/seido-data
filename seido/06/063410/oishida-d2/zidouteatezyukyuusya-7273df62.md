@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oishida.yamagata.jp/life/kekkokosodatekyouiku/jyosei/zidouteatezyukyuusya.html
 source: oishida-d2
 source_id: zidouteatezyukyuusya-7273df62
-source_updated: null
+source_updated: '2026-10-23'
 license: 不明
 attribution: 大石田町「大石田町 各種助成」を加工して作成
 content_sha256: 951e3bb322552759171ab7d1caf62672fad6d71ca22f2cf5414e7a8a706a39ef

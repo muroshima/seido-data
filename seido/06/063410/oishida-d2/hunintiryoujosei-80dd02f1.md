@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oishida.yamagata.jp/life/kekkokosodatekyouiku/jyosei/hunintiryoujosei.html
 source: oishida-d2
 source_id: hunintiryoujosei-80dd02f1
-source_updated: null
+source_updated: '2026-04-17'
 license: 不明
 attribution: 大石田町「大石田町 各種助成」を加工して作成
 content_sha256: 5872c0f346518c6fdc90ca4dba9c049ef64841cbe9874509ded59e4e733b5bc1

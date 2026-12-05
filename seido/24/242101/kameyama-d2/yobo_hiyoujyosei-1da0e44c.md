@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kameyama.mie.jp/docs/2016033100523/yobo_hiyoujyosei.html
 source: kameyama-d2
 source_id: yobo_hiyoujyosei-1da0e44c
-source_updated: null
+source_updated: '2026-04-03'
 license: 不明
 attribution: 亀山市「亀山市 手当・助成」を加工して作成
 content_sha256: d2383834b097b0e3ec3b81489d10337c2949835a53282f31b2bb9c00f2df5b34

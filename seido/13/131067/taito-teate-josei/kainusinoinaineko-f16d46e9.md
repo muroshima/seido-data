@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kurashi/pet/pet/kainusinoinaineko.html
 source: taito-teate-josei
 source_id: kainusinoinaineko-f16d46e9
-source_updated: null
+source_updated: '2026-04-02'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: cbc6f9fae2c3f3e35a91aee191118790f26edcc99e24c22e19abe0a74fb9b088

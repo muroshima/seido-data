@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kosodatekyouiku/yochien/shiritsuyochien/hogoshahojo.html
 source: taito-teate-josei
 source_id: hogoshahojo-b14896bd
-source_updated: null
+source_updated: '2026-10-01'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 204da773c04bb2a147280c7e29b3d731dab43a1000bfac10f219cb69111ecfd0

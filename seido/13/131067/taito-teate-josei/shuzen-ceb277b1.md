@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kenchiku/jutaku/sumai/yachinhojo/shuzen.html
 source: taito-teate-josei
 source_id: shuzen-ceb277b1
-source_updated: null
+source_updated: '2025-03-25'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 51e36b2999c1e0aab3eb47f059f7f6c763cafe3eb6a9ff0e08972d68ef87e24a

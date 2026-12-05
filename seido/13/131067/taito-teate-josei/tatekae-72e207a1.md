@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kenchiku/jutaku/sumai/tatekae.html
 source: taito-teate-josei
 source_id: tatekae-72e207a1
-source_updated: null
+source_updated: '2026-05-29'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 7a2db84736a3746cec64ef64dd0c307dacf81effa31092391d7f47d5bfcac45b

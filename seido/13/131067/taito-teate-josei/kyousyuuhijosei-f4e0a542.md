@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kenkohukusi/shogai/service/jidousya/kyousyuuhijosei.html
 source: taito-teate-josei
 source_id: kyousyuuhijosei-f4e0a542
-source_updated: null
+source_updated: '2010-10-22'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 047371aefe182421cf6d942b544f0d53e5940ebdab5b049a94463165417f7022

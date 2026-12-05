@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kenkohukusi/kenkokikikanrieisei/kansensho/kansenshoyobo/rexaminationviccine.html
 source: taito-teate-josei
 source_id: rexaminationviccine-3f330e89
-source_updated: null
+source_updated: '2026-07-28'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: d6951e4e138131d927c243c91f857bd31b34321ad4f1b6044024551438d51cb8

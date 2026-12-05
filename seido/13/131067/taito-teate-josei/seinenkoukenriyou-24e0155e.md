@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kenkohukusi/korei/keikaku/kouken/seinenkoukenriyou.html
 source: taito-teate-josei
 source_id: seinenkoukenriyou-24e0155e
-source_updated: null
+source_updated: '2026-04-01'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: e0b2ebd4da84593f7bbe9a2eba591bcba7ce5770b648e753105637f51108ce30

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kosodatekyouiku/kosodate/mokutei/kenkou_iryou/kenkoushinsa/seimitsukenkoshinsa.html
 source: taito-teate-josei
 source_id: seimitsukenkoshinsa-33efb0ae
-source_updated: null
+source_updated: '2010-10-22'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: f5471d9a164ca1ad4c24a6abd5f4faf670d0ee610819ffe3555e393c4b0f5de7

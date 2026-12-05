@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kenchiku/machidukuri/bosaimachizukuri/misshu/hunenkatokku.html
 source: taito-teate-josei
 source_id: hunenkatokku-47add38c
-source_updated: null
+source_updated: '2026-06-15'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: ec2474d1d96daf3d3280f6fa13bc35bc21dab6e6db509d61b68b451a6b9dd614

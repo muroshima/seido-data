@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kurashi/soudan/seikatsu/jyukyokakuho.html
 source: taito-teate-josei
 source_id: jyukyokakuho-0e696947
-source_updated: null
+source_updated: '2026-07-01'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 690f8e896274a81f0c761176b1792da534b2212c4cea0b896ccea0f39036280d

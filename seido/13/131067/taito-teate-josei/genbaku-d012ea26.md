@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kenkohukusi/shogai/teate/sha/genbaku.html
 source: taito-teate-josei
 source_id: genbaku-d012ea26
-source_updated: null
+source_updated: '2021-09-10'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 3667413f81713a1ecb7e6b56380e41c4241dcf5d39f047b3a8a604cdc1728f33

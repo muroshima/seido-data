@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kenkohukusi/iryo/sodaniryojosei/kenkohigai/meireinyusho.html
 source: taito-teate-josei
 source_id: meireinyusho-0940884a
-source_updated: null
+source_updated: '2025-04-22'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: f1ea72c838310ea4c7e26b58ddfb3ddba18a89f5b67f3b618c6a2d79fbe5bca0

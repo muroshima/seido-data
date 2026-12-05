@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kenchiku/jutaku/taishinsien/taishin/CBkaizenkoji.html
 source: taito-teate-josei
 source_id: CBkaizenkoji-1413785a
-source_updated: null
+source_updated: '2026-04-10'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: b6e64e7b41114ec4371ce9d33101dc128e6a48e5f9790b769b1fa4f618e18741

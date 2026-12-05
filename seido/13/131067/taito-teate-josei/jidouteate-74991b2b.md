@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kosodatekyouiku/kosodate/mokutei/teate_josei/teate/jidouteate.html
 source: taito-teate-josei
 source_id: jidouteate-74991b2b
-source_updated: null
+source_updated: '2026-05-26'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 0af8a4ff6db1ae0c59bebab11418578f8b5c659de1da358ca5553993c83b4505

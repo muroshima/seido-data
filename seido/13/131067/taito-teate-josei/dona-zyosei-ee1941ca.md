@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kenkohukusi/kenko/kenkoshisaku/kotuzui/dona-zyosei.html
 source: taito-teate-josei
 source_id: dona-zyosei-ee1941ca
-source_updated: null
+source_updated: '2026-02-20'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 2100df4b2ee39661087031604a389fb900d0dd1a906e836c361b2d337aaa12b6

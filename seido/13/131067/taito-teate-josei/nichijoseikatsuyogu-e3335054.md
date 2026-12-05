@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kosodatekyouiku/kosodate/mokutei/teate_josei/iryohijosei/nichijoseikatsuyogu.html
 source: taito-teate-josei
 source_id: nichijoseikatsuyogu-e3335054
-source_updated: null
+source_updated: '2026-04-01'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: dd88f15aae5c80527c1182c6dd4d1ae409a0cc634f413cb7d5e9c7f762d4a570

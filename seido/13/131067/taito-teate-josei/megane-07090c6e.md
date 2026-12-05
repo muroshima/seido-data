@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kosodatekyouiku/kosodate/mokutei/teate_josei/iryohijosei/megane.html
 source: taito-teate-josei
 source_id: megane-07090c6e
-source_updated: null
+source_updated: '2026-10-05'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 4b5f9f13011d735c77e863ac7ddc3971939c31c51b54e101def32c47ac5a7777

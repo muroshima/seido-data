@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kenchiku/hanamidori/joseiseido/ryokukasuishin.html
 source: taito-teate-josei
 source_id: ryokukasuishin-854a48c4
-source_updated: null
+source_updated: '2026-06-22'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 0c5a9f6b386ee6c3ce3cef4022956111ee4a140ad765dadfdc37933097a42252

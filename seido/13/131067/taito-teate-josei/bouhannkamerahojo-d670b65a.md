@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/bosai/bohantaisaku/anzentaisaku/bouhanjyosei/bouhannkamerahojo.html
 source: taito-teate-josei
 source_id: bouhannkamerahojo-d670b65a
-source_updated: null
+source_updated: '2025-07-04'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: ad21dcc11ea20b7de6e614b188bc3c7b39bacb5fdd9f8606c447ec5a7f73e4d8

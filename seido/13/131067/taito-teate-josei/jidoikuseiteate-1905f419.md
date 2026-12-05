@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kosodatekyouiku/kosodate/mokutei/teate_josei/teate/jidoikuseiteate.html
 source: taito-teate-josei
 source_id: jidoikuseiteate-1905f419
-source_updated: null
+source_updated: '2026-08-03'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: fc72b9d43ebfbef148f770fd8f8131108bdf9d35869f89d90a8a9d3c52a442d6

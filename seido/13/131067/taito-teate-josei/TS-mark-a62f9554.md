@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kenchiku/kotsu/kotsuanzen/TS-mark.html
 source: taito-teate-josei
 source_id: TS-mark-a62f9554
-source_updated: null
+source_updated: '2026-10-26'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: d7fc09a527dc6140a56c65244b2fb1c95604d10e3f1512097e1a51861c1f7b89

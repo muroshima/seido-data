@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kosodatekyouiku/kosodate/mokutei/teate_josei/iryohijosei/hitorioya.html
 source: taito-teate-josei
 source_id: hitorioya-d34b87af
-source_updated: null
+source_updated: '2025-11-28'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 7d8ec96f0632a238f12005a499ffe893cfb447eb29b6a90c6b1ecf283f4bde1d

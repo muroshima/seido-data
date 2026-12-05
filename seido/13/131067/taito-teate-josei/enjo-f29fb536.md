@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kosodatekyouiku/kuritsushocyugakko/nyugakutugaku/syugakuenjo/enjo.html
 source: taito-teate-josei
 source_id: enjo-f29fb536
-source_updated: null
+source_updated: '2026-04-01'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: b53049a3a89cca9745c9f627a373716f9cb7f50558dc128d25744f9e4a0a018f

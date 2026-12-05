@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kosodatekyouiku/kosodate/mokutei/teate_josei/teate/tokubetsujido.html
 source: taito-teate-josei
 source_id: tokubetsujido-0b1e7039
-source_updated: null
+source_updated: '2026-08-22'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 7865dd634c3fedc05368cd63f8adc4caf72f7630c5b49a6e1bdd127efb629c41

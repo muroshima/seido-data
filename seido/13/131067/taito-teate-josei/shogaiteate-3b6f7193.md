@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kosodatekyouiku/kosodate/mokutei/teate_josei/teate/shogaiteate.html
 source: taito-teate-josei
 source_id: shogaiteate-3b6f7193
-source_updated: null
+source_updated: '2026-08-03'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 5eae8a0eea6cfe5d01ada8e6932f8109db2cbedd4d06431cd0f11721b5995381

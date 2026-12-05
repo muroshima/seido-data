@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kenkohukusi/shogai/iryoujosei/ji/ikuseiiryou.html
 source: taito-teate-josei
 source_id: ikuseiiryou-5e7e1a78
-source_updated: null
+source_updated: '2026-07-21'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 4557dc8c5eff07b47d6dddbf24706692ca57640c75e7a2d780172eeb36f442e6

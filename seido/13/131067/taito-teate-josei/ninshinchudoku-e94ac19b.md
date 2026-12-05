@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kosodatekyouiku/kosodate/mokutei/kenkou_iryou/ninshin/teate_josei/ninshinchudoku.html
 source: taito-teate-josei
 source_id: ninshinchudoku-e94ac19b
-source_updated: null
+source_updated: '2020-04-27'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 0c4ee7d39acb17c85e1bc8314dc8bf4731bade30d385b70e6b353890ab29df16

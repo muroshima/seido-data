@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kenchiku/kankyohozen/kogaitaisaku/asbest/josei.html
 source: taito-teate-josei
 source_id: josei-a8f235fc
-source_updated: null
+source_updated: '2023-01-13'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: eb91af36bb430b2123affe634a2abe5a0f2ed83540080494af8d3b315747ff93

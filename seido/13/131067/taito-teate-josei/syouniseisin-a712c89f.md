@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kenkohukusi/shogai/iryoujosei/ji/syouniseisin.html
 source: taito-teate-josei
 source_id: syouniseisin-a712c89f
-source_updated: null
+source_updated: '2024-01-26'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 5a1df565341e81733d80ce923644a7ce64d6aa1ed6e59fa13bbf06ea381b9253

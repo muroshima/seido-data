@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kosodatekyouiku/kosodate/mokutei/teate_josei/iryohijosei/yoikuiryo.html
 source: taito-teate-josei
 source_id: yoikuiryo-4c30fde9
-source_updated: null
+source_updated: '2026-07-10'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 8010869a83c84fe9d2e703e33d5605fe243ba0f3e11549d92b3c21eb9c52bdd6

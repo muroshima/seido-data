@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/bosai/jyosei/syugoujuutaku.html
 source: taito-teate-josei
 source_id: syugoujuutaku-16fbd4a4
-source_updated: null
+source_updated: '2026-03-04'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: a78aef75fe0c87e4929d50b0191b807541ada7701e1fd911702778d8ab0d376a

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kosodatekyouiku/kosodate/mokutei/teate_josei/takusi-riyoumuke.html
 source: taito-teate-josei
 source_id: takusi-riyoumuke-9018f213
-source_updated: null
+source_updated: '2026-11-05'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 43dff9d34a2c628953fc50484518705a38b82a489aab379a6b1757d92b237939

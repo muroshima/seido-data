@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kenchiku/jutaku/taishinsien/taishin/taishinkoji.html
 source: taito-teate-josei
 source_id: taishinkoji-402f4833
-source_updated: null
+source_updated: '2026-06-23'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 70820152ba2341f6a0626359b8f6150bbbef571163c0e3c8960734dbc0129d65

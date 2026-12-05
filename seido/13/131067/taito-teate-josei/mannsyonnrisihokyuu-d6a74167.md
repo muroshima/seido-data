@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kenchiku/jutaku/sumai/bunjo/mannsyonnrisihokyuu.html
 source: taito-teate-josei
 source_id: mannsyonnrisihokyuu-d6a74167
-source_updated: null
+source_updated: '2020-04-22'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 18da509b645367ca8319dc919044ab50a2c4fe428d4906d3b448aba874caadd8

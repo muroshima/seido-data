@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kenchiku/jutaku/taishinsien/taishin/jokyaku.html
 source: taito-teate-josei
 source_id: jokyaku-adfe7fc7
-source_updated: null
+source_updated: '2022-04-07'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 1cb17f7117ccdb608b864d8f6fbe82934c8f6c4be7d2717c9fa5051d67a01806

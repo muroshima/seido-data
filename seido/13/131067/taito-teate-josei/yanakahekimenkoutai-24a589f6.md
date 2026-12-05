@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kenchiku/machidukuri/bosaimachizukuri/misshu/yanakahekimenkoutai.html
 source: taito-teate-josei
 source_id: yanakahekimenkoutai-24a589f6
-source_updated: null
+source_updated: '2022-10-01'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 9395f03a5093c805b31c65d55d7107711531c6d268f8ff746bf3603d1275e73c

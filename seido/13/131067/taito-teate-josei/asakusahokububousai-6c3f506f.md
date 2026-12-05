@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kenchiku/machidukuri/bosaimachizukuri/tatekaesien/asakusahokububousai.html
 source: taito-teate-josei
 source_id: asakusahokububousai-6c3f506f
-source_updated: null
+source_updated: '2026-09-28'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 227fd98aa5a10234a685b45f190f6e6a4937740a7be98e8d26db95fc494aa451

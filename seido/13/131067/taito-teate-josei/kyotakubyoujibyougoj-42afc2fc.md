@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kosodatekyouiku/kosodate/mokutei/ichijiazukari/kyotakubyoujibyougoj.html
 source: taito-teate-josei
 source_id: kyotakubyoujibyougoj-42afc2fc
-source_updated: null
+source_updated: '2026-04-01'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 59ae42431a41a5fed6f8310147b3136acbe322eabf4921c2b7ef7694dcd7a5e0

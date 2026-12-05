@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kosodatekyouiku/kuritsushocyugakko/tokubetsushien/shugakushoreiseido/syugakushorei.html
 source: taito-teate-josei
 source_id: syugakushorei-bcbe3623
-source_updated: null
+source_updated: '2026-05-08'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 9dc56489c568ee2d87cfef425ef12d49545a865d3b79b4b8e10cdd9bda8a0b6c

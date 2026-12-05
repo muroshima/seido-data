@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/bosai/jyosei/kansinbure-ka-jyosei.html
 source: taito-teate-josei
 source_id: kansinbure-ka-jyosei-1964385a
-source_updated: null
+source_updated: '2026-08-19'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 5d62a7651b35bccd917ef05abaf992cfc1f897e0529dc61822034274b0fc4f1a

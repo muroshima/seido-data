@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/bosai/jyosei/jisyubo/jishubosaisoshiki.html
 source: taito-teate-josei
 source_id: jishubosaisoshiki-cbf97b0b
-source_updated: null
+source_updated: '2026-06-15'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 4825872f3f9815beff137424aff247e8656ba5131fa6286dc89bfe52c4000516

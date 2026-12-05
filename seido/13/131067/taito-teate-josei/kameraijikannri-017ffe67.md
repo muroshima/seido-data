@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/bosai/bohantaisaku/anzentaisaku/bouhanjyosei/kameraijikannri.html
 source: taito-teate-josei
 source_id: kameraijikannri-017ffe67
-source_updated: null
+source_updated: '2025-10-01'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: c1626889d56e701bffbe2bf35a84dbd9db6d3accfa0e35d452634caeecbac9b9

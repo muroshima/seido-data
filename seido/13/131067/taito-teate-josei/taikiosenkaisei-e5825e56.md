@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kenkohukusi/iryo/sodaniryojosei/kenkohigai/taikiosenkaisei.html
 source: taito-teate-josei
 source_id: taikiosenkaisei-e5825e56
-source_updated: null
+source_updated: '2022-05-24'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: ad4a32b85ffb8d503272e9b0b9a90ac73ed1145ee9b5a6a7d2008897aff1c42f

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kenchiku/doro2/sidouseibi/josei.html
 source: taito-teate-josei
 source_id: josei-078b499f
-source_updated: null
+source_updated: '2022-04-01'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 8489640084b9ee5bade817737d411e499fa38dc60dc6a073d1d88cb4fe275936

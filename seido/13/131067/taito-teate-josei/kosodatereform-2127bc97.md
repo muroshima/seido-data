@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kenchiku/jutaku/sumai/yachinhojo/kosodatereform.html
 source: taito-teate-josei
 source_id: kosodatereform-2127bc97
-source_updated: null
+source_updated: '2025-04-01'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: e67463d5a81e1b3743f659f3dc225bf961f216d0abfbf58a1bdb4b6ec5f95e8f

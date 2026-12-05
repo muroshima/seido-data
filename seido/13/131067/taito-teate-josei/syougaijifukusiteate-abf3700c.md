@@ -6,7 +6,7 @@ support: null
 url: https://www.city.taito.lg.jp/kenkohukusi/shogai/teate/shaji/syougaijifukusiteate.html
 source: taito-teate-josei
 source_id: syougaijifukusiteate-abf3700c
-source_updated: null
+source_updated: '2026-08-01'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: d6a1da00e9eefefbdd8f21184d25e8f4e217d2adee3629ae24f0f0ea396efb6c

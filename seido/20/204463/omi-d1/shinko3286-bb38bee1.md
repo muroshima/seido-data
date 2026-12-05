@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.omi.nagano.jp/kurashi/teate_hojokin/shinko3286.html
 source: omi-d1
 source_id: shinko3286-bb38bee1
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 麻績村「麻績村 手当・補助金」を加工して作成
 content_sha256: 15da967fcb810594a9d6324e7852276c1390f249c6536c11ef0a5d7ce9009704

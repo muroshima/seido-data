@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.omi.nagano.jp/kurashi/teate_hojokin/shinko351.html
 source: omi-d1
 source_id: shinko351-ddfcdc61
-source_updated: null
+source_updated: '2021-04-06'
 license: 不明
 attribution: 麻績村「麻績村 手当・補助金」を加工して作成
 content_sha256: 161ef105f6974b990e79575ca9e5e6b66aa0bfc46951c053ff3ea67f2c06d0a5

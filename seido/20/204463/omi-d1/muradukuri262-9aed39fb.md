@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.omi.nagano.jp/kurashi/teate_hojokin/muradukuri262.html
 source: omi-d1
 source_id: muradukuri262-9aed39fb
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 麻績村「麻績村 手当・補助金」を加工して作成
 content_sha256: 561a6ab5b9d7c4dbdb932755876e93917c1fcedfede8cea24ed54f0e59ef28c2

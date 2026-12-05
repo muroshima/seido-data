@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.omi.nagano.jp/kurashi/teate_hojokin/jumin2944.html
 source: omi-d1
 source_id: jumin2944-ebdd217b
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 麻績村「麻績村 手当・補助金」を加工して作成
 content_sha256: ac77a33f16394910eb4f4452cc3c7a61b4a07fa101a8211b7712d26796759efd

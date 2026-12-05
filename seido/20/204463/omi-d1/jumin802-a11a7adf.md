@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.omi.nagano.jp/kurashi/kenko_iryo/iryo/jumin802.html
 source: omi-d1
 source_id: jumin802-a11a7adf
-source_updated: null
+source_updated: '2023-03-31'
 license: 不明
 attribution: 麻績村「麻績村 手当・補助金」を加工して作成
 content_sha256: 536fcbdb2faa3b6c1a186cf066984cc9d88be00cd4decfeb1928975d036627c6

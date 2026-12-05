@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.omi.nagano.jp/jigyousha/hojokin_shien/muradukuri277.html
 source: omi-d1
 source_id: muradukuri277-a043b203
-source_updated: null
+source_updated: '2018-03-27'
 license: 不明
 attribution: 麻績村「麻績村 手当・補助金」を加工して作成
 content_sha256: e78e97860c25953955be183dfeee5f6c78f7313d231a6bef9bc0de048940378a

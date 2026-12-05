@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nikko.lg.jp/shigoto_sangyo/kigyo-jigyosha/3/7017.html
 source: nikko-jigyosha-hojo
 source_id: 7017-2facfaee
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 日光市「日光市 事業者の支援（補助金）」を加工して作成
 content_sha256: baeef151e4169ac69af5abe1e23a5159b314e4867a747113b2f7723b0f32b67d

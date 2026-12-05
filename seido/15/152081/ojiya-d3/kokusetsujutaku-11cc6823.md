@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ojiya.niigata.jp/soshiki/kensetsu/kokusetsujutaku.html
 source: ojiya-d3
 source_id: kokusetsujutaku-11cc6823
-source_updated: null
+source_updated: '2026-03-26'
 license: 不明
 attribution: 小千谷市「小千谷市 克雪すまいづくり支援事業補助金」を加工して作成
 content_sha256: 4b41bffed851abbb3ea264ea9c736105e2bcdf5c8a33d0f3aebca0b3a83de5f3

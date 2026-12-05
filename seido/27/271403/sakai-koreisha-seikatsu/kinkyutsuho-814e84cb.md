@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 高齢者生活支援」を加工して作成
 content_sha256: 784ad2f1d4135429448ba40ce7e00235afe6d09061fc9c3ea85e999d990bf12f
-facts_sha256: dadeacf222402487fa5856ada503b8ed075f563a5f81e8b7ca3fe8434afe30a4
+facts_sha256: 784ad2f1d4135429448ba40ce7e00235afe6d09061fc9c3ea85e999d990bf12f
 ---
 
 # 高齢者緊急通報システム事業
@@ -20,6 +20,10 @@ facts_sha256: dadeacf222402487fa5856ada503b8ed075f563a5f81e8b7ca3fe8434afe30a4
 ## 対象者
 
 ひとり暮らし高齢者、病弱高齢者、昼間または夜間に独居となる高齢者
+
+## 支援内容
+
+緊急通報装置設置。生活保護世帯及び所得税非課税世帯は無料、課税世帯は8,400円。対象者【2】は機器代別途必要
 
 ## 利用方法
 

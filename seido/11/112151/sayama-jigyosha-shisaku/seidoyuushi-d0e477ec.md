@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kankou/kigyoshien/sesaku/seidoyuushi.html
 source: sayama-jigyosha-shisaku
 source_id: seidoyuushi-d0e477ec
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 企業支援 施策情報」を加工して作成
 content_sha256: e5509755ca5857143765b61843ac291e0dbef2195760817511320be00c4ef84a

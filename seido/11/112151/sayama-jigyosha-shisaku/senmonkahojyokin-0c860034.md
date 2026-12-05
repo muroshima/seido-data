@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kankou/kigyoshien/sesaku/senmonkahojyokin.html
 source: sayama-jigyosha-shisaku
 source_id: senmonkahojyokin-0c860034
-source_updated: null
+source_updated: '2026-06-03'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 企業支援 施策情報」を加工して作成
 content_sha256: ded79cbc1a4cec229ad6efef7af8ba80a95dc4fc98cac278e4a204b7502c35ab

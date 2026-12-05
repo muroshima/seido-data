@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaminoyama.yamagata.jp/soshiki/7/fukushi.html
 source: kaminoyama-d3
 source_id: fukushi-2149d374
-source_updated: null
+source_updated: '2025-07-01'
 license: 不明
 attribution: 上山市「上山市 助成・支援」を加工して作成
 content_sha256: 8d3f9f6194c417e85ccef95a1daf7b9522716dd0c72a45640983bdcd4d386717

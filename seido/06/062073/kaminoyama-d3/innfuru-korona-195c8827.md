@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaminoyama.yamagata.jp/soshiki/7/innfuru-korona.html
 source: kaminoyama-d3
 source_id: innfuru-korona-195c8827
-source_updated: null
+source_updated: '2026-09-25'
 license: 不明
 attribution: 上山市「上山市 助成・支援」を加工して作成
 content_sha256: 477d5c20a33973a3ba2e49875a3c549c32996cc24b06c4cadbd6be7722481834

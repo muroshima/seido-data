@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaminoyama.yamagata.jp/soshiki/7/taijyohoushinn.html
 source: kaminoyama-d3
 source_id: taijyohoushinn-c0abadc7
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 上山市「上山市 助成・支援」を加工して作成
 content_sha256: d5cee79bf43158b9696ec03a0a1b20ba58fe661f433bdba47d32c444cd383fbc

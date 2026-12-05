@@ -74,6 +74,8 @@ frontmatter の後に `# 制度名` と、次の `## 見出し` が続きます�
 | `license` | frontmatter の `license` |
 | `attribution` | frontmatter の `attribution` |
 
+同じページを複数の取得元が拾うと、取得元が違って `url` の同じ行ができます（2026-12-05 で 3,648 行・1,682 URL）。1 制度 1 行にするときは、これを 1 つにします。同じ取得元の中で `url` が同じ行は、1 つのページに載った別々の制度です（東京都の取得元など）。
+
 `uv run seido index` で作り直せます。取り込みは、制度ファイルと同じコミットで一覧を更新します。
 
 ## 削除の記録（`seido/<都道府県>/removed.csv`）

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ryugasaki.ibaraki.jp/fukushi/syogaisya-hukusi/keikaku-hourei/kyougikaiboshu.html
 source: ryugasaki-shogai-fukushi
 source_id: kyougikaiboshu-64498aac
-source_updated: null
+source_updated: '2026-05-13'
 license: 無断使用・転載を禁止（記事紹介時は出典表記を依頼）
 attribution: 龍ケ崎市「龍ケ崎市 障がい者福祉」を加工して作成
 content_sha256: 5c6731645d0ffdc33e50092099364901f65cc69ffefb41301b142937b5c03002

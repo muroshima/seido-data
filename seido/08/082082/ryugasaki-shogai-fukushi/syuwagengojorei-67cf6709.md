@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ryugasaki.ibaraki.jp/fukushi/syogaisya-hukusi/keikaku-hourei/syuwagengojorei.html
 source: ryugasaki-shogai-fukushi
 source_id: syuwagengojorei-67cf6709
-source_updated: null
+source_updated: '2026-08-27'
 license: 無断使用・転載を禁止（記事紹介時は出典表記を依頼）
 attribution: 龍ケ崎市「龍ケ崎市 障がい者福祉」を加工して作成
 content_sha256: a6f6f3d262aeab522b745b87c413eb18773b5239edbc11b3c3fe3be6470927e2

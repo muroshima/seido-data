@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ryugasaki.ibaraki.jp/fukushi/syogaisya-hukusi/soudanmadoguchi/hikikomori.html
 source: ryugasaki-shogai-fukushi
 source_id: hikikomori-b494426d
-source_updated: null
+source_updated: '2026-08-27'
 license: 無断使用・転載を禁止（記事紹介時は出典表記を依頼）
 attribution: 龍ケ崎市「龍ケ崎市 障がい者福祉」を加工して作成
 content_sha256: 6d21724e5ae67dd8d840d43035deac3ec27f1cb89ddfddaab8869b9bde608a93

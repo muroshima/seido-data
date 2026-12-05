@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ryugasaki.ibaraki.jp/fukushi/syogaisya-hukusi/genmen-waribiki/roaddiscount.html
 source: ryugasaki-shogai-fukushi
 source_id: roaddiscount-2bb2eb54
-source_updated: null
+source_updated: '2025-08-25'
 license: 無断使用・転載を禁止（記事紹介時は出典表記を依頼）
 attribution: 龍ケ崎市「龍ケ崎市 障がい者福祉」を加工して作成
 content_sha256: 2aeedbcffabd2dc73981468e3a9c2fe43de01975c02d5828869d390836b325a9

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ryugasaki.ibaraki.jp/fukushi/syogaisya-hukusi/sien/mirairoid.html
 source: ryugasaki-shogai-fukushi
 source_id: mirairoid-9befb8e2
-source_updated: null
+source_updated: '2025-08-25'
 license: 無断使用・転載を禁止（記事紹介時は出典表記を依頼）
 attribution: 龍ケ崎市「龍ケ崎市 障がい者福祉」を加工して作成
 content_sha256: b775f53d171f3cb089577935a3c8c2749cd3750a733b7c8b38efbd91bd72b261

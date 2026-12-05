@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/kurashi/park/midori-jyosei/hozonjyumatukuijyose.html
 source: niigata-15-d8
 source_id: hozonjyumatukuijyose-2ec50d5b
-source_updated: null
+source_updated: '2026-03-23'
 license: 不明
 attribution: 新潟市「新潟市 みどりの助成を受けたい」を加工して作成
 content_sha256: d69aafda639219511f903456ee8ef724bec22d39feb5e14054dbfad3b11d03b9

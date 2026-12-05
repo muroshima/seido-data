@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/homepage/info_loss.html
 source: niigata-15-d8
 source_id: info_loss-92a3df3e
-source_updated: null
+source_updated: '2022-09-29'
 license: 不明
 attribution: 新潟市「新潟市 みどりの助成を受けたい」を加工して作成
 content_sha256: ef74838e906609f85574610a0fce05551630430ac7d1f1c5bf3697dce8f3e87b

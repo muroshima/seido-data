@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/kurashi/park/midori-jyosei/kouyuchi1.html
 source: niigata-15-d8
 source_id: kouyuchi1-25ec6f59
-source_updated: null
+source_updated: '2026-03-31'
 license: 不明
 attribution: 新潟市「新潟市 みどりの助成を受けたい」を加工して作成
 content_sha256: e0b6411d23b0ecfeda53655e686baf114b111e2a3b66636d0d4863ea124acf1e

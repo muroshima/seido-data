@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/kansensho/nyuuyoujiinnhuruennza.html
 source: kunisaki-d3
 source_id: nyuuyoujiinnhuruennza-030f4fc8
-source_updated: null
+source_updated: '2026-09-29'
 license: 不明
 attribution: 国東市「国東市 手当・助成制度」を加工して作成
 content_sha256: 08ca506182adef81e3d21b9664d112c4692295b6c087586944401e4f8f71b9af

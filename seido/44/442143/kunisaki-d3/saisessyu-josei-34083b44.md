@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/kansensho/saisessyu-josei.html
 source: kunisaki-d3
 source_id: saisessyu-josei-34083b44
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 国東市「国東市 手当・助成制度」を加工して作成
 content_sha256: 0dcdbf701487257a723c1bc1cf3ecd100740434f9223d5127b5f54050c09f0e1

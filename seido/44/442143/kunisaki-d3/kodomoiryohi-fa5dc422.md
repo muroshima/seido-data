@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/kosodate/kodomoiryohi.html
 source: kunisaki-d3
 source_id: kodomoiryohi-fa5dc422
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 国東市「国東市 手当・助成制度」を加工して作成
 content_sha256: 37281227dc149d0d5f9be94650dd6b1ed6c525b9e56c458b45842714a4d15b5b

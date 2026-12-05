@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/soshiki/hisyo/kosodate-guidebook.html
 source: kunisaki-d3
 source_id: kosodate-guidebook-dd4376f0
-source_updated: null
+source_updated: '2026-07-13'
 license: 不明
 attribution: 国東市「国東市 手当・助成制度」を加工して作成
 content_sha256: ae198630a2be352889c377d8a6642481fed297600e5040b98cc1538fd25ccdca

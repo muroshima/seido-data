@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/kyouikukage/enjo-r9.html
 source: kunisaki-d3
 source_id: enjo-r9-ccfc8d2f
-source_updated: null
+source_updated: '2026-10-06'
 license: 不明
 attribution: 国東市「国東市 手当・助成制度」を加工して作成
 content_sha256: 83bc2bbef36b01a166de016dd786b78718a8c7e2f76201313cc2dd9f1143b6e9

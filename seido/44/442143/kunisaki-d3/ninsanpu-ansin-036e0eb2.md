@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/kosodate/ninsanpu-ansin.html
 source: kunisaki-d3
 source_id: ninsanpu-ansin-036e0eb2
-source_updated: null
+source_updated: '2025-09-30'
 license: 不明
 attribution: 国東市「国東市 手当・助成制度」を加工して作成
 content_sha256: 0c34f9729c0b699bb1614851597110504275d2e610e79516aacf8995b83dc572

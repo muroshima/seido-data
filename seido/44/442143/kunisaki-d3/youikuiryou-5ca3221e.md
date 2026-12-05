@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/kosodate/youikuiryou.html
 source: kunisaki-d3
 source_id: youikuiryou-5ca3221e
-source_updated: null
+source_updated: '2026-09-01'
 license: 不明
 attribution: 国東市「国東市 手当・助成制度」を加工して作成
 content_sha256: 885ad3b245dc8401bef2a8c13746c1d086d235b0e46d6b7c7b5c626c950f594b

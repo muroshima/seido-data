@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/kyouikukage/syuugakuenjo.html
 source: kunisaki-d3
 source_id: syuugakuenjo-6764e4b8
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 国東市「国東市 手当・助成制度」を加工して作成
 content_sha256: a9cad78524382603fad1e3b0a540084c0b8db169d8bec203ae0993a02efa7d64

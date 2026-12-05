@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/kosodate/bosihusikahuhukusisikinn.html
 source: kunisaki-d3
 source_id: bosihusikahuhukusisikinn-8bf554a5
-source_updated: null
+source_updated: '2025-09-30'
 license: 不明
 attribution: 国東市「国東市 手当・助成制度」を加工して作成
 content_sha256: 41e5b6125fca8ad52f231ecadbb1b8298c3dc526fb80ea9069092bd3727d6804

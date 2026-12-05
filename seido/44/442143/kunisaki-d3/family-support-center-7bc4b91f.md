@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/kosodate/family-support-center.html
 source: kunisaki-d3
 source_id: family-support-center-7bc4b91f
-source_updated: null
+source_updated: '2025-09-30'
 license: 不明
 attribution: 国東市「国東市 手当・助成制度」を加工して作成
 content_sha256: 49821d39be60ae2c0af752f014aad2629adb07d0c8ac048d675c595d7071c1f8

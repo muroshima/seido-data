@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/kosodate/tannjyouiwai.html
 source: kunisaki-d3
 source_id: tannjyouiwai-6aed3f9a
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 国東市「国東市 手当・助成制度」を加工して作成
 content_sha256: e47c9716f76c3a22f73d88f8f7aaf78fd07d732245e131aa245b053418ae93b6

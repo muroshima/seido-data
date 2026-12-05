@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kunisaki.oita.jp/site/kosodate/1kagetukenkousinnsa.html
 source: kunisaki-d3
 source_id: 1kagetukenkousinnsa-f6ca6c0f
-source_updated: null
+source_updated: '2025-09-30'
 license: 不明
 attribution: 国東市「国東市 手当・助成制度」を加工して作成
 content_sha256: 51bd8c18b4158fba14d98cac17fe4ab02fdae2d445bca9f32cf3491d36efea27

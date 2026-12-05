@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kagoshima.lg.jp/recycle/sennteieda.html
 source: kagoshima-46-d6
 source_id: sennteieda-43e13150
-source_updated: null
+source_updated: '2023-09-08'
 license: 不明
 attribution: 鹿児島市「鹿児島市 補助・支援（資源物回収活動補助など）」を加工して作成
 content_sha256: 66d15c2c5cc942e1e3120fe363463754817549a0abe762d5191ea7f6683c8170

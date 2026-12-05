@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kagoshima.lg.jp/shigenseisaku/gomi/kate/herasu/hojo/setchi.html
 source: kagoshima-46-d6
 source_id: setchi-a43907e5
-source_updated: null
+source_updated: '2026-06-22'
 license: 不明
 attribution: 鹿児島市「鹿児島市 補助・支援（資源物回収活動補助など）」を加工して作成
 content_sha256: 042a8f6f88c74c730896ad1b464ee9eb4caa5e1ebb4dd4b3f523b4840035b2e1

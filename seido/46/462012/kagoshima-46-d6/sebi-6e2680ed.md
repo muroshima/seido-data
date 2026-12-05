@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kagoshima.lg.jp/shigenseisaku/gomi/kate/shiru/joho/sebi.html
 source: kagoshima-46-d6
 source_id: sebi-6e2680ed
-source_updated: null
+source_updated: '2026-05-12'
 license: 不明
 attribution: 鹿児島市「鹿児島市 補助・支援（資源物回収活動補助など）」を加工して作成
 content_sha256: 2fa0226a2b5f883cd01f03ea54ce1241113b9e940c2535bd863c719e615f2e9a

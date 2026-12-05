@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kagoshima.lg.jp/shigenseisaku/gomi/kate/herasu/hojo/shokuyouhaiyu_shien.html
 source: kagoshima-46-d6
 source_id: shokuyouhaiyu_shien-0d9d97ab
-source_updated: null
+source_updated: '2024-11-12'
 license: 不明
 attribution: 鹿児島市「鹿児島市 補助・支援（資源物回収活動補助など）」を加工して作成
 content_sha256: 7c7f939e96ab890deafb66308bf0c67dab0647a2bb0d422dd9d878e6faf6ff8c

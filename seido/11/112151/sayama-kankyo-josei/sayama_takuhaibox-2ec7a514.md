@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kurashi/ecopet/jyosei/sayama_takuhaibox.html
 source: sayama-kankyo-josei
 source_id: sayama_takuhaibox-2ec7a514
-source_updated: null
+source_updated: '2026-10-23'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 エコに関する助成」を加工して作成
 content_sha256: d5838e7cd9e592687838ba4078d1e01ab667375d45534c70b203d9defbce14e6

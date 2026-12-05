@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kurashi/ecopet/jyosei/saienekyouryokukin.html
 source: sayama-kankyo-josei
 source_id: saienekyouryokukin-aa39c70d
-source_updated: null
+source_updated: '2026-12-03'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 エコに関する助成」を加工して作成
 content_sha256: 9a8acdaec5f55a4d3a850f76b39eeb878b3dde2f42f7fc42f7540fc74992980f

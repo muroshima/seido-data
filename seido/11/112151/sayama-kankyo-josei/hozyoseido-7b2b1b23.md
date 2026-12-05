@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kurashi/ecopet/jyosei/hozyoseido.html
 source: sayama-kankyo-josei
 source_id: hozyoseido-7b2b1b23
-source_updated: null
+source_updated: '2026-12-03'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 エコに関する助成」を加工して作成
 content_sha256: dc11149da4c5b941c11c2c0c4cc47b9568352b9deb1e81cbbeff85b46e2eff91

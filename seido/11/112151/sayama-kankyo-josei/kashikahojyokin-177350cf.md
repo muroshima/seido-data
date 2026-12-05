@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kankou/kigyoshien/kashikahojyokin.html
 source: sayama-kankyo-josei
 source_id: kashikahojyokin-177350cf
-source_updated: null
+source_updated: '2026-12-03'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 エコに関する助成」を加工して作成
 content_sha256: 84d9233fe474877ae3592011ed696c6838c7251640c4db46dc2fffbb5db8bee3

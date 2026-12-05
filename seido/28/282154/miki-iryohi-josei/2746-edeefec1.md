@@ -6,7 +6,7 @@ support: null
 url: https://www.city.miki.lg.jp/soshiki/29/2746.html
 source: miki-iryohi-josei
 source_id: 2746-edeefec1
-source_updated: null
+source_updated: '2026-09-02'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 三木市「三木市 医療費の助成」を加工して作成
 content_sha256: 42ebb1629ff2e761c24d852f25077370dda2aaf8d7aa79fae4bcea33b995c4b7

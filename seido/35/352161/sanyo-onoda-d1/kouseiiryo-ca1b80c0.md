@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sanyo-onoda.lg.jp/soshiki/76/kouseiiryo.html
 source: sanyo-onoda-d1
 source_id: kouseiiryo-ca1b80c0
-source_updated: null
+source_updated: '2026-08-26'
 license: 不明
 attribution: 山陽小野田市「山陽小野田市 医療費助成」を加工して作成
 content_sha256: 33cfb1e68a0656d9f81a1cc64f02a2b6f1271b89e1683ef7a6996998ced1c6d1

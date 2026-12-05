@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sanyo-onoda.lg.jp/soshiki/0/mainahokennsyo.html
 source: sanyo-onoda-d1
 source_id: mainahokennsyo-7e0d2718
-source_updated: null
+source_updated: '2024-12-02'
 license: 不明
 attribution: 山陽小野田市「山陽小野田市 医療費助成」を加工して作成
 content_sha256: 52c1f59838ad93eba837a7066fe7abfb72f6e61732199c52b47f15c4b83f357b

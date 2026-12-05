@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sanyo-onoda.lg.jp/soshiki/76/juudoiryou.html
 source: sanyo-onoda-d1
 source_id: juudoiryou-91289444
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 山陽小野田市「山陽小野田市 医療費助成」を加工して作成
 content_sha256: 516fd9f72acd15fb6fcb66be07480993d8144da5445534fb2ab4af5e67ceca2c

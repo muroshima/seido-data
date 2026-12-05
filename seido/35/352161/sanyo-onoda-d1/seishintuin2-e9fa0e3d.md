@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sanyo-onoda.lg.jp/soshiki/76/seishintuin2.html
 source: sanyo-onoda-d1
 source_id: seishintuin2-e9fa0e3d
-source_updated: null
+source_updated: '2026-08-31'
 license: 不明
 attribution: 山陽小野田市「山陽小野田市 医療費助成」を加工して作成
 content_sha256: 6f7a43059f61a61a5a21f07c5c503f8b7dcf74d56bb5905d6e96afe713291a0b

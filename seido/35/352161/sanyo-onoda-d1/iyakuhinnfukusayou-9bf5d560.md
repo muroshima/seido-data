@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sanyo-onoda.lg.jp/soshiki/22/iyakuhinnfukusayou.html
 source: sanyo-onoda-d1
 source_id: iyakuhinnfukusayou-9bf5d560
-source_updated: null
+source_updated: '2022-09-02'
 license: 不明
 attribution: 山陽小野田市「山陽小野田市 医療費助成」を加工して作成
 content_sha256: 1bf2015e61d56255e754db98de41cf425d6e4c44e45d7508dfe94fd48507ccbc

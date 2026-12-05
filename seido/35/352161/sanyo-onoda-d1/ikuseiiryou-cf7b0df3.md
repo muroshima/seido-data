@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sanyo-onoda.lg.jp/soshiki/76/ikuseiiryou.html
 source: sanyo-onoda-d1
 source_id: ikuseiiryou-cf7b0df3
-source_updated: null
+source_updated: '2026-08-26'
 license: 不明
 attribution: 山陽小野田市「山陽小野田市 医療費助成」を加工して作成
 content_sha256: 3ade70118b452a43bf2f3f2e277d49df42b8854e6dd506949b3f2cd1a42754c7

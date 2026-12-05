@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kenko/shogai/josei-nenkin/shogaijutakukaizo.html
 source: ono-18-d2
 source_id: shogaijutakukaizo-0dce5555
-source_updated: null
+source_updated: '2021-02-12'
 license: 不明
 attribution: 大野市「大野市 手当・助成・年金」を加工して作成
 content_sha256: 491db2b25f8b4c4d2f6fb1f05b029ad3732d5e1b60789857a94c83e2ef69d558

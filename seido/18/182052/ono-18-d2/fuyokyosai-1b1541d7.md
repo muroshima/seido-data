@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kenko/shogai/josei-nenkin/fuyokyosai.html
 source: ono-18-d2
 source_id: fuyokyosai-1b1541d7
-source_updated: null
+source_updated: '2025-02-26'
 license: 不明
 attribution: 大野市「大野市 手当・助成・年金」を加工して作成
 content_sha256: 3c2911b7deaf09a327347e05b98d09674f9c889ea11aff50080a14d8556a3954

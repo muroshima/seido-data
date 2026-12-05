@@ -6,7 +6,7 @@ support: null
 url: https://www.city.amagasaki.hyogo.jp/kosodate-kyoiku/kosodate/047jidouteate/047jidou_genkyou.html
 source: amagasaki-kosodate-jidoteate
 source_id: 047jidou_genkyou-fc2c1a9f
-source_updated: null
+source_updated: '2026-12-01'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 尼崎市「尼崎市 児童手当」を加工して作成
 content_sha256: cff066cb99a0d51367e9f4993216e64c58766cb75dc03528ea5e6ea0532c0ec9

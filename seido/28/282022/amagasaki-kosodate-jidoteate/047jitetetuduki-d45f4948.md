@@ -6,7 +6,7 @@ support: null
 url: https://www.city.amagasaki.hyogo.jp/kosodate-kyoiku/kosodate/047jidouteate/047jitetetuduki.html
 source: amagasaki-kosodate-jidoteate
 source_id: 047jitetetuduki-d45f4948
-source_updated: null
+source_updated: '2026-09-24'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 尼崎市「尼崎市 児童手当」を加工して作成
 content_sha256: 61fd87821593738b0df61ccab5f887697bc8ce8d4ccf84230bb64d3e1a5b6b99

@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/jyutaku/reform_shien.html
 source: inacity-d1
 source_id: reform_shien-72ada8fe
-source_updated: null
+source_updated: '2026-11-10'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 739db50602eadb8cfca38803c3b8684b45306befb2bc5ceec13ee79f07f4c82a

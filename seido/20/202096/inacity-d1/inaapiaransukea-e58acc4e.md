@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/iryo_kenko_fukushi/josei/inaapiaransukea.html
 source: inacity-d1
 source_id: inaapiaransukea-e58acc4e
-source_updated: null
+source_updated: '2026-09-02'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 39e864afdeb5b49667794ec906ed41f49a5f1f98caebf42a672d18f40b667ba7

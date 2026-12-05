@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/hitorioyakatei/kashitsukeseido.html
 source: inacity-d1
 source_id: kashitsukeseido-2e216830
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 1f39d2c652f7d15b7e0a557b6ce8f58073c9100f21591f02f47eec60fac61c0f

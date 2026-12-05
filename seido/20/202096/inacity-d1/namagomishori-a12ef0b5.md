@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/hojo_sonota/namagomishori.html
 source: inacity-d1
 source_id: namagomishori-a12ef0b5
-source_updated: null
+source_updated: '2026-06-05'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 4a751c9ac1a91d02b21c8a87cc7c445a4e24e5edfa6ca7fe9ad89759c9f86de6

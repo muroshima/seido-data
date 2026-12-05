@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/shisei/machizukuri/fureaijigyo_boshu.html
 source: inacity-d1
 source_id: fureaijigyo_boshu-15d98a78
-source_updated: null
+source_updated: '2018-07-02'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 8950f726e2b07576cc9cd46e44591d9ea2d760e19f138619f74b619945615ffd

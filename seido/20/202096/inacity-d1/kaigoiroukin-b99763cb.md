@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/hojo_koreisha/kaigo_hojo_enjo/kaigoiroukin.html
 source: inacity-d1
 source_id: kaigoiroukin-b99763cb
-source_updated: null
+source_updated: '2024-05-23'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 348091f27dffc2aeb434322c3a19195d3b0aa1504e906a551cca344a6e4dedf8

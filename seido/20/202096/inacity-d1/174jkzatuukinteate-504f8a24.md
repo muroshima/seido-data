@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/iju/hataraku/tsukin/174jkzatuukinteate.html
 source: inacity-d1
 source_id: 174jkzatuukinteate-504f8a24
-source_updated: null
+source_updated: '2017-04-28'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: cf6d51fe479285ade4787c1982708619c9f88969449762a020ee0439df1c3dff

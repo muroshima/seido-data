@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/kankyo_keikan/energy/taiyou-netsu.html
 source: inacity-d1
 source_id: taiyou-netsu-a9cf6e29
-source_updated: null
+source_updated: '2026-07-23'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: cf529b62f8e20dd22d3adc0e11841193b30d7def277b50ebec2c22dd52fe6ebd

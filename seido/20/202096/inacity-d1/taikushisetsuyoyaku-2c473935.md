@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/shisetsu/suportshisetsu/taikushisetsuyoyaku.html
 source: inacity-d1
 source_id: taikushisetsuyoyaku-2c473935
-source_updated: null
+source_updated: '2019-04-01'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 7b434fde87b36553a29966a5ac449a217f5f04f886f912490aabc5bf8267e5d5

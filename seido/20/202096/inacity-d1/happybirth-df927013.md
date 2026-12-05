@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kosodate_kyoiku/ninshin_shussan/happybirth.html
 source: inacity-d1
 source_id: happybirth-df927013
-source_updated: null
+source_updated: '2026-03-24'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: b0e4782a6e5ef294ac4ba7fec180e53f44bb8ccb28467733c44e97d1609d183b

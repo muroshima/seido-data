@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/iju/kekkon/kekkonnsihnnseikatu2.html
 source: inacity-d1
 source_id: kekkonnsihnnseikatu2-219c888e
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 759d5b5427c53906507db419d5bffd100150089e5b58c52b11350dcfdf2db8b8

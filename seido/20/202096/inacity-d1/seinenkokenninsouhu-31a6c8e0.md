@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hoken_nenkin/kokuminkenkohoken/seinenkokenninsouhu.html
 source: inacity-d1
 source_id: seinenkokenninsouhu-31a6c8e0
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 28d0f633846d062ed203bd8d6cebe5f1cb959f4b9874503161b461fcfcb506dd

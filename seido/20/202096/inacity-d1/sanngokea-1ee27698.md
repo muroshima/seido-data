@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kosodate_kyoiku/ikujishien/sanngokea.html
 source: inacity-d1
 source_id: sanngokea-1ee27698
-source_updated: null
+source_updated: '2026-04-03'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 1c1d9422a36b4b28173a2fa5b21709a219c83380aeb6bfa4c10dfe2803d1ed74

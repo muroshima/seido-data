@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/hitorioyakatei/youikuhimennkai.html
 source: inacity-d1
 source_id: youikuhimennkai-20ac6801
-source_updated: null
+source_updated: '2025-11-28'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 7b6c6e84315e018c7e915d52b6a9ff81c5ffd9f9388965498d1d156a20ad6714

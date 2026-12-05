@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/hitorioyakatei/kyoudousinnken.html
 source: inacity-d1
 source_id: kyoudousinnken-ac5e9649
-source_updated: null
+source_updated: '2026-10-27'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 570ecfa7b1d2003777191fb484321245a1b56b5bddf533a720ac473c4b56ec26

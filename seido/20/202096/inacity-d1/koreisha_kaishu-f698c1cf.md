@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/hojo_koreisha/koreisha_hojo_enjo/koreisha_kaishu.html
 source: inacity-d1
 source_id: koreisha_kaishu-f698c1cf
-source_updated: null
+source_updated: '2021-01-28'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: def0234d900f3e7460ecd4b0081173f4bf7d3b92928275579f4724a13338a833

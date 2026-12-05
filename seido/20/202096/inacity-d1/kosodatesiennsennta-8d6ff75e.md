@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/shisetsu/kosodateshiensenter/kosodatesiennsennta.html
 source: inacity-d1
 source_id: kosodatesiennsennta-8d6ff75e
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 33e2f0069a025d594fb7a47e294682911850a9dc2d416970d7fb349f80981e40

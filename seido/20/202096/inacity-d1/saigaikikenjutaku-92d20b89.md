@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/kentikubutunotaisin/saigaikikenjutaku.html
 source: inacity-d1
 source_id: saigaikikenjutaku-92d20b89
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: e40fc88ca12eb1d3686dd0deaaec04c3c62cfaa0bd2e4e9dda6c1d4387f39867

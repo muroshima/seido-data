@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/hojo_koreisha/kaigo_hojo_enjo/kaigo_hiyokeigen.html
 source: inacity-d1
 source_id: kaigo_hiyokeigen-407065c8
-source_updated: null
+source_updated: '2026-08-19'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 6c35a37a7d30b67feef34221f85ce06c166c4d0d14abd61cd6ec8c25ccc305c5

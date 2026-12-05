@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/sodan/sodan_koreisha/seinenkokenseido.html
 source: inacity-d1
 source_id: seinenkokenseido-aa1c7e6d
-source_updated: null
+source_updated: '2022-01-05'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: a29e55a89d448936032cf9fcf78fed8cabe94dcb8ba1e480baef212471863800

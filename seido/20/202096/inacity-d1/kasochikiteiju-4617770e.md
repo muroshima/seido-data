@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/hojo_sonota/kasochikiteiju.html
 source: inacity-d1
 source_id: kasochikiteiju-4617770e
-source_updated: null
+source_updated: '2026-11-17'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: c6d39ba3fe45f5d93901263dd505cb6ff9e3f0bad1d5a4edd4f326e09decb5c8

@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/hojo_jido/jidofuyoteate/jidofuyo_shinsei.html
 source: inacity-d1
 source_id: jidofuyo_shinsei-acbd4a9a
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 0528d45c73671bc5fbf17495668c860c332da332efc2abbdd498b1b0aaa5480e

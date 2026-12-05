@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/chiku_chiiki/hojoseido_gaiyo.html
 source: inacity-d1
 source_id: hojoseido_gaiyo-90e5fda3
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 17612274231cfff388c5174338c1f79020b8b411d3b641cc102fc8f2d2812aa3

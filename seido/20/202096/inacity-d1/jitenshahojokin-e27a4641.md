@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/hojo_sonota/jitenshahojokin.html
 source: inacity-d1
 source_id: jitenshahojokin-e27a4641
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 3b8bd7690544a88458957f8cd8e2a3493d9e2d8fd9dcd2e81fa2587098ac4623

@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kosodate_kyoiku/ikujishien/passport.html
 source: inacity-d1
 source_id: passport-7e34e595
-source_updated: null
+source_updated: '2025-07-01'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 85bb06f49f473f385afe3b19c0af04a167da8844f40e47d4df0edc38f919f4b0

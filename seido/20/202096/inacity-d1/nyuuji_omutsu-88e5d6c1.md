@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/iryo_kenko_fukushi/iryo_kenko/nyuyojikenshin/nyuuji_omutsu.html
 source: inacity-d1
 source_id: nyuuji_omutsu-88e5d6c1
-source_updated: null
+source_updated: '2022-06-02'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: e2d2b0fd20422d75b1acbdb1823e34d27f716a53934b5e79b24b2d4ec0d4fc86

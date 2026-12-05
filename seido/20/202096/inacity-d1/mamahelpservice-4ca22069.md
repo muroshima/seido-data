@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kosodate_kyoiku/ninshin_shussan/mamahelpservice.html
 source: inacity-d1
 source_id: mamahelpservice-4ca22069
-source_updated: null
+source_updated: '2021-04-01'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 8a36bd6bad8305c430731838b9dd24a706074ccb8d0736b4451906f6e339c8af

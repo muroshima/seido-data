@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/iryo_kenko_fukushi/iryo_kenko/nyuyojikenshin/chokaku.html
 source: inacity-d1
 source_id: chokaku-882918a8
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 6d935d9199e0bfd1dd3d513a7c32e983126a7c5b77e6444467590fc8d8f428b0

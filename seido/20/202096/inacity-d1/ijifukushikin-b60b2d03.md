@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/hojo_jido/ijifukushikin.html
 source: inacity-d1
 source_id: ijifukushikin-b60b2d03
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 8c5dbd7ae58555f999a713e1f907ba05ad88de376b9b84f4b8256891755930d3

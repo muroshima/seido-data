@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kosodate_kyoiku/kosodate_news/daigakujukennryouhoj.html
 source: inacity-d1
 source_id: daigakujukennryouhoj-048e582d
-source_updated: null
+source_updated: '2025-07-23'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 4b405f8b4098cbc341a81f5004c90fb649904e93416badc6648c38e80bc882f0

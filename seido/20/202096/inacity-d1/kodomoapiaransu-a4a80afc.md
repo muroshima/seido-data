@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/iryo_kenko_fukushi/josei/kodomoapiaransu.html
 source: inacity-d1
 source_id: kodomoapiaransu-a4a80afc
-source_updated: null
+source_updated: '2026-09-02'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: b950ae3eb53113dc5abf3c36249322ffe54d201cfdd522a593123bb9f4e4ecf2

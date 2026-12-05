@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/iju/kurasu/174inakagurasi.html
 source: inacity-d1
 source_id: 174inakagurasi-852bc14d
-source_updated: null
+source_updated: '2024-10-23'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 5ebe7b17332fa5bf7a332abd047d0d9b31dfdf5297d8a083d9b9d31c761f8e4e

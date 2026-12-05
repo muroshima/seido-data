@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/hojo_jido/jidofuyoteate/tokubetsujidofuyo.html
 source: inacity-d1
 source_id: tokubetsujidofuyo-fff7d08a
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: af55d4eb72d92b456a73ec062752a434ba33886b925d953e9f241f9010a0afc7

@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/hojo_jido/syuugakuenjyonyuugak.html
 source: inacity-d1
 source_id: syuugakuenjyonyuugak-3eeff076
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: f89ed26fa0ca032f4de0a0629cc09b674a06d28f5d0ed863264a024470c6ecd7

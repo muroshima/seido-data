@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/hitorioyakatei/noryokukaihatsu.html
 source: inacity-d1
 source_id: noryokukaihatsu-301485cf
-source_updated: null
+source_updated: '2026-06-01'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: afeb75c576265c523dc83b12fbe83315aecfd43170f02d1df0f6051e7960170c

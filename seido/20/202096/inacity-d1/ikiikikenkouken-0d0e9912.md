@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/hojo_koreisha/koreisha_hojo_enjo/ikiikikenkouken.html
 source: inacity-d1
 source_id: ikiikikenkouken-0d0e9912
-source_updated: null
+source_updated: '2026-10-13'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: fa02c7f388da897646fcaaddc3f2b2686ed936b73cd60ed3fa39c47733929a30

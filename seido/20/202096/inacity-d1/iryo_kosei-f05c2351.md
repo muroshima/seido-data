@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/iryo_kenko_fukushi/shogaishafukushi/iryo/iryo_kosei.html
 source: inacity-d1
 source_id: iryo_kosei-f05c2351
-source_updated: null
+source_updated: '2022-02-14'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: c971febddef4ca1c99ee2285f0e7e64f499c153ea109588170002b889a2753d8

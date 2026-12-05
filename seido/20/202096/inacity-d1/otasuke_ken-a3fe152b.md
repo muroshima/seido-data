@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/hojo_koreisha/koreisha_hojo_enjo/otasuke_ken.html
 source: inacity-d1
 source_id: otasuke_ken-a3fe152b
-source_updated: null
+source_updated: '2025-12-05'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 096e1761679af5841e5aca51b39e032e6721839c273f03cef33c8e2e5f423867

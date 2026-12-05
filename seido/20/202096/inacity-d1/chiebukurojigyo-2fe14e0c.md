@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/hojo_koreisha/koreisha_hojo_enjo/chiebukurojigyo.html
 source: inacity-d1
 source_id: chiebukurojigyo-2fe14e0c
-source_updated: null
+source_updated: '2025-12-09'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 5d27f423db31c50e0bd2420dd64f2310a5b956a09f10bd3f56cc0d15719cb6b1

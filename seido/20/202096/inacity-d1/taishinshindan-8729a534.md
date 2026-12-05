@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/kentikubutunotaisin/taishinshindan.html
 source: inacity-d1
 source_id: taishinshindan-8729a534
-source_updated: null
+source_updated: '2023-05-02'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 4356a5123c6382ffd7a1a417b9c0f9e85350ca6a274dea228443b748faeefd93

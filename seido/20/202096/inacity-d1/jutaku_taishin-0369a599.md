@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/kentikubutunotaisin/jutaku_taishin.html
 source: inacity-d1
 source_id: jutaku_taishin-0369a599
-source_updated: null
+source_updated: '2022-04-01'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: c88c6d469734d17b519954b98c78e9b466f2aa48a755368fc29b15804f9f1b76

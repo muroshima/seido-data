@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/sangyo_noringyo/noringyo/nogyo/hojokin-kouhukin/kosakuhokichisaisei.html
 source: inacity-d1
 source_id: kosakuhokichisaisei-1537023d
-source_updated: null
+source_updated: '2022-06-30'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 1cd691925792d63a69a87b8533174418b6e66ceef3b48ecabe643e86f20a050c

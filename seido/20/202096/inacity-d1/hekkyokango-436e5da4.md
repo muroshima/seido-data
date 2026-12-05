@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/onlineservice/shinsesho_download/kosodate_kyoiku/hekkyokango.html
 source: inacity-d1
 source_id: hekkyokango-436e5da4
-source_updated: null
+source_updated: '2025-05-15'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 635e117c8a2cfb92549a8722ca1c93f0f50bcec936d482e65ae9ec03680fa860

@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/onlineservice/shinsesho_download/kosodate_kyoiku/shinkininte.html
 source: inacity-d1
 source_id: shinkininte-eeb058bf
-source_updated: null
+source_updated: '2025-05-15'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: cdfb57952e8f8200b0661c2a99b071122f83d91c0c81a05e46f1bc7220b7707b

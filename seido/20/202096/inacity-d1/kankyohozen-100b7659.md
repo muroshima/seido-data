@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/sangyo_noringyo/noringyo/nogyo/hojokin-kouhukin/kankyohozen.html
 source: inacity-d1
 source_id: kankyohozen-100b7659
-source_updated: null
+source_updated: '2025-05-29'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 9ce23223b79baac226f549b60b0d4c7dd0bdfef88f95e395e7f69f9f415f0d24

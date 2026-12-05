@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/hojo_jido/jidoteate/jidoteate.html
 source: inacity-d1
 source_id: jidoteate-7b288095
-source_updated: null
+source_updated: '2025-05-16'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 13bae0d24eb8b490f9171fe1e1ac33ba72c0175b6e799dd5bcd711f07a0e4776

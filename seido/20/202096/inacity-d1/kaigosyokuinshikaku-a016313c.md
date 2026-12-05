@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/iryo_kenko_fukushi/josei_koreisha/kaigohoken_jigyosha/kaigosyokuinshikaku.html
 source: inacity-d1
 source_id: kaigosyokuinshikaku-a016313c
-source_updated: null
+source_updated: '2026-01-15'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 0981d3f597ef9f902b9279c2f28ac5ef317c4361d377a92aa3a7316180c23549

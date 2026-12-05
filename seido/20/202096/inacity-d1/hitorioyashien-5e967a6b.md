@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/hitorioyakatei/hitorioyashien.html
 source: inacity-d1
 source_id: hitorioyashien-5e967a6b
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 6904db39457842d0db2d3fb87a2e3b5a6c7c1aa7ae8347568b2b7a3767fa114a

@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/sangyo_noringyo/noringyo/ringyo/mokushitsubaiomasu/pelletstove.html
 source: inacity-d1
 source_id: pelletstove-952d521d
-source_updated: null
+source_updated: '2026-05-27'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 797d3b76ca4bd0dce0cf03c568124c36d5ed1c64aa777825b8006a43ab7ae0fa

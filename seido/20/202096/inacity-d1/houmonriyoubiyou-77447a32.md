@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/hojo_koreisha/kaigo_hojo_enjo/houmonriyoubiyou.html
 source: inacity-d1
 source_id: houmonriyoubiyou-77447a32
-source_updated: null
+source_updated: '2024-05-23'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: b32120189b93fa7ea8e69a2e3997cc2d85dbe98f28835e9f987d0414d0c5b804

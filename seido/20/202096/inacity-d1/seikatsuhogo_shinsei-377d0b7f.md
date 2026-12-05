@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/hojo_seikatuhogo/seikatsuhogo_shinsei.html
 source: inacity-d1
 source_id: seikatsuhogo_shinsei-377d0b7f
-source_updated: null
+source_updated: '2026-11-02'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: b7b4f90e3cad449e4aea983c22c09bead5f3e086787931314f833331f968fc58

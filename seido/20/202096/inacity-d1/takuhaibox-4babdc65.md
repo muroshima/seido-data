@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/kankyo_keikan/chikyuuondanka/takuhaibox.html
 source: inacity-d1
 source_id: takuhaibox-4babdc65
-source_updated: null
+source_updated: '2026-11-26'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: eb325c2733594ee4eebd20273a999a52189ed4ab2c104a5dec998256235ff413

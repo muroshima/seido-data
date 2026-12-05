@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/iryo_kenko_fukushi/josei_koreisha/kaigohoken_jigyosha/grouphomejosei.html
 source: inacity-d1
 source_id: grouphomejosei-ba7ef1e3
-source_updated: null
+source_updated: '2019-09-01'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 86179c9814fc1c014a56bef37ea8d86ae4b01dd237285b34a7355143c48954ed

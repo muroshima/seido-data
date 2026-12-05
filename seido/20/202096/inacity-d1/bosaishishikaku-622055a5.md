@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/bohan_bosai_kinkyu/bousai/manabu/bosaishishikaku.html
 source: inacity-d1
 source_id: bosaishishikaku-622055a5
-source_updated: null
+source_updated: '2026-06-03'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 9af0bf1ed704195dcccf253cc1285bac83b73f92ae521e99b976c790dd5cea25

@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/kentikubutunotaisin/usuichoryujyosei.html
 source: inacity-d1
 source_id: usuichoryujyosei-8240cb36
-source_updated: null
+source_updated: '2026-04-03'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 780425fcb10017cc577ec3aa40fe07118ec443b65c3545a73d7e0da102cb8dff

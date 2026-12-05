@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/hojo_jido/shugakuenjoseido.html
 source: inacity-d1
 source_id: shugakuenjoseido-130daf1e
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 5f42cc0c13172061442a587414e111313493d8cc2621851ce5060b11dd7898ea

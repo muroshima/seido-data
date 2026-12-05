@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/iryo_kenko_fukushi/iryo_kenko/fukushiiryo/fukushiiryo_keisan.html
 source: inacity-d1
 source_id: fukushiiryo_keisan-aa9725bd
-source_updated: null
+source_updated: '2022-08-01'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 1f2f78b37ca6a4e469170c42bcc3c894219896710b1e8a6924154ea360e54981

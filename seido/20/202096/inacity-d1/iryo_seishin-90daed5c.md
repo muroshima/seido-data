@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/iryo_kenko_fukushi/shogaishafukushi/iryo/iryo_seishin.html
 source: inacity-d1
 source_id: iryo_seishin-90daed5c
-source_updated: null
+source_updated: '2026-03-18'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 9a2a7a86e9faa9f549259b7328c9b9f07f2f0c1eeb04c74dbb87108cf45ae26a

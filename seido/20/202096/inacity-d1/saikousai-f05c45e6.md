@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/hojo_seikatuhogo/saikousai.html
 source: inacity-d1
 source_id: saikousai-f05c45e6
-source_updated: null
+source_updated: '2026-08-24'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: fb6a0916afa0abbbd0e502a150e88f527fc459b36f6fa417c6de651a6768453f

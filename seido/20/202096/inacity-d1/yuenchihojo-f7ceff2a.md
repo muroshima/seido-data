@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/chiku_chiiki/yuenchihojo.html
 source: inacity-d1
 source_id: yuenchihojo-f7ceff2a
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 231b165373ad4394e175328c62fc04529e5ff0305686645fa225a8a4d8903a67

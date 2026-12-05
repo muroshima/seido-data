@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/iju/ijunoshien/sumai_jyosei/jyutakusyutoku/inasumairu.html
 source: inacity-d1
 source_id: inasumairu-48d6c6b4
-source_updated: null
+source_updated: '2026-08-26'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: fc70be5c52f48f79495c9e8bd799f822fc75cbadb078bfc0309129c009625a40

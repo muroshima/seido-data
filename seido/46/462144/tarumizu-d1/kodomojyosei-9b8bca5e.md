@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kosodateshien/kurashi/kosodate/shien-iryou/iryou/kodomojyosei.html
 source: tarumizu-d1
 source_id: kodomojyosei-9b8bca5e
-source_updated: null
+source_updated: '2025-01-29'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: b1244267c8bc0287eb7a559ccbbaed8b38249bf0bd99a1450fc0c28b03483302

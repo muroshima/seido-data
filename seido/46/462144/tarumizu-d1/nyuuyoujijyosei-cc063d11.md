@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kosodateshien/kurashi/kosodate/sodan/teate-jyosei/nyuuyoujijyosei.html
 source: tarumizu-d1
 source_id: nyuuyoujijyosei-cc063d11
-source_updated: null
+source_updated: '2026-05-21'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: beae0249631dd2e0b06a954f41e652259426e9668cdd16650381743b1ec15d5f

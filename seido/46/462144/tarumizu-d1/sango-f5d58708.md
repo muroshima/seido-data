@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kenko/kurashi/kosodate/kodomo/sannpu/sango.html
 source: tarumizu-d1
 source_id: sango-f5d58708
-source_updated: null
+source_updated: '2026-07-03'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 7dc71fa82cb1fcb856624ffb375c4a6059a1ef38308e58e24746d185d67068e7

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/shakaikyoiku/kokyoshisetsu/kominkangaiyo.html
 source: tarumizu-d1
 source_id: kominkangaiyo-4eed383d
-source_updated: null
+source_updated: '2026-01-29'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: b479a02780f68225110511136d65521d574f6ab834244ebe658116b1b5e23053

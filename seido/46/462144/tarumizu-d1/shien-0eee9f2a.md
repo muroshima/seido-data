@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kosodateshien/kurashi/kosodate/shien-iryou/sisetsu/shien.html
 source: tarumizu-d1
 source_id: shien-0eee9f2a
-source_updated: null
+source_updated: '2026-11-26'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: a7116d0ab01d0943c2e6d57bcd27f04d258e0425c4e910fba598778f7bd37b32

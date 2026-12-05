@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kenko/kurashi/kenko/iryo/syokaisannkajyushinjyosei.html
 source: tarumizu-d1
 source_id: syokaisannkajyushinjyosei-e9620f36
-source_updated: null
+source_updated: '2025-01-29'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: e6ffec315750335abd960889d19ef01979bb3a25ce51e2ab6ef4a57ca64941eb

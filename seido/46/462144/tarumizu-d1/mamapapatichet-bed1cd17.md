@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kenko/kurashi/kosodate/senter/mamapapatichet.html
 source: tarumizu-d1
 source_id: mamapapatichet-bed1cd17
-source_updated: null
+source_updated: '2026-06-15'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: e0354e4fb7104db68305a24d6c675222bfe098a9b0a75714abb464384e556b8d

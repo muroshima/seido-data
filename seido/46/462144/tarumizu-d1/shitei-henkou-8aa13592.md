@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/gakkokyoiku/kurashi/kosodate/kyoiku/gakkou/shitei-henkou.html
 source: tarumizu-d1
 source_id: shitei-henkou-8aa13592
-source_updated: null
+source_updated: '2026-01-29'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 308770d62ba456c8a8e635a75aa4abb434b25efd2e4ab3c394513063cc3da2fa

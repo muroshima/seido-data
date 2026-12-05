@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kosodateshien/kurashi/kosodate/kodomo/soyokaze.html
 source: tarumizu-d1
 source_id: soyokaze-6f6944c0
-source_updated: null
+source_updated: '2025-01-29'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 874e741bd7378df31dd9d6aff3de2484f6aa6e1db13275c9aeb05cb06aeac353

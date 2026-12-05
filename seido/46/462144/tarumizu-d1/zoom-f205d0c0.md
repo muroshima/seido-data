@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kenko/kurashi/kosodate/kosodate/sodan/online/zoom.html
 source: tarumizu-d1
 source_id: zoom-f205d0c0
-source_updated: null
+source_updated: '2026-08-13'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 77b34027697427e393428aa20b6dfd26d0e995686f334af905005e0502a7fd0b

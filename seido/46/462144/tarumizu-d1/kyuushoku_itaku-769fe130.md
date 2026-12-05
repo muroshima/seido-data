@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kyushoku/kurashi/kosodate/kyuusyoku/kyuushoku_itaku.html
 source: tarumizu-d1
 source_id: kyuushoku_itaku-769fe130
-source_updated: null
+source_updated: '2026-01-29'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: dbc1785a99178f3d24caf72f9d3e3f0415c837c5502046337096858bf75a4028

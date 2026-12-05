@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kosodateshien/kurashi/kosodate/kodomo/kodomodaredemo.html
 source: tarumizu-d1
 source_id: kodomodaredemo-4d696113
-source_updated: null
+source_updated: '2025-01-29'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 328a3aa60025503477a74ee34aab69c2fa4d4d7eadda7a398c7d234e1e68841a

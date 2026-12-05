@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kosodateshien/kurashi/kosodate/shien-iryou/keikaku.html
 source: tarumizu-d1
 source_id: keikaku-07edf6c4
-source_updated: null
+source_updated: '2025-01-29'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 8d5b93228b7f705525b3f268970db0311fc8abf3abc59317e29b913126aec16a

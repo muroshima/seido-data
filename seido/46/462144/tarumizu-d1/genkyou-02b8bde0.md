@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kosodateshien/kurashi/kosodate/teate-jyosei/genkyou.html
 source: tarumizu-d1
 source_id: genkyou-02b8bde0
-source_updated: null
+source_updated: '2025-01-29'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 4d13a462490de65426822b9c85ab177c83e42263a633df6255374b35e66ba2bf

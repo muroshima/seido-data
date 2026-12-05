@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kyoikushomu/kurashi/kosodate/shien/kyogikai.html
 source: tarumizu-d1
 source_id: kyogikai-fb51df2a
-source_updated: null
+source_updated: '2026-11-26'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: f4152d27c33d847fe5037e1a90953c92522450539e92b3733480a082606f5691

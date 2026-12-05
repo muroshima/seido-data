@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kosodateshien/kurashi/kosodate/iryou/hitorioya.html
 source: tarumizu-d1
 source_id: hitorioya-57c376f7
-source_updated: null
+source_updated: '2026-03-19'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 27dcd10aef542551593d83fcc40290422bc485cfa1a825e765fef87543a1bafd

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kenko/kurashi/kosodate/kosodate/iryo/sanka.html
 source: tarumizu-d1
 source_id: sanka-81a4e37c
-source_updated: null
+source_updated: '2025-01-29'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: c09a9c68d6ba6a1e6e8d2cc155146d2fe2227f4deee996ab24f30110969c7b89

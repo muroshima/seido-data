@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kyoikushomu/kurashi/kosodate/kyoiku/kaigi/annai/yoteisarerugiji.html
 source: tarumizu-d1
 source_id: yoteisarerugiji-f986a6dd
-source_updated: null
+source_updated: '2026-12-04'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 0e138f0c28b2b904de87da322731d31e095c7e2ca03b42e5a0fc85797ea2eb00

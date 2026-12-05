@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/shakaikyoiku/kurashi/kosodate/shogai/demaekouza.html
 source: tarumizu-d1
 source_id: demaekouza-4fb16719
-source_updated: null
+source_updated: '2026-01-29'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 7907639f67664b83a844424049e8d21674f3682ad80e4bcb02eae7944bbd5f6c

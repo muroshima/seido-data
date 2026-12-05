@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kenko/kurashi/kosodate/ninshin/tetsuzuki.html
 source: tarumizu-d1
 source_id: tetsuzuki-e689065a
-source_updated: null
+source_updated: '2026-08-05'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 2a2f1466034cc23902a1d3e734e5132b83724fc5be95fb3615c88114f557374a

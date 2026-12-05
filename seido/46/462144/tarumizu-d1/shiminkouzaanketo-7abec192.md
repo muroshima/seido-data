@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/shakaikyoiku/kurashi/kosodate/shogai/shiminkouzaanketo.html
 source: tarumizu-d1
 source_id: shiminkouzaanketo-7abec192
-source_updated: null
+source_updated: '2026-01-29'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 0ad21032907455e1bbcebf1b0c84c7d9363534ce32952359a7081b32c7a85a43

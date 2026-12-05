@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/gakkokyoiku/kurashi/kosodate/kyoiku/giga/kenpatsu.html
 source: tarumizu-d1
 source_id: kenpatsu-ca416b56
-source_updated: null
+source_updated: '2026-11-12'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 985a2d2bd3a50bb962396a2bb8fc9236f9ff7defc6321422b4be10695309a73a

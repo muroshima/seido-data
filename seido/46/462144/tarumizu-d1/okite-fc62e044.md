@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/shakaikyoiku/kurashi/kosodate/shizengakko/okite.html
 source: tarumizu-d1
 source_id: okite-fc62e044
-source_updated: null
+source_updated: '2026-01-29'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: c5c6f9ec87d4cdb967192467c89ba807f8d3e69cd8ea68666821331333b23d78

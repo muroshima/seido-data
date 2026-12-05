@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kenko/kurashi/kosodate/ninshin/boshisoudan.html
 source: tarumizu-d1
 source_id: boshisoudan-202aa233
-source_updated: null
+source_updated: '2025-01-29'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: a9ba2a9362df30503655811426838a89c0203576d275155392e9a155fdafdd23

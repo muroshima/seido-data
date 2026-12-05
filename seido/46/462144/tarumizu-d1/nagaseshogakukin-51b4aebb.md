@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kyoikushomu/kurashi/kosodate/shien/nagaseshogakukin.html
 source: tarumizu-d1
 source_id: nagaseshogakukin-51b4aebb
-source_updated: null
+source_updated: '2026-11-26'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 927f543c416c535afd6903a6946528d9218a7a4b92906f133d4bddb8ff40c6bd

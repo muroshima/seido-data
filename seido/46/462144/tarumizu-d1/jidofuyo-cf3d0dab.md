@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kosodateshien/kurashi/kosodate/teate-jyosei/jidofuyo.html
 source: tarumizu-d1
 source_id: jidofuyo-cf3d0dab
-source_updated: null
+source_updated: '2026-06-22'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 41e85c8a00adb713348b659c17b84aa1bc01d8426df264b8e710e24bd27040a8

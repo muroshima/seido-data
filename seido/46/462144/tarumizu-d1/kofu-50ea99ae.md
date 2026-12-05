@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kenko/kurashi/kosodate/ninshin/kofu.html
 source: tarumizu-d1
 source_id: kofu-50ea99ae
-source_updated: null
+source_updated: '2026-08-05'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 7078c7889bf4b9c48b099569931dc078505da196fb92b512f3e62324cec3b76e

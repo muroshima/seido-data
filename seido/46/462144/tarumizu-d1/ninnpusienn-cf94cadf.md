@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kenko/kurashi/kosodate/kodomo/ninshin_kosodate/ninnpusienn.html
 source: tarumizu-d1
 source_id: ninnpusienn-cf94cadf
-source_updated: null
+source_updated: '2025-01-29'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: a77f0d06227833dfcbe7cd2df855328ada88468602192f4f233bfa8cdb254853

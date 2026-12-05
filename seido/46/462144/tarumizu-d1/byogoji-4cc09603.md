@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kosodateshien/kurashi/kosodate/shien-iryou/byogoji.html
 source: tarumizu-d1
 source_id: byogoji-4cc09603
-source_updated: null
+source_updated: '2025-01-29'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: cf65d4b09f698481d1aa0c43aeb41673596e6ad8b406d39da5d37518fe815d07

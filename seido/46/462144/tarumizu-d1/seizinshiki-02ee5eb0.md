@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/shakaikyoiku/kurashi/kosodate/kyoiku/seizinshiki.html
 source: tarumizu-d1
 source_id: seizinshiki-02ee5eb0
-source_updated: null
+source_updated: '2026-09-28'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 5c87b00e646793e071d8a4128cebd696b61090d9757e62e02c252d9e388b0fee

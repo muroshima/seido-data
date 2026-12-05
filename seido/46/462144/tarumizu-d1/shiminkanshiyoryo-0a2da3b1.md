@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/shakaikyoiku/kokyoshisetsu/shiminkanshiyoryo.html
 source: tarumizu-d1
 source_id: shiminkanshiyoryo-0a2da3b1
-source_updated: null
+source_updated: '2026-01-29'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 9ed89085bd9081a93dc3ba7e9aa651590491b17ee0718f0557ad9eb48b45691b

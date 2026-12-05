@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/shakaikyoiku/kurashi/kosodate/shizengakko/shusai.html
 source: tarumizu-d1
 source_id: shusai-ac0f6022
-source_updated: null
+source_updated: '2026-01-29'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: cf270eb866fff02ec0dcb2dc8af92895d7c026e72234e81878f081892f06e0bc

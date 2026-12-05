@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/gakkokyoiku/kurashi/kosodate/kyoiku/bukatudousidouin.html
 source: tarumizu-d1
 source_id: bukatudousidouin-35767093
-source_updated: null
+source_updated: '2026-04-13'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 11f0c29e28d608035eef647660d29e165f4cc274b14f7bb5ae1bada70ab14a34

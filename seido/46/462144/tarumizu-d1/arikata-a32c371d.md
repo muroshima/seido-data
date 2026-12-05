@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kyoikushomu/kurashi/kosodate/kyoiku/kaigi/arikata.html
 source: tarumizu-d1
 source_id: arikata-a32c371d
-source_updated: null
+source_updated: '2026-03-23'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 5a6857d94695aaa91718e5aa98cc224c8f57ba37ab59264ab9700819dbb70592

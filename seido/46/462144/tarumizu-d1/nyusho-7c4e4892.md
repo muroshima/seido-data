@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kosodateshien/kurashi/kosodate/kodomo/hoikuen/nyusho.html
 source: tarumizu-d1
 source_id: nyusho-7c4e4892
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 30db1c646837502469ef75852d213a65d7cd94fd087b7a88f5c4f6e8170a6723

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kosodateshien/kurashi/kosodate/kodomo/hoikuen/syoukai.html
 source: tarumizu-d1
 source_id: syoukai-aa167406
-source_updated: null
+source_updated: '2025-01-29'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 193016406601940175e925097a5c2fb286f7c96e0f919bc3aba0f2a22bdc594d

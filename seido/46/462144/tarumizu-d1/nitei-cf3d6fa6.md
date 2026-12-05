@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kenko/kurashi/kosodate/kodomo/nyuyoji/nitei.html
 source: tarumizu-d1
 source_id: nitei-cf3d6fa6
-source_updated: null
+source_updated: '2026-03-30'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: e8b3a1431edf3f7821284432f641b752f63b060b45f19bef08baca9e04b3066e

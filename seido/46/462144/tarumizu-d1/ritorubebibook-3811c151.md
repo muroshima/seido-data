@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kenko/kurashi/kenko/iryo/ritorubebibook.html
 source: tarumizu-d1
 source_id: ritorubebibook-3811c151
-source_updated: null
+source_updated: '2025-01-29'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 8f8a8c0591537472aac7b168512ff84194cd73a526979295ca1488d8ea974dd3

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kosodateshien/kurashi/kosodate/kodomo/hoikuen/musyoukasisetu.html
 source: tarumizu-d1
 source_id: musyoukasisetu-e07f54fb
-source_updated: null
+source_updated: '2025-01-29'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 9ad4babe2c2910a67eb831184c1a1275237fbaf49b20f1f047984ce3718caf3c

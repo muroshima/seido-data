@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kosodateshien/kurashi/kosodate/kodomo/jidoukurabusieninkensyu.html
 source: tarumizu-d1
 source_id: jidoukurabusieninkensyu-b5594857
-source_updated: null
+source_updated: '2026-07-15'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 0b331a438a226d431546794f6de1ea7a5f34ee516dc6f1ea5e011ffa070cf2ef

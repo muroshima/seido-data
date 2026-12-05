@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kenko/kurashi/kosodate/kodomo/sannpu/sannpu.html
 source: tarumizu-d1
 source_id: sannpu-ae0a1208
-source_updated: null
+source_updated: '2025-01-29'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: c6b8b5b0de7fa486aad0499b85700841ff6edec25a43b543d0f1b3e0fd1f1c31

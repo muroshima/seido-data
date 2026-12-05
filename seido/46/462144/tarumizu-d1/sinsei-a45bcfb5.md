@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kyoikushomu/kurashi/kosodate/kyoiku/sesaku/sinsei.html
 source: tarumizu-d1
 source_id: sinsei-a45bcfb5
-source_updated: null
+source_updated: '2024-09-26'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 224d56db237269edc943d059946dc7df6c9217691ec6cf8cf8c9147a8e0e4b45

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/gakkokyoiku/kurashi/kosodate/kyoiku/giga/oshirase.html
 source: tarumizu-d1
 source_id: oshirase-1937dc8e
-source_updated: null
+source_updated: '2026-10-27'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: bc40595e5314be6a57eb72f2a45ce3b4dc98aad7bcbce54d2b0ae809288f4c20

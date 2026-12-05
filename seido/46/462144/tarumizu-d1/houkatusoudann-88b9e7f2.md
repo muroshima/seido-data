@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kenko/kurashi/kosodate/senter/houkatusoudann.html
 source: tarumizu-d1
 source_id: houkatusoudann-88b9e7f2
-source_updated: null
+source_updated: '2025-01-29'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 002d1d4239f11780dced7ce5e3929d458e1d2561e15a69e4140e8ee084b63168

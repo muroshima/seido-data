@@ -6,7 +6,7 @@ support: null
 url: https://www.kitagawamura.jp/life/dtl.php?hdnKey=547
 source: kitagawamura-d2
 source_id: dtl-c537cb7f
-source_updated: null
+source_updated: '2021-06-23'
 license: 不明
 attribution: 北川村「北川村 乳幼児医療費の助成」を加工して作成
 content_sha256: 1fa1caf6eccc63fe3e64a6e2e8b3726a078900aa73e2460f6c5feaa119ab878c

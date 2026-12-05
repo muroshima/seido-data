@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/jigyosha/shienyushi/yuushiseido/koshigaya_contents_20151007.html
 source: koshigaya-jigyosha-yushi
 source_id: koshigaya_contents_20151007-d5890d3f
-source_updated: null
+source_updated: '2015-10-07'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 融資制度のご案内」を加工して作成
 content_sha256: e1eecdc01f1fabccc8c23f29214aaa8b11228e45580686a32a07ee0c352ec357

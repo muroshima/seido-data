@@ -6,7 +6,7 @@ support: null
 url: https://www.city.uozu.toyama.jp/guide/svGuideDtl.aspx?servno=544&cdkb=ctg&cd=2704&topkb=H
 source: uozu-d3
 source_id: svGuideDtl-4b49e0ed
-source_updated: null
+source_updated: '2021-12-27'
 license: 不明
 attribution: 魚津市「魚津市 家族介護手当」を加工して作成
 content_sha256: 63c345baa5efc45f0931abc3801e2662445598228dd1961c2a5a7ddc80bc2765

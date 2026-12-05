@@ -6,7 +6,7 @@ support: null
 url: https://www.city.odawara.kanagawa.jp/field/edu-ch/kosodate/support/single-parent/lendingsystem.html
 source: odawara-kosodate-teate
 source_id: lendingsystem-8fa9cde0
-source_updated: null
+source_updated: '2026-06-26'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 届出・手当・給付金」を加工して作成
 content_sha256: 00c3781eea5fa9818364504426f05f54a510732994935400323308b2fc463286

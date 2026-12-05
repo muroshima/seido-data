@@ -6,7 +6,7 @@ support: null
 url: https://www.city.zentsuji.kagawa.jp/site/kosodatehotcom/hitorioya.html
 source: zentsuji-d1
 source_id: hitorioya-6831cb9a
-source_updated: null
+source_updated: '2026-09-28'
 license: 不明
 attribution: 善通寺市「善通寺市 医療費助成」を加工して作成
 content_sha256: 195b006aceae4cf4409646f027dfa83c5e6cd0fbea1f620443f20320f524441d

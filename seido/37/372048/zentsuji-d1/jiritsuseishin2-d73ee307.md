@@ -6,7 +6,7 @@ support: null
 url: https://www.city.zentsuji.kagawa.jp/soshiki/15/jiritsuseishin2.html
 source: zentsuji-d1
 source_id: jiritsuseishin2-d73ee307
-source_updated: null
+source_updated: '2025-07-01'
 license: 不明
 attribution: 善通寺市「善通寺市 医療費助成」を加工して作成
 content_sha256: ae100c8dba243d48356fa1f662935dafa5d447dd7b2babefc83e0f050020becc

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.zentsuji.kagawa.jp/site/kosodatehotcom/iryousien.html
 source: zentsuji-d1
 source_id: iryousien-d68bb681
-source_updated: null
+source_updated: '2026-09-28'
 license: 不明
 attribution: 善通寺市「善通寺市 医療費助成」を加工して作成
 content_sha256: e1d8bc3880e3c1c64ead57f002e4b7913006bb8fd45f2b20382f95f16cdb489e

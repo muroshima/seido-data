@@ -6,7 +6,7 @@ support: null
 url: https://www.town.fujimi.lg.jp/page/ke03jyoukasou-hojyoo.html
 source: fujimi-20-d3
 source_id: ke03jyoukasou-hojyoo-53392a5b
-source_updated: null
+source_updated: '2026-07-08'
 license: 不明
 attribution: 富士見町「富士見町 補助金」を加工して作成
 content_sha256: e4012d9001afad7c21559d6a51caef5a75a58fb076814470dee3bfd2099639a8

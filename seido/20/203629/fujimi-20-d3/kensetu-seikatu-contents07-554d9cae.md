@@ -6,7 +6,7 @@ support: null
 url: https://www.town.fujimi.lg.jp/page/kensetu-seikatu-contents07.html
 source: fujimi-20-d3
 source_id: kensetu-seikatu-contents07-554d9cae
-source_updated: null
+source_updated: '2023-04-01'
 license: 不明
 attribution: 富士見町「富士見町 補助金」を加工して作成
 content_sha256: 0336dfe3392e7d283224dab854835bedcd090c59767179dbe84e81455a4d0c5d

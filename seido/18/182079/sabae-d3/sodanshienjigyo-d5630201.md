@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/shogaishafukushi/kakushukyufu/sodanshienjigyo.html
 source: sabae-d3
 source_id: sodanshienjigyo-d5630201
-source_updated: null
+source_updated: '2020-10-26'
 license: 不明
 attribution: 鯖江市「鯖江市 各種給付」を加工して作成
 content_sha256: e085e5da37769be21e4e48278d31977f11456cbbe31f1ef764c20567bcbd9c16

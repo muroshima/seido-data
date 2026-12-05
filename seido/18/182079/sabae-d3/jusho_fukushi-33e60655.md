@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/shogaishafukushi/kakushukyufu/jusho_fukushi.html
 source: sabae-d3
 source_id: jusho_fukushi-33e60655
-source_updated: null
+source_updated: '2022-02-21'
 license: 不明
 attribution: 鯖江市「鯖江市 各種給付」を加工して作成
 content_sha256: 386e93e3c794780ce58c0c4f4813864c1e5bd9054378d5a996088222e5df306b

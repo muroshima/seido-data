@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/shogaishafukushi/kakushukyufu/shogaishateate.html
 source: sabae-d3
 source_id: shogaishateate-7a5fa2d1
-source_updated: null
+source_updated: '2023-04-01'
 license: 不明
 attribution: 鯖江市「鯖江市 各種給付」を加工して作成
 content_sha256: 4a29cf771022f1bf60a9da803979d4296b2178b0be1946371fa418a07c635277

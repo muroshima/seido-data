@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/shogaishafukushi/kakushukyufu/shogaiji.html
 source: sabae-d3
 source_id: shogaiji-f882f03a
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 鯖江市「鯖江市 各種給付」を加工して作成
 content_sha256: 49f0cc9b0b012aac748103dacf5e12505b5c783019a53bebc04f53d2528669c8

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.amagasaki.hyogo.jp/kurashi/syogaisya/teate_sien/042_i_support.html
 source: amagasaki-shogai-teate
 source_id: 042_i_support-df710c34
-source_updated: null
+source_updated: '2018-02-23'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 尼崎市「尼崎市 障害者 各種手当・その他経済的支援」を加工して作成
 content_sha256: ff476854a7e52a1ac7455437b4f1c36a97662b1dcb0bb6466dc3ec8ef6cfc0fb

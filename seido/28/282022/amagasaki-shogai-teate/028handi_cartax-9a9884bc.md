@@ -6,7 +6,7 @@ support: null
 url: https://www.city.amagasaki.hyogo.jp/kurashi/syogaisya/teate_sien/028handi_cartax.html
 source: amagasaki-shogai-teate
 source_id: 028handi_cartax-9a9884bc
-source_updated: null
+source_updated: '2018-02-23'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 尼崎市「尼崎市 障害者 各種手当・その他経済的支援」を加工して作成
 content_sha256: 53460c53ebb6345818de4c7aad3745ce2965dc7671cf35876f19d9a739883250

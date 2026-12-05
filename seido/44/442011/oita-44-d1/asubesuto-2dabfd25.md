@@ -6,7 +6,7 @@ support: null
 url: https://www.city.oita.oita.jp/o168/machizukuri/kankyo/asubesuto.html
 source: oita-44-d1
 source_id: asubesuto-2dabfd25
-source_updated: null
+source_updated: '2026-10-06'
 license: 不明
 attribution: 大分市「大分市 手当・助成」を加工して作成
 content_sha256: c601e49f5e5455bab8dce8b6d05de19f07dd4f61410e11d9c9d1f77f4037343d

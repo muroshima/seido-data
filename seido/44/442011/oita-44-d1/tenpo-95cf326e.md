@@ -6,7 +6,7 @@ support: null
 url: https://www.city.oita.oita.jp/o168/kurashi/anshinanzen/tenpo.html
 source: oita-44-d1
 source_id: tenpo-95cf326e
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 大分市「大分市 手当・助成」を加工して作成
 content_sha256: 2cdb0c1df871312dc0958a2706382b4a44bd61ddb0a3ad1204c7eccbbe3c86f6

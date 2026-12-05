@@ -6,7 +6,7 @@ support: null
 url: https://www.city.oita.oita.jp/o168/kurashi/anshinanzen/mokutai.html
 source: oita-44-d1
 source_id: mokutai-2189544e
-source_updated: null
+source_updated: '2026-09-16'
 license: 不明
 attribution: 大分市「大分市 手当・助成」を加工して作成
 content_sha256: ed3695583ad6538bdbb8a160ef766e72e6682dbfba404c18881d45d281207efb

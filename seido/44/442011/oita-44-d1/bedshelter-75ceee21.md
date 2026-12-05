@@ -6,7 +6,7 @@ support: null
 url: https://www.city.oita.oita.jp/o168/kurashi/anshinanzen/bedshelter.html
 source: oita-44-d1
 source_id: bedshelter-75ceee21
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 大分市「大分市 手当・助成」を加工して作成
 content_sha256: 71d496ee304f09fb38da5aee276faeec61c945c382315f4df8270a010193fad0

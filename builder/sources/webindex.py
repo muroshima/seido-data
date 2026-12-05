@@ -52,7 +52,9 @@ def fetch(row: dict[str, str]) -> Fetched:
         return Fetched(observed=today(), units={lg_code: [record]})
     index = webpage.fetch(index_url)
     if row["format"] == SINGLE_PAGE:
-        record = to_record(lg_code, index_url, index.title or row["name"], index.text)
+        record = to_record(
+            lg_code, index_url, index.title or row["name"], index.text, index.updated
+        )
         return Fetched(observed=today(), units={lg_code: [record]})
 
     def listing(url: str) -> bool:
@@ -97,7 +99,9 @@ def fetch(row: dict[str, str]) -> Fetched:
                 continue  # 一覧からのリンク切れ。制度ページは存在しない
             raise
         records.append(
-            to_record(lg_code, url, page.title or link_text or page.doc_title, page.text)
+            to_record(
+                lg_code, url, page.title or link_text or page.doc_title, page.text, page.updated
+            )
         )
     return Fetched(observed=today(), units={lg_code: records})
 
@@ -164,7 +168,7 @@ def record_id(url: str) -> str:
     return f"{name[:40]}-{hashlib.sha1(key.encode()).hexdigest()[:8]}"
 
 
-def to_record(lg_code: str, url: str, title: str, text: str) -> Record:
+def to_record(lg_code: str, url: str, title: str, text: str, updated: str | None = None) -> Record:
     body = text.encode()
     return Record(
         lg_code=lg_code,
@@ -176,6 +180,13 @@ def to_record(lg_code: str, url: str, title: str, text: str) -> Record:
             "content_sha256": hashlib.sha256(body).hexdigest(),
             "content_length": len(text),
         },
-        seido=Seido(title=title, support=None, url=url, source_updated=None, sections={}),
+        seido=Seido(
+            title=title,
+            support=None,
+            url=url,
+            # ページの「更新日」（#221）。本文の領域を先に見て、無ければページ全体から
+            source_updated=webpage.updated_date(text) or updated,
+            sections={},
+        ),
         source_text=text,
     )

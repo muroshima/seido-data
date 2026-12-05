@@ -211,3 +211,18 @@ def test_query_pages_format_takes_query_links_as_pages(site):
     assert webindex.fetch(row).units["131016"] == []  # html では一覧とみなして辿らない
     records = webindex.fetch({**row, "format": "html-query"}).units["131016"]
     assert [r.raw["title"] for r in records] == ["児童手当"]
+
+
+def test_source_updated_comes_from_the_page(site):
+    """制度ページの更新日を source_updated に入れる。本文に無ければページ全体から読む。"""
+    a, b = f"{SITE}/kosodate/teate/a.html", f"{SITE}/kosodate/teate/b.html"
+    site(
+        {
+            ROW["url"]: page("子育ての手当", links=[(a, "児童手当"), (b, "医療費")]),
+            a: page("児童手当", text="児童手当の本文\n更新日：令和8年4月1日"),
+            b: webpage.Page(title="医療費", text="医療費の本文", updated="2025-03-01"),
+        }
+    )
+    fetched = webindex.fetch(ROW)
+    got = {r.seido.title: r.seido.source_updated for r in fetched.units["131016"]}
+    assert got == {"児童手当": "2026-04-01", "医療費": "2025-03-01"}

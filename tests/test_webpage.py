@@ -1,3 +1,5 @@
+import pytest
+
 from builder import webpage
 
 HTML = """
@@ -246,3 +248,20 @@ def test_tsumagoi_region_skips_menu_and_breadcrumb():
         "補装具費の支給",
         "補装具費の支給\n補装具の購入費を支給します。",
     )
+
+
+@pytest.mark.parametrize(
+    ("text", "expected"),
+    [
+        ("概要\n更新日令和8年4月1日水曜日\nコンテンツID022518", "2026-04-01"),
+        ("最終更新日：２０２５年３月１日", "2025-03-01"),
+        ("更新日: 2024/11/05", "2024-11-05"),
+        ("ページ番号1001 2023年10月2日更新", "2023-10-02"),
+        ("令和元年5月7日（火曜日）更新", "2019-05-07"),
+        ("令和6年2月30日更新", None),  # 存在しない日
+        ("申請は令和8年4月1日から受け付けます", None),  # 更新日ではない日付
+        ("", None),
+    ],
+)
+def test_updated_date(text, expected):
+    assert webpage.updated_date(text) == expected

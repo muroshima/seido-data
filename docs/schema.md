@@ -27,7 +27,7 @@
 | `url` | 文字列 / `null` | 制度の案内ページ。申請の前にはここで確かめる |
 | `source` | 文字列 | 取得元の `source_id`（[registry/sources.csv](../registry/sources.csv)） |
 | `source_id` | 文字列 | 取得元の中での ID。ファイル名の `<ID>` と同じ |
-| `source_updated` | 日付 / `null` | 取得元が示す更新日 |
+| `source_updated` | 日付 / `null` | 取得元が示す更新日。Web の取得元は、ページに書かれた「更新日」（本文の領域になければページ全体から）を読む（2026-12-05 から） |
 | `license` | 文字列 | 取得元の利用条件 |
 | `attribution` | 文字列 | 出典表記。再利用するときはこれを表示する |
 | `content_sha256` | 文字列 | ページの本文のハッシュ。Web の取得元だけ（45,888 件、2026-12-02） |

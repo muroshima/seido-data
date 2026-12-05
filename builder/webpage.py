@@ -14,8 +14,10 @@
 
 import io
 import re
+import unicodedata
 import urllib.parse
 from dataclasses import dataclass, field
+from datetime import date
 from html import unescape
 from html.parser import HTMLParser
 
@@ -122,6 +124,8 @@ class Page:
     # 本文に見出しもリンク文も無いとき（東吉野村の画像だけのリンク）の題名
     doc_title: str = ""
     links: list[tuple[str, str]] = field(default_factory=list)  # (絶対 URL, リンク文)
+    # ページのどこかに書かれた更新日（YYYY-MM-DD）。本文の領域の外（ページの末尾）にあることが多い
+    updated: str | None = None
 
 
 class _Collector(HTMLParser):
@@ -294,6 +298,7 @@ def parse(html: str, base_url: str) -> Page:
     return Page(
         title=title,
         doc_title=doc_title,
+        updated=updated_date(unescape(TAG.sub(" ", SCRIPT.sub(" ", html)))),
         text="\n".join(line for line in lines if line),
         links=[
             (url, text)
@@ -340,3 +345,36 @@ def resources(page_url: str, link_text: str) -> list[dict]:
         if m and link_text in text:
             found.append({"format": m.group(1).upper(), "url": url, "name": text})
     return found
+
+
+# ページに出ている更新日（「更新日：令和8年4月1日」「2025年3月1日更新」など）。#221
+TAG = re.compile(r"<[^>]+>")
+SCRIPT = re.compile(r"<(script|style)\b.*?</\1>", re.IGNORECASE | re.DOTALL)
+_ERA = {"令和": 2018, "平成": 1988}
+_YMD = r"(令和|平成)?\s*(元|\d{1,4})\s*[年/.\-]\s*(\d{1,2})\s*[月/.\-]\s*(\d{1,2})\s*日?"
+UPDATED = (
+    re.compile(r"更新(?:日|日時)?\s*[：:]?\s*" + _YMD),
+    re.compile(_YMD + r"\s*(?:[（(][^）)]{1,3}[）)])?\s*(?:最終)?更新"),
+)
+
+
+def updated_date(text: str) -> str | None:
+    """本文に書かれた更新日を YYYY-MM-DD で返す。見つからない・日付として正しくなければ None。"""
+    text = unicodedata.normalize("NFKC", text)
+    for pattern in UPDATED:
+        m = pattern.search(text)
+        if not m:
+            continue
+        era, year, month, day = m.groups()
+        y = 1 if year == "元" else int(year)
+        if era:
+            y += _ERA[era]
+        elif y < 100:
+            continue  # 和暦の元号が無い 2 桁の年は読み違えやすいので使わない
+        try:
+            found = date(y, int(month), int(day))
+        except ValueError:
+            continue
+        if 2000 <= found.year <= date.today().year + 1:
+            return found.isoformat()
+    return None

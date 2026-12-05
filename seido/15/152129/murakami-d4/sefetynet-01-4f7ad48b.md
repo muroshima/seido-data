@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murakami.lg.jp/soshiki/128/sefetynet-01.html
 source: murakami-d4
 source_id: sefetynet-01-4f7ad48b
-source_updated: null
+source_updated: '2026-07-31'
 license: 不明
 attribution: 村上市「村上市 融資・助成」を加工して作成
 content_sha256: 33d2f5ce7ddbb823472bf8765d799d5edd363ded86121308c12582f33f41e86e

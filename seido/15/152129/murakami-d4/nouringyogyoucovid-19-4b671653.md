@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murakami.lg.jp/site/korona/nouringyogyoucovid-19.html
 source: murakami-d4
 source_id: nouringyogyoucovid-19-4b671653
-source_updated: null
+source_updated: '2021-05-24'
 license: 不明
 attribution: 村上市「村上市 融資・助成」を加工して作成
 content_sha256: acaec57790df32c89f8724dedd8c1bf2a9cd49e2caf9f09f4e5898b221109c76

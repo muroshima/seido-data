@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murakami.lg.jp/soshiki/38/nouringyosyokuhinshien.html
 source: murakami-d4
 source_id: nouringyosyokuhinshien-f6eed75a
-source_updated: null
+source_updated: '2020-05-01'
 license: 不明
 attribution: 村上市「村上市 融資・助成」を加工して作成
 content_sha256: 159be79c9287c59e9f18b0f9c04825044617e55a2ac28297d34b8d22c7e0d89e

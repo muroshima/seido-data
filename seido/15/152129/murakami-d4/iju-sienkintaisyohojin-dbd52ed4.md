@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murakami.lg.jp/soshiki/128/iju-sienkintaisyohojin.html
 source: murakami-d4
 source_id: iju-sienkintaisyohojin-dbd52ed4
-source_updated: null
+source_updated: '2024-05-23'
 license: 不明
 attribution: 村上市「村上市 融資・助成」を加工して作成
 content_sha256: 2e0417809e8ff066ce4299f48422bd4210fefa8ced6da426aae48e10f166cc74

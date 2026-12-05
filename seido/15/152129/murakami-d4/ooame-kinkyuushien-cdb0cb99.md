@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murakami.lg.jp/soshiki/128/ooame-kinkyuushien.html
 source: murakami-d4
 source_id: ooame-kinkyuushien-cdb0cb99
-source_updated: null
+source_updated: '2021-09-01'
 license: 不明
 attribution: 村上市「村上市 融資・助成」を加工して作成
 content_sha256: 0e5d1b4325881dd1cd3fbe58689c5192e7cd8cb71703578969860d6971224e38

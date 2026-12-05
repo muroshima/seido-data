@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murakami.lg.jp/soshiki/128/chushoukigyou-shinyohoken.html
 source: murakami-d4
 source_id: chushoukigyou-shinyohoken-a0e5b22e
-source_updated: null
+source_updated: '2026-07-31'
 license: 不明
 attribution: 村上市「村上市 融資・助成」を加工して作成
 content_sha256: 42a6d21bf368a1c3a6ec9673f9002cc2f4e00e0e7a720909945e8d3dfcb0af61

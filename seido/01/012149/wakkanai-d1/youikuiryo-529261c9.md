@@ -6,7 +6,7 @@ support: null
 url: https://www.city.wakkanai.hokkaido.jp/fukushi/iryohijosei/youikuiryo.html
 source: wakkanai-d1
 source_id: youikuiryo-529261c9
-source_updated: null
+source_updated: '2026-03-24'
 license: 不明
 attribution: 稚内市「稚内市 医療費助成」を加工して作成
 content_sha256: 3f6bf658967b043540c7f429ed2271683f224ee277f50f01f942d950967abfeb

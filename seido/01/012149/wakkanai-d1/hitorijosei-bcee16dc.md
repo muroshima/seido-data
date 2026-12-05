@@ -6,7 +6,7 @@ support: null
 url: https://www.city.wakkanai.hokkaido.jp/fukushi/iryohijosei/hitorijosei.html
 source: wakkanai-d1
 source_id: hitorijosei-bcee16dc
-source_updated: null
+source_updated: '2026-03-24'
 license: 不明
 attribution: 稚内市「稚内市 医療費助成」を加工して作成
 content_sha256: 10e393260686fa7a07ede013da48ed387ad12b96b94928eface897a40fcab587

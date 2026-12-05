@@ -6,7 +6,7 @@ support: null
 url: https://www.city.wakkanai.hokkaido.jp/fukushi/iryohijosei/koukouseimuryou.html
 source: wakkanai-d1
 source_id: koukouseimuryou-b6ca3ed7
-source_updated: null
+source_updated: '2025-03-31'
 license: 不明
 attribution: 稚内市「稚内市 医療費助成」を加工して作成
 content_sha256: bfd2763d71295455054b7b334e7ee2a5fd23f6f9250dbb1b9c5327b0b08b6631

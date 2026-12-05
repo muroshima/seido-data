@@ -6,7 +6,7 @@ support: null
 url: https://www.city.wakkanai.hokkaido.jp/fukushi/iryohijosei/judojosei.html
 source: wakkanai-d1
 source_id: judojosei-06f62d35
-source_updated: null
+source_updated: '2026-03-24'
 license: 不明
 attribution: 稚内市「稚内市 医療費助成」を加工して作成
 content_sha256: a09c3fda2206ca7834e0c8d94268e8efe342bc6901c18c4faa2a52a7a8af1151

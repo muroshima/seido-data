@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kagoshima-osaki.lg.jp/hf_kaigohoken/kenko/kaigohoken/kyufu/serviceryo.html
 source: kagoshima-osaki-d2
 source_id: serviceryo-013346dc
-source_updated: null
+source_updated: '2023-01-04'
 license: 不明
 attribution: 大崎町「大崎町 給付」を加工して作成
 content_sha256: 16850569c0eca66339e5f204a01a69b727bdc64db46d41fa5bc99b262d9864a6

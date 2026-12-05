@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ibaraki.osaka.jp/hojokin_joseikin/kenko_iryo_fukushi/shogaisha_fukushi/56504.html
 source: ibarakishi-fukushi-hojo
 source_id: 56504-ecaedeff
-source_updated: null
+source_updated: '2026-04-16'
 license: 無断複製・転用を禁止
 attribution: 茨木市「茨木市 補助金・助成金（医療・健康・福祉）」を加工して作成
 content_sha256: f36a685c4f6ea16295fb542b1c09a0e1e4bebe0dd19e606737bfa68818727d14

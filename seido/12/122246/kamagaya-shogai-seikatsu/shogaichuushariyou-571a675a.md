@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamagaya.chiba.jp/kenko-fukushi/shougaishafukushi/seikatsu_enjyo/shogaichuushariyou.html
 source: kamagaya-shogai-seikatsu
 source_id: shogaichuushariyou-571a675a
-source_updated: null
+source_updated: '2025-07-18'
 license: 営利目的の使用・無断転載を禁止
 attribution: 鎌ケ谷市「鎌ケ谷市 障がい者福祉 生活の援助」を加工して作成
 content_sha256: e50cf3f0a3b3d730f9a825daa7249b6caf32da419b45351b8f7565d439d6b17f

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamagaya.chiba.jp/kenko-fukushi/shougaishafukushi/seikatsu_enjyo/fukushitakusi-.html
 source: kamagaya-shogai-seikatsu
 source_id: fukushitakusi--40f04eb0
-source_updated: null
+source_updated: '2026-10-14'
 license: 営利目的の使用・無断転載を禁止
 attribution: 鎌ケ谷市「鎌ケ谷市 障がい者福祉 生活の援助」を加工して作成
 content_sha256: 1e0079e67afd4190f759b29931d26b7b98d8cce89361922cacc1d1761d131af2

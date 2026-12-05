@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamagaya.chiba.jp/kenko-fukushi/shougaishafukushi/seikatsu_enjyo/koutuuhizyosei.html
 source: kamagaya-shogai-seikatsu
 source_id: koutuuhizyosei-b3e9ba04
-source_updated: null
+source_updated: '2025-07-02'
 license: 営利目的の使用・無断転載を禁止
 attribution: 鎌ケ谷市「鎌ケ谷市 障がい者福祉 生活の援助」を加工して作成
 content_sha256: 940bba089f965c0f68d5a34bf8f3b251b553d8746c6b8bebe4b79656c96dcdcd

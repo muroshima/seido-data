@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/kourei/ict.html
 source: fukui-pref-d2
 source_id: ict-980d55bd
-source_updated: null
+source_updated: '2025-06-11'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: 3725af417e948e43f43958567868886761be4905620d98f1d8f69aa0745208cd

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/rousei/kigyoussien/r8chinage.html
 source: fukui-pref-d2
 source_id: r8chinage-4f3ed2c2
-source_updated: null
+source_updated: '2026-09-01'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: a3cb176c6383fbbbb01f97cecceeaca6ae71a3e471aa46f58eae9e63f4aad9c8

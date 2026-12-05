@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/kourei/syoguu.html
 source: fukui-pref-d2
 source_id: syoguu-6ffeab9b
-source_updated: null
+source_updated: '2026-08-25'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: 2fffbe89d8b8d2779d49aa652f07e4a5ee564a8525ca3a1d18f98e81672ed89c

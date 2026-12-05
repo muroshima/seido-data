@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/021037/sikingaiyou/gaiyou.html
 source: fukui-pref-d2
 source_id: gaiyou-be1468be
-source_updated: null
+source_updated: '2026-10-20'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: 538ffe1f95e70ea3263d913c086615710b0a6d0cd4f8363bbd7e5ad6c760ac41

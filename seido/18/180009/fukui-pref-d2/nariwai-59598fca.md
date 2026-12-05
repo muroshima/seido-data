@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/sinsan/nariwai.html
 source: fukui-pref-d2
 source_id: nariwai-59598fca
-source_updated: null
+source_updated: '2026-10-06'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: e863f0e4d210f65f94e812743ee10bf8e6eb94edb85266fa081e34528e12f9f1

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/junkan/sanpai/imageup-denmani.html
 source: fukui-pref-d2
 source_id: imageup-denmani-ab1e1225
-source_updated: null
+source_updated: '2026-05-01'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: d0acd21d88939db0de3a36834e542350a57841758443e0f10a9c4b7d66fc8676

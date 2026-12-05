@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/012480/kumamoto_hozyokin.html
 source: fukui-pref-d2
 source_id: kumamoto_hozyokin-edfa1c84
-source_updated: null
+source_updated: '2026-08-06'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: d99191a15625ed0231963347923af32b4da5a809028793ec5e816a66bd1d6dc3

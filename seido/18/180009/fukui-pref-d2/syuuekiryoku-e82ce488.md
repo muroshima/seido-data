@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/sinsan/syuuekiryoku.html
 source: fukui-pref-d2
 source_id: syuuekiryoku-e82ce488
-source_updated: null
+source_updated: '2026-10-07'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: db282c39dcb732ff4b58a3491ee11f926757bbe174faa29e3500a02f5c4b1770

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/wakasa-hwc/hunintiryohi-zyosei.html
 source: fukui-pref-d2
 source_id: hunintiryohi-zyosei-f00339af
-source_updated: null
+source_updated: '2026-10-02'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: d3cde5cb4663e246340bf19e9a49854683e4df61348e8683e2e00693893de945

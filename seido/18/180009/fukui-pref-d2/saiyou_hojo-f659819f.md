@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/rousei/kigyoushien/saiyou_hojo.html
 source: fukui-pref-d2
 source_id: saiyou_hojo-f659819f
-source_updated: null
+source_updated: '2026-05-21'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: 5298b11fa13d477abe7e1cb91de5c6417527116b25be832f812fb299880e23bf

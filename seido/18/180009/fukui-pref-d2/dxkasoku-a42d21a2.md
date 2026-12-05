@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/sinsan/dxkasoku.html
 source: fukui-pref-d2
 source_id: dxkasoku-a42d21a2
-source_updated: null
+source_updated: '2026-06-23'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: 9c9445112f631f127f573939534fc6c60c3e4a8e63a05e59383c49841dcce2e3

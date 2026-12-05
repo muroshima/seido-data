@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/bunshin/rekiken-h18-.html
 source: fukui-pref-d2
 source_id: rekiken-h18--bad9f78d
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: 4d62c19f618397f5acee5072b48d327f7dd70d0fee2048b7c211a00a2ac33704

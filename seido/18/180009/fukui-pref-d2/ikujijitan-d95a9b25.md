@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/kodomo/ikujijitan.html
 source: fukui-pref-d2
 source_id: ikujijitan-d95a9b25
-source_updated: null
+source_updated: '2026-08-03'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: 9f8111c15d76eb457692d5d3a7963f678a6736bcbae28a72c2af30c606cf0113

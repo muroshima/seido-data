@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/021037/syokubutsukojyo/syokubutsukojyo.html
 source: fukui-pref-d2
 source_id: syokubutsukojyo-795b0765
-source_updated: null
+source_updated: '2026-09-18'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: f0f57283d083a87a90cf1419323230afaf04bdc4c8d18391cd5b1b2cf4fd894b

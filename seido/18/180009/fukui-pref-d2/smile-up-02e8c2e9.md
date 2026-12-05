@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/kodomo/smile-up.html
 source: fukui-pref-d2
 source_id: smile-up-02e8c2e9
-source_updated: null
+source_updated: '2026-12-03'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: f3f8608f7de47d93736d042e0e027c04066572a2a7a4a0dbdbafef35deb4ebee

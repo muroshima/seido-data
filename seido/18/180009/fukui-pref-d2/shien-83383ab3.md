@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/sanroubu/shien.html
 source: fukui-pref-d2
 source_id: shien-83383ab3
-source_updated: null
+source_updated: '2026-05-15'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: d4ed55d2bfabac6fdcced7100456fc472266cfdc96b77ff7c82aadd2f9c5bd09

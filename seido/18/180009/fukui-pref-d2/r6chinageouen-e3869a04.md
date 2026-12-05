@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/rousei/kigyoussien/r6chinageouen.html
 source: fukui-pref-d2
 source_id: r6chinageouen-e3869a04
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: f5a5d890629bcab19d847313e2d918cbf6024f1cf87e3e4a9036c9597e88429b

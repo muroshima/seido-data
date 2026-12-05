@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/junkan/recycle-hanro.html
 source: fukui-pref-d2
 source_id: recycle-hanro-277b5373
-source_updated: null
+source_updated: '2026-05-01'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: 7fdca039a84260a935afc0d97c4ff6f028cdcb499fb7e5f19e27566904e4bc49

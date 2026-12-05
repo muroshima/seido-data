@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/kodomo/dansei199-syoreikin.html
 source: fukui-pref-d2
 source_id: dansei199-syoreikin-35ef6064
-source_updated: null
+source_updated: '2026-08-03'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: e809bd1abb46c7f6b8d0f5c827e7764e5335dfdd9690a542ec01fcc266a7883f

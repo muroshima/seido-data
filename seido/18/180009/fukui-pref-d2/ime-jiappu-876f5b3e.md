@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/junkan/ime-jiappu.html
 source: fukui-pref-d2
 source_id: ime-jiappu-876f5b3e
-source_updated: null
+source_updated: '2026-05-01'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: 36aace2780002ddcecbd07750e6ad181bc703f83f68bd0c34b0eca0e5ad1c57f

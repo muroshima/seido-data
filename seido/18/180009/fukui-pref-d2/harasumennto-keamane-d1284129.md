@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/kourei/harasumennto-keamane.html
 source: fukui-pref-d2
 source_id: harasumennto-keamane-d1284129
-source_updated: null
+source_updated: '2026-11-12'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: 4ae47e70bff77e79a7344318600b90655380fc28c3b970ce95d91437d8839f3e

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/bunshin/artproject2025.html
 source: fukui-pref-d2
 source_id: artproject2025-4be2feda
-source_updated: null
+source_updated: '2026-03-02'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: 50fdfd05e66276d48b66e449a1425fd7934ba7b2b14c60d2e28fa035b81f3964

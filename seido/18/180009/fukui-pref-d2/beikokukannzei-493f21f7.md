@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/sinsan/beikokukannzei.html
 source: fukui-pref-d2
 source_id: beikokukannzei-493f21f7
-source_updated: null
+source_updated: '2025-10-22'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: a37f1cfbb1cb82e388a3bcc6d227cc3d8898bcabe69b72ec5bf970c72d39a9de

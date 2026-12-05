@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/iei/yakumu/yakuzaishikakuhosyougakukin.html
 source: fukui-pref-d2
 source_id: yakuzaishikakuhosyougakukin-01f4d9ac
-source_updated: null
+source_updated: '2026-11-17'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: 756a3c2b2356da1413f7f360a39624c6fbebbeb6d0690a25df3960ea70c97b8d

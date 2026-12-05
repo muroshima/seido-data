@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/chisangi/fukumonoten/top.html
 source: fukui-pref-d2
 source_id: top-b8ac7cf7
-source_updated: null
+source_updated: '2026-07-22'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: c41636e6ca140ab43e6c2f50b132c9fe727e1a51042c08b1a2f2297d87e09120

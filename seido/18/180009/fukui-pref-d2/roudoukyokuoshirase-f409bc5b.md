@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/rousei/roudoukyokuoshirase.html
 source: fukui-pref-d2
 source_id: roudoukyokuoshirase-f409bc5b
-source_updated: null
+source_updated: '2025-02-28'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: 4aca4b92ab79c65c4c6ff15da2ba6f583bf357d2d3a45e78a0a31567083865ae

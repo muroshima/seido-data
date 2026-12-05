@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/junkan/yuuryo-gijyutsu.html
 source: fukui-pref-d2
 source_id: yuuryo-gijyutsu-b3d177c7
-source_updated: null
+source_updated: '2026-05-01'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: 1cbe74fbdc8418a28400d6225d11fe8cd790aae26f0263c415773118fa56b83d

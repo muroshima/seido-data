@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/rousei/kyu-shoku/hitodebusoku_challenge.html
 source: fukui-pref-d2
 source_id: hitodebusoku_challenge-2334fa76
-source_updated: null
+source_updated: '2026-05-01'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: 00192eb9d0786f257ecc1ac662f2e83dd2be3384693145caa77919c2e465a46f

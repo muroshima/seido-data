@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/kourei/subsidy/houkannhozyokin.html
 source: fukui-pref-d2
 source_id: houkannhozyokin-b4a90f7b
-source_updated: null
+source_updated: '2026-09-03'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: 2a1504a3bb5c52805d9a547f741a320fae4947e4a4036b68c3d20d51bc7ee502

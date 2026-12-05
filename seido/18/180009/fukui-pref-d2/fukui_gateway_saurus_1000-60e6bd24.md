@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/sinsan/fukui_gateway_saurus_1000.html
 source: fukui-pref-d2
 source_id: fukui_gateway_saurus_1000-60e6bd24
-source_updated: null
+source_updated: '2026-11-25'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: d82f79aa815b5819ceddce09d66c12058fda81c240c240868db5260793eb2cb9

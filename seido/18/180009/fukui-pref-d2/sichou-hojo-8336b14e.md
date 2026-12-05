@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/bunshin/sichou-hojo.html
 source: fukui-pref-d2
 source_id: sichou-hojo-8336b14e
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: 272c5236326e29acd516446280699c7ec3f5828d18d68508c28689b082251028

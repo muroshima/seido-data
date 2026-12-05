@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/sinsan/fukui_digital_challenge.html
 source: fukui-pref-d2
 source_id: fukui_digital_challenge-1f7c4fe0
-source_updated: null
+source_updated: '2026-06-10'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: 154b6461415e520c9bdaa4780622790ca96b9b8919829a88fb9bdf62f41b99d2

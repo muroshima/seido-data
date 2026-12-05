@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/kourei/hojyo.html
 source: fukui-pref-d2
 source_id: hojyo-ac1906d4
-source_updated: null
+source_updated: '2026-06-19'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: d2feb4c0ea167573d469c3e69bcc29b807e7dd1556fdbebd09dc0332f6123281

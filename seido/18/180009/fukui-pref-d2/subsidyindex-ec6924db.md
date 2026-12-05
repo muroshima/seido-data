@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/kigyo/subsidyindex.html
 source: fukui-pref-d2
 source_id: subsidyindex-ec6924db
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: b2060962b71c69fd79c7845c740f8be698fc7499e666e9a23d9880adea38566e

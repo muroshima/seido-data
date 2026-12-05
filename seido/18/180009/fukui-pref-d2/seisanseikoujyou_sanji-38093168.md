@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/dobokubu/seisanseikoujyou_sanji.html
 source: fukui-pref-d2
 source_id: seisanseikoujyou_sanji-38093168
-source_updated: null
+source_updated: '2026-10-02'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: 6813616d76b370844ce23ebce1af8f76a629d20118517bb02782014d8974f85b

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/brandeigyou/r8kaigyousien.html
 source: fukui-pref-d2
 source_id: r8kaigyousien-2e73e8b1
-source_updated: null
+source_updated: '2026-08-26'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: 0ff99d10b4e1d703b22df0b0da76d3afa55cab4090c217f717a67f76213f353d

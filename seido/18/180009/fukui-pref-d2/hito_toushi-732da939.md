@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/rousei/kigyoushien/hito_toushi.html
 source: fukui-pref-d2
 source_id: hito_toushi-732da939
-source_updated: null
+source_updated: '2026-05-01'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: 448eddb6bcb97b29a2358d065d81c9b63dfa6fdfa7f6f24132fa2b48ffe9a990

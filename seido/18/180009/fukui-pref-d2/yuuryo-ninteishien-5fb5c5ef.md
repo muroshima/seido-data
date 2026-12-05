@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/junkan/yuuryo-ninteishien.html
 source: fukui-pref-d2
 source_id: yuuryo-ninteishien-5fb5c5ef
-source_updated: null
+source_updated: '2026-05-01'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: e979adab0e48226b2831e639508672c62aa7644857c87e62d8c891a1c846fea7

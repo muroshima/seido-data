@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/kodomo/syussankosodateouengihuto.html
 source: fukui-pref-d2
 source_id: syussankosodateouengihuto-d51e6dc8
-source_updated: null
+source_updated: '2026-04-22'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: d4f21b7b1e059761df89e74f126a9492d4b00511a5e3285aed0473d48363dab2

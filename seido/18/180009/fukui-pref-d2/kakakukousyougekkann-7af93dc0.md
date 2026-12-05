@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/sinsan/kakakukousyougekkann.html
 source: fukui-pref-d2
 source_id: kakakukousyougekkann-7af93dc0
-source_updated: null
+source_updated: '2026-08-07'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: a6d3c2a76e681b1c27988598c067710c8b7171ba47c75af5b8a97cf5fccd77c5

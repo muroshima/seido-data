@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/sinsan/risihokyu2026.html
 source: fukui-pref-d2
 source_id: risihokyu2026-89c97d55
-source_updated: null
+source_updated: '2026-10-08'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: 5cc3e05505bebde1d58bcb3978f713f72c060fad6cbf9ad15a15e8a6c364fc6e

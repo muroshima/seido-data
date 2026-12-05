@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/sansei/exhibit2026-3rd.html
 source: fukui-pref-d2
 source_id: exhibit2026-3rd-acefe88a
-source_updated: null
+source_updated: '2026-11-13'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: 5838d83c3010635578a07a08a52e70b10e0a0ee160b9d3db3d4b0f99e72b1025

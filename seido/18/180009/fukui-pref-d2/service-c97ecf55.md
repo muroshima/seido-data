@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/kourei/subsidy/service.html
 source: fukui-pref-d2
 source_id: service-c97ecf55
-source_updated: null
+source_updated: '2026-10-21'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: 8e14aef4a60f2c5ac38bf5f906b001ad3d965d5dbf074a49269a3cbdaccf0279

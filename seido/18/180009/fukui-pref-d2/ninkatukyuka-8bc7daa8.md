@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/kodomo/ninkatukyuka.html
 source: fukui-pref-d2
 source_id: ninkatukyuka-8bc7daa8
-source_updated: null
+source_updated: '2026-08-03'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: ea20298b00c7f8d90ce50c03ac2e0039a7259f2c80311883f97845cee5bfb182

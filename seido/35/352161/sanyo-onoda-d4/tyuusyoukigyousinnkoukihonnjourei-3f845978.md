@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sanyo-onoda.lg.jp/soshiki/23/tyuusyoukigyousinnkoukihonnjourei.html
 source: sanyo-onoda-d4
 source_id: tyuusyoukigyousinnkoukihonnjourei-3f845978
-source_updated: null
+source_updated: '2017-02-16'
 license: 不明
 attribution: 山陽小野田市「山陽小野田市 中小企業支援制度」を加工して作成
 content_sha256: 158fc8a3fd71d675903000e5e32f39d7b4d30f07a11da46b342e5393b5342d57

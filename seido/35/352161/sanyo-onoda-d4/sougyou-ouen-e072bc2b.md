@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sanyo-onoda.lg.jp/soshiki/23/sougyou-ouen.html
 source: sanyo-onoda-d4
 source_id: sougyou-ouen-e072bc2b
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 山陽小野田市「山陽小野田市 中小企業支援制度」を加工して作成
 content_sha256: 985a29563352ca1fdbce32a73f7abe42724971512f67679db8224cab928f7281

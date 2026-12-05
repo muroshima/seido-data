@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kurashi/cate03/iryouhi/toku-ryouyouhi.html
 source: nagaoka-d1
 source_id: toku-ryouyouhi-61621fe6
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 長岡市「長岡市 医療費給付」を加工して作成
 content_sha256: f255369cf277ab5e3c9bd5895503ab689a4f2977c3d1868a7c3ad760a2f80e92

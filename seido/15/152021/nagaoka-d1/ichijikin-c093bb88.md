@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kurashi/cate03/iryouhi/ichijikin.html
 source: nagaoka-d1
 source_id: ichijikin-c093bb88
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 長岡市「長岡市 医療費給付」を加工して作成
 content_sha256: 23a124ae7800374b9098c397ae31c2b6e6a53247683d40b0869041672c6e5fe3

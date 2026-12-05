@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kurashi/cate03/iryouhi/tokutei.html
 source: nagaoka-d1
 source_id: tokutei-1a574808
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 長岡市「長岡市 医療費給付」を加工して作成
 content_sha256: 512e84c150570939845af388bde41b2cf5003a5e3aed2b4a0db9d7a9c1762273

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kurashi/cate03/iryouhi/kougaku.html
 source: nagaoka-d1
 source_id: kougaku-8b408ce9
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 長岡市「長岡市 医療費給付」を加工して作成
 content_sha256: 8e60629ce3007495a599a59481f388ee2e01fbfeb08dd8b6665705ab3cd6c387

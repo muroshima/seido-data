@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kurashi/cate03/iryouhi/isouhi.html
 source: nagaoka-d1
 source_id: isouhi-cbcd7f12
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 長岡市「長岡市 医療費給付」を加工して作成
 content_sha256: 8050513a45b7ce170fde23884b0f36bc21442c891ef7ac84e59079fa315e1adb

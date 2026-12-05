@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kurashi/cate03/iryouhi/nyuin-shokuji.html
 source: nagaoka-d1
 source_id: nyuin-shokuji-3d33835f
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 長岡市「長岡市 医療費給付」を加工して作成
 content_sha256: 7ddb2dac948a85abace9a492eb60e6727176ab93ba01cea2cc4b1ce8a7efba6d

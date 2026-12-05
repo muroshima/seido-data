@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kurashi/cate03/iryouhi/sousaihi.html
 source: nagaoka-d1
 source_id: sousaihi-8dedf990
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 長岡市「長岡市 医療費給付」を加工して作成
 content_sha256: 20b08f4c72adc26a45d15d31703a7d92d6d880a494ade5d22f711deea1df5736

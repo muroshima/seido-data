@@ -6,7 +6,7 @@ support: null
 url: https://town.nakatane.kagoshima.jp/fukushi/kenko-fukushi/fukushi/koresha/netakiri.html
 source: nakatane-d4
 source_id: netakiri-7d9751d8
-source_updated: null
+source_updated: '2022-04-20'
 license: 不明
 attribution: 中種子町「中種子町 特別障害者等介護者手当」を加工して作成
 content_sha256: 7eb8aa4089789950d9294a99887c8d092d8e5e5092c96d65b9c6ad912b72b94d

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nikko.lg.jp/kenko_fukushi/shogaishafukushi/1/1/7796.html
 source: nikko-shogai-okane
 source_id: 7796-3aaecaff
-source_updated: null
+source_updated: '2026-05-18'
 license: 不明
 attribution: 日光市「日光市 お金のサポート（障がい福祉）」を加工して作成
 content_sha256: d1920c8916dd5635283ac6cd341ad35f118a3fadb4c482eac885ed7bbfad3851

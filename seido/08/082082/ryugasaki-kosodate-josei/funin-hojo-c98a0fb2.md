@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ryugasaki.ibaraki.jp/fukushi/kosodate/josei/funin-hojo.html
 source: ryugasaki-kosodate-josei
 source_id: funin-hojo-c98a0fb2
-source_updated: null
+source_updated: '2026-07-15'
 license: 無断使用・転載を禁止（記事紹介時は出典表記を依頼）
 attribution: 龍ケ崎市「龍ケ崎市 子育てに関する手当・助成など」を加工して作成
 content_sha256: f40e54961c3597c1d028a71bf56627cb835720eee50432fb08a3529c8eb36a96

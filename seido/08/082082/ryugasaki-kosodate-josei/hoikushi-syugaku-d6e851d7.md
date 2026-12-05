@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ryugasaki.ibaraki.jp/fukushi/kosodate/azukeru/hoiku/hoikushi-syugaku.html
 source: ryugasaki-kosodate-josei
 source_id: hoikushi-syugaku-d6e851d7
-source_updated: null
+source_updated: '2026-09-08'
 license: 無断使用・転載を禁止（記事紹介時は出典表記を依頼）
 attribution: 龍ケ崎市「龍ケ崎市 子育てに関する手当・助成など」を加工して作成
 content_sha256: 67b320a0ca1d14a9317fe303794c1b535ac0fe320cbc19af05df78bba6c80b25

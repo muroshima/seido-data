@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ryugasaki.ibaraki.jp/kyoiku/kyoiku/oshirase/R9shogakusei.html
 source: ryugasaki-kosodate-josei
 source_id: R9shogakusei-a1913079
-source_updated: null
+source_updated: '2026-12-01'
 license: 無断使用・転載を禁止（記事紹介時は出典表記を依頼）
 attribution: 龍ケ崎市「龍ケ崎市 子育てに関する手当・助成など」を加工して作成
 content_sha256: 96e972e03439a377ac63fac97289d68354850bdbcc999284f0438338a95990a8

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ryugasaki.ibaraki.jp/fukushi/kosodate/josei/smilepassport.html
 source: ryugasaki-kosodate-josei
 source_id: smilepassport-24aaf9d0
-source_updated: null
+source_updated: '2026-08-15'
 license: 無断使用・転載を禁止（記事紹介時は出典表記を依頼）
 attribution: 龍ケ崎市「龍ケ崎市 子育てに関する手当・助成など」を加工して作成
 content_sha256: 0b3c685008ae64f679432ce6f6c8187c66a06dd9fdb4b7553ad9979740f744b9

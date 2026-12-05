@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ryugasaki.ibaraki.jp/fukushi/kosodate/josei/jidouteate.html
 source: ryugasaki-kosodate-josei
 source_id: jidouteate-cccd328d
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断使用・転載を禁止（記事紹介時は出典表記を依頼）
 attribution: 龍ケ崎市「龍ケ崎市 子育てに関する手当・助成など」を加工して作成
 content_sha256: 89af81e0c2b70a6c7060ef7302efe8a8e7b126b5e78676d8a5a5b80e8be606f0

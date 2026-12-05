@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/3915/hitorioya-online-sodan.html
 source: yokosuka-hitorioya-shien
 source_id: hitorioya-online-sodan-1d357c30
-source_updated: null
+source_updated: '2026-04-01'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 ひとり親家庭への支援【まとめ】」を加工して作成
 content_sha256: b57ec20614ad0a1a8126ef48e272338834b4782f93d0c671d35552c6bab3b2c2

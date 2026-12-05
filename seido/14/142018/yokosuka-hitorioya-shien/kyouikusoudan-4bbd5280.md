@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/8320/kyouikusoudan.html
 source: yokosuka-hitorioya-shien
 source_id: kyouikusoudan-4bbd5280
-source_updated: null
+source_updated: '2026-07-14'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 ひとり親家庭への支援【まとめ】」を加工して作成
 content_sha256: 1206ad9b25723147fd1329dbfde92fa7d972ea437eefb193129477b08b7dd60d

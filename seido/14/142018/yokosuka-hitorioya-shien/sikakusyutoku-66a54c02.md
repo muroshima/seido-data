@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/3915/sikakusyutoku.html
 source: yokosuka-hitorioya-shien
 source_id: sikakusyutoku-66a54c02
-source_updated: null
+source_updated: '2025-04-18'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 ひとり親家庭への支援【まとめ】」を加工して作成
 content_sha256: 2faa818a8cbb189682e5f0dcb22e120e3493c2c8bd7ec6043256f13c9b155aa9

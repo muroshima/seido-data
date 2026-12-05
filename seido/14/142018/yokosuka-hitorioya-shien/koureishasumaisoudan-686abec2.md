@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/4821/tokei/toti/koureishasumaisoudan.html
 source: yokosuka-hitorioya-shien
 source_id: koureishasumaisoudan-686abec2
-source_updated: null
+source_updated: '2026-03-12'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 ひとり親家庭への支援【まとめ】」を加工して作成
 content_sha256: e4daeb17432cffaeda998495a69c10f9cfdcfcbf28535a3d34db363077ac5865

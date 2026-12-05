@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/8310/yokosukasougoujimu.html
 source: yokosuka-hitorioya-shien
 source_id: yokosukasougoujimu-3421d885
-source_updated: null
+source_updated: '2026-04-02'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 ひとり親家庭への支援【まとめ】」を加工して作成
 content_sha256: b1be20639ec2627690ce10e1e3b24b0229c2055708d499e9009deb1a1b3cb228

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/3915/g_info/youikuhibenngosisoudan.html
 source: yokosuka-hitorioya-shien
 source_id: youikuhibenngosisoudan-23b7fee1
-source_updated: null
+source_updated: '2026-04-01'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 ひとり親家庭への支援【まとめ】」を加工して作成
 content_sha256: a441a2de2c2d98bafce8954dc82aa61ca1a3c9df917aa710039ab563699d448b

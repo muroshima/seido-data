@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/kurasi/kankyo/hojyo/koshi-syuudankaisyuu.html
 source: fukui-18-d1
 source_id: koshi-syuudankaisyuu-db2a818c
-source_updated: null
+source_updated: '2025-03-31'
 license: 不明
 attribution: 福井市「福井市 助成・補助」を加工して作成
 content_sha256: bf9d3980669559456070fd31c4dbe3bd55ce0fdc3a979556df2f76d8f9e51fd2

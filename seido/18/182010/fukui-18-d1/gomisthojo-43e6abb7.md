@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/sisei/hojyo/kurasi/gomisthojo.html
 source: fukui-18-d1
 source_id: gomisthojo-43e6abb7
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 福井市「福井市 助成・補助」を加工して作成
 content_sha256: a5118318c47fb44e5cbabb442266a2628dc5e35f36c9086f0d845fa8a677ede3

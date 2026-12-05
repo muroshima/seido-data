@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/kurasi/kankyo/hojyo/chiiki.html
 source: fukui-18-d1
 source_id: chiiki-5d8011c9
-source_updated: null
+source_updated: '2026-01-23'
 license: 不明
 attribution: 福井市「福井市 助成・補助」を加工して作成
 content_sha256: 5e161592a21e50e1198bd6b36dda68b0783ed9a47ef69f8b896875316b915f6f

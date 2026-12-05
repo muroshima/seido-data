@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toride.ibaraki.jp/shogaifukushi/kurashi/kenko/fukushi/shogaisha/shakaisanka/nichijo-enjo.html
 source: toride-hojokin-joseikin
 source_id: nichijo-enjo-0e2437a2
-source_updated: null
+source_updated: '2026-05-14'
 license: 無断転載・複製・改変を禁止（私的使用・引用を除く）
 attribution: 取手市「取手市 補助金・助成金・給付金」を加工して作成
 content_sha256: b40bedc19567d1a01613965766d2bb5364482f835832e083c8eeb7d57bcecb6d

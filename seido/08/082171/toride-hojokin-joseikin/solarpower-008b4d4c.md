@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toride.ibaraki.jp/kankyo/kurashi/kankyo/sekatsu/solarpower.html
 source: toride-hojokin-joseikin
 source_id: solarpower-008b4d4c
-source_updated: null
+source_updated: '2026-12-01'
 license: 無断転載・複製・改変を禁止（私的使用・引用を除く）
 attribution: 取手市「取手市 補助金・助成金・給付金」を加工して作成
 content_sha256: aedb297eeb1480d264d45d4224be67b81626ecb39f376808f090eb9921c7dafd

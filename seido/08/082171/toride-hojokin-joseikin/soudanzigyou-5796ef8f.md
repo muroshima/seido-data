@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toride.ibaraki.jp/kodomo-sodan/kurashi/kosodate/ninshin/nation-support/soudanzigyou.html
 source: toride-hojokin-joseikin
 source_id: soudanzigyou-5796ef8f
-source_updated: null
+source_updated: '2026-06-22'
 license: 無断転載・複製・改変を禁止（私的使用・引用を除く）
 attribution: 取手市「取手市 補助金・助成金・給付金」を加工して作成
 content_sha256: 5fbebc8e0d757235f7ff0b97e4680e9be521bd9af3765507872babd166e5851c

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toride.ibaraki.jp/kenchiku/kurashi/sumai/sumai/hojosedo/taishinhojo.html
 source: toride-hojokin-joseikin
 source_id: taishinhojo-62e91139
-source_updated: null
+source_updated: '2026-09-15'
 license: 無断転載・複製・改変を禁止（私的使用・引用を除く）
 attribution: 取手市「取手市 補助金・助成金・給付金」を加工して作成
 content_sha256: a8c8ee2315baa52581f7a5d045ad704f6f9bc38eb84e4283e5d17406d3ed8a13

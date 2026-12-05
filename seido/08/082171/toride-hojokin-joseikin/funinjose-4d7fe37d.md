@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toride.ibaraki.jp/hokencenter/kurashi/kosodate/ninshin/support/funinjose.html
 source: toride-hojokin-joseikin
 source_id: funinjose-4d7fe37d
-source_updated: null
+source_updated: '2026-10-01'
 license: 無断転載・複製・改変を禁止（私的使用・引用を除く）
 attribution: 取手市「取手市 補助金・助成金・給付金」を加工して作成
 content_sha256: 8db0b87a6f0e025b7214a6aff86bf70b9fceccf86462dc17622915f4017b778e

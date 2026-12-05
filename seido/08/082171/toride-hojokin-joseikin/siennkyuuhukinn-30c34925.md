@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toride.ibaraki.jp/kokuho/kurashi/hoken/nenkin/zyukyu/siennkyuuhukinn.html
 source: toride-hojokin-joseikin
 source_id: siennkyuuhukinn-30c34925
-source_updated: null
+source_updated: '2026-03-27'
 license: 無断転載・複製・改変を禁止（私的使用・引用を除く）
 attribution: 取手市「取手市 補助金・助成金・給付金」を加工して作成
 content_sha256: 1dc3bdeb6eaaa2c7b9e4aec72cb765dc1c38d73ebd036a959b52a7b398cd88c2

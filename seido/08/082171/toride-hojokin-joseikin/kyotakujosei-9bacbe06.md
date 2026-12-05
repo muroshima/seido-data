@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toride.ibaraki.jp/koreifukushi/kurashi/kenko/fukushi/kaigoservice/kyotakujosei.html
 source: toride-hojokin-joseikin
 source_id: kyotakujosei-9bacbe06
-source_updated: null
+source_updated: '2026-05-18'
 license: 無断転載・複製・改変を禁止（私的使用・引用を除く）
 attribution: 取手市「取手市 補助金・助成金・給付金」を加工して作成
 content_sha256: f15467a6d34dc5a5100e8b7b693868a3eac0ad33aaf82c605077f16eaab20c0b

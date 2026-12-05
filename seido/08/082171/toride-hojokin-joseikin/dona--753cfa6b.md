@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toride.ibaraki.jp/hokencenter/kurashi/kenko/kenko/dona-.html
 source: toride-hojokin-joseikin
 source_id: dona--753cfa6b
-source_updated: null
+source_updated: '2026-01-19'
 license: 無断転載・複製・改変を禁止（私的使用・引用を除く）
 attribution: 取手市「取手市 補助金・助成金・給付金」を加工して作成
 content_sha256: e5be144a21176b12102ded7654eaa12081c1e0cc863f09bf93d0313d2a9af30d

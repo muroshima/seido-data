@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toride.ibaraki.jp/hokencenter/kurashi/kenko/oshirase/rent.html
 source: toride-hojokin-joseikin
 source_id: rent-f8a31d80
-source_updated: null
+source_updated: '2026-05-13'
 license: 無断転載・複製・改変を禁止（私的使用・引用を除く）
 attribution: 取手市「取手市 補助金・助成金・給付金」を加工して作成
 content_sha256: ba2e2240243fd097e67be43eecd512d7cf0d8a8515d1f69f6c482132862db4ae

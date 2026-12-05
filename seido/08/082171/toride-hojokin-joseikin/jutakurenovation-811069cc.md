@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toride.ibaraki.jp/toshikeikaku/kurashi/sumai/sumai/hojosedo/jutakurenovation.html
 source: toride-hojokin-joseikin
 source_id: jutakurenovation-811069cc
-source_updated: null
+source_updated: '2026-07-31'
 license: 無断転載・複製・改変を禁止（私的使用・引用を除く）
 attribution: 取手市「取手市 補助金・助成金・給付金」を加工して作成
 content_sha256: 1f152315ed623b7c7c7d0b665f3faec2ee5b46e64bfcd4168c1e9279fef89ee1

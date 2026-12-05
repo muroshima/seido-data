@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toride.ibaraki.jp/haisui/kurashi/sumai/sumai/hojosedo/amamizu.html
 source: toride-hojokin-joseikin
 source_id: amamizu-b21b5859
-source_updated: null
+source_updated: '2026-08-12'
 license: 無断転載・複製・改変を禁止（私的使用・引用を除く）
 attribution: 取手市「取手市 補助金・助成金・給付金」を加工して作成
 content_sha256: f37170513ee1e74a640af9b7f425b6079277880fbf2ca607e497db53526f4e4d

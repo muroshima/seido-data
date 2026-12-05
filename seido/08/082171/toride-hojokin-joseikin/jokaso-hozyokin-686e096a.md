@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toride.ibaraki.jp/kankyo/kurashi/sumai/jogesuido/jokaso/jokaso-hozyokin.html
 source: toride-hojokin-joseikin
 source_id: jokaso-hozyokin-686e096a
-source_updated: null
+source_updated: '2026-10-19'
 license: 無断転載・複製・改変を禁止（私的使用・引用を除く）
 attribution: 取手市「取手市 補助金・助成金・給付金」を加工して作成
 content_sha256: a6d435d26cf98b8cf5588e072033124560e34d2e225cc369ed6f891fa1e05662

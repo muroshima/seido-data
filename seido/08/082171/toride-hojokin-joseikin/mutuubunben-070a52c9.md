@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toride.ibaraki.jp/kodomo-seisaku/kurashi/kosodate/ninshin/support/mutuubunben.html
 source: toride-hojokin-joseikin
 source_id: mutuubunben-070a52c9
-source_updated: null
+source_updated: '2026-05-01'
 license: 無断転載・複製・改変を禁止（私的使用・引用を除く）
 attribution: 取手市「取手市 補助金・助成金・給付金」を加工して作成
 content_sha256: b4b65cfcbd9652e1313b102e09e4d12079659d68f38e1d0deb61fa2514e93246

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toride.ibaraki.jp/hokencenter/kurashi/kenko/oshirase/kinnennjosei.html
 source: toride-hojokin-joseikin
 source_id: kinnennjosei-cb835973
-source_updated: null
+source_updated: '2026-05-13'
 license: 無断転載・複製・改変を禁止（私的使用・引用を除く）
 attribution: 取手市「取手市 補助金・助成金・給付金」を加工して作成
 content_sha256: f7afb28a00e55157a1d1c41379b25f5ec3ba80698ee891653c6fe3f689a98f71

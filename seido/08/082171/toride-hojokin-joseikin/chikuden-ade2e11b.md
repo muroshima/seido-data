@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toride.ibaraki.jp/kankyo/kurashi/kankyo/sekatsu/chikuden.html
 source: toride-hojokin-joseikin
 source_id: chikuden-ade2e11b
-source_updated: null
+source_updated: '2026-09-24'
 license: 無断転載・複製・改変を禁止（私的使用・引用を除く）
 attribution: 取手市「取手市 補助金・助成金・給付金」を加工して作成
 content_sha256: 0550d6f86690f14a670e386090de29704e657fb63110db3d868557f951ad679f

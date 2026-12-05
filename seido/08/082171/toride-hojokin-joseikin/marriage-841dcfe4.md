@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toride.ibaraki.jp/kodomo-seisaku/kurashi/sumai/sumai/hojoseido/marriage.html
 source: toride-hojokin-joseikin
 source_id: marriage-841dcfe4
-source_updated: null
+source_updated: '2026-08-28'
 license: 無断転載・複製・改変を禁止（私的使用・引用を除く）
 attribution: 取手市「取手市 補助金・助成金・給付金」を加工して作成
 content_sha256: f86b153fc27b31eb25c7954282b3dfe77b99d140f7d8eb4d03a96b6716f73a04

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toride.ibaraki.jp/sanshin/jigyosha/shokogyo/sougyousienn/challenge.html
 source: toride-hojokin-joseikin
 source_id: challenge-20c2345a
-source_updated: null
+source_updated: '2026-05-28'
 license: 無断転載・複製・改変を禁止（私的使用・引用を除く）
 attribution: 取手市「取手市 補助金・助成金・給付金」を加工して作成
 content_sha256: fbeb377fa3e129bcaf6f96835e1bc10afe5afdd800e1a0424dd5cdaef8bac690

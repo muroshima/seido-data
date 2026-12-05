@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toride.ibaraki.jp/shogaifukushi/kurashi/kenko/fukushi/shogaisha/tetsuzuki/zaitakushogaiji.html
 source: toride-hojokin-joseikin
 source_id: zaitakushogaiji-c9dc16a9
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断転載・複製・改変を禁止（私的使用・引用を除く）
 attribution: 取手市「取手市 補助金・助成金・給付金」を加工して作成
 content_sha256: 7bbb76e8c26553daff804d700fff4f19b883c1b7cfe3095d01dddb2d6f36a27c

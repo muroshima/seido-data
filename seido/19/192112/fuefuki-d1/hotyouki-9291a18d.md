@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fuefuki.yamanashi.jp/shogaifukushi/hotyouki/hotyouki.html
 source: fuefuki-d1
 source_id: hotyouki-9291a18d
-source_updated: null
+source_updated: '2025-07-10'
 license: 不明
 attribution: 笛吹市「笛吹市 給付・助成・手当」を加工して作成
 content_sha256: 49c2f9a8b9dba68c294598f2bf6efd30df3a423df7b566553efbeed0909f5213

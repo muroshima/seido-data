@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fuefuki.yamanashi.jp/fukushi-somu/kenko/shogaifukushi/kyufu/jidoshakonyu.html
 source: fuefuki-d1
 source_id: jidoshakonyu-f6068ec5
-source_updated: null
+source_updated: '2021-11-04'
 license: 不明
 attribution: 笛吹市「笛吹市 給付・助成・手当」を加工して作成
 content_sha256: e8a4a767d34dcf7ef36c24ebecc6a5499d53f86df47dce9b550e7b199b2f51ff

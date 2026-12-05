@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fuefuki.yamanashi.jp/fukushi-somu/kenko/shogaifukushi/kyufu/taxiriyo.html
 source: fuefuki-d1
 source_id: taxiriyo-0d9c40bd
-source_updated: null
+source_updated: '2025-10-16'
 license: 不明
 attribution: 笛吹市「笛吹市 給付・助成・手当」を加工して作成
 content_sha256: 39282ab2966ff1b1954da9844e4a85edeaf66aac2dea7f0cf38bc5668b7cfc43

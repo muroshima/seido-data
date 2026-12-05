@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fuefuki.yamanashi.jp/fukushi-somu/kenko/shogaifukushi/kyufu/sekatsuyogu.html
 source: fuefuki-d1
 source_id: sekatsuyogu-089387b4
-source_updated: null
+source_updated: '2022-04-01'
 license: 不明
 attribution: 笛吹市「笛吹市 給付・助成・手当」を加工して作成
 content_sha256: 0f51cc7fdf93c3b6d4069c5ae3212c26ff33a8878990b31d310909931f6b49e1

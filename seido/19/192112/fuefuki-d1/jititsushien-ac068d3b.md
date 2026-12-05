@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fuefuki.yamanashi.jp/fukushi-somu/kenko/shogaifukushi/kyufu/jititsushien.html
 source: fuefuki-d1
 source_id: jititsushien-ac068d3b
-source_updated: null
+source_updated: '2018-12-19'
 license: 不明
 attribution: 笛吹市「笛吹市 給付・助成・手当」を加工して作成
 content_sha256: 70a9a3f07dd89c9169c6005f39368f85fb900149abe8ebb33ce0bcb079090ac1

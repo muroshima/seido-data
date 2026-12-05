@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: df8e02b40e6db43c7e064cedd567ddf09c345a82c6d89aec1d286b1d4b173298
-facts_sha256: 30e89173b1c3354848d227b9910173efc4058fc91d87e83c65bd1b33b4256521
+facts_sha256: df8e02b40e6db43c7e064cedd567ddf09c345a82c6d89aec1d286b1d4b173298
 ---
 
 # ファミリー・サポート（育児）とイクじぃ・ばぁばママサービスへの利用助成
@@ -27,7 +27,11 @@ facts_sha256: 30e89173b1c3354848d227b9910173efc4058fc91d87e83c65bd1b33b4256521
 
 ## 期間
 
-1カ月あたり
+平成26年4月1日から
+
+## 利用方法
+
+子育て支援サービス（送迎や預かり）を利用
 
 ## 問い合わせ
 

@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 699617df348bc38827d30753efe6f1c0b155af2cda80457d91d173804db0ebfc
-facts_sha256: 65fb6fd32306562817937fcb9862b6b6896ea7021340fc4e10b74cdb4cdcd4c3
+facts_sha256: 699617df348bc38827d30753efe6f1c0b155af2cda80457d91d173804db0ebfc
 ---
 
 # 節水シャワーヘッド購入助成制度
@@ -23,7 +23,7 @@ facts_sha256: 65fb6fd32306562817937fcb9862b6b6896ea7021340fc4e10b74cdb4cdcd4c3
 
 ## 支援内容
 
-節水シャワーヘッドの購入・交換
+節水シャワーヘッド購入価格の半分（上限3,000円）を助成。1年度1回限り
 
 ## 期間
 
@@ -31,7 +31,7 @@ facts_sha256: 65fb6fd32306562817937fcb9862b6b6896ea7021340fc4e10b74cdb4cdcd4c3
 
 ## 利用方法
 
-電子申請・郵送・窓口
+電子申請・郵送・窓口申請
 
 ## 問い合わせ
 

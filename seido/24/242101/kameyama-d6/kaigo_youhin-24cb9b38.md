@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kameyama.mie.jp/docs/2016033000052/kaigo_youhin.html
 source: kameyama-d6
 source_id: kaigo_youhin-24cb9b38
-source_updated: null
+source_updated: '2026-11-24'
 license: 不明
 attribution: 亀山市「亀山市 助成」を加工して作成
 content_sha256: b2f554a09401401b4da9f6225489b5d2ccaad261c58312727ee18b221f787875

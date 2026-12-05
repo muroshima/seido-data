@@ -6,7 +6,7 @@ support: null
 url: https://www.city.narashino.lg.jp/kenkofukushi/shogaishafukushi/seido/iryohijosei/seishintuin.html
 source: narashino-shogai-seido
 source_id: seishintuin-44f63c8a
-source_updated: null
+source_updated: '2026-07-01'
 license: 無断転載を禁止（個人的な使用・引用を除く。引用・転載時は出所を明示）
 attribution: 習志野市「習志野市 障がい者 手当・医療・税金・公共料金」を加工して作成
 content_sha256: 5ddbadc2c7fe723d56794270958911f044c56f8d29012889ef895f89301f371a

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.narashino.lg.jp/kenkofukushi/shogaishafukushi/seido/teate/shogaijiteate.html
 source: narashino-shogai-seido
 source_id: shogaijiteate-cbbc3cf5
-source_updated: null
+source_updated: '2025-08-01'
 license: 無断転載を禁止（個人的な使用・引用を除く。引用・転載時は出所を明示）
 attribution: 習志野市「習志野市 障がい者 手当・医療・税金・公共料金」を加工して作成
 content_sha256: 3ae88657b119ff02bf165ef9075ddf486180571995072666f07d51c253ce1254

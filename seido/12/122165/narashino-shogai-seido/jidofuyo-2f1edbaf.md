@@ -6,7 +6,7 @@ support: null
 url: https://www.city.narashino.lg.jp/kenkofukushi/shogaishafukushi/seido/teate/jidofuyo.html
 source: narashino-shogai-seido
 source_id: jidofuyo-2f1edbaf
-source_updated: null
+source_updated: '2026-01-08'
 license: 無断転載を禁止（個人的な使用・引用を除く。引用・転載時は出所を明示）
 attribution: 習志野市「習志野市 障がい者 手当・医療・税金・公共料金」を加工して作成
 content_sha256: 86d050cdb2d9c2901d1557968006516ef86d276cd101f573b3939f05debf308b

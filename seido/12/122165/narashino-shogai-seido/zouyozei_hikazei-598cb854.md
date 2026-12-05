@@ -6,7 +6,7 @@ support: null
 url: https://www.city.narashino.lg.jp/kenkofukushi/shogaishafukushi/seido/zeiyuuguu/zouyozei_hikazei.html
 source: narashino-shogai-seido
 source_id: zouyozei_hikazei-598cb854
-source_updated: null
+source_updated: '2022-09-29'
 license: 無断転載を禁止（個人的な使用・引用を除く。引用・転載時は出所を明示）
 attribution: 習志野市「習志野市 障がい者 手当・医療・税金・公共料金」を加工して作成
 content_sha256: fd86832e7c033435ab12034638121ae0e8d899b46d91d5ed864dac2b77cc3124

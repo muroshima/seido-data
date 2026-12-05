@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yashio.lg.jp/kenko/shogaishafukushi/iryouhijyosei/tokusho.html
 source: yashio-shogai-iryo-teate
 source_id: tokusho-87dab0da
-source_updated: null
+source_updated: '2020-12-01'
 license: 無断使用・複製・転載・改変を禁止
 attribution: 八潮市「八潮市 医療費助成・手当（障がい者福祉）」を加工して作成
 content_sha256: 91e4b5d11de7134d72f322c1a39fe406c9fcb425a1dc2bb328c120222e0ade97

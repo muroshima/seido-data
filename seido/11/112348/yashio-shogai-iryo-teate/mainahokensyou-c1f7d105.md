@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yashio.lg.jp/kenko/shogaishafukushi/iryouhijyosei/mainahokensyou.html
 source: yashio-shogai-iryo-teate
 source_id: mainahokensyou-c1f7d105
-source_updated: null
+source_updated: '2025-01-06'
 license: 無断使用・複製・転載・改変を禁止
 attribution: 八潮市「八潮市 医療費助成・手当（障がい者福祉）」を加工して作成
 content_sha256: 975e93240745b3eef353252690fbf48bbd0c4660122390496d9120d36d047631

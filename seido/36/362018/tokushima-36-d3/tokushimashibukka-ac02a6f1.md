@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/kurashi/kyufu/tokushimashibukka.html
 source: tokushima-36-d3
 source_id: tokushimashibukka-ac02a6f1
-source_updated: null
+source_updated: '2026-10-31'
 license: 不明
 attribution: 徳島市「徳島市 給付」を加工して作成
 content_sha256: e340ae7224abc794e0eb44f0b55a2f0645fa606d548be2e39c0455bb06ef1d7a

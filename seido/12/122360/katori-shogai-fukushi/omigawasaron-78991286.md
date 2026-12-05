@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/kenko_fukushi/shinshin_shogai/omigawasaron.html
 source: katori-shogai-fukushi
 source_id: omigawasaron-78991286
-source_updated: null
+source_updated: '2026-06-02'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 障害者福祉」を加工して作成
 content_sha256: 226ee6cf68fb4570819b0b9999c216afee06e3c6f3bab4db115afba3d04dd1b8

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/kenko_fukushi/shinshin_shogai/ikenmoushideseido.html
 source: katori-shogai-fukushi
 source_id: ikenmoushideseido-22204325
-source_updated: null
+source_updated: '2026-04-01'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 障害者福祉」を加工して作成
 content_sha256: 7622af5f0410b738d152f9dd431d677f0434486dc383f5b3df40e88bab996675

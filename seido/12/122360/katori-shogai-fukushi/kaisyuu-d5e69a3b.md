@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/kenko_fukushi/shinshin_shogai/nichizyoushien/kaisyuu.html
 source: katori-shogai-fukushi
 source_id: kaisyuu-d5e69a3b
-source_updated: null
+source_updated: '2025-04-01'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 障害者福祉」を加工して作成
 content_sha256: aeeaa3e00b156cefd9ea04a5eaff044c494097f441ba7ef059ab098a1f274aaa

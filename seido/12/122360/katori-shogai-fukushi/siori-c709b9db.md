@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/kenko_fukushi/shinshin_shogai/siori.html
 source: katori-shogai-fukushi
 source_id: siori-c709b9db
-source_updated: null
+source_updated: '2026-04-01'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 障害者福祉」を加工して作成
 content_sha256: 43cdea83b2dd7f6cacb0bbdf1b207a77e89ef1e8aed2f255838f30f05075fa0d

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/kenko_fukushi/shinshin_shogai/shogaisyasabetsu.html
 source: katori-shogai-fukushi
 source_id: shogaisyasabetsu-34e0f0a1
-source_updated: null
+source_updated: '2017-07-01'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 障害者福祉」を加工して作成
 content_sha256: a8d8385a8b03d5a3e74ea8f6b8bdedda1b76c99906af3289c442b862b9bb1c02

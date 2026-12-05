@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/kenko_fukushi/shinshin_shogai/syougaisya_syukan.html
 source: katori-shogai-fukushi
 source_id: syougaisya_syukan-1fcaf9a1
-source_updated: null
+source_updated: '2022-12-03'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 障害者福祉」を加工して作成
 content_sha256: e691345994e41e809e7cfee75ba29a9640dd1031c8b961bfbb442bc38fce0789

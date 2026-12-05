@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/kenko_fukushi/shinshin_shogai/nichizyoushien/nisseigu.html
 source: katori-shogai-fukushi
 source_id: nisseigu-a8cf9b94
-source_updated: null
+source_updated: '2025-04-01'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 障害者福祉」を加工して作成
 content_sha256: 3554e0e697874b4022dcf7ef0bf88b1c9365f3c56f7693242fbeb496addbe8c1

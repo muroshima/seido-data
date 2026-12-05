@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/kenko_fukushi/shinshin_shogai/kenri.html
 source: katori-shogai-fukushi
 source_id: kenri-22e6415a
-source_updated: null
+source_updated: '2026-11-17'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 障害者福祉」を加工して作成
 content_sha256: 4ad2115e1272a77735fdcb9a2ab408477d62bdc1dcf6f92181dd1f08d9495d85

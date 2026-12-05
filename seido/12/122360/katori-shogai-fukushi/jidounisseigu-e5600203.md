@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/kenko_fukushi/shinshin_shogai/nichizyoushien/jidounisseigu.html
 source: katori-shogai-fukushi
 source_id: jidounisseigu-e5600203
-source_updated: null
+source_updated: '2023-09-21'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 障害者福祉」を加工して作成
 content_sha256: 190f11f1ea709faf2ea350a5fed5e6dc73ab37f3dfae73952358bcd70b895193

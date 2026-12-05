@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/kenko_fukushi/shinshin_shogai/syougaisyatecho/seishintechou.html
 source: katori-shogai-fukushi
 source_id: seishintechou-e66bf371
-source_updated: null
+source_updated: '2023-09-22'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 障害者福祉」を加工して作成
 content_sha256: c2cde4064ef178b80ca6b6a2a801298b7a5b27b4d5ba913af5598d82ac547317

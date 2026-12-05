@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/kenko_fukushi/shinshin_shogai/genmenwaribiki/genmen.html
 source: katori-shogai-fukushi
 source_id: genmen-d8f201f7
-source_updated: null
+source_updated: '2025-04-01'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 障害者福祉」を加工して作成
 content_sha256: 4952ec504b8de4b045a1915ad29f0449023ef6ec852bdee9d0b4e2880337ccfd

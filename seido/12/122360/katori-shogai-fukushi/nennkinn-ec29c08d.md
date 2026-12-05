@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/kenko_fukushi/shinshin_shogai/nennkinn.html
 source: katori-shogai-fukushi
 source_id: nennkinn-ec29c08d
-source_updated: null
+source_updated: '2023-09-21'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 障害者福祉」を加工して作成
 content_sha256: a7015f7edf010b5af42a3c604127e90c412335bae7c037397ca4f57a43d43f9c

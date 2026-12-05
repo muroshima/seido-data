@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/kenko_fukushi/shinshin_shogai/nichizyoushien/mennkyo.html
 source: katori-shogai-fukushi
 source_id: mennkyo-fb3f78b4
-source_updated: null
+source_updated: '2025-04-01'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 障害者福祉」を加工して作成
 content_sha256: 537db1d0e514a8110a02a50ec6095f366f5c8a2569cb00ae36aa70c4eb81f87c

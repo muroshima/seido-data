@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/kenko_fukushi/shinshin_shogai/nichizyoushien/keido.html
 source: katori-shogai-fukushi
 source_id: keido-7304ed93
-source_updated: null
+source_updated: '2023-09-21'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 障害者福祉」を加工して作成
 content_sha256: d8fcaa2069580b09a64e39c042ada3752eefe426cba40f029c1ebc7b1ec2bf27

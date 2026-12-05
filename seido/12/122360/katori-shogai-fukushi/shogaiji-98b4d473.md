@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/kenko_fukushi/shinshin_shogai/teate/shogaiji.html
 source: katori-shogai-fukushi
 source_id: shogaiji-98b4d473
-source_updated: null
+source_updated: '2026-04-01'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 障害者福祉」を加工して作成
 content_sha256: 8caca305ad9be32781d13294810c4aeaf9ec709ef45d6c2debfeb016fdd1b19b

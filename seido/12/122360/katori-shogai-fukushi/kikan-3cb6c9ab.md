@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/kenko_fukushi/shinshin_shogai/kikan.html
 source: katori-shogai-fukushi
 source_id: kikan-3cb6c9ab
-source_updated: null
+source_updated: '2025-11-20'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 障害者福祉」を加工して作成
 content_sha256: 7e40f54c13ec3c32e7a316b4b9f35c887c681553ae2655df1b046095a4e8a0bf

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/kenko_fukushi/shinshin_shogai/ikeajito_tudoinoba.html
 source: katori-shogai-fukushi
 source_id: ikeajito_tudoinoba-2da40882
-source_updated: null
+source_updated: '2026-11-17'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 障害者福祉」を加工して作成
 content_sha256: dfa7b1b66e980bfac7bf5060b9601722516f48d1e7bb56b8b413222f477d56b6

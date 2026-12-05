@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.mihara.kochi.jp/life/detail.php?hdnKey=111
 source: mihara-39-d6
 source_id: detail-07f6a20c
-source_updated: null
+source_updated: '2025-04-22'
 license: 不明
 attribution: 三原村「三原村 ゆりかご祝金の支給について」を加工して作成
 content_sha256: a1a7ff0dcc5d08ef74da7c24bfc1041ad5508bb9659aaf28cf39268dc71dea61

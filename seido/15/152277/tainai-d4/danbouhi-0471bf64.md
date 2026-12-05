@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tainai.niigata.jp/faq/kurashi/kosodate/engo/danbouhi.html
 source: tainai-d4
 source_id: danbouhi-0471bf64
-source_updated: null
+source_updated: '2026-02-13'
 license: 不明
 attribution: 胎内市「胎内市 暖房費助成金について」を加工して作成
 content_sha256: f467ecd659f47cae6413dd91a573fe28a4847d44edc7490b0505282eb1cf129c

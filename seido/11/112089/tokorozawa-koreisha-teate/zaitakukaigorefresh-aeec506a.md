@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/kenko/koureisyafukushi/zaitaku/teatejoseizei/zaitakukaigorefresh.html
 source: tokorozawa-koreisha-teate
 source_id: zaitakukaigorefresh-aeec506a
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 手当・助成・税（高齢者）」を加工して作成
 content_sha256: 1e5bd8b2792262744afeb776f75dcb993b4f980e3571cd127e2715cc0a3cbc35

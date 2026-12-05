@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/kenko/koureisyafukushi/zaitaku/teatejoseizei/harikyusejutu.html
 source: tokorozawa-koreisha-teate
 source_id: harikyusejutu-3b2b14a6
-source_updated: null
+source_updated: '2023-01-10'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 手当・助成・税（高齢者）」を加工して作成
 content_sha256: 877a0067e9afdccee87f278b6190fc143a0cc35290cf00829620708d328dbcac

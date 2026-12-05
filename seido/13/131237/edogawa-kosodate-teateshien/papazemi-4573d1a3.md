@@ -6,7 +6,7 @@ support: null
 url: https://www.city.edogawa.tokyo.jp/e052/kosodate/kosodate/papazemi.html
 source: edogawa-kosodate-teateshien
 source_id: papazemi-4573d1a3
-source_updated: null
+source_updated: '2026-09-19'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 江戸川区「児童手当・子ども医療費助成・ひとり親への支援」を加工して作成
 content_sha256: 95ac8e15fd1adf272f77884757d387f7b332364e35d7302999216fc4480ff216

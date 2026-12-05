@@ -6,7 +6,7 @@ support: null
 url: https://www.city.edogawa.tokyo.jp/e049/kosodate/kosodate/teateshien/kodomoteate.html
 source: edogawa-kosodate-teateshien
 source_id: kodomoteate-1a54d9be
-source_updated: null
+source_updated: '2026-11-20'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 江戸川区「児童手当・子ども医療費助成・ひとり親への支援」を加工して作成
 content_sha256: 0725286d8c02c20bd2ba131840e5c4dd3a46f6ceaae7db1addb55a70edf23cb1

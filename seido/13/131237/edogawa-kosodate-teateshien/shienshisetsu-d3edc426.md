@@ -6,7 +6,7 @@ support: null
 url: https://www.city.edogawa.tokyo.jp/e090/kosodate/kosodate/teateshien/shisaku/shienshisetsu.html
 source: edogawa-kosodate-teateshien
 source_id: shienshisetsu-d3edc426
-source_updated: null
+source_updated: '2026-05-01'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 江戸川区「児童手当・子ども医療費助成・ひとり親への支援」を加工して作成
 content_sha256: 16a141ae3fe5502d6c4c3a5540f8ef396b1330c4f0589a3e1905528da0b28979

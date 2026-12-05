@@ -6,7 +6,7 @@ support: null
 url: https://www.city.edogawa.tokyo.jp/e047/kosodate/kosodate/mushouka.html
 source: edogawa-kosodate-teateshien
 source_id: mushouka-e42346f8
-source_updated: null
+source_updated: '2026-11-06'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 江戸川区「児童手当・子ども医療費助成・ひとり親への支援」を加工して作成
 content_sha256: 759facf58f57e31d8798dc27ef34682b5cfbd60fb4c6ce0266e6c0970f324135

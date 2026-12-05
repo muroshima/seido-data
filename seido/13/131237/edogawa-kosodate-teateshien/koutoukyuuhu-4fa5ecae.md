@@ -6,7 +6,7 @@ support: null
 url: https://www.city.edogawa.tokyo.jp/e090/kosodate/kosodate/teateshien/shisaku/koutoukyuuhu.html
 source: edogawa-kosodate-teateshien
 source_id: koutoukyuuhu-4fa5ecae
-source_updated: null
+source_updated: '2025-12-27'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 江戸川区「児童手当・子ども医療費助成・ひとり親への支援」を加工して作成
 content_sha256: 2fa95d4fab8f6a7948aa6a586bf7c225da85d7e1d20e2fa69408cb18646681b9

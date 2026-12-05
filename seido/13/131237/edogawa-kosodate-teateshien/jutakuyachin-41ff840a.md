@@ -6,7 +6,7 @@ support: null
 url: https://www.city.edogawa.tokyo.jp/e090/kosodate/kosodate/teateshien/shisaku/jutakuyachin.html
 source: edogawa-kosodate-teateshien
 source_id: jutakuyachin-41ff840a
-source_updated: null
+source_updated: '2024-04-01'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 江戸川区「児童手当・子ども医療費助成・ひとり親への支援」を加工して作成
 content_sha256: 5b69048e523d88208db3ba9b05d7062de37d378ace1399e5cbc79ce921aec08f

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.edogawa.tokyo.jp/e090/kosodate/kosodate/teateshien/shisaku/kyufukin.html
 source: edogawa-kosodate-teateshien
 source_id: kyufukin-27f9fd7a
-source_updated: null
+source_updated: '2025-12-26'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 江戸川区「児童手当・子ども医療費助成・ひとり親への支援」を加工して作成
 content_sha256: 823ffe82d171d2bff0c6c873c8fa0622aa7601a178e74ecb4e0f412d70c75a04

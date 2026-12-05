@@ -6,7 +6,7 @@ support: null
 url: https://www.city.edogawa.tokyo.jp/e049/kosodate/kosodate/teateshien/shisaku/setaichosa.html
 source: edogawa-kosodate-teateshien
 source_id: setaichosa-80830d2a
-source_updated: null
+source_updated: '2026-10-29'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 江戸川区「児童手当・子ども医療費助成・ひとり親への支援」を加工して作成
 content_sha256: a9f1ef20b0e5855ff4dbb1b56d9c38dd18defc8c85083de203576ae930675a90

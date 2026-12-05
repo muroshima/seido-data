@@ -6,7 +6,7 @@ support: null
 url: https://www.city.edogawa.tokyo.jp/kosodate/kosodate/kosodate_service.html
 source: edogawa-kosodate-teateshien
 source_id: kosodate_service-7fba2e88
-source_updated: null
+source_updated: '2026-05-21'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 江戸川区「児童手当・子ども医療費助成・ひとり親への支援」を加工して作成
 content_sha256: e5df19b03953ae90ae1f87c76ff9ba6778b200fcacb48cf5f3074b6549377271

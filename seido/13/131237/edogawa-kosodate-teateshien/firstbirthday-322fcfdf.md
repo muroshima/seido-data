@@ -6,7 +6,7 @@ support: null
 url: https://www.city.edogawa.tokyo.jp/e052/kosodate/kosodate/firstbirthday.html
 source: edogawa-kosodate-teateshien
 source_id: firstbirthday-322fcfdf
-source_updated: null
+source_updated: '2026-12-04'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 江戸川区「児童手当・子ども医療費助成・ひとり親への支援」を加工して作成
 content_sha256: ee5dc38a393c61437de4ec3f4e5f63e67a0233c57890fab42524c8b3257358ec

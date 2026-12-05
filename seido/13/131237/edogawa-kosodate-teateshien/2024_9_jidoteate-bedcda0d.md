@@ -6,7 +6,7 @@ support: null
 url: https://www.city.edogawa.tokyo.jp/e049/kosodate/kosodate/teateshien/2024_9_jidoteate.html
 source: edogawa-kosodate-teateshien
 source_id: 2024_9_jidoteate-bedcda0d
-source_updated: null
+source_updated: '2026-06-02'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 江戸川区「児童手当・子ども医療費助成・ひとり親への支援」を加工して作成
 content_sha256: 5b5190a9ecc6923099cbb5543519074b8d7fe0487f2efa87d40b22c56f51e37c

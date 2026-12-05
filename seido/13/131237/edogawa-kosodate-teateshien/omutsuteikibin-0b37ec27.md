@@ -6,7 +6,7 @@ support: null
 url: https://www.city.edogawa.tokyo.jp/e052/kosodate/kosodate/omutsuteikibin.html
 source: edogawa-kosodate-teateshien
 source_id: omutsuteikibin-0b37ec27
-source_updated: null
+source_updated: '2026-03-01'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 江戸川区「児童手当・子ども医療費助成・ひとり親への支援」を加工して作成
 content_sha256: 93ffe9131bf2f049cf55651ba4a783e7fb59f80759f7043e09347120f3979ec2

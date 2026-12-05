@@ -6,7 +6,7 @@ support: null
 url: https://www.city.edogawa.tokyo.jp/e047/kosodate/kosodate/tyoukiikukyuu.html
 source: edogawa-kosodate-teateshien
 source_id: tyoukiikukyuu-b58c54a6
-source_updated: null
+source_updated: '2024-02-05'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 江戸川区「児童手当・子ども医療費助成・ひとり親への支援」を加工して作成
 content_sha256: 19f2e17f5de692f883c416bdb61110b16c99ba0f886a8b712f0b36c14cb0265f

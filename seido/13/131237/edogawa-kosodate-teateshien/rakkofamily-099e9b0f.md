@@ -6,7 +6,7 @@ support: null
 url: https://www.city.edogawa.tokyo.jp/e047/kosodate/kosodate/rakkofamily.html
 source: edogawa-kosodate-teateshien
 source_id: rakkofamily-099e9b0f
-source_updated: null
+source_updated: '2025-01-21'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 江戸川区「児童手当・子ども医療費助成・ひとり親への支援」を加工して作成
 content_sha256: f2050d5c225f6e4e370aac2d4085a6fde38fd1fd0a728afc99aa1d15cdc90e99

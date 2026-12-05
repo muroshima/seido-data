@@ -6,7 +6,7 @@ support: null
 url: https://www.city.edogawa.tokyo.jp/e090/kosodate/kosodate/teateshien/suzuran.html
 source: edogawa-kosodate-teateshien
 source_id: suzuran-2da8f79b
-source_updated: null
+source_updated: '2026-11-18'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 江戸川区「児童手当・子ども医療費助成・ひとり親への支援」を加工して作成
 content_sha256: 247e5763385ff1613973428795d968408f846f5706b54fc57fec7e1d7200454e

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.edogawa.tokyo.jp/e049/kosodate/kosodate/teateshien/genkyo.html
 source: edogawa-kosodate-teateshien
 source_id: genkyo-c48820c1
-source_updated: null
+source_updated: '2026-10-26'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 江戸川区「児童手当・子ども医療費助成・ひとり親への支援」を加工して作成
 content_sha256: 4efb47c145a2c3d0fea42e5c29d0e4de426e4e9fbb3947f0dcc8d55e79971830

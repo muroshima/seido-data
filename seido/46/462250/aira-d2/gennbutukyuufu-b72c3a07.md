@@ -6,7 +6,7 @@ support: null
 url: https://www.city.aira.lg.jp/kyufu/kurasi/ikuji/teate_josei/gennbutukyuufu.html
 source: aira-d2
 source_id: gennbutukyuufu-b72c3a07
-source_updated: null
+source_updated: '2025-03-13'
 license: 不明
 attribution: 姶良市「姶良市 手当て・助成」を加工して作成
 content_sha256: dbf9d432fe0861ed9601ae2ec8709222b4b8e7bba01bb2eefef5759435f33c37

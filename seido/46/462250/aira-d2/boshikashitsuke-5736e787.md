@@ -6,7 +6,7 @@ support: null
 url: https://www.city.aira.lg.jp/kyufu/kurashi/ikuji/teate/boshikashitsuke.html
 source: aira-d2
 source_id: boshikashitsuke-5736e787
-source_updated: null
+source_updated: '2026-02-02'
 license: 不明
 attribution: 姶良市「姶良市 手当て・助成」を加工して作成
 content_sha256: c25bdc9b5347a2fe58af8e7e109d81c6555d8eed705df15aa0b92fb8db975558

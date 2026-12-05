@@ -6,7 +6,7 @@ support: null
 url: https://www.city.aira.lg.jp/kyufu/kurashi/ikuji/teate/kotogino.html
 source: aira-d2
 source_id: kotogino-eae0fbb2
-source_updated: null
+source_updated: '2026-02-02'
 license: 不明
 attribution: 姶良市「姶良市 手当て・助成」を加工して作成
 content_sha256: ec3ca981b3bc826b2f7d2988d9ae6e06c267d00d506a659fffd07fc9e5d52225

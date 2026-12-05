@@ -6,7 +6,7 @@ support: null
 url: https://www.city.aira.lg.jp/kyufu/kurashi/ikuji/teate/tokuteishikkan.html
 source: aira-d2
 source_id: tokuteishikkan-155f06d7
-source_updated: null
+source_updated: '2026-10-09'
 license: 不明
 attribution: 姶良市「姶良市 手当て・助成」を加工して作成
 content_sha256: 91c431591553e584bb3e42a34e21ed46040db470fe42f05f5d27842693652d16

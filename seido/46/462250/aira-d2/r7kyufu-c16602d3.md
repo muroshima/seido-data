@@ -6,7 +6,7 @@ support: null
 url: https://www.city.aira.lg.jp/jifuku/r7kyufu.html
 source: aira-d2
 source_id: r7kyufu-c16602d3
-source_updated: null
+source_updated: '2026-10-26'
 license: 不明
 attribution: 姶良市「姶良市 手当て・助成」を加工して作成
 content_sha256: 65b3b7d700c70fc2865eb2b758acaaf20156b2d96761133c45cdba0570a90607

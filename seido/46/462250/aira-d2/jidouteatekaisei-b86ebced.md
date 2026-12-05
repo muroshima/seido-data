@@ -6,7 +6,7 @@ support: null
 url: https://www.city.aira.lg.jp/kosodate/jidouteatekaisei.html
 source: aira-d2
 source_id: jidouteatekaisei-b86ebced
-source_updated: null
+source_updated: '2025-02-10'
 license: 不明
 attribution: 姶良市「姶良市 手当て・助成」を加工して作成
 content_sha256: 007167386b16177ba20c4515c3659c958fdef62746e41ddc0715eaae717b9f51

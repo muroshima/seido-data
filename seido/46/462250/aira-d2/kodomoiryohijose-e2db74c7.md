@@ -6,7 +6,7 @@ support: null
 url: https://www.city.aira.lg.jp/kyufu/kurasi/ikuji/teate_josei/kodomoiryohijose.html
 source: aira-d2
 source_id: kodomoiryohijose-e2db74c7
-source_updated: null
+source_updated: '2025-04-07'
 license: 不明
 attribution: 姶良市「姶良市 手当て・助成」を加工して作成
 content_sha256: 2a148566c0cca1c8a96a983352da4521cc5ca5489bedea3aa3a69350f5cc97d9

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.aira.lg.jp/jifuku/kurashi/ikuji/teate/documents/mirukujosei.html
 source: aira-d2
 source_id: mirukujosei-8fc9d222
-source_updated: null
+source_updated: '2026-03-04'
 license: 不明
 attribution: 姶良市「姶良市 手当て・助成」を加工して作成
 content_sha256: 9daedf77b6d06da3447e5deca8b02a14f3a809e0353a66627de009a8aaf9bf5b

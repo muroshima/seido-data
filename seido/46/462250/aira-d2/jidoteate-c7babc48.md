@@ -6,7 +6,7 @@ support: null
 url: https://www.city.aira.lg.jp/kosodate/kurashi/ikuji/teate/jidoteate.html
 source: aira-d2
 source_id: jidoteate-c7babc48
-source_updated: null
+source_updated: '2026-06-17'
 license: 不明
 attribution: 姶良市「姶良市 手当て・助成」を加工して作成
 content_sha256: 40659d47d8cd82a1383a28504bc6b71c8cc288229850687164ce48d3999061b8

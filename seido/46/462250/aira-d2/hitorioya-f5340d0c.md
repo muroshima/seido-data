@@ -6,7 +6,7 @@ support: null
 url: https://www.city.aira.lg.jp/kyufu/kurashi/ikuji/teate/hitorioya.html
 source: aira-d2
 source_id: hitorioya-f5340d0c
-source_updated: null
+source_updated: '2026-02-02'
 license: 不明
 attribution: 姶良市「姶良市 手当て・助成」を加工して作成
 content_sha256: 7ca14ed57c0ded819b6341f0056c7dd58260d99c6d76d81a4dcce8b534f18d1d

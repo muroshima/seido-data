@@ -6,7 +6,7 @@ support: null
 url: https://www.city.aira.lg.jp/kyufu/kurashi/ikuji/teate/jidofuyoteate.html
 source: aira-d2
 source_id: jidofuyoteate-0435a835
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 姶良市「姶良市 手当て・助成」を加工して作成
 content_sha256: 2ccf9523c010ce602d4b8988d0185c5dd6db990caffaaa7abbcd411ee74508bd

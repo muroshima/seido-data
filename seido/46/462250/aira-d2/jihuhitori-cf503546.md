@@ -6,7 +6,7 @@ support: null
 url: https://www.city.aira.lg.jp/kyufu/kurashi/ikuji/teate/jihuhitori.html
 source: aira-d2
 source_id: jihuhitori-cf503546
-source_updated: null
+source_updated: '2024-12-16'
 license: 不明
 attribution: 姶良市「姶良市 手当て・助成」を加工して作成
 content_sha256: 6cce1827e42f5e90ab8a34a5f1095a97732ddf8dd8ddeb2f6b2edaba59a84a9a

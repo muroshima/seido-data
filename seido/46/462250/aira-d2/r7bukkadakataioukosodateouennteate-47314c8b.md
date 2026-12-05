@@ -6,7 +6,7 @@ support: null
 url: https://www.city.aira.lg.jp/jifuku/r7bukkadakataioukosodateouennteate.html
 source: aira-d2
 source_id: r7bukkadakataioukosodateouennteate-47314c8b
-source_updated: null
+source_updated: '2026-05-01'
 license: 不明
 attribution: 姶良市「姶良市 手当て・助成」を加工して作成
 content_sha256: 149dfab07bc14fb8fb68a74db673441b76fced6e818a637087b049b9e916ee12

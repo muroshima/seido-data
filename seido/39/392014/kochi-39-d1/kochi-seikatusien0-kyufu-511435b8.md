@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kochi.kochi.jp/soshiki/26/kochi-seikatusien0-kyufu.html
 source: kochi-39-d1
 source_id: kochi-seikatusien0-kyufu-511435b8
-source_updated: null
+source_updated: '2026-07-16'
 license: 不明
 attribution: 高知市「高知市 受付を終了した給付金一覧」を加工して作成
 content_sha256: ea516ba5af13c58091e0d9679fd2cd50d064a7d69e16dc240062f2a1939bbe80

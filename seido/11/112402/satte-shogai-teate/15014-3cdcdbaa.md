@@ -6,7 +6,7 @@ support: null
 url: https://www.city.satte.lg.jp/iryo_kenko_hukushi/shogaishafukushi/1/15014.html
 source: satte-shogai-teate
 source_id: 15014-3cdcdbaa
-source_updated: null
+source_updated: '2025-11-27'
 license: 著作権法上認められる場合を除き無断使用（複製・転用・販売等）を禁止
 attribution: 幸手市「幸手市 障がい者福祉 給付金・手当」を加工して作成
 content_sha256: 2a403c641c09c59f14eec03820df1d1d85985c5461592c9de22dad9c8a8f2b0d

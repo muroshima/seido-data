@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kawachinagano.lg.jp/soshiki/13/1606.html
 source: kawachinagano-shogai
 source_id: 1606-aba6bede
-source_updated: null
+source_updated: '2025-11-21'
 license: 無断複製・転用を禁止
 attribution: 河内長野市「河内長野市 障がい者福祉」を加工して作成
 content_sha256: 31e48e26cd880e268c29cfa916b50166a69eba5f86f93976c2cf3a6d0ba1814d

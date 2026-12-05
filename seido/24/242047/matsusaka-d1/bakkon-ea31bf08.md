@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/soshiki/32/bakkon.html
 source: matsusaka-d1
 source_id: bakkon-ea31bf08
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 松阪市「松阪市 助成・手当ての一覧」を加工して作成
 content_sha256: 7ef1b9b4853e5381c1a0b7837922be18cb5546722eec9e62516bd6ac13d825d5

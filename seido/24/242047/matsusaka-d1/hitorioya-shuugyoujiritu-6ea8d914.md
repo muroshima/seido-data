@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/site/kosodate-zyouhou/hitorioya-shuugyoujiritu.html
 source: matsusaka-d1
 source_id: hitorioya-shuugyoujiritu-6ea8d914
-source_updated: null
+source_updated: '2024-10-25'
 license: 不明
 attribution: 松阪市「松阪市 助成・手当ての一覧」を加工して作成
 content_sha256: 54630e4fc5bec2bee872a0b9ff5fc799ee35e14a653dc4434650dac6b8fad997

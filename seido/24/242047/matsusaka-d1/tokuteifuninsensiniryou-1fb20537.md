@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/site/hojyoshien/tokuteifuninsensiniryou.html
 source: matsusaka-d1
 source_id: tokuteifuninsensiniryou-1fb20537
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 松阪市「松阪市 助成・手当ての一覧」を加工して作成
 content_sha256: 10271234ba89746a49341900d0b4bdfdfc65ce6cabd22202d73195c5cd55c3c9

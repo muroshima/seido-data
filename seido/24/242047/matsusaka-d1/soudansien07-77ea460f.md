@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/soshiki/29/soudansien07.html
 source: matsusaka-d1
 source_id: soudansien07-77ea460f
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 松阪市「松阪市 助成・手当ての一覧」を加工して作成
 content_sha256: 1bbdcc03a49eb2eb46c7bbcbb3b9d541b998782a8322de88cbbd3f3b0eaeefc2

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/site/kosodate-zyouhou/nyujikenko.html
 source: matsusaka-d1
 source_id: nyujikenko-e6eeb06d
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 松阪市「松阪市 助成・手当ての一覧」を加工して作成
 content_sha256: fb2f8227179d6f11c541b37a9236eb433e839046de2baecc0e5f1690e1b4fb3a

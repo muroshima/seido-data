@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/site/hojyoshien/mukashi-fuzei-r8.html
 source: matsusaka-d1
 source_id: mukashi-fuzei-r8-ca6c1e28
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 松阪市「松阪市 助成・手当ての一覧」を加工して作成
 content_sha256: 88562778200f7662c161856be228664c83227c033c1655be86562d1aa5319f95

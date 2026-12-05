@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/soshiki/29/hitorioyahandbook.html
 source: matsusaka-d1
 source_id: hitorioyahandbook-c58a9186
-source_updated: null
+source_updated: '2026-06-01'
 license: 不明
 attribution: 松阪市「松阪市 助成・手当ての一覧」を加工して作成
 content_sha256: 5dfbee56b06accb607e37e0d36ece9a0eed13f559064a4250881227fa33053c9

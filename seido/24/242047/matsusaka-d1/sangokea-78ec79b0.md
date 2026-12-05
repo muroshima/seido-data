@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/site/kosodate-zyouhou/sangokea.html
 source: matsusaka-d1
 source_id: sangokea-78ec79b0
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 松阪市「松阪市 助成・手当ての一覧」を加工して作成
 content_sha256: 1d156d837cb15788381fae3a9992bf64265e1abfe4049be748542b49fe90a99f

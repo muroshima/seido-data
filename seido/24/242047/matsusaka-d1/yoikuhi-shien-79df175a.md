@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/site/kosodate-zyouhou/yoikuhi-shien.html
 source: matsusaka-d1
 source_id: yoikuhi-shien-79df175a
-source_updated: null
+source_updated: '2026-09-24'
 license: 不明
 attribution: 松阪市「松阪市 助成・手当ての一覧」を加工して作成
 content_sha256: 4c7557d797c29975544b299c6404a0b77d7108916eaf4d6dda45dadca3808b30

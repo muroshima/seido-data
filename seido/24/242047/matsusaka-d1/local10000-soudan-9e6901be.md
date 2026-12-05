@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/soshiki/35/local10000-soudan.html
 source: matsusaka-d1
 source_id: local10000-soudan-9e6901be
-source_updated: null
+source_updated: '2026-09-01'
 license: 不明
 attribution: 松阪市「松阪市 助成・手当ての一覧」を加工して作成
 content_sha256: cb237c7fac98df1e006c6c68c001edc916573f866af4ab793bf6033b4d4685ac

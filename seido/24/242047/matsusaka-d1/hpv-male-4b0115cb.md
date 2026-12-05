@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/site/health-haruru/hpv-male.html
 source: matsusaka-d1
 source_id: hpv-male-4b0115cb
-source_updated: null
+source_updated: '2026-03-23'
 license: 不明
 attribution: 松阪市「松阪市 助成・手当ての一覧」を加工して作成
 content_sha256: 188ddb98551e2aa294d0e91b32df852f168b5333fd07219e98cb51da51d524aa

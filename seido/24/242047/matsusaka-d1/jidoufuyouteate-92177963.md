@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/soshiki/29/jidoufuyouteate.html
 source: matsusaka-d1
 source_id: jidoufuyouteate-92177963
-source_updated: null
+source_updated: '2025-12-01'
 license: 不明
 attribution: 松阪市「松阪市 助成・手当ての一覧」を加工して作成
 content_sha256: 1fd9df342cf128f54ee2e0f8175e3061ca603c912af69b86a883d9c6bdaf6548

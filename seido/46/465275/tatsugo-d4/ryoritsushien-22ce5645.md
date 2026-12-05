@@ -6,7 +6,7 @@ support: null
 url: https://www.town.tatsugo.lg.jp/kikakukanko/kurashi/shigoto/ryoritsushien.html
 source: tatsugo-d4
 source_id: ryoritsushien-22ce5645
-source_updated: null
+source_updated: '2025-06-13'
 license: 不明
 attribution: 龍郷町「龍郷町 両立支援等助成金」を加工して作成
 content_sha256: a066ccc5bb0e4295cf24a0fe5a5c4cd9b689c1bf280d40e2316d17a04841b708

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sasebo.lg.jp/kodomomirai/kodoshie/jidohuyoteate-r6-11.html
 source: sasebo-d2
 source_id: jidohuyoteate-r6-11-5f004a9a
-source_updated: null
+source_updated: '2026-11-30'
 license: 不明
 attribution: 佐世保市「佐世保市 児童扶養手当 児童扶養手当」を加工して作成
 content_sha256: 1a852bbe9e4529f25279f6175ffd7e380fed295f09238499dfbdf76dc059cdec

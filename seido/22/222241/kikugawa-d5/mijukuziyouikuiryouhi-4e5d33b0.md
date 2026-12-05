@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kikugawa.shizuoka.jp/kenkouchouju/mijukuziyouikuiryouhi.html
 source: kikugawa-d5
 source_id: mijukuziyouikuiryouhi-4e5d33b0
-source_updated: null
+source_updated: '2025-12-24'
 license: 不明
 attribution: 菊川市「菊川市 未熟児療育医療費」を加工して作成
 content_sha256: 7feb2a47ab7140d09a58428ee4ef5df4a8d1e8065b7d8bca774f9b8b80350233

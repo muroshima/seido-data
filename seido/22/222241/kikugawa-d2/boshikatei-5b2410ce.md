@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kikugawa.shizuoka.jp/fukushi/boshikatei.html
 source: kikugawa-d2
 source_id: boshikatei-5b2410ce
-source_updated: null
+source_updated: '2024-12-20'
 license: 不明
 attribution: 菊川市「菊川市 ひとり親家庭等医療費助成」を加工して作成
 content_sha256: 315691f0f3c0403f321e63eaf58793c39313e2d8af6872e5725b6801ad0ee20c

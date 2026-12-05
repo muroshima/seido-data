@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaizuka.lg.jp/kakuka/kenkohukushi/koreikaigo/menu/hukushi/hotyoukijosei.html
 source: kaizuka-koreisha-fukushi
 source_id: hotyoukijosei-46f58615
-source_updated: null
+source_updated: '2025-11-28'
 license: 著作権法上認められる範囲で出典明示により転載・複製可
 attribution: 貝塚市「貝塚市 高齢者の福祉サービスの種類」を加工して作成
 content_sha256: d979f543d7fd615c00e1c544d9e4af681b9705c4e91c164d21bf993565ccf8fc

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaizuka.lg.jp/kakuka/kenkohukushi/koreikaigo/menu/hukushi/roujinclub.html
 source: kaizuka-koreisha-fukushi
 source_id: roujinclub-e332a1c3
-source_updated: null
+source_updated: '2020-05-27'
 license: 著作権法上認められる範囲で出典明示により転載・複製可
 attribution: 貝塚市「貝塚市 高齢者の福祉サービスの種類」を加工して作成
 content_sha256: a6af4c787ae7ef1eddabdc7bc133e2bb9a070fed22d62e4ef0ce05f21ab9320e

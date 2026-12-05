@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaizuka.lg.jp/kakuka/kenkohukushi/koreikaigo/menu/hukushi/yougoroujinho_mu.html
 source: kaizuka-koreisha-fukushi
 source_id: yougoroujinho_mu-a01a9fd0
-source_updated: null
+source_updated: '2024-11-21'
 license: 著作権法上認められる範囲で出典明示により転載・複製可
 attribution: 貝塚市「貝塚市 高齢者の福祉サービスの種類」を加工して作成
 content_sha256: 90109b3039a4a8df74595ef000c93f61cc5e7c36c91abca5a88bdb26646c1085

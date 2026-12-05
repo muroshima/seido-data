@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaizuka.lg.jp/kakuka/kenkohukushi/koreikaigo/menu/hukushi/kenriyougosapotocenterkaizuka.html
 source: kaizuka-koreisha-fukushi
 source_id: kenriyougosapotocenterkaizuka-4200df38
-source_updated: null
+source_updated: '2025-10-03'
 license: 著作権法上認められる範囲で出典明示により転載・複製可
 attribution: 貝塚市「貝塚市 高齢者の福祉サービスの種類」を加工して作成
 content_sha256: 31f58358aee72f3adcd6ecfd2d2bc1f297ab8639f393d682670317f0114f6499

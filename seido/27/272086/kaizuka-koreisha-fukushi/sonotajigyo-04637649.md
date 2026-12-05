@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaizuka.lg.jp/kakuka/kenkohukushi/koreikaigo/menu/hukushi/sonotajigyo.html
 source: kaizuka-koreisha-fukushi
 source_id: sonotajigyo-04637649
-source_updated: null
+source_updated: '2019-10-02'
 license: 著作権法上認められる範囲で出典明示により転載・複製可
 attribution: 貝塚市「貝塚市 高齢者の福祉サービスの種類」を加工して作成
 content_sha256: 31a75518333e923215f040d0d688388935ac4e745c42086093642349b7df2685

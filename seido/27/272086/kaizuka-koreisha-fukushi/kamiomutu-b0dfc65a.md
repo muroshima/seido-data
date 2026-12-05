@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaizuka.lg.jp/kakuka/kenkohukushi/koreikaigo/menu/hukushi/kamiomutu.html
 source: kaizuka-koreisha-fukushi
 source_id: kamiomutu-b0dfc65a
-source_updated: null
+source_updated: '2025-12-17'
 license: 著作権法上認められる範囲で出典明示により転載・複製可
 attribution: 貝塚市「貝塚市 高齢者の福祉サービスの種類」を加工して作成
 content_sha256: e1a8cbbabed42d36603df65112f2d455b1a8171dcbc0e4e518fa896c498a6afb

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaizuka.lg.jp/kakuka/kenkohukushi/koreikaigo/menu/hukushi/nichigukyuuhu.html
 source: kaizuka-koreisha-fukushi
 source_id: nichigukyuuhu-98c65fe3
-source_updated: null
+source_updated: '2020-05-27'
 license: 著作権法上認められる範囲で出典明示により転載・複製可
 attribution: 貝塚市「貝塚市 高齢者の福祉サービスの種類」を加工して作成
 content_sha256: 6e89fc5057319e6ed2a2f04d608ebedfcf71cd5946a13d453c6e2906dbc6e33e

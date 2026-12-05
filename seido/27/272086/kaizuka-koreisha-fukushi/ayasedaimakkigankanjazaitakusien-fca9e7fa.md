@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaizuka.lg.jp/kakuka/kenkohukushi/koreikaigo/menu/hukushi/ayasedaimakkigankanjazaitakusien.html
 source: kaizuka-koreisha-fukushi
 source_id: ayasedaimakkigankanjazaitakusien-fca9e7fa
-source_updated: null
+source_updated: '2026-07-13'
 license: 著作権法上認められる範囲で出典明示により転載・複製可
 attribution: 貝塚市「貝塚市 高齢者の福祉サービスの種類」を加工して作成
 content_sha256: 6cab97648a3f4b55d4ffdd0f5142db6f282b93a57eedff367adb11e49b14d6b0

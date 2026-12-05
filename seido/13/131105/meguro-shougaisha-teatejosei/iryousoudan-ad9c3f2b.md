@@ -6,7 +6,7 @@ support: null
 url: https://www.city.meguro.tokyo.jp/shougaishien/kenkoufukushi/shougaisha/iryousoudan.html
 source: meguro-shougaisha-teatejosei
 source_id: iryousoudan-ad9c3f2b
-source_updated: null
+source_updated: '2025-10-23'
 license: 私的利用・引用を除き許可なく複製・転載・改変不可
 attribution: 目黒区「手当・助成・年金（障害者）」を加工して作成
 content_sha256: c8acbd49a0390fe30b1434dba280a62c04801fc7223887b59065c03e4ade02b4

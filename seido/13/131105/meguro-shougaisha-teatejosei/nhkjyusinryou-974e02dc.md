@@ -6,7 +6,7 @@ support: null
 url: https://www.city.meguro.tokyo.jp/shougaishien/kenkoufukushi/shougaisha/nhkjyusinryou.html
 source: meguro-shougaisha-teatejosei
 source_id: nhkjyusinryou-974e02dc
-source_updated: null
+source_updated: '2025-04-01'
 license: 私的利用・引用を除き許可なく複製・転載・改変不可
 attribution: 目黒区「手当・助成・年金（障害者）」を加工して作成
 content_sha256: 3e1d0c979a853a0e5992a9598d210cba6e49056507f0c83b93c82b9f0bbacc90

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.meguro.tokyo.jp/shougaishien/kenkoufukushi/shougaisha/juushin_teate.html
 source: meguro-shougaisha-teatejosei
 source_id: juushin_teate-12625c2f
-source_updated: null
+source_updated: '2026-11-07'
 license: 私的利用・引用を除き許可なく複製・転載・改変不可
 attribution: 目黒区「手当・助成・年金（障害者）」を加工して作成
 content_sha256: fa273a1cd9184c8c49a192558dc06fe47e37c487284d37c4cb95dd1b2ee62b6d

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.meguro.tokyo.jp/shougaishien/kenkoufukushi/shougaisha/kodomonoiryouhijyosei.html
 source: meguro-shougaisha-teatejosei
 source_id: kodomonoiryouhijyosei-6c37fdfe
-source_updated: null
+source_updated: '2020-04-01'
 license: 私的利用・引用を除き許可なく複製・転載・改変不可
 attribution: 目黒区「手当・助成・年金（障害者）」を加工して作成
 content_sha256: cc022a5072693670bdbbef6995edb2c21e37a80a6386ea4e61dbd78626f2929e

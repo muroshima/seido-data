@@ -6,7 +6,7 @@ support: null
 url: https://www.city.meguro.tokyo.jp/shougaishien/kenkoufukushi/shougaisha/jidousya_nenryou.html
 source: meguro-shougaisha-teatejosei
 source_id: jidousya_nenryou-c6d45719
-source_updated: null
+source_updated: '2026-04-01'
 license: 私的利用・引用を除き許可なく複製・転載・改変不可
 attribution: 目黒区「手当・助成・年金（障害者）」を加工して作成
 content_sha256: 1ae9913c71c10c0768c745c1f9b10e494082c2a37d6f4ba2ce4844d4e24b945f

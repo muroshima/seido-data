@@ -6,7 +6,7 @@ support: null
 url: https://www.city.meguro.tokyo.jp/shougaishien/kenkoufukushi/shougaisha/yuuryoudourowaribiki.html
 source: meguro-shougaisha-teatejosei
 source_id: yuuryoudourowaribiki-176c43c6
-source_updated: null
+source_updated: '2026-02-09'
 license: 私的利用・引用を除き許可なく複製・転載・改変不可
 attribution: 目黒区「手当・助成・年金（障害者）」を加工して作成
 content_sha256: bbdb9d639745f5cee55844c815b242feb743926659e3f27795660b0fd90562ab

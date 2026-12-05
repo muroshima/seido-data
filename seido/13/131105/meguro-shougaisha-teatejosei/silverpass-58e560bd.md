@@ -6,7 +6,7 @@ support: null
 url: https://www.city.meguro.tokyo.jp/koureifukushi/kenkoufukushi/koureisha/silverpass.html
 source: meguro-shougaisha-teatejosei
 source_id: silverpass-58e560bd
-source_updated: null
+source_updated: '2026-10-01'
 license: 私的利用・引用を除き許可なく複製・転載・改変不可
 attribution: 目黒区「手当・助成・年金（障害者）」を加工して作成
 content_sha256: 80563051495ebd8a27b9a6c3909d18b282406f007a8dad4b03aac6fe6b6bbe4e

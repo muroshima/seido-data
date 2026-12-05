@@ -6,7 +6,7 @@ support: null
 url: https://www.city.meguro.tokyo.jp/shougaishien/kenkoufukushi/shougaisha/syoukaikouseinenkin.html
 source: meguro-shougaisha-teatejosei
 source_id: syoukaikouseinenkin-56213c99
-source_updated: null
+source_updated: '2020-04-01'
 license: 私的利用・引用を除き許可なく複製・転載・改変不可
 attribution: 目黒区「手当・助成・年金（障害者）」を加工して作成
 content_sha256: 9aee3e61a24e5e3272e5d34d7e9ee36c7b8fb7b8a99992aee712f4aa416e7d15

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.meguro.tokyo.jp/shougaishien/kenkoufukushi/shougaisha/syohuku_mynumber.html
 source: meguro-shougaisha-teatejosei
 source_id: syohuku_mynumber-b79206c6
-source_updated: null
+source_updated: '2025-04-01'
 license: 私的利用・引用を除き許可なく複製・転載・改変不可
 attribution: 目黒区「手当・助成・年金（障害者）」を加工して作成
 content_sha256: b16a32ec9ebf71a9ba27d3e315072fe2cbf7a099687c9865c23737d504b289c4

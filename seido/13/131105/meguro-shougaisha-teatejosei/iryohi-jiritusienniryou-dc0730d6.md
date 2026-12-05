@@ -6,7 +6,7 @@ support: null
 url: https://www.city.meguro.tokyo.jp/shougaishien/kenkoufukushi/shougaisha/iryohi-jiritusienniryou.html
 source: meguro-shougaisha-teatejosei
 source_id: iryohi-jiritusienniryou-dc0730d6
-source_updated: null
+source_updated: '2025-07-18'
 license: 私的利用・引用を除き許可なく複製・転載・改変不可
 attribution: 目黒区「手当・助成・年金（障害者）」を加工して作成
 content_sha256: 47248ee0042c2904c589ba68e9ff847d1b32730fcd729aa31eebc03340dd783b

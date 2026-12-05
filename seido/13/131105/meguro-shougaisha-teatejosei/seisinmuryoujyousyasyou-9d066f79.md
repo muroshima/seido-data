@@ -6,7 +6,7 @@ support: null
 url: https://www.city.meguro.tokyo.jp/shougaishien/kenkoufukushi/shougaisha/seisinmuryoujyousyasyou.html
 source: meguro-shougaisha-teatejosei
 source_id: seisinmuryoujyousyasyou-9d066f79
-source_updated: null
+source_updated: '2020-04-01'
 license: 私的利用・引用を除き許可なく複製・転載・改変不可
 attribution: 目黒区「手当・助成・年金（障害者）」を加工して作成
 content_sha256: f3f617e62fb91d0eba95a088224d3219c4c765fd1733b33394c2574db1a620a8

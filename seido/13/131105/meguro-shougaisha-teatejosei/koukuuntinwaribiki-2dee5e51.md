@@ -6,7 +6,7 @@ support: null
 url: https://www.city.meguro.tokyo.jp/shougaishien/kenkoufukushi/shougaisha/koukuuntinwaribiki.html
 source: meguro-shougaisha-teatejosei
 source_id: koukuuntinwaribiki-2dee5e51
-source_updated: null
+source_updated: '2025-10-27'
 license: 私的利用・引用を除き許可なく複製・転載・改変不可
 attribution: 目黒区「手当・助成・年金（障害者）」を加工して作成
 content_sha256: 326683820112fc50b8b6f5ed97d0320fd5991d1982eba440cfae54b7b6e4e2ee

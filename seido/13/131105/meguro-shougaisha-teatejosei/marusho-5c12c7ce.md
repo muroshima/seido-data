@@ -6,7 +6,7 @@ support: null
 url: https://www.city.meguro.tokyo.jp/shougaishien/kenkoufukushi/shougaisha/marusho.html
 source: meguro-shougaisha-teatejosei
 source_id: marusho-5c12c7ce
-source_updated: null
+source_updated: '2026-08-01'
 license: 私的利用・引用を除き許可なく複製・転載・改変不可
 attribution: 目黒区「手当・助成・年金（障害者）」を加工して作成
 content_sha256: 40ea82a65101d54eb1dd2ecfa4934dd2a317bf1c3a7d7d7873cc1b3ab55f3ce1

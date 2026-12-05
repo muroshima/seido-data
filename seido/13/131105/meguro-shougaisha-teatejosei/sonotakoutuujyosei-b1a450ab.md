@@ -6,7 +6,7 @@ support: null
 url: https://www.city.meguro.tokyo.jp/shougaishien/kenkoufukushi/shougaisha/sonotakoutuujyosei.html
 source: meguro-shougaisha-teatejosei
 source_id: sonotakoutuujyosei-b1a450ab
-source_updated: null
+source_updated: '2022-11-14'
 license: 私的利用・引用を除き許可なく複製・転載・改変不可
 attribution: 目黒区「手当・助成・年金（障害者）」を加工して作成
 content_sha256: 3e2ae1d695d2d214c169f59fe35d8e259477256006f98f4a8c3379482fbdc24e

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yuza.yamagata.jp/archive/contents-551
 source: yuza-d6
 source_id: contents-551-dbac7edd
-source_updated: null
+source_updated: '2022-04-01'
 license: 不明
 attribution: 遊佐町「遊佐町 ゆざっ子誕生祝金事業」を加工して作成
 content_sha256: de210eae9385fadb98b795fa9d3f41c8451b2bebc04fd6074d8b4b311af3917e

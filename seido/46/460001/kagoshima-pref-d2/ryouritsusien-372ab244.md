@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kagoshima.jp/af04/sangyo-rodo/rodo/zyosei/ryouritsusien.html
 source: kagoshima-pref-d2
 source_id: ryouritsusien-372ab244
-source_updated: null
+source_updated: '2025-12-12'
 license: 不明
 attribution: 鹿児島県「鹿児島県 助成金」を加工して作成
 content_sha256: f302d2f6c680ccbe1665661c8b8df8276fb9b75977029906a6f53b18fe451647

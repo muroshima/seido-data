@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kagoshima.jp/af04/sien/koyoutyouseijoseikin.html
 source: kagoshima-pref-d2
 source_id: koyoutyouseijoseikin-6f7d52ff
-source_updated: null
+source_updated: '2023-06-01'
 license: 不明
 attribution: 鹿児島県「鹿児島県 助成金」を加工して作成
 content_sha256: edafcdb5bc4ba673ed2d2cbbc8921ae09e5f1bb263484180ffddd54e09d83ced

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kagoshima.jp/af04/kyoikukunrenkyufuseido.html
 source: kagoshima-pref-d2
 source_id: kyoikukunrenkyufuseido-b2a79d5c
-source_updated: null
+source_updated: '2022-12-07'
 license: 不明
 attribution: 鹿児島県「鹿児島県 助成金」を加工して作成
 content_sha256: 55996a44c7549f1b034a1c1c5221c62e738b408fc7c690734dc9f7c766b1cebd

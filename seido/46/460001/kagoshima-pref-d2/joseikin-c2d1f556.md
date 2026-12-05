@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kagoshima.jp/af04/joseikin.html
 source: kagoshima-pref-d2
 source_id: joseikin-c2d1f556
-source_updated: null
+source_updated: '2023-06-27'
 license: 不明
 attribution: 鹿児島県「鹿児島県 助成金」を加工して作成
 content_sha256: 36344205894973eb7fbf99ba415f40eee719f1716fe8e9bcd360d8e6ef085018

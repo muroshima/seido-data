@@ -6,7 +6,7 @@ support: null
 url: https://www.city.miyazu.kyoto.jp/soshiki/9/2382.html
 source: miyazu-jigyosha-shien
 source_id: 2382-daffbae2
-source_updated: null
+source_updated: '2021-01-29'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 宮津市「宮津市 事業者向け支援」を加工して作成
 content_sha256: 487827b7fa6b61b49e4e2c09fe7829ea82595d23f07e7c711a642d796798b970

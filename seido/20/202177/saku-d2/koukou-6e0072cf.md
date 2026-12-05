@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kyoiku/kosodate/mokuteki/teate/koukou.html
 source: saku-d2
 source_id: koukou-6e0072cf
-source_updated: null
+source_updated: '2016-04-01'
 license: 不明
 attribution: 佐久市「佐久市 手当・助成」を加工して作成
 content_sha256: a1aa2cae18f909ce5eb4d40d294423668b0b95269f8c55d0c07b58a3cbda9d62

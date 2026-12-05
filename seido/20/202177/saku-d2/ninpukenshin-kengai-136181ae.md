@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kyoiku/kosodate/mokuteki/teate/ninpukenshin-kengai.html
 source: saku-d2
 source_id: ninpukenshin-kengai-136181ae
-source_updated: null
+source_updated: '2026-09-02'
 license: 不明
 attribution: 佐久市「佐久市 手当・助成」を加工して作成
 content_sha256: 062cf76759d42752a0e2c8a5064ae93296043593246f0e0b72eb89f27c2ca266

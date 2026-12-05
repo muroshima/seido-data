@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kyoiku/kosodate/mokuteki/teate/jidofuyo.html
 source: saku-d2
 source_id: jidofuyo-742a6259
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 佐久市「佐久市 手当・助成」を加工して作成
 content_sha256: a478e710ae565d4a6fa42d28fdf626ae06c4fb71839bb8bdc161fa41082712e3

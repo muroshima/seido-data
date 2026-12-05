@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kyoiku/kosodate/mokuteki/teate/kenngaisanngokennsin.html
 source: saku-d2
 source_id: kenngaisanngokennsin-ad30e5e2
-source_updated: null
+source_updated: '2026-09-02'
 license: 不明
 attribution: 佐久市「佐久市 手当・助成」を加工して作成
 content_sha256: e915b0071f14a9358603d2fa78f877793882356918d6c0da294a3f0321f72e84

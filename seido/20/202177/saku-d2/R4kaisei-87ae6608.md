@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kyoiku/kosodate/mokuteki/teate/R4kaisei.html
 source: saku-d2
 source_id: R4kaisei-87ae6608
-source_updated: null
+source_updated: '2023-08-22'
 license: 不明
 attribution: 佐久市「佐久市 手当・助成」を加工して作成
 content_sha256: cc6e81fce9c0ed9b94347ca1129cf39897d2add9ea889e255e7226821ecde710

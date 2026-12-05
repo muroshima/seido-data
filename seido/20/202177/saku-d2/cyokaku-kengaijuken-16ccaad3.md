@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kyoiku/kosodate/mokuteki/teate/cyokaku-kengaijuken.html
 source: saku-d2
 source_id: cyokaku-kengaijuken-16ccaad3
-source_updated: null
+source_updated: '2026-09-02'
 license: 不明
 attribution: 佐久市「佐久市 手当・助成」を加工して作成
 content_sha256: 804cea3b5c04f34110e63b856c2210334da1ff5439499d4f832b3b0b8c4bc7b2

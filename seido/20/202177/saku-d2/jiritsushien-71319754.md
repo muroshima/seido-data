@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kyoiku/kosodate/mokuteki/teate/jiritsushien.html
 source: saku-d2
 source_id: jiritsushien-71319754
-source_updated: null
+source_updated: '2017-04-03'
 license: 不明
 attribution: 佐久市「佐久市 手当・助成」を加工して作成
 content_sha256: e10fd34f8a89c62394d4da23d4a7f8ac1fecc0c5df632d575cd541ab2da05242

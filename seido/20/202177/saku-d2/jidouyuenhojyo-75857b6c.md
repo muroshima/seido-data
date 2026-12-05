@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kyoiku/kosodate/mokuteki/teate/jidouyuenhojyo.html
 source: saku-d2
 source_id: jidouyuenhojyo-75857b6c
-source_updated: null
+source_updated: '2016-01-26'
 license: 不明
 attribution: 佐久市「佐久市 手当・助成」を加工して作成
 content_sha256: e13b1f349229fc012c6ee74a472aabe4af61ff91967b9ef6ea91a65bcf6856e1

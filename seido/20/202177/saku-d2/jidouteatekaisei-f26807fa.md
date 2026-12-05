@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kyoiku/kosodate/mokuteki/teate/jidouteatekaisei.html
 source: saku-d2
 source_id: jidouteatekaisei-f26807fa
-source_updated: null
+source_updated: '2024-09-24'
 license: 不明
 attribution: 佐久市「佐久市 手当・助成」を加工して作成
 content_sha256: 373b5493567148c1c77ba3c441813d69ffceba18c73092daaf3a2641640fdd8f

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kyoiku/kosodate/mokuteki/teate/1mkengai.html
 source: saku-d2
 source_id: 1mkengai-d62688c8
-source_updated: null
+source_updated: '2026-09-02'
 license: 不明
 attribution: 佐久市「佐久市 手当・助成」を加工して作成
 content_sha256: a05bb0ef25ec4bbc58f790c65cba78afcb81c591fbc4b26d1a4d8ef461f50c80

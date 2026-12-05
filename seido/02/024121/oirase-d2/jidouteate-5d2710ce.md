@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oirase.aomori.jp/soshiki/2000/jidouteate.html
 source: oirase-d2
 source_id: jidouteate-5d2710ce
-source_updated: null
+source_updated: '2026-07-13'
 license: 不明
 attribution: おいらせ町「おいらせ町 手当・助成」を加工して作成
 content_sha256: d06c26482285168876d1ee2f7e9980e484620ca46f6962612d720bd0b5f7958f

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oirase.aomori.jp/soshiki/1151/tokubetusyougaisayteate.html
 source: oirase-d2
 source_id: tokubetusyougaisayteate-b82b61d2
-source_updated: null
+source_updated: '2026-03-30'
 license: 不明
 attribution: おいらせ町「おいらせ町 手当・助成」を加工して作成
 content_sha256: 160edcf27c83552e4c9008e8d6101dfa3e13db8032aa00f72367f585e3dd42a5

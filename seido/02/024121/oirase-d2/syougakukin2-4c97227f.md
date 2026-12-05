@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oirase.aomori.jp/soshiki/2210/syougakukin2.html
 source: oirase-d2
 source_id: syougakukin2-4c97227f
-source_updated: null
+source_updated: '2026-03-23'
 license: 不明
 attribution: おいらせ町「おいらせ町 手当・助成」を加工して作成
 content_sha256: cb4a773da436eeceaf18f378aa0d807e1b4586c6bc39df64c8f95adbabc6329d

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oirase.aomori.jp/soshiki/2210/syuugakuennjoseido.html
 source: oirase-d2
 source_id: syuugakuennjoseido-cab5171c
-source_updated: null
+source_updated: '2025-02-10'
 license: 不明
 attribution: おいらせ町「おいらせ町 手当・助成」を加工して作成
 content_sha256: b0daf0fbd22f8744a6acdcde0f780969cb0729acc7d13f14d55929aa82cca9da

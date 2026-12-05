@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oirase.aomori.jp/soshiki/1151/syougaizihukusiteate.html
 source: oirase-d2
 source_id: syougaizihukusiteate-a350aa1f
-source_updated: null
+source_updated: '2026-03-30'
 license: 不明
 attribution: おいらせ町「おいらせ町 手当・助成」を加工して作成
 content_sha256: e607b61ef86d19a16824d977d70dec54fa49daab236b4541e9ffc86ab71e1741

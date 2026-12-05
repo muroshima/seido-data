@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oirase.aomori.jp/soshiki/2000/r6minpoukaisei.html
 source: oirase-d2
 source_id: r6minpoukaisei-3b0fb1df
-source_updated: null
+source_updated: '2026-01-30'
 license: 不明
 attribution: おいらせ町「おいらせ町 手当・助成」を加工して作成
 content_sha256: 62485be4746be6c0c2787bafa6394d400be7e751566aa67ab8d64a89f48e7e6a

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oirase.aomori.jp/soshiki/2000/anata-no-sasae.html
 source: oirase-d2
 source_id: anata-no-sasae-7213104f
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: おいらせ町「おいらせ町 手当・助成」を加工して作成
 content_sha256: 3d3caf97f7a445b58d2eef0a77afc87cf5f9aca5c6fb0891c0e00ac51a328558

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oirase.aomori.jp/soshiki/2000/jidoufuyou3004.html
 source: oirase-d2
 source_id: jidoufuyou3004-a10b5fc9
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: おいらせ町「おいらせ町 手当・助成」を加工して作成
 content_sha256: ad6e39c0efe69f86418006a705d5e2f175a741724c627c81e3438cdc19322afe

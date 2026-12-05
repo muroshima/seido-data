@@ -6,7 +6,7 @@ support: null
 url: https://www.city.machida.tokyo.jp/iryo/syougai_hukushi/teatenenkin/20211116-shougaiji.html
 source: machida-shogai-teate
 source_id: 20211116-shougaiji-c1c9db2e
-source_updated: null
+source_updated: '2026-08-01'
 license: 無断転載を禁止
 attribution: 町田市「障がい者の手当・年金」を加工して作成
 content_sha256: b9e07a5bddfca56f8021be878897b2e32caf5559b26e8aa645a24f46abfc1910

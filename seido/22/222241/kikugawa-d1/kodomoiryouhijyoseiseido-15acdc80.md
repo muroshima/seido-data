@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kikugawa.shizuoka.jp/fukushi/kodomoiryouhijyoseiseido.html
 source: kikugawa-d1
 source_id: kodomoiryouhijyoseiseido-15acdc80
-source_updated: null
+source_updated: '2024-12-20'
 license: 不明
 attribution: 菊川市「菊川市 こども医療費助成制度」を加工して作成
 content_sha256: 39ea0a4ac1fb5e8a12ecac63646dbbb6f9fe7d80a5bb459d6fd112aa701d290a

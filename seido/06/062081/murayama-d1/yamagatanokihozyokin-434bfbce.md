@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murayama.lg.jp/kurashi/nou_syou_kou/norin/nouringyoukannkeihoj/yamagatanokihozyokin.html
 source: murayama-d1
 source_id: yamagatanokihozyokin-434bfbce
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 村山市「村山市 助成・融資・利子補給」を加工して作成
 content_sha256: ff6b4c5091e9ad35dfc6aab055a1ebd86b380b1565147121253b166608b74776

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murayama.lg.jp/kurashi/josei/josei/rifo-muhojo.html
 source: murayama-d1
 source_id: rifo-muhojo-91bfeac5
-source_updated: null
+source_updated: '2026-03-23'
 license: 不明
 attribution: 村山市「村山市 助成・融資・利子補給」を加工して作成
 content_sha256: 089ca36d28d94ca207a6a6f0fc33339c46c35ba6c3009b8694cc46143e2a4707

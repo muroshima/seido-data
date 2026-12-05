@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murayama.lg.jp/kurashi/josei/josei/shikaku.html
 source: murayama-d1
 source_id: shikaku-8675b244
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 村山市「村山市 助成・融資・利子補給」を加工して作成
 content_sha256: 14c1984ca783bfd7ec75c45e4212a8e4d42c54480553bd2c2dc38e00178574ab

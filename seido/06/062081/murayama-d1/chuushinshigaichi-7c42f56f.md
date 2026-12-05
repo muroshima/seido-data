@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murayama.lg.jp/kurashi/josei/josei/chuushinshigaichi.html
 source: murayama-d1
 source_id: chuushinshigaichi-7c42f56f
-source_updated: null
+source_updated: '2025-07-30'
 license: 不明
 attribution: 村山市「村山市 助成・融資・利子補給」を加工して作成
 content_sha256: 1d57998b05ef606b917b21a5e1561b4d7c9c5263659e3ca83c4ce43d336c7d55

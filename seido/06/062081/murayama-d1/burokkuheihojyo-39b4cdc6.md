@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murayama.lg.jp/kurashi/josei/josei/burokkuheihojyo.html
 source: murayama-d1
 source_id: burokkuheihojyo-39b4cdc6
-source_updated: null
+source_updated: '2024-03-21'
 license: 不明
 attribution: 村山市「村山市 助成・融資・利子補給」を加工して作成
 content_sha256: 21d1d84c8365dbc8c2b7ae89d9c10ec713d977f87cb05d29ef1a11b132eb7611

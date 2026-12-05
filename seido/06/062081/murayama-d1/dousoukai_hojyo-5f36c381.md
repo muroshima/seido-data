@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murayama.lg.jp/kurashi/josei/josei/dousoukai_hojyo.html
 source: murayama-d1
 source_id: dousoukai_hojyo-5f36c381
-source_updated: null
+source_updated: '2026-09-27'
 license: 不明
 attribution: 村山市「村山市 助成・融資・利子補給」を加工して作成
 content_sha256: 9305381e4b043aee77f3e6592b3d70c1ce0bb97bd636c22a2fdaf1aeab3812d3

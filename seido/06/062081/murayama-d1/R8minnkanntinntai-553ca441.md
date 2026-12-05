@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murayama.lg.jp/kurashi/josei/josei/R8minnkanntinntai.html
 source: murayama-d1
 source_id: R8minnkanntinntai-553ca441
-source_updated: null
+source_updated: '2026-03-23'
 license: 不明
 attribution: 村山市「村山市 助成・融資・利子補給」を加工して作成
 content_sha256: 7c77dfdc95dca73681157e4f64ee73f597de5c1a4a3e36cb999505b8ced5ccc5

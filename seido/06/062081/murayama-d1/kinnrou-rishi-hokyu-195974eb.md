@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murayama.lg.jp/kurashi/josei/rishihokyu/kinnrou-rishi-hokyu.html
 source: murayama-d1
 source_id: kinnrou-rishi-hokyu-195974eb
-source_updated: null
+source_updated: '2023-04-13'
 license: 不明
 attribution: 村山市「村山市 助成・融資・利子補給」を加工して作成
 content_sha256: 04bcf187a59a8dad955e1b17d3048399f410f2e707dfb8ddd5498691f6924751

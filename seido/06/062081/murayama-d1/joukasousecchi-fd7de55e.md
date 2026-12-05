@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murayama.lg.jp/kurashi/suidou_gesuidou/jokaso/joukasousecchi.html
 source: murayama-d1
 source_id: joukasousecchi-fd7de55e
-source_updated: null
+source_updated: '2026-07-10'
 license: 不明
 attribution: 村山市「村山市 助成・融資・利子補給」を加工して作成
 content_sha256: e5f5bdb27490c7dba006455f901f2c3ff7f55aaa0df943b767337ffc123152c3

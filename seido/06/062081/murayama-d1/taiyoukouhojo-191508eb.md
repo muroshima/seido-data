@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murayama.lg.jp/kurashi/josei/josei/taiyoukouhojo.html
 source: murayama-d1
 source_id: taiyoukouhojo-191508eb
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 村山市「村山市 助成・融資・利子補給」を加工して作成
 content_sha256: 02d72e3cb3dc458e4eba266a59b597f87d5d1ea24646e8182711a9f99f4578c5

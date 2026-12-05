@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsubara.lg.jp/docs/page18203.html
 source: matsubara-shogai
 source_id: page18203-fae20ef9
-source_updated: null
+source_updated: '2023-06-01'
 license: 無断複製・転用を禁止
 attribution: 松原市「松原市 障害福祉」を加工して作成
 content_sha256: a1da2f45c53198c87a4a296dfcddf5a62d75f0200e2e522f85b49840b2fbd19a

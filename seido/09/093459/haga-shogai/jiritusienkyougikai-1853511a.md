@@ -6,7 +6,7 @@ support: null
 url: https://www.town.tochigi-haga.lg.jp/kurashi/kenkou/jiritusienkyougikai.html
 source: haga-shogai
 source_id: jiritusienkyougikai-1853511a
-source_updated: null
+source_updated: '2016-08-22'
 license: 許可なく引用・転載・複写・販売等に使用しないこと
 attribution: 芳賀町「芳賀町 障がい者福祉」を加工して作成
 content_sha256: 534a6df6d307c6b0ea96cfc0a0d181299d10de19bfdaf72f23b073b5228283fc

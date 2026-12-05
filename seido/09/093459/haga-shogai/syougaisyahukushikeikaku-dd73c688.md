@@ -6,7 +6,7 @@ support: null
 url: https://www.town.tochigi-haga.lg.jp/kurashi/kenkou/fukushi/syougaisyahukushikeikaku.html
 source: haga-shogai
 source_id: syougaisyahukushikeikaku-dd73c688
-source_updated: null
+source_updated: '2024-09-04'
 license: 許可なく引用・転載・複写・販売等に使用しないこと
 attribution: 芳賀町「芳賀町 障がい者福祉」を加工して作成
 content_sha256: 3780db5714eddca031a284a64d8e6639bfef7f09c3925427974d518227b82705

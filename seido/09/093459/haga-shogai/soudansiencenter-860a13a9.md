@@ -6,7 +6,7 @@ support: null
 url: https://www.town.tochigi-haga.lg.jp/kurashi/kenkou/soudansiencenter.html
 source: haga-shogai
 source_id: soudansiencenter-860a13a9
-source_updated: null
+source_updated: '2025-07-17'
 license: 許可なく引用・転載・複写・販売等に使用しないこと
 attribution: 芳賀町「芳賀町 障がい者福祉」を加工して作成
 content_sha256: e8b98baf2e231d72c80809f2d2645a707dfda1390f747d4222cded903e330345

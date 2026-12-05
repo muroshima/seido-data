@@ -6,7 +6,7 @@ support: null
 url: https://www.town.tochigi-haga.lg.jp/kurashi/kenkou/fukushi/helpcard.html
 source: haga-shogai
 source_id: helpcard-781363e3
-source_updated: null
+source_updated: '2026-10-29'
 license: 許可なく引用・転載・複写・販売等に使用しないこと
 attribution: 芳賀町「芳賀町 障がい者福祉」を加工して作成
 content_sha256: 6e13c8754cb1222d7709608e521d5aee7f1187b4a04673bdc133be3ba26ce711

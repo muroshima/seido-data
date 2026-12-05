@@ -6,7 +6,7 @@ support: null
 url: https://www.town.bihoro.hokkaido.jp/site/kosodate/1539.html
 source: bihoro-d1
 source_id: 1539-d5addfaa
-source_updated: null
+source_updated: '2026-05-15'
 license: 不明
 attribution: 美幌町「美幌町 補助金・支援金のアイコン補助金・支援金」を加工して作成
 content_sha256: e3824b00217f14ea05bb551931d5905202b6ca5adcdd9999cb8dd0b8adcc1e72

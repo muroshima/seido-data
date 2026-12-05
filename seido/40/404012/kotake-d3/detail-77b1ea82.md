@@ -6,7 +6,7 @@ support: null
 url: https://town.kotake.lg.jp/hpkiji/pub/detail.aspx?c_id=3&id=387&class_set_id=1&class_id=607
 source: kotake-d3
 source_id: detail-77b1ea82
-source_updated: null
+source_updated: '2025-03-06'
 license: 不明
 attribution: 小竹町「小竹町 避難行動要支援者（平常時見守り）支援制度」を加工して作成
 content_sha256: c10925b64afc3f9d10c2b3f0f696f973f7ea258c84229dc3d0b573a855bdacf2

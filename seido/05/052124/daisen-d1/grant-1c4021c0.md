@@ -6,7 +6,7 @@ support: null
 url: https://www.city.daisen.lg.jp/genre/health/grant
 source: daisen-d1
 source_id: grant-1c4021c0
-source_updated: null
+source_updated: '2024-09-04'
 license: 不明
 attribution: 大仙市「大仙市 医療費助成」を加工して作成
 content_sha256: 53dde7f74d445cbda7faeb100ed5536118b07ed2a8d5a3cedb92dfa5452c0112

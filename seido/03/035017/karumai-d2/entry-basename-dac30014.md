@@ -6,7 +6,7 @@ support: null
 url: https://www.town.karumai.iwate.jp/article/kenkofukushi/kenkouiryou/entry-basename.html
 source: karumai-d2
 source_id: entry-basename-dac30014
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 軽米町「軽米町 各種手当・助成制度」を加工して作成
 content_sha256: 14943d9f0a3e738903202a3d1f6761ed2c9a1a583c9c25382b388bdb889b5111

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.karumai.iwate.jp/article/gyosei/sisaku/entry-basename-20.html
 source: karumai-d2
 source_id: entry-basename-20-7d649f24
-source_updated: null
+source_updated: '2025-05-22'
 license: 不明
 attribution: 軽米町「軽米町 各種手当・助成制度」を加工して作成
 content_sha256: 8eb26197598cd7e6c8b8c226db98d2986dbc9d87d881798528bc1f6fb2073a43

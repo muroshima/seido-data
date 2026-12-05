@@ -6,7 +6,7 @@ support: null
 url: https://www.town.karumai.iwate.jp/article/gyosei/kakukaoshirase/oshirase-kyouiku/entry-basename-43.html
 source: karumai-d2
 source_id: entry-basename-43-7297b790
-source_updated: null
+source_updated: '2026-03-31'
 license: 不明
 attribution: 軽米町「軽米町 各種手当・助成制度」を加工して作成
 content_sha256: 15edaf919cc5484f96b558180d012a2ec9deec7bedecede5ad3c87aaa41f3573

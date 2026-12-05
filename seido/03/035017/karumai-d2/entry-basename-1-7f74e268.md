@@ -6,7 +6,7 @@ support: null
 url: https://www.town.karumai.iwate.jp/article/kurashitetsuduki/traffic/bustraffic/entry-basename-1.html
 source: karumai-d2
 source_id: entry-basename-1-7f74e268
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 軽米町「軽米町 各種手当・助成制度」を加工して作成
 content_sha256: 60524a12adcee4c963ab38f75974cffe2f284f305c6f42b500a9cffb50dcf155

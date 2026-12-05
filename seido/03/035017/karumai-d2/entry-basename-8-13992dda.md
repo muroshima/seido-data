@@ -6,7 +6,7 @@ support: null
 url: https://www.town.karumai.iwate.jp/article/kenkofukushi/shogaishafukushi/entry-basename-8.html
 source: karumai-d2
 source_id: entry-basename-8-13992dda
-source_updated: null
+source_updated: '2026-08-20'
 license: 不明
 attribution: 軽米町「軽米町 各種手当・助成制度」を加工して作成
 content_sha256: eaad27bfc7228d711f0dbe6de13810b391b6a0a65e4da463412a4a682b262d7a

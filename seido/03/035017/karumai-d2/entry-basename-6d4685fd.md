@@ -6,7 +6,7 @@ support: null
 url: https://www.town.karumai.iwate.jp/article/education/teatejosei/entry-basename.html
 source: karumai-d2
 source_id: entry-basename-6d4685fd
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 軽米町「軽米町 各種手当・助成制度」を加工して作成
 content_sha256: 417d6712241fc86c5e1318344b5bd76977910700ebea8d56fd1a0652be00df7d

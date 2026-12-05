@@ -6,7 +6,7 @@ support: null
 url: https://www.town.karumai.iwate.jp/article/education/entry-basename-5.html
 source: karumai-d2
 source_id: entry-basename-5-2f06b3b9
-source_updated: null
+source_updated: '2026-05-01'
 license: 不明
 attribution: 軽米町「軽米町 各種手当・助成制度」を加工して作成
 content_sha256: f8a1d3f643906aa7a89d31eedd2a3044aee5a67853e6959b0e8ab33b9fe74d81

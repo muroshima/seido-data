@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oirase.aomori.jp/soshiki/1151/tokujiteate.html
 source: oirase-d1
 source_id: tokujiteate-b6daecfb
-source_updated: null
+source_updated: '2026-03-30'
 license: 不明
 attribution: おいらせ町「おいらせ町 手当・助成」を加工して作成
 content_sha256: e32d3074e00910826e5bd7c67092740e6b8706f70d8c40ba38259422f99be6f2

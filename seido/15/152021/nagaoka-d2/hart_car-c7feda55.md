@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate03/sintai/hart_car.html
 source: nagaoka-d2
 source_id: hart_car-c7feda55
-source_updated: null
+source_updated: '2018-12-18'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 00ee7ceb76e99ea9bb88c70c85286fd4f2c670af5171d1bad91c93665ef1fd2b

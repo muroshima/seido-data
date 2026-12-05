@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate03/teate/seishin-iryou.html
 source: nagaoka-d2
 source_id: seishin-iryou-1dee4615
-source_updated: null
+source_updated: '2026-11-30'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: eeeb85b233fbf640c914ae548b97cf4bc4c0d14c86dc252114d653e53f5247f8

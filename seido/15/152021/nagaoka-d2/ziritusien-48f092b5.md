@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate03/teate/ziritusien.html
 source: nagaoka-d2
 source_id: ziritusien-48f092b5
-source_updated: null
+source_updated: '2026-11-30'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 07176d943aebe0382ff642440cbfe8b1939e54a657c55f6f9fb2926e004af6e7

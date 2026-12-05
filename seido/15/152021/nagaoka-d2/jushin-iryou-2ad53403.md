@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate03/teate/jushin-iryou.html
 source: nagaoka-d2
 source_id: jushin-iryou-2ad53403
-source_updated: null
+source_updated: '2026-11-30'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: bb3e4c7c7e55fdb799f35e7e89c3c8951de6eab2e5c51049e810b3ed394f489a

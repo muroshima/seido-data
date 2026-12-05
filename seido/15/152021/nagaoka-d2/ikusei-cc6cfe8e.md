@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate03/teate/ikusei.html
 source: nagaoka-d2
 source_id: ikusei-cc6cfe8e
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 4bbf103e809df4a37eb1f9ed1fdc42184a7089f1cbf9a61933e859f079242329

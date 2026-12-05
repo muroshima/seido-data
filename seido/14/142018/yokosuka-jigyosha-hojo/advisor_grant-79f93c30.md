@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/4402/hojokin/advisor_grant.html
 source: yokosuka-jigyosha-hojo
 source_id: advisor_grant-79f93c30
-source_updated: null
+source_updated: '2026-09-16'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 経済・産業振興」を加工して作成
 content_sha256: 7fc9853c9e399f5a7317e1be4230530dbea31b91ebd203786e81debf6a5b4987

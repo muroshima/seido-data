@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/4421/yrp_hojo.html
 source: yokosuka-jigyosha-hojo
 source_id: yrp_hojo-55f89457
-source_updated: null
+source_updated: '2026-09-01'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 経済・産業振興」を加工して作成
 content_sha256: 323012e7d5cbc42ad59c52d99cba99aa7e17d2842e225b7bb4e00be29b6c54f5

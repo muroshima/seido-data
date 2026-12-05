@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/4402/sangyoshinko/shokibojigyosha_ict_shien.html
 source: yokosuka-jigyosha-hojo
 source_id: shokibojigyosha_ict_shien-42aa8dd6
-source_updated: null
+source_updated: '2026-06-01'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 経済・産業振興」を加工して作成
 content_sha256: d73cc63065fff82b80ebb99548c8bd4f3954215daa56da6c33e6003bfd49c730

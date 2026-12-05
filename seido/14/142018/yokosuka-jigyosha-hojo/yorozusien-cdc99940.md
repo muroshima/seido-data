@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/4402/yorozusien.html
 source: yokosuka-jigyosha-hojo
 source_id: yorozusien-cdc99940
-source_updated: null
+source_updated: '2026-04-23'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 経済・産業振興」を加工して作成
 content_sha256: d568c29f2d3fa88156f1457c684662e947f36d40c21c78c44c1f2cc3e64923f6

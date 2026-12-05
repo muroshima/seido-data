@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/4402/hojokin/security.html
 source: yokosuka-jigyosha-hojo
 source_id: security-f55ac7e1
-source_updated: null
+source_updated: '2026-10-30'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 経済・産業振興」を加工して作成
 content_sha256: 53baaf4d62d429d81202d31a3e5e11c54126c70a06a1acd65d575211515ece7e

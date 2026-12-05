@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/4402/shoukou/cyusyo/jigyou_shoukei.html
 source: yokosuka-jigyosha-hojo
 source_id: jigyou_shoukei-4eed8e9a
-source_updated: null
+source_updated: '2026-10-27'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 経済・産業振興」を加工して作成
 content_sha256: a745de3de14402538356d19b17a23b2c11b41bb82a150564b5609314da957deb

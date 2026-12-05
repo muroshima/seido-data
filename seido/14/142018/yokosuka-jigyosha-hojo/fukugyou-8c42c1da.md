@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/4402/fukugyou.html
 source: yokosuka-jigyosha-hojo
 source_id: fukugyou-8c42c1da
-source_updated: null
+source_updated: '2026-10-23'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 経済・産業振興」を加工して作成
 content_sha256: f5ffe23be81fe4fd8a2b90cc2f73c04d376f011fa4cecdce9f726d2c970335d9

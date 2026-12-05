@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/4421/capitalinvestment.html
 source: yokosuka-jigyosha-hojo
 source_id: capitalinvestment-372a119c
-source_updated: null
+source_updated: '2026-04-16'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 経済・産業振興」を加工して作成
 content_sha256: a22b0867475e00d06e6f8748c79d52687d1b93753851d83de85ea3ae74a5a100

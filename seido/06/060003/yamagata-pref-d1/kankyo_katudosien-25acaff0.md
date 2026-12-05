@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.yamagata.jp/050015/kurashi/kankyo/kyoiku/kankyo_katudosien.html
 source: yamagata-pref-d1
 source_id: kankyo_katudosien-25acaff0
-source_updated: null
+source_updated: '2024-09-09'
 license: 不明
 attribution: 山形県「山形県 助成・支援制度」を加工して作成
 content_sha256: dc2553de60ec3f7d6db388f204fcc3b62df1323148018d889c4cce1424004577

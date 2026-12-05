@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.yamagata.jp/180025/bosai/kochibou/bousaijouhou/jishintsunami/earthquake/shindankaishuu.html
 source: yamagata-pref-d1
 source_id: shindankaishuu-41c58278
-source_updated: null
+source_updated: '2026-04-03'
 license: 不明
 attribution: 山形県「山形県 助成・支援制度」を加工して作成
 content_sha256: 1b62d35c7e771ab7a85f2ae8aed0a555388779a8e4f3ff6a65ff669bc0c7051c

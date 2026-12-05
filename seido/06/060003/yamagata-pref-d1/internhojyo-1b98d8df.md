@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.yamagata.jp/010001/kenfuku/kosodate/hoikushi/internhojyo.html
 source: yamagata-pref-d1
 source_id: internhojyo-1b98d8df
-source_updated: null
+source_updated: '2026-06-04'
 license: 不明
 attribution: 山形県「山形県 助成・支援制度」を加工して作成
 content_sha256: aef2e15f07dad82a2b04a10b0eba9320355c31f60b68a930c6541efe270fead1

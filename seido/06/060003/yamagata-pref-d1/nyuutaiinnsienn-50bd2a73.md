@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.yamagata.jp/301023/kenfuku/kenko/hokenjo/murayamahokenjo/iryoujouhou/nyuutaiinnsienn.html
 source: yamagata-pref-d1
 source_id: nyuutaiinnsienn-50bd2a73
-source_updated: null
+source_updated: '2026-05-28'
 license: 不明
 attribution: 山形県「山形県 助成・支援制度」を加工して作成
 content_sha256: 4336d1e49fa87f83d370a1713c254664fd6667c615b98c4082aa3fdd0faacfbc

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/kankyou/kurashi/gomi/hojo/station.html
 source: fukui-sakai-d2
 source_id: station-6779a533
-source_updated: null
+source_updated: '2024-07-10'
 license: 不明
 attribution: 坂井市「坂井市 補助・助成」を加工して作成
 content_sha256: ba6177dd19788e2ad89c18e67a4a9b82d85f27b6b503c200f783c0f48333131a

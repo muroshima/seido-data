@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/chiikiseisaku/competition.html
 source: niigata-pref-d1
 source_id: competition-3b898d09
-source_updated: null
+source_updated: '2022-04-20'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: e349d71d0fd0dfbf86303514de0f03b8446fe44c7274e1f6ba1fc0ef065053a1

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/rinsei/kikai-jisedai.html
 source: niigata-pref-d1
 source_id: kikai-jisedai-1db09aa6
-source_updated: null
+source_updated: '2026-09-11'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: ee895c00a83df21a52b0d4aaea471c7ebcb4e76c94f1c39e121a319377d5d214

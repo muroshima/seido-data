@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/site/keieifukyu/tayounanougyoujinzai.html
 source: niigata-pref-d1
 source_id: tayounanougyoujinzai-c817d9a6
-source_updated: null
+source_updated: '2025-08-04'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 06a5dd245955f695c7c4c6f8ded07dc037d2d2a58d75d7d86b4d6d53edf01a4c

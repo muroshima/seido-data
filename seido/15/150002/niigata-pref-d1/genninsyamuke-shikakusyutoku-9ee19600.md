@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/kourei/genninsyamuke-shikakusyutoku.html
 source: niigata-pref-d1
 source_id: genninsyamuke-shikakusyutoku-9ee19600
-source_updated: null
+source_updated: '2026-06-15'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: bbd9244f588aff9936ddaa932c67ffe0cf41806f42797818228c8e84d7b74a0c

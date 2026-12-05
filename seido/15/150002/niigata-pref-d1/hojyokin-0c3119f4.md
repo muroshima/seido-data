@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/site/sangyorodo/hojyokin.html
 source: niigata-pref-d1
 source_id: hojyokin-0c3119f4
-source_updated: null
+source_updated: '2026-11-10'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 1c22184fa5085ac407b12653ec549dafb5ebbab1dd053286330a7966f229793e

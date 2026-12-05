@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/site/koutsuseisaku/chiikitetsudou-kasseika.html
 source: niigata-pref-d1
 source_id: chiikitetsudou-kasseika-07326f2b
-source_updated: null
+source_updated: '2026-06-12'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 638d96d4169256f5f5e6b597f301baab676049e131d934b91864fd4aeb82851f

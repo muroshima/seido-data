@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/site/dobokukanri/ict-frist-step.html
 source: niigata-pref-d1
 source_id: ict-frist-step-1878e1fb
-source_updated: null
+source_updated: '2026-08-03'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: fd52edc7ce43e2516ef2cf7ebb90d82ddfa1d085751140cfe877c7c2bec659cc

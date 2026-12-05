@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/rinsei/kojyo-syokai.html
 source: niigata-pref-d1
 source_id: kojyo-syokai-144f5ec2
-source_updated: null
+source_updated: '2026-04-30'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: d6d6fdeb6158878cd55b8780119b67f38e4a702e131fe5238ad2231d0e9014cc

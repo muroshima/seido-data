@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/bosaikikaku/seikatsu.html
 source: niigata-pref-d1
 source_id: seikatsu-331c9bc5
-source_updated: null
+source_updated: '2022-04-01'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: feaa7b0513f83452862aca69d8ece2b67976f1979a13eefbf36e0aefcb6e02a2

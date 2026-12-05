@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/rinsei/komuten-jigyo-tejun.html
 source: niigata-pref-d1
 source_id: komuten-jigyo-tejun-4fe7b5f8
-source_updated: null
+source_updated: '2023-06-09'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 9a2a0054bd34d7f95eed2cdd86536fc15f3acb7e0cbc1bb3a047cf30125a7ef8

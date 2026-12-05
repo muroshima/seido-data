@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/daigaku/shirukouza.html
 source: niigata-pref-d1
 source_id: shirukouza-6b42f617
-source_updated: null
+source_updated: '2023-03-14'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: ac1a8d6dda9e7b1395e3a193d7e7a0686563eef43e87a012ec5ff91034b12e61

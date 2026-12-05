@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/suisan/ritou.html
 source: niigata-pref-d1
 source_id: ritou-001ed0ce
-source_updated: null
+source_updated: '2023-11-21'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 509a0509a8b8447668e16fd83639e7508fff9a60fe96fcbc1a97fa8cca3f7f1e

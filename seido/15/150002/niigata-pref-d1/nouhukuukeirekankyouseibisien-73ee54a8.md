@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/site/keieifukyu/nouhukuukeirekankyouseibisien.html
 source: niigata-pref-d1
 source_id: nouhukuukeirekankyouseibisien-73ee54a8
-source_updated: null
+source_updated: '2023-05-01'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 2f99d4d25151bcceb0057e4d5b6d71efa6269a6a73cf34d0e8ec3465608262e3

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/kodomokatei/raihudezainhozyo.html
 source: niigata-pref-d1
 source_id: raihudezainhozyo-ad6d149d
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: b7f75ed82b628667692a0b8b05ac925d74d4f7174f697f2bda7b60c7a84fd8af

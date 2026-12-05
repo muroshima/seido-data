@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/site/suisan/suisantamenteki.html
 source: niigata-pref-d1
 source_id: suisantamenteki-fde1b15a
-source_updated: null
+source_updated: '2020-03-06'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 3bff3c8dd64dc78f3668d0acfd8aef86e3cd118b1bca541a97e853068ed25851

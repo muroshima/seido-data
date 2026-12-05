@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/site/kankyo/fgsolarcellsdev-subsidy.html
 source: niigata-pref-d1
 source_id: fgsolarcellsdev-subsidy-0a51c2f5
-source_updated: null
+source_updated: '2026-10-30'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: d8dfa9c676ecf6636d9fcd86ab54ea4bba273ab10ce104096dd3ff692c7e4ab7

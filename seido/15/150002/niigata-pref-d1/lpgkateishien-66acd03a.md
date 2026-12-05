@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/shobo/lpgkateishien.html
 source: niigata-pref-d1
 source_id: lpgkateishien-66acd03a
-source_updated: null
+source_updated: '2026-07-22'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 28ff64033f49eea8f05ec7c80d2980e26c4e2621adf18eac0bd3f40c3b7043ce

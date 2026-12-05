@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/site/bunka/rg4sadoislandgm.html
 source: niigata-pref-d1
 source_id: rg4sadoislandgm-f65dd5da
-source_updated: null
+source_updated: '2026-06-12'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: c71758a613900f384bf8861cb0565318804d62295238f4704e802b7fa435dadd

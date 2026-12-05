@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/kourei/houmonkaigo-taiseikakuho.html
 source: niigata-pref-d1
 source_id: houmonkaigo-taiseikakuho-3eecdbce
-source_updated: null
+source_updated: '2026-11-10'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 9fc66302b920946aa36b9a2eb1411a1162d0903b471056cf77b5f575e359eaef

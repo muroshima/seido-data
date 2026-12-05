@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/site/dobokukanri/collaboration.html
 source: niigata-pref-d1
 source_id: collaboration-b9fbb6fa
-source_updated: null
+source_updated: '2026-09-30'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 640f85b5fa75be2ff276341dde8c22bc9682bc0002f23d4ca26482a077dd6617

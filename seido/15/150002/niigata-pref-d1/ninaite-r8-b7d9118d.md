@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/chiikiseisaku/ninaite-r8.html
 source: niigata-pref-d1
 source_id: ninaite-r8-b7d9118d
-source_updated: null
+source_updated: '2026-11-30'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: f41658718de857d5a5cf7a589fa14d87b7d0298027128af64f92f5f777a90e31

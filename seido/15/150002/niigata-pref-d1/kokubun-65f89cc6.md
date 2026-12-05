@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/site/bunka/kokubun.html
 source: niigata-pref-d1
 source_id: kokubun-65f89cc6
-source_updated: null
+source_updated: '2026-08-20'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 5185b0442393b3d94c91243af0dcb46be5fda30a225450580ed50148bb2c540b

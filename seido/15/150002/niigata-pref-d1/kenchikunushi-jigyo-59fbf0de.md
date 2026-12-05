@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/rinsei/kenchikunushi-jigyo.html
 source: niigata-pref-d1
 source_id: kenchikunushi-jigyo-59fbf0de
-source_updated: null
+source_updated: '2026-10-23'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: b79af189a4751d526fc3bb914868783f842692a46137b3d42f1d33297ba3c6fd

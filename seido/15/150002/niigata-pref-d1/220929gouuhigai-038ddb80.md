@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/nosanengei/220929gouuhigai.html
 source: niigata-pref-d1
 source_id: 220929gouuhigai-038ddb80
-source_updated: null
+source_updated: '2022-10-11'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: da46315d537b84820a9be71276d957260963a548667dcf64b44b92e547d7b6f2

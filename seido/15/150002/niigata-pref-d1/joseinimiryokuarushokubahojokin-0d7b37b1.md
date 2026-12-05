@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/seisaku/joseinimiryokuarushokubahojokin.html
 source: niigata-pref-d1
 source_id: joseinimiryokuarushokubahojokin-0d7b37b1
-source_updated: null
+source_updated: '2026-04-20'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 4d90ed47870b53dcf9112373dfa75cac9d692de00c2c7005a61675a21c4dba65

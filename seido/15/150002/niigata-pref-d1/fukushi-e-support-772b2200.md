@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/fukushihoken/fukushi-e-support.html
 source: niigata-pref-d1
 source_id: fukushi-e-support-772b2200
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 9fc620489d2e4a682f8da683588427b04bb1fea9632995633aa16dae915c942d

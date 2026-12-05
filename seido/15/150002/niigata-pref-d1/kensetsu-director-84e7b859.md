@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/site/dobokukanri/kensetsu-director.html
 source: niigata-pref-d1
 source_id: kensetsu-director-84e7b859
-source_updated: null
+source_updated: '2026-03-30'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 28e6530dc30e42ce872d302ac8be65411ffc9498fa5b686fa46d719ed2f852fd

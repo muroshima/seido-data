@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/life/sub/5/index-2.html
 source: niigata-pref-d1
 source_id: index-2-d0d7c464
-source_updated: null
+source_updated: '2026-11-24'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 1158d49c5ee80eb592e4e08e10e241d646e966855c7bc284ae2dc8a448b3bf5d

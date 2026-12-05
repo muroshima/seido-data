@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/kodomokatei/niigata-gcf-kodomo.html
 source: niigata-pref-d1
 source_id: niigata-gcf-kodomo-578e259e
-source_updated: null
+source_updated: '2026-01-16'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: f6c603ad7ca0fa2832983054e85888952101c5934ba623a849600640abff7f8b

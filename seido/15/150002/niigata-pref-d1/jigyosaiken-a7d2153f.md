@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/site/chiikishinko/jigyosaiken.html
 source: niigata-pref-d1
 source_id: jigyosaiken-a7d2153f
-source_updated: null
+source_updated: '2026-10-16'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 03bf1972c318a058bb0d0c3d5d002bf67807b3b4878df9926403618700c209f2

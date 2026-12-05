@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/chiikinosei/r7tyuusannkantyokubaraijissijoukyou.html
 source: niigata-pref-d1
 source_id: r7tyuusannkantyokubaraijissijoukyou-482abcdc
-source_updated: null
+source_updated: '2026-08-31'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: a6a6bd2977933873465e162baa4d6ab97b0f62c2a8218fa97c02db1cddc2cbcd

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/site/koutsuseisaku/maas.html
 source: niigata-pref-d1
 source_id: maas-198afe10
-source_updated: null
+source_updated: '2026-07-07'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 52dea5f1b8340baf1739f73e2774117741bd7effc693d6a15d0d3eff0b77e93a

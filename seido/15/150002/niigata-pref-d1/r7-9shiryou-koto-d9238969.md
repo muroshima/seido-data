@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/site/chikusan/r7-9shiryou-koto.html
 source: niigata-pref-d1
 source_id: r7-9shiryou-koto-d9238969
-source_updated: null
+source_updated: '2026-06-18'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 7d735ac5f9b62bd611a78734e0293d835cdc5adc1de2ef4be79326918f30a2da

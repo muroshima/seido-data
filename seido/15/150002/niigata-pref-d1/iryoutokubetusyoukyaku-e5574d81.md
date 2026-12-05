@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/chiikiiryo/iryoutokubetusyoukyaku.html
 source: niigata-pref-d1
 source_id: iryoutokubetusyoukyaku-e5574d81
-source_updated: null
+source_updated: '2023-06-30'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 0f6594d5fc3a0550ac057ea19dc12b920f044ebe448c2ab55d56468bfb0c60ea

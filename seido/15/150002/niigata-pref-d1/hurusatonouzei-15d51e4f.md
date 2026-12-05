@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/kenminseikatsu/hurusatonouzei.html
 source: niigata-pref-d1
 source_id: hurusatonouzei-15d51e4f
-source_updated: null
+source_updated: '2026-11-12'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 6f3c5fc8db69e5d8ddf879febf35b7c435b091ff3d89aa2ae0c92089de661574

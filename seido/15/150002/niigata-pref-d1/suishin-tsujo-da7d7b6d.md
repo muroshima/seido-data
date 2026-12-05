@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/site/bunka/suishin-tsujo.html
 source: niigata-pref-d1
 source_id: suishin-tsujo-da7d7b6d
-source_updated: null
+source_updated: '2026-04-02'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 20c26d49671d038c4d8458ca3f17c7b8a6814a45143d14fe18f6819c46287c43

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/kodomokatei/mari-pass.html
 source: niigata-pref-d1
 source_id: mari-pass-c7532ab4
-source_updated: null
+source_updated: '2024-12-25'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 4d742d3f87c0ecc841959394cb90940b295beca981852674adee539611942d9c

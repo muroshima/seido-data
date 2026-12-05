@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/sogyosuishin/niigataken-tokubetukouatsu.html
 source: niigata-pref-d1
 source_id: niigataken-tokubetukouatsu-c4ee6159
-source_updated: null
+source_updated: '2026-10-20'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 2614ce738b1d06151157f56a460e78eec322b30cf75bb83ccca7a21d055fb1e9

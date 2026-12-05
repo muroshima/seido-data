@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/chiikiiryo/consultation2027-2.html
 source: niigata-pref-d1
 source_id: consultation2027-2-336e95b9
-source_updated: null
+source_updated: '2026-08-07'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 9400d530e214dd857bc6717dbd129552344c93d7f67e5c38c5394e2df9ae40c6

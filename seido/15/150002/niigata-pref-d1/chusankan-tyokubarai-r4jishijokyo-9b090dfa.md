@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/chiikinosei/chusankan-tyokubarai-r4jishijokyo.html
 source: niigata-pref-d1
 source_id: chusankan-tyokubarai-r4jishijokyo-9b090dfa
-source_updated: null
+source_updated: '2023-08-30'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 0ff51213fff5c7fb889692edbdff41361bc6a6fbbf04a09df94f0b8708518538

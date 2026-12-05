@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/kodomokatei/tiikinokosodateryokujisshijigyou.html
 source: niigata-pref-d1
 source_id: tiikinokosodateryokujisshijigyou-92a8b69a
-source_updated: null
+source_updated: '2021-10-07'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 7715d1ff73a5a8802421611a08d86bebb302daae51208292b94a58d7f653edb4

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/site/bunka/suishin.html
 source: niigata-pref-d1
 source_id: suishin-7ee2479b
-source_updated: null
+source_updated: '2026-03-27'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 14f32e9af33f93df7ef2c236a808ddd95bc23f57b8e185487fefddefe98b2d56

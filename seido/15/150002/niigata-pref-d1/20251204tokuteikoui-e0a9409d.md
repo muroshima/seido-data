@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/ishikango/20251204tokuteikoui.html
 source: niigata-pref-d1
 source_id: 20251204tokuteikoui-e0a9409d
-source_updated: null
+source_updated: '2025-05-30'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 1fc0c11098ea7ad25aed67874c301eb7ec114566b4c37448ccf5923ec2fb2af0

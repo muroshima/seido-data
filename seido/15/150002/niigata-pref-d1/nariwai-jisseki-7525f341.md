@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/site/chiikishinko/nariwai-jisseki.html
 source: niigata-pref-d1
 source_id: nariwai-jisseki-7525f341
-source_updated: null
+source_updated: '2025-08-06'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 4fe5a446e37d23dd819acb099cd9bb7fa13fe513eb7bbf24c200bb66a2df3174

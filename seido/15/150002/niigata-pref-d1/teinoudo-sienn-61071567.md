@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/shigenjunkan/teinoudo-sienn.html
 source: niigata-pref-d1
 source_id: teinoudo-sienn-61071567
-source_updated: null
+source_updated: '2026-10-02'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: e0a2732cb1be844f9549fc26fd4361fbb71e9122568213fb44515bf088904ce6

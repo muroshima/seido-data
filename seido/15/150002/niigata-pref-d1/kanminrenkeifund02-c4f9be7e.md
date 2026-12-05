@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/seisaku/kanminrenkeifund02.html
 source: niigata-pref-d1
 source_id: kanminrenkeifund02-c4f9be7e
-source_updated: null
+source_updated: '2026-09-07'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: c1f8b357924bba5b80a9e5788ae5fee4f21013d19c16b1b192268969635e7906

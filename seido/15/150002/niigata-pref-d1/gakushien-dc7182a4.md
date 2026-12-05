@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/shigototeijyu/gakushien.html
 source: niigata-pref-d1
 source_id: gakushien-dc7182a4
-source_updated: null
+source_updated: '2026-09-07'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: afd89ad0bebccc5b9b4cb5fe6aed8670ae7234f5e986e52121d612fd7b36456b

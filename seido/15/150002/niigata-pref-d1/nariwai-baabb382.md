@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/site/chiikishinko/nariwai.html
 source: niigata-pref-d1
 source_id: nariwai-baabb382
-source_updated: null
+source_updated: '2026-11-02'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 8cf603280f76bd2fc66ab4ad8c17644a5e6f80e4aa506f01a6d2c2282374765c

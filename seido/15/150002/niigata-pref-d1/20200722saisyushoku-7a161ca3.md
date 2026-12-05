@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/kourei/20200722saisyushoku.html
 source: niigata-pref-d1
 source_id: 20200722saisyushoku-7a161ca3
-source_updated: null
+source_updated: '2020-07-22'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: 438d6d572b6ce155d0eb19e44a265c1ffc3c010a7162fff2deca4880d0a09c96

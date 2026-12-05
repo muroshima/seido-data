@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/sogyosuishin/chiikijunkanenekeisei.html
 source: niigata-pref-d1
 source_id: chiikijunkanenekeisei-4535f71b
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: d1618c354f1b0a408ca6b3f613cae4b0d1e89ec2f9dcfdb89953cbbbd58c7312

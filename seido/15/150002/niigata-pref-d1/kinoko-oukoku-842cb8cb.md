@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/rinsei/kinoko-oukoku.html
 source: niigata-pref-d1
 source_id: kinoko-oukoku-842cb8cb
-source_updated: null
+source_updated: '2026-02-27'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: ced4b6f0dfcc52ad5b667be40c1dcbfe68d29d72994de622d9d3edfe6c0b9861

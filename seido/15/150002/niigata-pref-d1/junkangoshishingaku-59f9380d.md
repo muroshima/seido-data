@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/ishikango/junkangoshishingaku.html
 source: niigata-pref-d1
 source_id: junkangoshishingaku-59f9380d
-source_updated: null
+source_updated: '2026-06-01'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: fc9a7215516127f34338973286dee3e0e0e728ef6f1930e206a1467e2f6a7894

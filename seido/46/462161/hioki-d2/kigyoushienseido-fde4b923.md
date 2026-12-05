@@ -6,7 +6,7 @@ support: null
 url: https://www.city.hioki.kagoshima.jp/emergency/coronavirus/kigyoushienseido.html
 source: hioki-d2
 source_id: kigyoushienseido-fde4b923
-source_updated: null
+source_updated: '2021-12-08'
 license: 不明
 attribution: 日置市「日置市 企業支援制度」を加工して作成
 content_sha256: d0949a391f3cc0e584823767ec509d24137ab416ae5f5150ea4aff181ca079ba

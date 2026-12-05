@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kurashi_tetsuduki/jogesuido/hojokin/ijikanri.html
 source: sabae-d8
 source_id: ijikanri-8a2acc83
-source_updated: null
+source_updated: '2017-03-24'
 license: 不明
 attribution: 鯖江市「鯖江市 設置費補助金」を加工して作成
 content_sha256: 00c01eb497d6717124e22a4ff89c742879fad939784b5a0ae2e4ab4e682a4fec

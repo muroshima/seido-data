@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/sangyo_jigyosya/sangyo/kaihatsu_kaitaku/iraishiken.html
 source: sumida-hojokin-joseikin
 source_id: iraishiken-03dd0c6e
-source_updated: null
+source_updated: '2026-04-01'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「補助金・助成金（産業・事業者）」を加工して作成
 content_sha256: 1b4196d28cb982d05d3fddaed6522a7bec2318f0de1d2e19bda94f196dd8f39a

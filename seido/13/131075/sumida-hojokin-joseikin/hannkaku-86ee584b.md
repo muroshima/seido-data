@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/sangyo_jigyosya/sangyo/hojokin_joseikin/hannkaku.html
 source: sumida-hojokin-joseikin
 source_id: hannkaku-86ee584b
-source_updated: null
+source_updated: '2026-11-19'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「補助金・助成金（産業・事業者）」を加工して作成
 content_sha256: 9476feb3e3a25f47c7b0683b7201378bda47ecc7066104e06f81b791153f6065

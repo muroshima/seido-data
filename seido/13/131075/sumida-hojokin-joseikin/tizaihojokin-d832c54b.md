@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/sangyo_jigyosya/sangyo/kaihatsu_kaitaku/tizaihojokin.html
 source: sumida-hojokin-joseikin
 source_id: tizaihojokin-d832c54b
-source_updated: null
+source_updated: '2026-01-07'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「補助金・助成金（産業・事業者）」を加工して作成
 content_sha256: d1eb2c3167b25e2b23ae2d20d1023d9cae16dba7b17e4e7203bdbb7df481e541

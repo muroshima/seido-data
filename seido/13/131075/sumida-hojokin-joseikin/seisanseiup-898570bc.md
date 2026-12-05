@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/sangyo_jigyosya/sangyo/hojokin_joseikin/seisanseiup.html
 source: sumida-hojokin-joseikin
 source_id: seisanseiup-898570bc
-source_updated: null
+source_updated: '2026-04-01'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「補助金・助成金（産業・事業者）」を加工して作成
 content_sha256: 07bf894c0a1ef99dcee77fbf19b0d8f0cbeca454e23b66d48ca12c65e27ea75c

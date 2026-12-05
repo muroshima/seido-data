@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/sangyo_jigyosya/sangyo/koyou_syuurou/hojokin_jinzai.html
 source: sumida-hojokin-joseikin
 source_id: hojokin_jinzai-ed36589e
-source_updated: null
+source_updated: '2026-11-30'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「補助金・助成金（産業・事業者）」を加工して作成
 content_sha256: ebcc06fa9df3055c541c11e8d638399bf5bb57fa91312b2a8943131aec139ae2

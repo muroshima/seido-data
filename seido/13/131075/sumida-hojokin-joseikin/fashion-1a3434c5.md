@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/sangyo_jigyosya/sangyo/jinzai_network/fashion.html
 source: sumida-hojokin-joseikin
 source_id: fashion-1a3434c5
-source_updated: null
+source_updated: '2019-09-30'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「補助金・助成金（産業・事業者）」を加工して作成
 content_sha256: b309b21d5be01206ddafa6cd018e7b8be4f7cd4734c2335a0676e98085179739

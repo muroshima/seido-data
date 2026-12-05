@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/sangyo_jigyosya/sangyo/hojokin_joseikin/monodukuripuromosyon.html
 source: sumida-hojokin-joseikin
 source_id: monodukuripuromosyon-80294491
-source_updated: null
+source_updated: '2026-04-02'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「補助金・助成金（産業・事業者）」を加工して作成
 content_sha256: 4a03ccb0907e1d1b30aa255700b706f4019bc53f9dcd7c91ebfd77dadb145bde

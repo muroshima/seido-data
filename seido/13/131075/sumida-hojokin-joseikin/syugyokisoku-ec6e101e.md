@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/sangyo_jigyosya/sangyo/hojokin_joseikin/syugyokisoku.html
 source: sumida-hojokin-joseikin
 source_id: syugyokisoku-ec6e101e
-source_updated: null
+source_updated: '2026-04-01'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「補助金・助成金（産業・事業者）」を加工して作成
 content_sha256: 180bd9c8d1e56afe6135e07041602e54f484ff0d4ef8c62b189652700a88bd16

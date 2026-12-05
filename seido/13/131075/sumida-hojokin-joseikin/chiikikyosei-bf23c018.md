@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/sangyo_jigyosya/sangyo/hojokin_joseikin/chiikikyosei.html
 source: sumida-hojokin-joseikin
 source_id: chiikikyosei-bf23c018
-source_updated: null
+source_updated: '2026-04-21'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「補助金・助成金（産業・事業者）」を加工して作成
 content_sha256: e00ec7052221fd324957eee693d49d63810b7a0603002b126f3cea2b4c7c0150

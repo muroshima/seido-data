@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fuchu.tokyo.jp/jigyosha/keesha/kigyo/tyushokigyoshienn/akitenpohojo.html
 source: fuchu-jigyosha-shien
 source_id: akitenpohojo-85c8c966
-source_updated: null
+source_updated: '2025-04-01'
 license: 無断転載はご遠慮ください（オープンデータはCC BY 4.0）
 attribution: 府中市「府中市 中小企業・商店会への支援・助成金」を加工して作成
 content_sha256: c02919ed4690c76c58379bf8b3b5b8f4f4160f549d6afba6fcceb287208e6c2f

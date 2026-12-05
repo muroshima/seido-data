@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fuchu.tokyo.jp/jigyosha/keesha/kigyo/sougyousien.html
 source: fuchu-jigyosha-shien
 source_id: sougyousien-6f5a7aaa
-source_updated: null
+source_updated: '2026-06-01'
 license: 無断転載はご遠慮ください（オープンデータはCC BY 4.0）
 attribution: 府中市「府中市 中小企業・商店会への支援・助成金」を加工して作成
 content_sha256: 4b530e90c67ca1680c7f9fd09197540d41c03c452d839b210847b5f54b5e6140

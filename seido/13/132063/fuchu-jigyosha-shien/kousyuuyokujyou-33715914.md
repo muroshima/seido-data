@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fuchu.tokyo.jp/jigyosha/keesha/kigyo/tyushokigyoshienn/kousyuuyokujyou.html
 source: fuchu-jigyosha-shien
 source_id: kousyuuyokujyou-33715914
-source_updated: null
+source_updated: '2025-04-01'
 license: 無断転載はご遠慮ください（オープンデータはCC BY 4.0）
 attribution: 府中市「府中市 中小企業・商店会への支援・助成金」を加工して作成
 content_sha256: 960e6f6875a1bbcf8eed6a98117f1d354d7243629179369d7db090b1e7e00a7a

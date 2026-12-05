@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fuchu.tokyo.jp/jigyosha/keesha/kigyo/tyushokigyoshienn/chusho.html
 source: fuchu-jigyosha-shien
 source_id: chusho-ec42162c
-source_updated: null
+source_updated: '2026-10-05'
 license: 無断転載はご遠慮ください（オープンデータはCC BY 4.0）
 attribution: 府中市「府中市 中小企業・商店会への支援・助成金」を加工して作成
 content_sha256: 92302314fcf7ca1da3006a3602053124606c4ab76a4d7378efc1f9200835fa19

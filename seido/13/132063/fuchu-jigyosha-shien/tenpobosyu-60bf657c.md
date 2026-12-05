@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fuchu.tokyo.jp/kurashi/machi/fuchupay/tenpobosyu.html
 source: fuchu-jigyosha-shien
 source_id: tenpobosyu-60bf657c
-source_updated: null
+source_updated: '2026-12-01'
 license: 無断転載はご遠慮ください（オープンデータはCC BY 4.0）
 attribution: 府中市「府中市 中小企業・商店会への支援・助成金」を加工して作成
 content_sha256: a2b786bcba46c68956d92a328d89a9ae935bda0a5fd31891ed0bfc04b24966ad

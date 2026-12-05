@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fuchu.tokyo.jp/jigyosha/keesha/kigyo/ibento.html
 source: fuchu-jigyosha-shien
 source_id: ibento-9be01c5f
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断転載はご遠慮ください（オープンデータはCC BY 4.0）
 attribution: 府中市「府中市 中小企業・商店会への支援・助成金」を加工して作成
 content_sha256: 84ff758e2edbddca482eb40a07ca66c5354e16cc3d146f5cd28876b5def71a52

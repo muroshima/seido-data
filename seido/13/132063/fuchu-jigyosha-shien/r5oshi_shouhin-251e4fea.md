@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fuchu.tokyo.jp/jigyosha/keesha/kigyo/tyushokigyoshienn/r5oshi_shouhin.html
 source: fuchu-jigyosha-shien
 source_id: r5oshi_shouhin-251e4fea
-source_updated: null
+source_updated: '2026-05-15'
 license: 無断転載はご遠慮ください（オープンデータはCC BY 4.0）
 attribution: 府中市「府中市 中小企業・商店会への支援・助成金」を加工して作成
 content_sha256: 20b7148c55125a3c66a26ac23843535344aa8ec714f85699f553033f390de6d5

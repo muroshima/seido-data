@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fuchu.tokyo.jp/jigyosha/keesha/kigyo/tyushokigyoshienn/8seido.html
 source: fuchu-jigyosha-shien
 source_id: 8seido-8b0e7ab7
-source_updated: null
+source_updated: '2026-04-03'
 license: 無断転載はご遠慮ください（オープンデータはCC BY 4.0）
 attribution: 府中市「府中市 中小企業・商店会への支援・助成金」を加工して作成
 content_sha256: 5e58375a595c6dc826eb01d9212d2cacbea20b3363084ad4a5845ae47e8a9c22

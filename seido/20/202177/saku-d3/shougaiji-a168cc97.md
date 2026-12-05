@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saku.nagano.jp/kenko/shogaishafukushi/teate/shougaiji.html
 source: saku-d3
 source_id: shougaiji-a168cc97
-source_updated: null
+source_updated: '2026-07-10'
 license: 不明
 attribution: 佐久市「佐久市 手当・割引制度等」を加工して作成
 content_sha256: b796a87272bd868b14db948189b6b054bd5f5b2a3f4d881e8d3adcc60942861b

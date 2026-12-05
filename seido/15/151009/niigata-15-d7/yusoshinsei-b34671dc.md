@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/iryo/kenfuku/konkyusyashien/yusoshinsei.html
 source: niigata-15-d7
 source_id: yusoshinsei-b34671dc
-source_updated: null
+source_updated: '2022-07-06'
 license: 不明
 attribution: 新潟市「新潟市 生活困窮者自立支援制度」を加工して作成
 content_sha256: 69667e8745a9623628cfe71e9e2e094f33367400c4235d6a4bd3e7d5dec90725

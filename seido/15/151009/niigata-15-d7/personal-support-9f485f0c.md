@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/iryo/kenfuku/konkyusyashien/personal-support.html
 source: niigata-15-d7
 source_id: personal-support-9f485f0c
-source_updated: null
+source_updated: '2016-12-20'
 license: 不明
 attribution: 新潟市「新潟市 生活困窮者自立支援制度」を加工して作成
 content_sha256: 2e021c3ac060e88d70aff1996bcda94fa4c196d7223a2b66c0f085772abf9513

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/nougyosinkou/nougyouyoudoro-n.html
 source: yaita-hojo-josei
 source_id: nougyouyoudoro-n-3b66b802
-source_updated: null
+source_updated: '2026-05-18'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: 1f0469addd9e8362093f53610ed82b41dc18c56a4636ac3ee7194c3a2086af33

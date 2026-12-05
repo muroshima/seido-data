@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/kyouikusoumu/syuugakuennjo2025.html
 source: yaita-hojo-josei
 source_id: syuugakuennjo2025-28a799e1
-source_updated: null
+source_updated: '2026-02-16'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: 4ac9b801d23fc006c29c2875af25da31d098247cde4e91a8bb257748de231275

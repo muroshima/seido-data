@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/nougyosinkou/yuugaihojyo.html
 source: yaita-hojo-josei
 source_id: yuugaihojyo-ad194b46
-source_updated: null
+source_updated: '2020-04-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: ac08519b710759ae8395f69dbb61ad6644d5c4ebc3256804a14af709613204ef

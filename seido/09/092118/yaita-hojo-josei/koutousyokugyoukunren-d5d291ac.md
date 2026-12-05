@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/site/kosodate/koutousyokugyoukunren.html
 source: yaita-hojo-josei
 source_id: koutousyokugyoukunren-d5d291ac
-source_updated: null
+source_updated: '2024-01-19'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: d0dcb8418ba01fc90086168e6da6ccb1de2d1ab8b27dc2f12359b0fbe9327855

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/seikatsukankyou/bouhan-kikirui2026.html
 source: yaita-hojo-josei
 source_id: bouhan-kikirui2026-8cff19bb
-source_updated: null
+source_updated: '2026-11-30'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: 8f61696247afbd58e662fbcecd7cd8e6c1e4b04d234d93d4d718696d9c95e51d

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/site/ijuuteiju/ringyouzyuuzisyasiennzigyou.html
 source: yaita-hojo-josei
 source_id: ringyouzyuuzisyasiennzigyou-56c4e862
-source_updated: null
+source_updated: '2026-06-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: fd0963bb444c961d6aba4eeb8d6a58260f1407024c685d908dff4df4a22f06ea

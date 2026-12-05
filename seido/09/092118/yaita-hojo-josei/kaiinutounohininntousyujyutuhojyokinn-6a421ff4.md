@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/seikatsukankyou/kaiinutounohininntousyujyutuhojyokinn.html
 source: yaita-hojo-josei
 source_id: kaiinutounohininntousyujyutuhojyokinn-6a421ff4
-source_updated: null
+source_updated: '2023-10-31'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: 667f824a75335e2dbbf1ce75ba1054684357ff3c22f2b79255597c76486d7983

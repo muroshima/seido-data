@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/syoukou/jigyosyokei.html
 source: yaita-hojo-josei
 source_id: jigyosyokei-1f421da1
-source_updated: null
+source_updated: '2022-10-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: 7c3e975ee0201a98c00a82159da82333a1673750d889f817957cece850b07143

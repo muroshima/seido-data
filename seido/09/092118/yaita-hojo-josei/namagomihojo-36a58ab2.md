@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/seikatsukankyou/namagomihojo.html
 source: yaita-hojo-josei
 source_id: namagomihojo-36a58ab2
-source_updated: null
+source_updated: '2024-04-17'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: 478c04a298a83a41a1fe9515b64c0455fcda59c92fa07f29b6203f40bace3a67

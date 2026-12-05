@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/seikatsukankyou/syouene-eakon.html
 source: yaita-hojo-josei
 source_id: syouene-eakon-7acec86e
-source_updated: null
+source_updated: '2026-11-30'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: eeaa7d04041a5b9d05cbface222c8326700a93e911fddf35dcb5fa69b2fea0c1

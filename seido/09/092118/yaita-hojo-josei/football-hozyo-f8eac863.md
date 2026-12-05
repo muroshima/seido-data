@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/kokutai-sports/football-hozyo.html
 source: yaita-hojo-josei
 source_id: football-hozyo-f8eac863
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: 76ce4f44ec09e835c9f28e3a40287ac1575e40c4bdd5221e547837b7163911cc

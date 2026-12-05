@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/kensetu/mitibusinsikyu.html
 source: yaita-hojo-josei
 source_id: mitibusinsikyu-e0dc2ae5
-source_updated: null
+source_updated: '2021-05-12'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: 00498427806d47b69dccfe36a572445a63bb8695a531c4c77de7bcedaab65fcc

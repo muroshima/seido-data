@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/toshiseibi/park.html
 source: yaita-hojo-josei
 source_id: park-39f10ff3
-source_updated: null
+source_updated: '2025-09-24'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: c47cea81c8738fe18ab4d4aff761698239a5819229f355cb7297efef37758cec

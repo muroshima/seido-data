@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/sougouseisaku/wakamono-shigaitsuukin-support.html
 source: yaita-hojo-josei
 source_id: wakamono-shigaitsuukin-support-012786cc
-source_updated: null
+source_updated: '2026-11-25'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: b2d228158128facab3e007307fbeaf1cb68417cad94b0b3f80dafcfa29f76ee0

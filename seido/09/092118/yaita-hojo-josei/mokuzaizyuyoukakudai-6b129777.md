@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/nougyosinkou/mokuzaizyuyoukakudai.html
 source: yaita-hojo-josei
 source_id: mokuzaizyuyoukakudai-6b129777
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: 8b8d1a816ab011e5d056fd9fb5718ec8662461cf1342289a95f1a8e1d6bcc82c

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/toshiseibi/koureishagaishutsushien-tomonaripass.html
 source: yaita-hojo-josei
 source_id: koureishagaishutsushien-tomonaripass-a76b21bc
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: e1cd64abc6adf9fb8a054146b57bacb418be7102ab4134812dc246cf09e84b7c

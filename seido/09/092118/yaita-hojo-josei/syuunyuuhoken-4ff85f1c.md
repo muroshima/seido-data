@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/nougyosinkou/syuunyuuhoken.html
 source: yaita-hojo-josei
 source_id: syuunyuuhoken-4ff85f1c
-source_updated: null
+source_updated: '2022-09-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: 4ff9b08976605cfec17e919d7d12f801164627668c432b45ee10630fbb806481

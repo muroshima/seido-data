@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/site/ijuuteiju/akiya-shien.html
 source: yaita-hojo-josei
 source_id: akiya-shien-290a4f8d
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: 3860e0fd00767a90d7e1baa5b2756c632a63e225ab5cbfe822794a2b554f0396

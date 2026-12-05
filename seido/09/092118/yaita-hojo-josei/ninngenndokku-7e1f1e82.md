@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/kenkouzousin/ninngenndokku.html
 source: yaita-hojo-josei
 source_id: ninngenndokku-7e1f1e82
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: e10dd73d4506648bd09304643cb62487ffd970a84defab704d63e3edfe5c8d03

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/site/kosodate/r9nyuugakujunnbikin.html
 source: yaita-hojo-josei
 source_id: r9nyuugakujunnbikin-45747e0d
-source_updated: null
+source_updated: '2026-10-30'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: 12f9c0f82724c6f36a3bb161cf106eafbb3db6e513bfc7a2c881eefa988446cb

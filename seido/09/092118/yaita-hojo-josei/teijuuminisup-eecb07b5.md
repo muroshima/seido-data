@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/site/kosodate/teijuuminisup.html
 source: yaita-hojo-josei
 source_id: teijuuminisup-eecb07b5
-source_updated: null
+source_updated: '2024-04-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: 57db34f79b9cf2c81807df8071e9fbbd5e3060578c01bfed71b5a3c2f014ea99

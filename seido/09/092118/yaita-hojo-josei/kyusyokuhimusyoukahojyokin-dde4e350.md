@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/kyouikusoumu/kyusyokuhimusyoukahojyokin.html
 source: yaita-hojo-josei
 source_id: kyusyokuhimusyoukahojyokin-dde4e350
-source_updated: null
+source_updated: '2026-05-07'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: ef289b7ec49286dd944ee2821412b502bfa69aff0d4e7a7b11b67db1f090808d

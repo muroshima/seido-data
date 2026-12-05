@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/toshiseibi/akiya-katuyouhojo.html
 source: yaita-hojo-josei
 source_id: akiya-katuyouhojo-17d4d03c
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: 4545c417c8a84474cd8cbf5d61279e94a599fa91f41b13a403251d67dfddc2d8

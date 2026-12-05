@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/toshiseibi/kuranobi.html
 source: yaita-hojo-josei
 source_id: kuranobi-7790a42a
-source_updated: null
+source_updated: '2026-10-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: 4816ede5de94408d450afdc152e516c7f1ddca1e0b3bd73331eaf85a299a7837

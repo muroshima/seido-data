@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/site/kosodate/kekkonnsien-tourokuhojo.html
 source: yaita-hojo-josei
 source_id: kekkonnsien-tourokuhojo-77194631
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: dec2548e2f891108cf79ca67dd7f5e4166d79eed0baa597c11360316c42302db

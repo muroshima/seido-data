@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/nougyosinkou/siryoukakakuanntei.html
 source: yaita-hojo-josei
 source_id: siryoukakakuanntei-bd56544a
-source_updated: null
+source_updated: '2025-06-02'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: 6b5e717ccfc4adc7e1bc509e1b2009e8f8ccd090145f8f11a48aa7c0b2e58c1d

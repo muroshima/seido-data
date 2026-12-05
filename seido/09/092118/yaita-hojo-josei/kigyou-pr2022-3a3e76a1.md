@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/syoukou/kigyou-pr2022.html
 source: yaita-hojo-josei
 source_id: kigyou-pr2022-3a3e76a1
-source_updated: null
+source_updated: '2022-11-24'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: 18b59d1b9db2034aed59e90c41d2c067304ad9d3ae946a35876e3654e1698b26

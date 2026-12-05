@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/seikatsukankyou/rishihokyuu-hojo.html
 source: yaita-hojo-josei
 source_id: rishihokyuu-hojo-58cb2c50
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: d3547294c08937dd9715e897d597854b96a6894a10c124519b724d221dff2b50

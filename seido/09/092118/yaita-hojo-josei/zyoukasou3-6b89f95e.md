@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/jougesuidou/zyoukasou3.html
 source: yaita-hojo-josei
 source_id: zyoukasou3-6b89f95e
-source_updated: null
+source_updated: '2026-07-24'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: f373726bbfeb03259ca060e2cc3878043c314e1695b34c8a56f367f05ea412fa

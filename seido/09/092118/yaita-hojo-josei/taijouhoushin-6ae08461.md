@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/kenkouzousin/taijouhoushin.html
 source: yaita-hojo-josei
 source_id: taijouhoushin-6ae08461
-source_updated: null
+source_updated: '2026-08-27'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: 971b0c055214798648597e8cfeaf7ea5b0f0bd9047be7d17a2dcad2131ddc9eb

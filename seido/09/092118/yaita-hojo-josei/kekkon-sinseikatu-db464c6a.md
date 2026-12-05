@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/site/kosodate/kekkon-sinseikatu.html
 source: yaita-hojo-josei
 source_id: kekkon-sinseikatu-db464c6a
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: 857cf9bc4200c29fb84836f965b4cc7c41506b15afd02ccd5f62e42321e5aa4c

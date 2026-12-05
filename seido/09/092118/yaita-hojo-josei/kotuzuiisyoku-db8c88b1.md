@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/kenkouzousin/kotuzuiisyoku.html
 source: yaita-hojo-josei
 source_id: kotuzuiisyoku-db8c88b1
-source_updated: null
+source_updated: '2018-04-16'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: e2c74628ec2381a3b8ff0e0073dd0ee3dbd480dfc2563aff5a50a7e94e4907f4

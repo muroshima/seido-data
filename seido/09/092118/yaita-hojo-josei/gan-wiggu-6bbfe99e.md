@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/kenkouzousin/gan-wiggu.html
 source: yaita-hojo-josei
 source_id: gan-wiggu-6bbfe99e
-source_updated: null
+source_updated: '2022-12-22'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: 51760d20d8715fbaf7642fb37264e3cfdf2088205472d169a3ae7055d5d81e40

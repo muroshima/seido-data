@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/toshiseibi/takuzou-syourei.html
 source: yaita-hojo-josei
 source_id: takuzou-syourei-14d9c005
-source_updated: null
+source_updated: '2025-04-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: 892bf1fdb7e372e086818c4540d25c9a1c47dc172122199f94274c773c98c65e

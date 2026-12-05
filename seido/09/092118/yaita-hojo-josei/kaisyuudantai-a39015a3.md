@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/seikatsukankyou/kaisyuudantai.html
 source: yaita-hojo-josei
 source_id: kaisyuudantai-a39015a3
-source_updated: null
+source_updated: '2026-09-14'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: b26fc23ece86e672035aa38866f52323878ff079eb4e4dc00ec75b1512f87100

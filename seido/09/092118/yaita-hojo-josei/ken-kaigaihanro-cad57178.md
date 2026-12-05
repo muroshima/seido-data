@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/site/discoveryaita/ken-kaigaihanro.html
 source: yaita-hojo-josei
 source_id: ken-kaigaihanro-cad57178
-source_updated: null
+source_updated: '2026-04-02'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: 69f82f95326abfa2a8b3653e5c3508b61e67307f7393b6983733055b3bc61370

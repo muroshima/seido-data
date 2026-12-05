@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/syoukou/jibasangyou.html
 source: yaita-hojo-josei
 source_id: jibasangyou-8e7b1879
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: 5a64ca6081ff0a449ba76d2a5230fe37c7d50d2688180bb0a3f27ab407e8561d

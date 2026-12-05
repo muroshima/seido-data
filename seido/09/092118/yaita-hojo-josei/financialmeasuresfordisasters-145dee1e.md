@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/site/bousaijouhou/financialmeasuresfordisasters.html
 source: yaita-hojo-josei
 source_id: financialmeasuresfordisasters-145dee1e
-source_updated: null
+source_updated: '2025-04-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: 2240d0b7b4b6eb3c02288030aff192bcaa16afeb96a6aaafe45a4026e75cafd4

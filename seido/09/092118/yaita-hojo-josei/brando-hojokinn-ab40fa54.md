@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/syoukou/brando-hojokinn.html
 source: yaita-hojo-josei
 source_id: brando-hojokinn-ab40fa54
-source_updated: null
+source_updated: '2026-07-17'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: de5b7fb3001527c4028eea4e331ca34b5b7e8192287de1c2362b6a22ce1dacae

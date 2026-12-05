@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yaita.tochigi.jp/soshiki/syoukou/seidoyuushi.html
 source: yaita-hojo-josei
 source_id: seidoyuushi-10fcc105
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複製・転用することを禁止
 attribution: 矢板市「矢板市 支援・補助金・助成金」を加工して作成
 content_sha256: b9555a68b67865f2f58e457860ecd2eff392d38af28d0b17ea6c41ecb461b57b

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.wako.lg.jp/kenko/shogai/1003614/1011945/kaigokyufu.html
 source: wako-shogai-teate
 source_id: kaigokyufu-3e86083c
-source_updated: null
+source_updated: '2025-10-22'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 和光市「和光市 障害者手帳・手当・サービス等」を加工して作成
 content_sha256: ff15426f35a80ce558c262d377b429d5f7273a93e496bc4a5a88296ba3c17b33

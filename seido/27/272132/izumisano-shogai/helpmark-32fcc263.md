@@ -6,7 +6,7 @@ support: null
 url: https://www.city.izumisano.lg.jp/kakuka/kenkou/shogai/menu/syogai_fukushi/helpmark.html
 source: izumisano-shogai
 source_id: helpmark-32fcc263
-source_updated: null
+source_updated: '2026-06-12'
 license: 無断使用・無断転載を禁止
 attribution: 泉佐野市「泉佐野市 障害福祉について」を加工して作成
 content_sha256: e872b3e1fbded11bea70f3748211013e33503b596d62d58159073105f3d3d4fa

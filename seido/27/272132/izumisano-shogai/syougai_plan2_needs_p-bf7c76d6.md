@@ -6,7 +6,7 @@ support: null
 url: https://www.city.izumisano.lg.jp/kakuka/kenkou/shogai/menu/syogai_fukushi/syougai_plan2_needs_p.html
 source: izumisano-shogai
 source_id: syougai_plan2_needs_p-bf7c76d6
-source_updated: null
+source_updated: '2024-06-19'
 license: 無断使用・無断転載を禁止
 attribution: 泉佐野市「泉佐野市 障害福祉について」を加工して作成
 content_sha256: 448a1344858b7d5644112f07e508ba326bc2cc65b86b2a8d7869b3e881276e89

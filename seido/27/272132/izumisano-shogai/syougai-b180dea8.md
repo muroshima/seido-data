@@ -6,7 +6,7 @@ support: null
 url: https://www.city.izumisano.lg.jp/kakuka/kenkou/shogai/menu/syogai_fukushi/syougai.html
 source: izumisano-shogai
 source_id: syougai-b180dea8
-source_updated: null
+source_updated: '2023-03-31'
 license: 無断使用・無断転載を禁止
 attribution: 泉佐野市「泉佐野市 障害福祉について」を加工して作成
 content_sha256: 9e9310779a4e43d6bb575f0a5a5fcd9ceb09c0cc64d7ef18d1ab79286cfff973

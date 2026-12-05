@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 上野村「上野村 高齢者福祉」を加工して作成
 content_sha256: 57f3576d7f605aebebc4f9fca42ecc5ec56f9f26f00313250e788ee3abf49b36
-facts_sha256: 5364970c2e0ca2da23ed735e0e8796cf2bb43fc61966d2234772a72cbcaf8acb
+facts_sha256: 57f3576d7f605aebebc4f9fca42ecc5ec56f9f26f00313250e788ee3abf49b36
 ---
 
 # 通行止めのお知らせ（令和8年11月15日現在）
@@ -23,8 +23,8 @@ facts_sha256: 5364970c2e0ca2da23ed735e0e8796cf2bb43fc61966d2234772a72cbcaf8acb
 
 ## 期間
 
-令和8年8月31日～令和8年9月18日
+令和8年12月4日時点
 
 ## 問い合わせ
 
-藤岡土木事務所 万場事業所
+藤岡土木事務所 万場事業所 0274-57-2101 / 上野村役場 振興課 0274-59-2111

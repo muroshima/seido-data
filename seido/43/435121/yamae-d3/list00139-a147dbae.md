@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.yamae.lg.jp/list00139.html
 source: yamae-d3
 source_id: list00139-a147dbae
-source_updated: null
+source_updated: '2026-07-02'
 license: 不明
 attribution: 山江村「山江村 減免・控除」を加工して作成
 content_sha256: 7ca2d9439c6c6b4cb574bcdde1362a12118738ecba46fc375dfbec5280f87b22

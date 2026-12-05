@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.kawaba.gunma.jp/kurashi/fukushi/kosodate/childseat.html
 source: kawaba-kosodate
 source_id: childseat-ee8a40a0
-source_updated: null
+source_updated: '2023-04-28'
 license: 不明
 attribution: 川場村「川場村 妊娠・出産・子育て」を加工して作成
 content_sha256: 73bd870de6c315b63f23d7150f2dc642633e19d3e5925555ee8b881949d9268d

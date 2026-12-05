@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.kawaba.gunma.jp/kurashi/fukushi/kosodate/post_6.html
 source: kawaba-kosodate
 source_id: post_6-3e2cb8ca
-source_updated: null
+source_updated: '2025-05-01'
 license: 不明
 attribution: 川場村「川場村 妊娠・出産・子育て」を加工して作成
 content_sha256: 3edaceb06f2c2d140d6fa0710cc8ae4a87c531656510fc5716f83b878b80c66f

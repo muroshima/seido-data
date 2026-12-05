@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.kawaba.gunma.jp/kurashi/fukushi/kosodate/tsugakuteiki.html
 source: kawaba-kosodate
 source_id: tsugakuteiki-4b2cae8f
-source_updated: null
+source_updated: '2024-04-12'
 license: 不明
 attribution: 川場村「川場村 妊娠・出産・子育て」を加工して作成
 content_sha256: 4b9ee55522f4dbd38809ad9ba4a42b5d00ac223e45f54a15c940c0aefe7215c9

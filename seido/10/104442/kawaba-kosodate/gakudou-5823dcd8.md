@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.kawaba.gunma.jp/kurashi/fukushi/kosodate/gakudou.html
 source: kawaba-kosodate
 source_id: gakudou-5823dcd8
-source_updated: null
+source_updated: '2021-02-05'
 license: 不明
 attribution: 川場村「川場村 妊娠・出産・子育て」を加工して作成
 content_sha256: 3ca21b72aa9d1712b75bfe65f2be7c147c6f4d81bcfedc52dbe703523a4f28c8

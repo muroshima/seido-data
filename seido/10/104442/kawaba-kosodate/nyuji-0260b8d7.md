@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.kawaba.gunma.jp/kurashi/fukushi/kosodate/nyuji.html
 source: kawaba-kosodate
 source_id: nyuji-0260b8d7
-source_updated: null
+source_updated: '2026-06-16'
 license: 不明
 attribution: 川場村「川場村 妊娠・出産・子育て」を加工して作成
 content_sha256: 376b0af4cda0f6848221d02b1b7ef966d1b4a41f4302a3e976a445a64c271151

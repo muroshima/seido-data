@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.kawaba.gunma.jp/kurashi/fukushi/kosodate/jidouhuyou.html
 source: kawaba-kosodate
 source_id: jidouhuyou-e753112b
-source_updated: null
+source_updated: '2026-10-08'
 license: 不明
 attribution: 川場村「川場村 妊娠・出産・子育て」を加工して作成
 content_sha256: 2be69d7b047f2e677033dff4829afed4322dcb336c3149d8bd5d042e0f5407f0

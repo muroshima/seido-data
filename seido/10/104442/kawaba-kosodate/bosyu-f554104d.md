@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.kawaba.gunma.jp/kurashi/fukushi/kosodate/bosyu.html
 source: kawaba-kosodate
 source_id: bosyu-f554104d
-source_updated: null
+source_updated: '2026-09-01'
 license: 不明
 attribution: 川場村「川場村 妊娠・出産・子育て」を加工して作成
 content_sha256: d61d9799d3e9e0b7b87053a3237cab5c67c3d3e9c75c294a0e92931583415095

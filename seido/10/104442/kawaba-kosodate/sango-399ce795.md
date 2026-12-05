@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.kawaba.gunma.jp/kurashi/fukushi/kosodate/sango.html
 source: kawaba-kosodate
 source_id: sango-399ce795
-source_updated: null
+source_updated: '2026-06-16'
 license: 不明
 attribution: 川場村「川場村 妊娠・出産・子育て」を加工して作成
 content_sha256: 18352c2526d14f3cba3abfe5b756db59f0e802e91520e08fea289715d9396fca

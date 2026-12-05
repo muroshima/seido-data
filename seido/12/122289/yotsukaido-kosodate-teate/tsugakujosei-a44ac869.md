@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yotsukaido.chiba.jp/kosodate/teate/shuugakushien/tsugakujosei.html
 source: yotsukaido-kosodate-teate
 source_id: tsugakujosei-a44ac869
-source_updated: null
+source_updated: '2013-04-01'
 license: 無断複製・転用を禁止（私的利用・引用を除く）
 attribution: 四街道市「四街道市 お子さんの手当・助成」を加工して作成
 content_sha256: fc4eba8508ff1215924c1bb082c4cf8b290cd7e5902d5af726994ca53b1360e6

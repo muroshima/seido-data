@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yotsukaido.chiba.jp/kosodate/teate/kodomoiryou/mainajukyuken.html
 source: yotsukaido-kosodate-teate
 source_id: mainajukyuken-28bc8017
-source_updated: null
+source_updated: '2026-03-23'
 license: 無断複製・転用を禁止（私的利用・引用を除く）
 attribution: 四街道市「四街道市 お子さんの手当・助成」を加工して作成
 content_sha256: 495a3004d7e750e8f147174f56bdd97edaa6c4bbd8da7445f39516cf371d4390

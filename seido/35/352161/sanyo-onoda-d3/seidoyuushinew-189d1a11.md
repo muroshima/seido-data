@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sanyo-onoda.lg.jp/soshiki/23/seidoyuushinew.html
 source: sanyo-onoda-d3
 source_id: seidoyuushinew-189d1a11
-source_updated: null
+source_updated: '2026-06-23'
 license: 不明
 attribution: 山陽小野田市「山陽小野田市 融資・補助制度」を加工して作成
 content_sha256: 8df52433172409468168631271c12dc82f67745d79dc12b49c3f6db32ff37b35

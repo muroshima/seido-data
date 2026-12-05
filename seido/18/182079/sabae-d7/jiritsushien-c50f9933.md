@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/shogaishafukushi/kakushukyufu/jiritsushien.html
 source: sabae-d7
 source_id: jiritsushien-c50f9933
-source_updated: null
+source_updated: '2017-03-24'
 license: 不明
 attribution: 鯖江市「鯖江市 助成・見舞金」を加工して作成
 content_sha256: dbd2dc77418f2e3f393210159d3819361772e7216b274c2690b0eae08097ece9

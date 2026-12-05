@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oirase.aomori.jp/soshiki/2050/ganseikenn.html
 source: oirase-d7
 source_id: ganseikenn-648ab5b6
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: おいらせ町「おいらせ町 健康関連情報（取り組み・助成等）」を加工して作成
 content_sha256: 50118b18686f30db9da0f6ce15b6a99ad10964201f72883659a5854e4bb19625

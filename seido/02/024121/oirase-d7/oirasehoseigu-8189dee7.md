@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oirase.aomori.jp/soshiki/2050/oirasehoseigu.html
 source: oirase-d7
 source_id: oirasehoseigu-8189dee7
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: おいらせ町「おいらせ町 健康関連情報（取り組み・助成等）」を加工して作成
 content_sha256: f7517b39d7c8113c2ad8ece4e9bb9d62689b0faa0b711d35396e59eee6c37cbe

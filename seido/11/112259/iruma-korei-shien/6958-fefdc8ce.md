@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iruma.saitama.jp/fukushi/kourei_fukushi_kaigo/support_koreisha/6958.html
 source: iruma-korei-shien
 source_id: 6958-fefdc8ce
-source_updated: null
+source_updated: '2026-04-21'
 license: 不明
 attribution: 入間市「入間市 高齢者向けのサポート」を加工して作成
 content_sha256: 94ddfac499d68f4cacee694c9786a2753d53cc598a2f30c491e8eedee91a4937

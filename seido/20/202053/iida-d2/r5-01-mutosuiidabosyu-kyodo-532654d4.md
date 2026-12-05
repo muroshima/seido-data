@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/soshiki/9/r5-01-mutosuiidabosyu-kyodo.html
 source: iida-d2
 source_id: r5-01-mutosuiidabosyu-kyodo-532654d4
-source_updated: null
+source_updated: '2026-04-28'
 license: 不明
 attribution: 飯田市「飯田市 市民向けの補助制度・助成制度・融資制度」を加工して作成
 content_sha256: b18ad6abb6b2c1c19bbd72961defbd2fcc5cbab4d3731bdaf1d5efa2f9ffecc6

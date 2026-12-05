@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/soshiki/15/kyufu4.html
 source: iida-d2
 source_id: kyufu4-02ffcadf
-source_updated: null
+source_updated: '2026-06-23'
 license: 不明
 attribution: 飯田市「飯田市 市民向けの補助制度・助成制度・融資制度」を加工して作成
 content_sha256: a47096418bfb5aa43c5da64a78c198472795a350de059cf0bfd54fe43213ef87

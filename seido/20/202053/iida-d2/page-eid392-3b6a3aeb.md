@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/site/yuiturn-old/page-eid392.html
 source: iida-d2
 source_id: page-eid392-3b6a3aeb
-source_updated: null
+source_updated: '2017-08-01'
 license: 不明
 attribution: 飯田市「飯田市 市民向けの補助制度・助成制度・融資制度」を加工して作成
 content_sha256: a243fe4f0b07f0ca75bfd3f314b5978f4eb94fcaac06aceaaf786260fb37598a

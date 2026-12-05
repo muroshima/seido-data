@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/soshiki/29/saigaikikennjuutaku.html
 source: iida-d2
 source_id: saigaikikennjuutaku-bcbbc93b
-source_updated: null
+source_updated: '2021-08-04'
 license: 不明
 attribution: 飯田市「飯田市 市民向けの補助制度・助成制度・融資制度」を加工して作成
 content_sha256: 513b21918a423c69742f167bea140d3c39b65a14687ad0aea3cc9e199375bdbf

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/soshiki/9/r5-01-mutosuiidabosyu-ouen.html
 source: iida-d2
 source_id: r5-01-mutosuiidabosyu-ouen-3c182fe5
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 飯田市「飯田市 市民向けの補助制度・助成制度・融資制度」を加工して作成
 content_sha256: 91e276d90808cd392afa7f928eb9f0b396110293d2b5d96b69c6e6d00eefbc70

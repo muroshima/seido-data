@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/site/2050iida-zcc/assessmentsupport.html
 source: iida-d2
 source_id: assessmentsupport-5e0325c4
-source_updated: null
+source_updated: '2026-06-02'
 license: 不明
 attribution: 飯田市「飯田市 市民向けの補助制度・助成制度・融資制度」を加工して作成
 content_sha256: f0e75aadbddf006267374680c34a4d7d4e5a2e11d2291fad2deb3a42d95fdf50

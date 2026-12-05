@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/site/jougesuido/joukasou-seisou-hojo.html
 source: iida-d2
 source_id: joukasou-seisou-hojo-166c71d4
-source_updated: null
+source_updated: '2024-02-20'
 license: 不明
 attribution: 飯田市「飯田市 市民向けの補助制度・助成制度・融資制度」を加工して作成
 content_sha256: 5d3c4a3844cbb22fee1e28da164f88e9594f18cd089f64e2f2317f857fa45ad7

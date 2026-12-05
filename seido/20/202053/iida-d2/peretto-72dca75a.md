@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/site/2050iida-zcc/peretto.html
 source: iida-d2
 source_id: peretto-72dca75a
-source_updated: null
+source_updated: '2026-10-19'
 license: 不明
 attribution: 飯田市「飯田市 市民向けの補助制度・助成制度・融資制度」を加工して作成
 content_sha256: 563d1202d5040df5f8aa462d97c0f257fb0fa83eddc03c52c7c98927c652a93d

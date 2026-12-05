@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/site/2050iida-zcc/subsidy-kuniken.html
 source: iida-d2
 source_id: subsidy-kuniken-02387736
-source_updated: null
+source_updated: '2026-06-16'
 license: 不明
 attribution: 飯田市「飯田市 市民向けの補助制度・助成制度・融資制度」を加工して作成
 content_sha256: beee2d9354bc4d59cb8cdfa8ce719d208714b4f0714031d15dbf1834fb1d8387

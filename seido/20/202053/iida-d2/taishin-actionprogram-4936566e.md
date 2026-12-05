@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/soshiki/35/taishin-actionprogram.html
 source: iida-d2
 source_id: taishin-actionprogram-4936566e
-source_updated: null
+source_updated: '2026-04-09'
 license: 不明
 attribution: 飯田市「飯田市 市民向けの補助制度・助成制度・融資制度」を加工して作成
 content_sha256: fd01d04a8ded2cca3d5e7e725db8d97de6a02f49fbb8f7632bfe52ba4823c63d

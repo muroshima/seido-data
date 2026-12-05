@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/soshiki/25/02syougyousinkou.html
 source: iida-d2
 source_id: 02syougyousinkou-439438e8
-source_updated: null
+source_updated: '2024-02-28'
 license: 不明
 attribution: 飯田市「飯田市 市民向けの補助制度・助成制度・融資制度」を加工して作成
 content_sha256: d9e3d745cdf0d8d3c3be8c7e3b1cf1578d2d9b82135f1815e128404e59464990

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/soshiki/9/mutosu-cyarenji.html
 source: iida-d2
 source_id: mutosu-cyarenji-8a51e40a
-source_updated: null
+source_updated: '2026-04-28'
 license: 不明
 attribution: 飯田市「飯田市 市民向けの補助制度・助成制度・融資制度」を加工して作成
 content_sha256: 608c3aa5dc249fd5f1298681abd5eeb210973c7e7d62fdbdda39a4bb278b55e4

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/soshiki/29/kikennaburokkubeitounojokyakutounitaisuruhojonituite.html
 source: iida-d2
 source_id: kikennaburokkubeitounojokyakutounitaisur-cb1b7add
-source_updated: null
+source_updated: '2026-02-12'
 license: 不明
 attribution: 飯田市「飯田市 市民向けの補助制度・助成制度・融資制度」を加工して作成
 content_sha256: 6c6154ffee2558fe8d47584b05d27a1f7361b404e3ca24436254a3d41b614b17

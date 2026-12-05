@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/site/2050iida-zcc/datsutanso-senko.html
 source: iida-d2
 source_id: datsutanso-senko-a77b905f
-source_updated: null
+source_updated: '2025-03-19'
 license: 不明
 attribution: 飯田市「飯田市 市民向けの補助制度・助成制度・融資制度」を加工して作成
 content_sha256: 97dc7b06d3325e5b68d736ffc44ee0cd00176636a81b6a4c0332b44b3459e9e0

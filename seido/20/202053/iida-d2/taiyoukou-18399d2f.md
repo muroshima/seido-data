@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/site/2050iida-zcc/taiyoukou.html
 source: iida-d2
 source_id: taiyoukou-18399d2f
-source_updated: null
+source_updated: '2026-07-21'
 license: 不明
 attribution: 飯田市「飯田市 市民向けの補助制度・助成制度・融資制度」を加工して作成
 content_sha256: bf980bffe87dc9f4d8df79c941d9c61c5b111ae38f73289f4735fa7efd557227

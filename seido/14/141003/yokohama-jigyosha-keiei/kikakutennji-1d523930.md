@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/business/kigyoshien/keieishien/kaihatsu/hanro/kikakutennji.html
 source: yokohama-jigyosha-keiei
 source_id: kikakutennji-1d523930
-source_updated: null
+source_updated: '2026-04-03'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
 content_sha256: f9ab1b8a35f6b230b4c29cc9bdbecf0be8372067a24cd770b3362b9af883fa9d

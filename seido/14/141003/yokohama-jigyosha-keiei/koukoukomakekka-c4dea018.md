@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/business/kigyoshien/keieishien/seizou/koma/koukoukomakekka.html
 source: yokohama-jigyosha-keiei
 source_id: koukoukomakekka-c4dea018
-source_updated: null
+source_updated: '2026-09-30'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
 content_sha256: 3dfb87380acdedd29fc9e538f987f8a7a9053566b0f01d7485edfe9e1a746b10

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/business/kigyoshien/keieishien/capex/sentan.html
 source: yokohama-jigyosha-keiei
 source_id: sentan-e0f1acd2
-source_updated: null
+source_updated: '2026-06-29'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
 content_sha256: 97e9bc0bfba5ad3e66406517ccfd9ef096f62d5407b41f60ee33363e7074e469

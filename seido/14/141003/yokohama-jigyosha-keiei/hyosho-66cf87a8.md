@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/business/kigyoshien/keieishien/seizou/dantai/hyosho.html
 source: yokohama-jigyosha-keiei
 source_id: hyosho-66cf87a8
-source_updated: null
+source_updated: '2022-11-09'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
 content_sha256: 95cf72c1ca9bf0a00e03e296b13b3b27d3544166c5ba3c9902a477070623c532

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/business/kigyoshien/keieishien/seizou/dantai/kougyoukai.html
 source: yokohama-jigyosha-keiei
 source_id: kougyoukai-3ab1b49a
-source_updated: null
+source_updated: '2025-12-04'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
 content_sha256: f819a747702178642a988a523cf8c8ae565ef498a3c375f586f2346c728fa2e3

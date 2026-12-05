@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/business/kigyoshien/keieishien/kaigai/kaigai.html
 source: yokohama-jigyosha-keiei
 source_id: kaigai-92bec2f5
-source_updated: null
+source_updated: '2022-10-26'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
 content_sha256: 865053ec7f950f3b18324cb966ec0a7a3542d8d0d532f062e18c074d8a6763a0

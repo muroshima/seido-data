@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/business/kigyoshien/keieishien/kakuho/site.html
 source: yokohama-jigyosha-keiei
 source_id: site-ec2d880e
-source_updated: null
+source_updated: '2026-11-13'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
 content_sha256: e037c37664aa5569c21940f93010ce9ffd0bb0b1495797aada7a121e959fe209

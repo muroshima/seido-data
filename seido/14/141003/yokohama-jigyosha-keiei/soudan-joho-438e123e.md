@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/business/kigyoshien/keieishien/womanport/soudan-joho.html
 source: yokohama-jigyosha-keiei
 source_id: soudan-joho-438e123e
-source_updated: null
+source_updated: '2026-08-06'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
 content_sha256: 7e4c90b7ccdd27f1b73edef73fa6fd7567914bc2558da0bce3520c7d5051ae35

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/business/kigyoshien/keieishien/capex/carbon-kani.html
 source: yokohama-jigyosha-keiei
 source_id: carbon-kani-9e283590
-source_updated: null
+source_updated: '2026-10-30'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
 content_sha256: 892f0bf81e7da63f4406be675743c6bcd9afbaa21be32f4167f7de42a95f26cf

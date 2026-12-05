@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/business/kigyoshien/keieishien/kaihatsu/gijutsu/jyoseikinnosusume.html
 source: yokohama-jigyosha-keiei
 source_id: jyoseikinnosusume-3916fbf6
-source_updated: null
+source_updated: '2023-05-31'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
 content_sha256: e764c10b9c619d531d0073b95b6f16304d7b4bbba176f377daeea502966321d7

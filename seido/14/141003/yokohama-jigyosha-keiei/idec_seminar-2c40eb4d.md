@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/business/kigyoshien/keieishien/idec_seminar.html
 source: yokohama-jigyosha-keiei
 source_id: idec_seminar-2c40eb4d
-source_updated: null
+source_updated: '2024-10-31'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
 content_sha256: efcc7e77f99105dc042bfa944adeaf8d126409d8c7d008b7f9f6c6e0d7abce01

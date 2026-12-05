@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/business/kigyoshien/keieishien/kaihatsu/gijutsu/kaihatsu.html
 source: yokohama-jigyosha-keiei
 source_id: kaihatsu-3b2f506d
-source_updated: null
+source_updated: '2026-10-09'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
 content_sha256: 33d934ef6e217ac8d42707b6641907a3ac3f2cd296ac57c20e2a85a76ce2e713

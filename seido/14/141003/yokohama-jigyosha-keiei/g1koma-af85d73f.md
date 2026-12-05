@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/business/kigyoshien/keieishien/seizou/koma/g1koma.html
 source: yokohama-jigyosha-keiei
 source_id: g1koma-af85d73f
-source_updated: null
+source_updated: '2024-02-13'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
 content_sha256: b88a2b2c6399089a744fd185d9cb661278e87592c63fcf17298017ca5895a4fa

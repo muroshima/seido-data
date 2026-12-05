@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/business/kigyoshien/keieishien/capex/carbon-led-rental.html
 source: yokohama-jigyosha-keiei
 source_id: carbon-led-rental-bdf25216
-source_updated: null
+source_updated: '2026-11-27'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
 content_sha256: b8e913a2f500f5983c038c17ae87c6715c25d074f25b2945c1251b2b925596de

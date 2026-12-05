@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/business/kigyoshien/keieishien/fukuri/hamafure.html
 source: yokohama-jigyosha-keiei
 source_id: hamafure-3be5175e
-source_updated: null
+source_updated: '2026-10-28'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
 content_sha256: c339e48f16d28bb90138fbe72d83209dd63ffbd4c378a05401e15651ea247579

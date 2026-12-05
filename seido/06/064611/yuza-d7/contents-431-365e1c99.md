@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yuza.yamagata.jp/archive/contents-431
 source: yuza-d7
 source_id: contents-431-365e1c99
-source_updated: null
+source_updated: '2024-04-08'
 license: 不明
 attribution: 遊佐町「遊佐町 遊佐町特産品開発補助事業」を加工して作成
 content_sha256: 34e0388e70209cf0d1306812c64d4b80c8051893f20530bb1c8b17480605ced6

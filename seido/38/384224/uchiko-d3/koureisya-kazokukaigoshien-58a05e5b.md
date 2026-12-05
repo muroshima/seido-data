@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uchiko.ehime.jp/soshiki/6/koureisya-kazokukaigoshien.html
 source: uchiko-d3
 source_id: koureisya-kazokukaigoshien-58a05e5b
-source_updated: null
+source_updated: '2018-04-01'
 license: 不明
 attribution: 内子町「内子町 介護支援制度」を加工して作成
 content_sha256: 3a8e505e276ebe0102e066bc71819d9ab8af46f650b6312acfb8f949bdf66952

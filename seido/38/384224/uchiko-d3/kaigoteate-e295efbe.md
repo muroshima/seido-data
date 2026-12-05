@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uchiko.ehime.jp/soshiki/6/kaigoteate.html
 source: uchiko-d3
 source_id: kaigoteate-e295efbe
-source_updated: null
+source_updated: '2018-04-01'
 license: 不明
 attribution: 内子町「内子町 介護支援制度」を加工して作成
 content_sha256: 3a1d80307f2e4ab392246251c56acd01c2e7664ed8539adb3d43a2ff387544f2

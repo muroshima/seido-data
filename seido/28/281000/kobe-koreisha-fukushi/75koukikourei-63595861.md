@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kobe.lg.jp/a00685/kenko/health/kenshin/dental/75koukikourei.html
 source: kobe-koreisha-fukushi
 source_id: 75koukikourei-63595861
-source_updated: null
+source_updated: '2026-04-01'
 license: 政府標準利用規約（第2.0版）準拠（CC BY 4.0互換）
 attribution: 神戸市「神戸市 高齢者福祉」を加工して作成
 content_sha256: 6005794756d2112b830b1599f5d8d73c414b6b0c54c89f22657d22b1dcc66ec7

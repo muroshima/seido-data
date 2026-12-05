@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ota.tokyo.jp/seikatsu/kodomo/teate/jidouteate/tokubetu.html
 source: ota-shougai-teate
 source_id: tokubetu-90638e70
-source_updated: null
+source_updated: '2026-07-01'
 license: オープンデータを除き無断使用・転載・二次利用不可
 attribution: 大田区「手当・年金（障がい者）」を加工して作成
 content_sha256: 004fec435f7eef2f052f54736947226b8e1f3024060db460075d70e529f5121e

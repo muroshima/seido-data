@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ota.tokyo.jp/seikatsu/kodomo/teate/jidouteate/ikusei.html
 source: ota-shougai-teate
 source_id: ikusei-0b1e6ab0
-source_updated: null
+source_updated: '2026-08-28'
 license: オープンデータを除き無断使用・転載・二次利用不可
 attribution: 大田区「手当・年金（障がい者）」を加工して作成
 content_sha256: e2705fd73834d2dd73af99db156e14cda361f4e74ad3a745bd0f0a3981fc991d

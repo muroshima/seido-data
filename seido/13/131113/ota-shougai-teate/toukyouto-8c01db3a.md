@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ota.tokyo.jp/seikatsu/fukushi/shougai/teate_nenkin/toukyouto.html
 source: ota-shougai-teate
 source_id: toukyouto-8c01db3a
-source_updated: null
+source_updated: '2026-06-10'
 license: オープンデータを除き無断使用・転載・二次利用不可
 attribution: 大田区「手当・年金（障がい者）」を加工して作成
 content_sha256: b6966846faf214b76ee331251faa14fc268783f99d674b4023baabb6dee99867

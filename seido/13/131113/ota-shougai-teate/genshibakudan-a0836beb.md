@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ota.tokyo.jp/seikatsu/fukushi/shougai/teate_nenkin/genshibakudan.html
 source: ota-shougai-teate
 source_id: genshibakudan-a0836beb
-source_updated: null
+source_updated: '2021-04-12'
 license: オープンデータを除き無断使用・転載・二次利用不可
 attribution: 大田区「手当・年金（障がい者）」を加工して作成
 content_sha256: 94d26fed44dabe12c545fb5dff6152fd4385ebfb7f0839c47a1625c988e3c941

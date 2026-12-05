@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ota.tokyo.jp/seikatsu/kodomo/teate/jidouteate/shougai.html
 source: ota-shougai-teate
 source_id: shougai-f58fb51e
-source_updated: null
+source_updated: '2026-08-28'
 license: オープンデータを除き無断使用・転載・二次利用不可
 attribution: 大田区「手当・年金（障がい者）」を加工して作成
 content_sha256: ede49681fa66ac09e1bfe3b064ac0f08bdb62602848b206267aeea89abc0a362

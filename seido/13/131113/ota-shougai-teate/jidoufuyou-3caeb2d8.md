@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ota.tokyo.jp/seikatsu/kodomo/teate/jidouteate/jidoufuyou.html
 source: ota-shougai-teate
 source_id: jidoufuyou-3caeb2d8
-source_updated: null
+source_updated: '2026-10-01'
 license: オープンデータを除き無断使用・転載・二次利用不可
 attribution: 大田区「手当・年金（障がい者）」を加工して作成
 content_sha256: b67d495f852b2a61b365cb4482471f15cce5786a80a30d48f2704974829f2c7b

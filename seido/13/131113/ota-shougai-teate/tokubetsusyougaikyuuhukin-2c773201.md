@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ota.tokyo.jp/seikatsu/kokunen/nenkin/kyufu/tokubetsusyougaikyuuhukin.html
 source: ota-shougai-teate
 source_id: tokubetsusyougaikyuuhukin-2c773201
-source_updated: null
+source_updated: '2025-04-01'
 license: オープンデータを除き無断使用・転載・二次利用不可
 attribution: 大田区「手当・年金（障がい者）」を加工して作成
 content_sha256: f50cbff6b9b16773da0c7d0a60f888c7abc06c162e8aaad353b304c63c65c1cf

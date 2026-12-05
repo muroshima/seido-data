@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ota.tokyo.jp/seikatsu/fukushi/shougai/teate_nenkin/ootaku.html
 source: ota-shougai-teate
 source_id: ootaku-c77881d1
-source_updated: null
+source_updated: '2026-08-20'
 license: オープンデータを除き無断使用・転載・二次利用不可
 attribution: 大田区「手当・年金（障がい者）」を加工して作成
 content_sha256: c0a9a2e241e4f57d4285ff309609fe6ecdd90e5e28ff65d8b29470bccb3b3a97

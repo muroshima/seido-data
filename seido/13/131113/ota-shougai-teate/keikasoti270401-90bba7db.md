@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ota.tokyo.jp/seikatsu/fukushi/shougai/teate_nenkin/keikasoti270401.html
 source: ota-shougai-teate
 source_id: keikasoti270401-90bba7db
-source_updated: null
+source_updated: '2026-04-01'
 license: オープンデータを除き無断使用・転載・二次利用不可
 attribution: 大田区「手当・年金（障がい者）」を加工して作成
 content_sha256: 9e4e10a33b77fa71beaf44bbaafb36e44ec024f638271c4093321c10b7b24128

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ota.tokyo.jp/seikatsu/fukushi/shougai/teate_nenkin/nenkin/kyosai.html
 source: ota-shougai-teate
 source_id: kyosai-cb2f4f32
-source_updated: null
+source_updated: '2026-08-17'
 license: オープンデータを除き無断使用・転載・二次利用不可
 attribution: 大田区「手当・年金（障がい者）」を加工して作成
 content_sha256: 34e27e64c676cdf9c702ce5c12ccfb9d45273f07806666b3c77276425cc176d6

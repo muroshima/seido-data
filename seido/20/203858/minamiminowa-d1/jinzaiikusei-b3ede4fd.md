@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.minamiminowa.lg.jp/site/syoukou-seido/jinzaiikusei.html
 source: minamiminowa-d1
 source_id: jinzaiikusei-b3ede4fd
-source_updated: null
+source_updated: '2023-11-29'
 license: 不明
 attribution: 南箕輪村「南箕輪村 助成・補助・融資」を加工して作成
 content_sha256: 6734bdafc7737cfbfd3f05239f12e19b948b86cf2a805a08c77f27280873ddeb

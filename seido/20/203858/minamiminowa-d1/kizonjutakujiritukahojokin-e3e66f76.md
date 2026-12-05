@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.minamiminowa.lg.jp/soshiki/jyumin/kizonjutakujiritukahojokin.html
 source: minamiminowa-d1
 source_id: kizonjutakujiritukahojokin-e3e66f76
-source_updated: null
+source_updated: '2021-07-21'
 license: 不明
 attribution: 南箕輪村「南箕輪村 助成・補助・融資」を加工して作成
 content_sha256: 70393020663f7df5b513d83cfd9d44eafc918af0930fc026f9d88073c5afa3bf

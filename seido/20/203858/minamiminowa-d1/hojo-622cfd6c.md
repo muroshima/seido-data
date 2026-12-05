@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.minamiminowa.lg.jp/soshiki/soumu/hojo.html
 source: minamiminowa-d1
 source_id: hojo-622cfd6c
-source_updated: null
+source_updated: '2025-03-12'
 license: 不明
 attribution: 南箕輪村「南箕輪村 助成・補助・融資」を加工して作成
 content_sha256: e6ee33411e4ee44b7e93731a97c0f1e67c3cee0076a8495b3fd369e9b11a6821

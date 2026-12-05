@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.minamiminowa.lg.jp/soshiki/sangyou/safeteynet.html
 source: minamiminowa-d1
 source_id: safeteynet-4273f012
-source_updated: null
+source_updated: '2025-01-09'
 license: 不明
 attribution: 南箕輪村「南箕輪村 助成・補助・融資」を加工して作成
 content_sha256: b433c198d1fb3775eec018928889819c3b0fdb55252aa390e386b3821d03dc2b

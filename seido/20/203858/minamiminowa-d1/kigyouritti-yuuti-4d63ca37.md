@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.minamiminowa.lg.jp/soshiki/sangyou/kigyouritti-yuuti.html
 source: minamiminowa-d1
 source_id: kigyouritti-yuuti-4d63ca37
-source_updated: null
+source_updated: '2017-04-01'
 license: 不明
 attribution: 南箕輪村「南箕輪村 助成・補助・融資」を加工して作成
 content_sha256: b4d57902cae5b6dd2ffc4f309d03a0c2265d1cd63a78ae7bd93629acab74f7fb

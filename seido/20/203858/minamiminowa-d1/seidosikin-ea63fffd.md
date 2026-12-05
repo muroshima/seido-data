@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.minamiminowa.lg.jp/soshiki/sangyou/seidosikin.html
 source: minamiminowa-d1
 source_id: seidosikin-ea63fffd
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 南箕輪村「南箕輪村 助成・補助・融資」を加工して作成
 content_sha256: 5fd88f7381fe98e2cea7e12500bb0625767457f83e04bd27e1940155c57740ac

@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.minamiminowa.lg.jp/site/syoukou-seido/kigyoushinkou.html
 source: minamiminowa-d1
 source_id: kigyoushinkou-b4a104ce
-source_updated: null
+source_updated: '2018-04-01'
 license: 不明
 attribution: 南箕輪村「南箕輪村 助成・補助・融資」を加工して作成
 content_sha256: 44d766a876e8f4d49cb4130ae3362112793be8d731a30663cd149db2fbc6cb5b

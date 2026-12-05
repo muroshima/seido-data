@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.minamiminowa.lg.jp/soshiki/kensetsu/burokkubeitekkyo-hojo.html
 source: minamiminowa-d1
 source_id: burokkubeitekkyo-hojo-0125d034
-source_updated: null
+source_updated: '2019-04-02'
 license: 不明
 attribution: 南箕輪村「南箕輪村 助成・補助・融資」を加工して作成
 content_sha256: e523dc182d3cc9a21cea5d6b52472ac0517eb7050d8e40247107b17453fce4bb

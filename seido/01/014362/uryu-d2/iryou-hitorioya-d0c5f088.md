@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/iryou-hitorioya.html
 source: uryu-d2
 source_id: iryou-hitorioya-d0c5f088
-source_updated: null
+source_updated: '2026-08-06'
 license: 不明
 attribution: 雨竜町「雨竜町 医療 救急医療費助成検診・予防接種感染症・特定疾患医療機関情報」を加工して作成
 content_sha256: 9a9e8ee611c0f8907d7c1c7958d16b99773b63c72017fedfbe6ff900e7f96655

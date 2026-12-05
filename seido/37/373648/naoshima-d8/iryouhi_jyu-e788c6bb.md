@@ -6,7 +6,7 @@ support: null
 url: https://www.town.naoshima.lg.jp/oshirase/care/iryouhi_jyu.html
 source: naoshima-d8
 source_id: iryouhi_jyu-e788c6bb
-source_updated: null
+source_updated: '2024-01-04'
 license: 不明
 attribution: 直島町「直島町 重度心身障害者医療費支給制度」を加工して作成
 content_sha256: 2e2e30a22a808598106111ed23ccb8b2cbaecf22ae4786f3a3251c320fea64aa

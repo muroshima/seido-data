@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kagoshima-osaki.lg.jp/hf_jidou/kenko/kosodateshien/kakushu/bukkadakataiou.html
 source: kagoshima-osaki-d3
 source_id: bukkadakataiou-76b3d97a
-source_updated: null
+source_updated: '2026-01-19'
 license: 不明
 attribution: 大崎町「大崎町 各種手当」を加工して作成
 content_sha256: 7279993410d7efb4ebf7d2df97be6c2211457546add963094e7aec58cf97bb07

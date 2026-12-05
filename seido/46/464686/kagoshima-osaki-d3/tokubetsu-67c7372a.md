@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kagoshima-osaki.lg.jp/hf_jidou/kenko/kosodateshien/kakushu/tokubetsu.html
 source: kagoshima-osaki-d3
 source_id: tokubetsu-67c7372a
-source_updated: null
+source_updated: '2026-04-28'
 license: 不明
 attribution: 大崎町「大崎町 各種手当」を加工して作成
 content_sha256: 481d5759c12ba52e9d998965437968b92889c5f1a65ecf3f6249e0a1c992b030

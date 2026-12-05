@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kagoshima-osaki.lg.jp/hf_jidou/jidouteate.html
 source: kagoshima-osaki-d3
 source_id: jidouteate-007ba7fa
-source_updated: null
+source_updated: '2024-11-21'
 license: 不明
 attribution: 大崎町「大崎町 各種手当」を加工して作成
 content_sha256: 983c9f4751ee76fc61e83920eeff4742eb321dc087b1f78911fffbdda6f8ed30

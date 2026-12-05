@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kagoshima-osaki.lg.jp/hf_jidou/kenko/kosodateshien/kakushu/jidofuyo.html
 source: kagoshima-osaki-d3
 source_id: jidofuyo-c8322722
-source_updated: null
+source_updated: '2026-04-28'
 license: 不明
 attribution: 大崎町「大崎町 各種手当」を加工して作成
 content_sha256: b0f815ec8999dc68a31cae6ebef518412f2ad43f880768d689d2290989b9bd8f

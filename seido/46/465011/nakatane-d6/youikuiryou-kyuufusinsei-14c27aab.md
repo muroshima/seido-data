@@ -6,7 +6,7 @@ support: null
 url: https://town.nakatane.kagoshima.jp/senter/kenko-fukushi/kenko-iryo/hokenkikan/oshirase/youikuiryou-kyuufusinsei.html
 source: nakatane-d6
 source_id: youikuiryou-kyuufusinsei-14c27aab
-source_updated: null
+source_updated: '2026-03-06'
 license: 不明
 attribution: 中種子町「中種子町 養育医療給付申請について」を加工して作成
 content_sha256: 8dc6fc70fe0e9d8eae8af09061f1650df014db562b1ea54c3508f682acbb4aa7

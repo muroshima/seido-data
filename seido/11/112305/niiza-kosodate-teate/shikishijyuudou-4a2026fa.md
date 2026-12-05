@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/site/kosodate/shikishijyuudou.html
 source: niiza-kosodate-teate
 source_id: shikishijyuudou-4a2026fa
-source_updated: null
+source_updated: '2026-07-01'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 手当・助成（子育て）」を加工して作成
 content_sha256: 5459859c70c67a7d00f1b60c0f85c631dc1eacf02361e3b9423b041d482beb2e

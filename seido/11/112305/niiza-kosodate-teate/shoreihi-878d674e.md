@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/site/kosodate/shoreihi.html
 source: niiza-kosodate-teate
 source_id: shoreihi-878d674e
-source_updated: null
+source_updated: '2026-05-29'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 手当・助成（子育て）」を加工して作成
 content_sha256: 0673c95edea11c529e29db9e8e70eb856d507398dd6b3755849d62e6a0f3c7e8

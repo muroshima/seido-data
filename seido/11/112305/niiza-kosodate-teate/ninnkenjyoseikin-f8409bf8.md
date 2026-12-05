@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/site/kosodate/ninnkenjyoseikin.html
 source: niiza-kosodate-teate
 source_id: ninnkenjyoseikin-f8409bf8
-source_updated: null
+source_updated: '2026-11-11'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 手当・助成（子育て）」を加工して作成
 content_sha256: 7e4078a9b480b789518b9df361e4a4c32c815ae23c37bf9661e4ce767542fecd

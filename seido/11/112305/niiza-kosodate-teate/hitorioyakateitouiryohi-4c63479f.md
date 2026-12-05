@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/site/kosodate/hitorioyakateitouiryohi.html
 source: niiza-kosodate-teate
 source_id: hitorioyakateitouiryohi-4c63479f
-source_updated: null
+source_updated: '2026-04-27'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 手当・助成（子育て）」を加工して作成
 content_sha256: b26a0b877754ecca6db1d932a6721da2a0c579ba8d7c7e3eba0eb9246fff4c19

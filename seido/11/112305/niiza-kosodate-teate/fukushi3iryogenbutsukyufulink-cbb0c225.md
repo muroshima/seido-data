@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/site/kosodate/fukushi3iryogenbutsukyufulink.html
 source: niiza-kosodate-teate
 source_id: fukushi3iryogenbutsukyufulink-cbb0c225
-source_updated: null
+source_updated: '2026-07-17'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 手当・助成（子育て）」を加工して作成
 content_sha256: f5eee12e3fc36399c1dba47c15741f81af27565676a6e6d2bc0bab977bfe0c22

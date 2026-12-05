@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/site/kosodate/koiryou-onegai.html
 source: niiza-kosodate-teate
 source_id: koiryou-onegai-2b233112
-source_updated: null
+source_updated: '2026-08-20'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 手当・助成（子育て）」を加工して作成
 content_sha256: 370754ccd54e41a5a8bfcda4ef9438c50925e03991f493ad0efb68e758eaa234

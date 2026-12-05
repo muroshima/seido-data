@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/site/kosodate/koukouseikakudai.html
 source: niiza-kosodate-teate
 source_id: koukouseikakudai-8123b355
-source_updated: null
+source_updated: '2024-04-10'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 手当・助成（子育て）」を加工して作成
 content_sha256: 1774bccac244343c7a754bfa707e5a1d31a54ab88b77792f16d857e1c257866a

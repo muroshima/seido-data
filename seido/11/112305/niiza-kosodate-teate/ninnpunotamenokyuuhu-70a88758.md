@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/site/bansoshien-ouenkyufu/ninnpunotamenokyuuhu.html
 source: niiza-kosodate-teate
 source_id: ninnpunotamenokyuuhu-70a88758
-source_updated: null
+source_updated: '2025-11-13'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 手当・助成（子育て）」を加工して作成
 content_sha256: 8ac35e2e8155216f93abe6a67c972506c61d6caa9595d612ee0b245c6fedb7ff

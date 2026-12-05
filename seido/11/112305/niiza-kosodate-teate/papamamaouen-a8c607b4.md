@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/site/kosodate/papamamaouen.html
 source: niiza-kosodate-teate
 source_id: papamamaouen-a8c607b4
-source_updated: null
+source_updated: '2025-02-25'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 手当・助成（子育て）」を加工して作成
 content_sha256: d2cc3506858b21a714d1a8261f292e628c5cafbf4a08a5ea0e0095fc31e90d94

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/site/kosodate/jidoteate.html
 source: niiza-kosodate-teate
 source_id: jidoteate-b0fc48a8
-source_updated: null
+source_updated: '2026-10-27'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 手当・助成（子育て）」を加工して作成
 content_sha256: 0bd5914a35e64e211b3943e20d6d8c459b61d04cd15da8314174b9ffdc67149c

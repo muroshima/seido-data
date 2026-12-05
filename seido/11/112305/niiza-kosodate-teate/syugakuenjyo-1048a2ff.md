@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/site/kosodate/syugakuenjyo.html
 source: niiza-kosodate-teate
 source_id: syugakuenjyo-1048a2ff
-source_updated: null
+source_updated: '2026-03-23'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 手当・助成（子育て）」を加工して作成
 content_sha256: e152ff6f89dbd5f220c0cb7ef10f32a8278c0541c328c462e9a03013795718b3

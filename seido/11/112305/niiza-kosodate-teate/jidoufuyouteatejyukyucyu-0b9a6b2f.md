@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/site/kosodate/jidoufuyouteatejyukyucyu.html
 source: niiza-kosodate-teate
 source_id: jidoufuyouteatejyukyucyu-0b9a6b2f
-source_updated: null
+source_updated: '2025-04-07'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 手当・助成（子育て）」を加工して作成
 content_sha256: d2d8f561f77f6ef925468a51566d8938f2708a1458eec36418e6138521bdc7d1

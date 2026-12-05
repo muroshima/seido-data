@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/site/kosodate/asakashijyuudou.html
 source: niiza-kosodate-teate
 source_id: asakashijyuudou-d02f91b1
-source_updated: null
+source_updated: '2026-06-01'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 手当・助成（子育て）」を加工して作成
 content_sha256: 758a845599a1e2cc5dbf0034f3f00dfd34d7a3e4afb1a05262e35e5b81b90ada

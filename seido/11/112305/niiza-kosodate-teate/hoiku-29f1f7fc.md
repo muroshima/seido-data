@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/site/kosodate/hoiku.html
 source: niiza-kosodate-teate
 source_id: hoiku-29f1f7fc
-source_updated: null
+source_updated: '2023-07-27'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 手当・助成（子育て）」を加工して作成
 content_sha256: 76f1ed393af44dcb72b2ebdcca10164040fc1716c703b92ae6c9d1e394c19784

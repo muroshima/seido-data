@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niiza.lg.jp/site/kosodate/wakouijyuudou.html
 source: niiza-kosodate-teate
 source_id: wakouijyuudou-b8c10886
-source_updated: null
+source_updated: '2026-09-24'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 手当・助成（子育て）」を加工して作成
 content_sha256: 4a26bcd7e8388e45e7a0e0f230e0a4cc9fdf92fab6a963761286a5148d26d181

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/120501/pmh.html
 source: toyama-pref-d1
 source_id: pmh-ef2771f6
-source_updated: null
+source_updated: '2025-07-14'
 license: 不明
 attribution: 富山県「富山県 助成制度」を加工して作成
 content_sha256: cb105523d8af79312220eeb390422ddb0626062b3607df91112d83311c5be7a9

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/120101/youiku-iryo.html
 source: toyama-pref-d1
 source_id: youiku-iryo-c4490b81
-source_updated: null
+source_updated: '2021-03-17'
 license: 不明
 attribution: 富山県「富山県 助成制度」を加工して作成
 content_sha256: 09e6a3ccf74921e4950544855497850697bafc3314b5ec5e6d0ed523d6b350d7

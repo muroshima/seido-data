@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/120101/kurashi/kenkou/kenkou/nyuuyoujigennbutsu.html
 source: toyama-pref-d1
 source_id: nyuuyoujigennbutsu-e00a74e6
-source_updated: null
+source_updated: '2026-06-25'
 license: 不明
 attribution: 富山県「富山県 助成制度」を加工して作成
 content_sha256: f74c6236c2d680b3bf0e268ae80f20df756b3565a7781d7294e1cf91d8e1cc8e

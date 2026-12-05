@@ -6,7 +6,7 @@ support: null
 url: https://www.town.tosa.kochi.jp/life/detail.php?hdnKey=344
 source: tosa-d8
 source_id: detail-fc3289d2
-source_updated: null
+source_updated: '2026-07-24'
 license: 不明
 attribution: 土佐町「土佐町 出産費用の助成事業」を加工して作成
 content_sha256: 8215dad2461350b007f675e44ee478dbafea978de3b1dae460684f27c4de9f8b

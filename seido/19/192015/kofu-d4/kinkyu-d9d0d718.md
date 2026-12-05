@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kofu.yamanashi.jp/sekatsufukushi/machi/sumai/jose/kinkyu.html
 source: kofu-d4
 source_id: kinkyu-d9d0d718
-source_updated: null
+source_updated: '2026-07-08'
 license: 不明
 attribution: 甲府市「甲府市 助成」を加工して作成
 content_sha256: f4f1db472690980f7b044e64541a987cb6d7cc184d9593f8b249d270b41a12dc

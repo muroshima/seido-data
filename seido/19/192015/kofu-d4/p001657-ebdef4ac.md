@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kofu.yamanashi.jp/k074/p001657.html
 source: kofu-d4
 source_id: p001657-ebdef4ac
-source_updated: null
+source_updated: '2025-12-22'
 license: 不明
 attribution: 甲府市「甲府市 助成」を加工して作成
 content_sha256: d0fbf777d51d80f81b5c7a4d41e4c18cb900be9c71ce0c02f39617bb5e598e66

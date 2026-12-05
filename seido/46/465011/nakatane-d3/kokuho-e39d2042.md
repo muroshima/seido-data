@@ -6,7 +6,7 @@ support: null
 url: https://town.nakatane.kagoshima.jp/kokuho/kenko-fukushi/kokuminkenko/kyufu/kokuho.html
 source: nakatane-d3
 source_id: kokuho-e39d2042
-source_updated: null
+source_updated: '2024-02-07'
 license: 不明
 attribution: 中種子町「中種子町 国保で受けられる給付」を加工して作成
 content_sha256: cc38281baf804d085757d2bd92e0f9b7e5c449379ca331a2f9e5271d8bf1a74f

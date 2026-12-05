@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kosodate/matsudodekosodate/kosodatenavi/teate_jyosei/gakushuushien.html
 source: matsudo-kosodate-teate
 source_id: gakushuushien-81dcc776
-source_updated: null
+source_updated: '2026-09-16'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 まつどDE子育て 各種給付・助成」を加工して作成
 content_sha256: 9d4507b404ee4df6f96e52e36782ebbfa46c51c9d87a0aed209b0f78372aaab5

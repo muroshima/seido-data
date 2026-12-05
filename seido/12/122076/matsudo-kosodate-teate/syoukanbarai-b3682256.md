@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kosodate/matsudodekosodate/kosodatenavi/teate_jyosei/kodomo_iryou_annai/syoukanbarai.html
 source: matsudo-kosodate-teate
 source_id: syoukanbarai-b3682256
-source_updated: null
+source_updated: '2026-02-24'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 まつどDE子育て 各種給付・助成」を加工して作成
 content_sha256: 05f9e67843660cca253f921b7d52ef7e49df5d74599dc92ab42f5207618b4d0f

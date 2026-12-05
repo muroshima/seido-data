@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kosodate/matsudodekosodate/kosodatenavi/teate_jyosei/nyuuinnjyosan.html
 source: matsudo-kosodate-teate
 source_id: nyuuinnjyosan-0b89e927
-source_updated: null
+source_updated: '2019-09-02'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 まつどDE子育て 各種給付・助成」を加工して作成
 content_sha256: 4f5a4c14f0914ed2547ed971f9878fb1fc3a31728dcad604215cb6b3c6b81124

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kosodate/matsudodekosodate/kosodatenavi/teate_jyosei/zidouteatedenshiss.html
 source: matsudo-kosodate-teate
 source_id: zidouteatedenshiss-54b0f879
-source_updated: null
+source_updated: '2026-11-17'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 まつどDE子育て 各種給付・助成」を加工して作成
 content_sha256: c1364c33d3f35f21b5f9d6834af0a68966065e92795e0c460f9f6a60b288cf0e

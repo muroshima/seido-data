@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kosodate/matsudodekosodate/kosodatenavi/hoikuenyouchien/hoikuryo.html
 source: matsudo-kosodate-teate
 source_id: hoikuryo-a84dba96
-source_updated: null
+source_updated: '2026-08-05'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 まつどDE子育て 各種給付・助成」を加工して作成
 content_sha256: cb23b44d8700597cd62a26445a7a518525f52d0ea85c461bb4c4841f7c32f9f6

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kosodate/matsudodekosodate/kosodatenavi/itijiazuketai/family_support_c/gaiyou.html
 source: matsudo-kosodate-teate
 source_id: gaiyou-ff203b96
-source_updated: null
+source_updated: '2026-07-31'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 まつどDE子育て 各種給付・助成」を加工して作成
 content_sha256: 5f90a41cce05cee358d4225ad57888d26e615c169f22287f7d51840a0281bf42

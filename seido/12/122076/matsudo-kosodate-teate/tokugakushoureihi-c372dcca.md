@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kyouiku/soudan_tetsuzuki/shugakuenjyo/tokugakushoureihi.html
 source: matsudo-kosodate-teate
 source_id: tokugakushoureihi-c372dcca
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 まつどDE子育て 各種給付・助成」を加工して作成
 content_sha256: e1c13570fc2d16fbc6d2c2fff5daf14e35a817f1c8153c4ba2829695fe89dc90

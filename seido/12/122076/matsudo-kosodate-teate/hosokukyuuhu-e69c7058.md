@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kosodate/matsudodekosodate/kosodatenavi/hoikuenyouchien/youchien/hosokukyuuhu.html
 source: matsudo-kosodate-teate
 source_id: hosokukyuuhu-e69c7058
-source_updated: null
+source_updated: '2026-08-01'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 まつどDE子育て 各種給付・助成」を加工して作成
 content_sha256: ca52e965a096a89351dcd84725330e7aca947c9b7749285157315444d6938d96

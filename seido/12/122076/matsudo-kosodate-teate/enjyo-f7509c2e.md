@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kosodate/matsudodekosodate/kosodatenavi/itijiazuketai/family_support_c/enjyo.html
 source: matsudo-kosodate-teate
 source_id: enjyo-f7509c2e
-source_updated: null
+source_updated: '2021-09-14'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 まつどDE子育て 各種給付・助成」を加工して作成
 content_sha256: cd6048c1072762a536ef75beac87ccc6873672ad72028bdb744bb2d91699d127

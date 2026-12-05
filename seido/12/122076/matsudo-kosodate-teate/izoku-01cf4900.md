@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kurashi/hoken_nenkin/nenkin/kisonenkin/izoku.html
 source: matsudo-kosodate-teate
 source_id: izoku-01cf4900
-source_updated: null
+source_updated: '2026-03-18'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 まつどDE子育て 各種給付・助成」を加工して作成
 content_sha256: 7166fa7359a4306e10c63c66afb185fe04601329f4b6cc454a047b920ffe17d0

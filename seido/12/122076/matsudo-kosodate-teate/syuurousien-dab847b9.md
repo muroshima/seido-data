@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kosodate/matsudodekosodate/kosodatenavi/teate_jyosei/bosi-husi/syuurousien.html
 source: matsudo-kosodate-teate
 source_id: syuurousien-dab847b9
-source_updated: null
+source_updated: '2026-07-01'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 まつどDE子育て 各種給付・助成」を加工して作成
 content_sha256: 0d1b6701f0acd6435463ea702f25cbadff57b30a8e1817ef16fcc11226864c53

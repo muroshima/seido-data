@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kosodate/matsudodekosodate/kosodatenavi/itijiazuketai/itijiazukari.html
 source: matsudo-kosodate-teate
 source_id: itijiazukari-7f4c5c8a
-source_updated: null
+source_updated: '2026-10-24'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 まつどDE子育て 各種給付・助成」を加工して作成
 content_sha256: b632ac61cace723f91fe61cc08575c4cc51875c6169bc3b7958473336b5244ee

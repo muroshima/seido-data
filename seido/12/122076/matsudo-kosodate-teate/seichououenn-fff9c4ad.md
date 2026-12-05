@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kosodate/matsudodekosodate/kosodatenavi/teate_jyosei/seichououenn.html
 source: matsudo-kosodate-teate
 source_id: seichououenn-fff9c4ad
-source_updated: null
+source_updated: '2024-05-21'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 まつどDE子育て 各種給付・助成」を加工して作成
 content_sha256: 7efd9c733f5d1205e27393a22dd021b70d4b668097a97a31911f7174c32d3130

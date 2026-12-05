@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kosodate/matsudodekosodate/kosodatenavi/teate_jyosei/youji_jitensha.html
 source: matsudo-kosodate-teate
 source_id: youji_jitensha-041bc068
-source_updated: null
+source_updated: '2026-09-18'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 まつどDE子育て 各種給付・助成」を加工して作成
 content_sha256: aca063cb25cf7abc858530044ea9aac9cb7707af0a4422e4326aed26a69a389d

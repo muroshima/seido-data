@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kyouiku/soudan_tetsuzuki/shugakuenjyo/nyuugakujyunnbikinn.html
 source: matsudo-kosodate-teate
 source_id: nyuugakujyunnbikinn-4f8d86b5
-source_updated: null
+source_updated: '2026-10-01'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 まつどDE子育て 各種給付・助成」を加工して作成
 content_sha256: bca5079d5b3e7127fa1fe41da3cf18ea3e6f4003519e6fb93fefcc07252d98d4

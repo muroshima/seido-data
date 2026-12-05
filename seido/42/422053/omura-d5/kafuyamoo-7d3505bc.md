@@ -6,7 +6,7 @@ support: null
 url: https://www.city.omura.nagasaki.jp/fukushiiryo/kenko/fukushi/fukushiiryo/kafuyamoo.html
 source: omura-d5
 source_id: kafuyamoo-7d3505bc
-source_updated: null
+source_updated: '2026-06-08'
 license: 不明
 attribution: 大村市「大村市 障がいに関する手続き・各種助成」を加工して作成
 content_sha256: a303d33aee516fb27e871159e6dc77d4c83810fbe3b31325d27f56acd44fdb58

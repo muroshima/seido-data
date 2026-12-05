@@ -6,7 +6,7 @@ support: null
 url: https://www.city.omura.nagasaki.jp/shien/kenko/fukushi/shogaisha/oshirase/mynumber_syougai.html
 source: omura-d5
 source_id: mynumber_syougai-167ba7fb
-source_updated: null
+source_updated: '2020-05-26'
 license: 不明
 attribution: 大村市「大村市 障がいに関する手続き・各種助成」を加工して作成
 content_sha256: cc61ff5ff52d1f40fdc2526f3f7d5ded7cc8e59199c131a32748d8efda57cd10

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.omura.nagasaki.jp/fukushiiryo/kenko/fukushi/fukushiiryo/tanfu.html
 source: omura-d5
 source_id: tanfu-d356e49b
-source_updated: null
+source_updated: '2026-06-08'
 license: 不明
 attribution: 大村市「大村市 障がいに関する手続き・各種助成」を加工して作成
 content_sha256: dca08dfed9e01254e3e44ca11493d3219206bf935620942088254d613167fd00

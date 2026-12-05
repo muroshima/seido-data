@@ -6,7 +6,7 @@ support: null
 url: https://www.city.omura.nagasaki.jp/choujuhokenryo/kenko/nenkin/kaigohoken/riyo.html
 source: omura-d5
 source_id: riyo-5f4f7e88
-source_updated: null
+source_updated: '2024-10-24'
 license: 不明
 attribution: 大村市「大村市 障がいに関する手続き・各種助成」を加工して作成
 content_sha256: d39e43384158f976f2a454f14e06403a62e810073be6cf233317e2028f81f3b9

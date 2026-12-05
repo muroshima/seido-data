@@ -6,7 +6,7 @@ support: null
 url: https://www.city.omura.nagasaki.jp/seikatsu/kenko/fukushi/shogaisha/fukushijigyo/idoshien.html
 source: omura-d5
 source_id: idoshien-802087f1
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 大村市「大村市 障がいに関する手続き・各種助成」を加工して作成
 content_sha256: 9088f25f274cc4a4258dd19c5106b2496a3c7c77f63c4ea2156fcabb94ae1a16

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.omura.nagasaki.jp/choujukyuufu/kenko/nenkin/kaigohoken/kaigohokenservice.html
 source: omura-d5
 source_id: kaigohokenservice-dfa9d8f5
-source_updated: null
+source_updated: '2026-11-10'
 license: 不明
 attribution: 大村市「大村市 障がいに関する手続き・各種助成」を加工して作成
 content_sha256: 17f0899d9ff0471da98c29185c279ec35333788a52c2a42db556e329b34300c7

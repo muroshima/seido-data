@@ -6,7 +6,7 @@ support: null
 url: https://www.city.omura.nagasaki.jp/seikatsu/kenko/fukushi/shogaisha/fukushijigyo/mimitokotoba.html
 source: omura-d5
 source_id: mimitokotoba-f4ad2888
-source_updated: null
+source_updated: '2026-11-27'
 license: 不明
 attribution: 大村市「大村市 障がいに関する手続き・各種助成」を加工して作成
 content_sha256: c9d213af7fecf915bfa624ec7002f445c63e49bfe283aa7bd01001506f59c049

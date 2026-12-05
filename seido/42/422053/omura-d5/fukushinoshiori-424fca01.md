@@ -6,7 +6,7 @@ support: null
 url: https://www.city.omura.nagasaki.jp/fukushi/kenko/fukushi/shisaku/fukushinoshiori.html
 source: omura-d5
 source_id: fukushinoshiori-424fca01
-source_updated: null
+source_updated: '2025-06-03'
 license: 不明
 attribution: 大村市「大村市 障がいに関する手続き・各種助成」を加工して作成
 content_sha256: bdffcf5d7b56b6cbf46ea181be635fcec97010259e8c788d90cbc4112b56de8e

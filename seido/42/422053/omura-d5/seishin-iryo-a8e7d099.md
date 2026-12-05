@@ -6,7 +6,7 @@ support: null
 url: https://www.city.omura.nagasaki.jp/shien/kenko/fukushi/shogaisha/teate/seishin-iryo.html
 source: omura-d5
 source_id: seishin-iryo-a8e7d099
-source_updated: null
+source_updated: '2026-03-03'
 license: 不明
 attribution: 大村市「大村市 障がいに関する手続き・各種助成」を加工して作成
 content_sha256: 85ab342a166543b24e2bb6775b36ee15979a9c214217938a57d0d69c14278ecf

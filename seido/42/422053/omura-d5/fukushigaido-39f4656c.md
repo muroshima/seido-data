@@ -6,7 +6,7 @@ support: null
 url: https://www.city.omura.nagasaki.jp/seikatsu/kenko/fukushi/shogaisha/fukushigaido.html
 source: omura-d5
 source_id: fukushigaido-39f4656c
-source_updated: null
+source_updated: '2026-09-10'
 license: 不明
 attribution: 大村市「大村市 障がいに関する手続き・各種助成」を加工して作成
 content_sha256: 36c7cc75c667b344ec3064c947334ddcd846bfb86b0efc2cc8d93c5086b38069

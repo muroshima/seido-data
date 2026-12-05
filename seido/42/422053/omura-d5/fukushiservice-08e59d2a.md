@@ -6,7 +6,7 @@ support: null
 url: https://www.city.omura.nagasaki.jp/shien/kenko/fukushi/shogaisha/service/fukushiservice.html
 source: omura-d5
 source_id: fukushiservice-08e59d2a
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 大村市「大村市 障がいに関する手続き・各種助成」を加工して作成
 content_sha256: 713634cec31ea7484ae1c096d1bc18951b5bbbe237847746b1edb5ce47159b67

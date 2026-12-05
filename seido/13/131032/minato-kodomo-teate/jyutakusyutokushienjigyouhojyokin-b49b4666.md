@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/jutakushien/jyutakusyutokushienjigyouhojyokin.html
 source: minato-kodomo-teate
 source_id: jyutakusyutokushienjigyouhojyokin-b49b4666
-source_updated: null
+source_updated: '2025-04-11'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「手当て・助成（子ども）」を加工して作成
 content_sha256: a70a91f3e9a4d59066251bdfe9b73909d4b0d14df037af5c9ca1f0dfdf0fe712

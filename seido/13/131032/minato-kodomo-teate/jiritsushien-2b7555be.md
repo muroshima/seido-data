@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/chiikihoken/kodomo/kodomo/nyuyoji/jiritsushien.html
 source: minato-kodomo-teate
 source_id: jiritsushien-2b7555be
-source_updated: null
+source_updated: '2026-03-27'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「手当て・助成（子ども）」を加工して作成
 content_sha256: fae71b2466a81e6db846aeae442de313471a86b95ec41059242597800e80e213

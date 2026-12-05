@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kateisoudantan/challenge.html
 source: minato-kodomo-teate
 source_id: challenge-979bdfe5
-source_updated: null
+source_updated: '2026-06-03'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「手当て・助成（子ども）」を加工して作成
 content_sha256: 2cc4d48bb46dc36c9dbd5bb024d50a5ffe14416dea0558ac624f311053e96f4e

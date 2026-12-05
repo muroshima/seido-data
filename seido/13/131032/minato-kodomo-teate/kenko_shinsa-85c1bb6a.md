@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/chiikihoken/kenko/ninshin/ninshin/kenko_shinsa.html
 source: minato-kodomo-teate
 source_id: kenko_shinsa-85c1bb6a
-source_updated: null
+source_updated: '2026-03-26'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「手当て・助成（子ども）」を加工して作成
 content_sha256: c5f87efb0c8e9eb963139e65f112bc789a0effb640b5b3b8dee64f3d0f9f54e0

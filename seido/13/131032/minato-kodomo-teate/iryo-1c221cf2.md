@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kateisoudan/kodomo/kodomo/hitorioya/iryo.html
 source: minato-kodomo-teate
 source_id: iryo-1c221cf2
-source_updated: null
+source_updated: '2026-06-04'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「手当て・助成（子ども）」を加工して作成
 content_sha256: c0b06df0f803102d8c7774688151f2204be20aca39fd8d2ac0158dceab5a96cd

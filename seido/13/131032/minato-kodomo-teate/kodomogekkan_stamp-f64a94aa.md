@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kodomoseisaku/kodomogekkan_stamp.html
 source: minato-kodomo-teate
 source_id: kodomogekkan_stamp-f64a94aa
-source_updated: null
+source_updated: '2026-04-15'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「手当て・助成（子ども）」を加工して作成
 content_sha256: c7f6d4b4ff0728a2a5047d7b9572d41b17d4ce07bfb20acba8d0259890f37a73

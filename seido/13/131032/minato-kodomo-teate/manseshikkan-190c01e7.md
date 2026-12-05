@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/chiikihoken/kodomo/kodomo/nyuyoji/manseshikkan.html
 source: minato-kodomo-teate
 source_id: manseshikkan-190c01e7
-source_updated: null
+source_updated: '2026-07-17'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「手当て・助成（子ども）」を加工して作成
 content_sha256: c7bb1019764a0f9df2293ec5c21b6658f1b9a6b08f8e22d3308b19589e12c091

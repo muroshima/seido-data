@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kyouikushomu/kyushoku.html
 source: minato-kodomo-teate
 source_id: kyushoku-534b4251
-source_updated: null
+source_updated: '2026-10-30'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「手当て・助成（子ども）」を加工して作成
 content_sha256: 530965d8513445136eecf0f63b95c33abd9d0c3f83664124fa78b53b21b70fce

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/chiikihoken/kodomo/kodomo/nyuyoji/ryoikukyufu.html
 source: minato-kodomo-teate
 source_id: ryoikukyufu-0de9dc75
-source_updated: null
+source_updated: '2020-07-01'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「手当て・助成（子ども）」を加工して作成
 content_sha256: fa0338dc8f0c0ec5da7697192e6e2a8889472024d9a020653100f5083408a230

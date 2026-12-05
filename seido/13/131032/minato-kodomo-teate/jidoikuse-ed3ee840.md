@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kodomokyufu/kodomo/kate/teate/jidoikuse.html
 source: minato-kodomo-teate
 source_id: jidoikuse-ed3ee840
-source_updated: null
+source_updated: '2026-08-18'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「手当て・助成（子ども）」を加工して作成
 content_sha256: e47ec825bee7ce8a23612a311b431d20dbaf100a12b58e3b4c7a7c7ec9b9ed0c

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kodomokyufu/kodomo/kodomo/jidoteate.html
 source: minato-kodomo-teate
 source_id: jidoteate-ee31d9a8
-source_updated: null
+source_updated: '2026-02-16'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「手当て・助成（子ども）」を加工して作成
 content_sha256: 9af79fbaf299dbd6094504f28b5ac424f711c69b4ba2eaf5ea97a7b9e54296f8

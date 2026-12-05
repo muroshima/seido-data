@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kodomowakamonoshien/gochimeshi.html
 source: minato-kodomo-teate
 source_id: gochimeshi-4ab39d66
-source_updated: null
+source_updated: '2025-07-01'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「手当て・助成（子ども）」を加工して作成
 content_sha256: e4679ba6e1230097734865cdcebb3c3fc1daca398ea5bcf3cc1a6ccca9615bbe

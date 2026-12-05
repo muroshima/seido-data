@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/chiikihoken/syounimannsei.html
 source: minato-kodomo-teate
 source_id: syounimannsei-06bf8f63
-source_updated: null
+source_updated: '2025-07-08'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「手当て・助成（子ども）」を加工して作成
 content_sha256: d08f75116120b53d8eb5336c509323fc948c2a3d86df744b5468edc84ec53670

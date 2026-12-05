@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/chiikihoken/kodomo/kodomo/nyuyoji/syounimannseishiteii.html
 source: minato-kodomo-teate
 source_id: syounimannseishiteii-8bf360bd
-source_updated: null
+source_updated: '2023-07-20'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「手当て・助成（子ども）」を加工して作成
 content_sha256: 1c0279acb5e7e5cabe68cdb9d3954ae3d76cb50b1a8cf13383017ca7f2950cee

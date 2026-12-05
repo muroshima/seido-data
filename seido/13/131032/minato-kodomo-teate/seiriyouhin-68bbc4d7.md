@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kodomoshien/seiriyouhin.html
 source: minato-kodomo-teate
 source_id: seiriyouhin-68bbc4d7
-source_updated: null
+source_updated: '2026-05-29'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「手当て・助成（子ども）」を加工して作成
 content_sha256: a140e9f1d3b483c8929fa680f688f7994fa84026707b31324bc869c2e5a702f1

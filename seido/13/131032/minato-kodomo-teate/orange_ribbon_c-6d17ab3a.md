@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/chiikirenkei/orange_ribbon_c.html
 source: minato-kodomo-teate
 source_id: orange_ribbon_c-6d17ab3a
-source_updated: null
+source_updated: '2026-11-11'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「手当て・助成（子ども）」を加工して作成
 content_sha256: c315adf2006dcd370b3ab512c7ee0b0fb056a6a0992e68b09f74032315e5a102

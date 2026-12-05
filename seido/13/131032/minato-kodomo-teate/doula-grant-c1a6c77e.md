@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minato.tokyo.jp/kodomokatei/housework-childraising-support/doula-grant.html
 source: minato-kodomo-teate
 source_id: doula-grant-c1a6c77e
-source_updated: null
+source_updated: '2026-04-24'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「手当て・助成（子ども）」を加工して作成
 content_sha256: bd894932207eeea9d6becb074f3df5a937cb728121bbd96d3fb674b6323f353d

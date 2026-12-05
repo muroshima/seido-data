@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tamura.lg.jp/soshiki/12/tokuji.html
 source: tamura-d1
 source_id: tokuji-6a2021b8
-source_updated: null
+source_updated: '2022-07-08'
 license: 不明
 attribution: 田村市「田村市 手当･助成」を加工して作成
 content_sha256: 00d8035fcea3df31ff4c41c53ef07622e110709ec419deb13e1d2cb289c03a04

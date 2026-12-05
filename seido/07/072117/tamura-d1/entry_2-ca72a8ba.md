@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tamura.lg.jp/soshiki/12/entry_2.html
 source: tamura-d1
 source_id: entry_2-ca72a8ba
-source_updated: null
+source_updated: '2022-07-28'
 license: 不明
 attribution: 田村市「田村市 手当･助成」を加工して作成
 content_sha256: 4ef46f691f444e20d0b351d8a2d53829c1f00e406eb1109b1f6a50e57691421a

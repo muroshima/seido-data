@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tamura.lg.jp/site/shogai-manual/jiritsu-ikusei.html
 source: tamura-d1
 source_id: jiritsu-ikusei-e3f792e4
-source_updated: null
+source_updated: '2022-03-07'
 license: 不明
 attribution: 田村市「田村市 手当･助成」を加工して作成
 content_sha256: c48874a4ad9731c8b236f67202153634c1a0e209a8a74a1e82bb8c174855c2e2

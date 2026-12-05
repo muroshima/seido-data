@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tamura.lg.jp/nicotamu/entry/disability-pension-child.html
 source: tamura-d1
 source_id: disability-pension-child-8b1a41e2
-source_updated: null
+source_updated: '2012-02-28'
 license: 不明
 attribution: 田村市「田村市 手当･助成」を加工して作成
 content_sha256: fef91bb4feeab488b3016e7fad2b409751d6cfde7e1fc0ba14208f818aa68571

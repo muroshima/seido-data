@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tamura.lg.jp/nicotamu/entry/single-parent.html
 source: tamura-d1
 source_id: single-parent-b7f68622
-source_updated: null
+source_updated: '2024-10-01'
 license: 不明
 attribution: 田村市「田村市 手当･助成」を加工して作成
 content_sha256: 50dd44a8aabdac4b91daf9aae0ee5c526b64921cd58cfe78abb3f42fb93b5ddd

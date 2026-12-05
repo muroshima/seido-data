@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tamura.lg.jp/nicotamu/entry/newborn-hearing.html
 source: tamura-d1
 source_id: newborn-hearing-39f4a2e7
-source_updated: null
+source_updated: '2025-06-02'
 license: 不明
 attribution: 田村市「田村市 手当･助成」を加工して作成
 content_sha256: 7802a693f95a1fed29f9f03d9e51b829f2e31f31a7b95a5c0fd69c029969695f

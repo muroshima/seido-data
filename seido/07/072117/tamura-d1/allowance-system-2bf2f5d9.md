@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tamura.lg.jp/nicotamu/entry/allowance-system.html
 source: tamura-d1
 source_id: allowance-system-2bf2f5d9
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 田村市「田村市 手当･助成」を加工して作成
 content_sha256: c60891427e3a6c4abb926a59671ea16a04d1c8d458100a421a0b621bec08ea36

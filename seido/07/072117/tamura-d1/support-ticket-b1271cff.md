@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tamura.lg.jp/nicotamu/entry/support-ticket.html
 source: tamura-d1
 source_id: support-ticket-b1271cff
-source_updated: null
+source_updated: '2019-10-17'
 license: 不明
 attribution: 田村市「田村市 手当･助成」を加工して作成
 content_sha256: d8c123c12a52267cc1e1de83cbc50528cc8f58232ade03d8cced6203f823ee5c

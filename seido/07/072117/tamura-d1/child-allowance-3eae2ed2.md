@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tamura.lg.jp/nicotamu/entry/child-allowance.html
 source: tamura-d1
 source_id: child-allowance-3eae2ed2
-source_updated: null
+source_updated: '2024-10-01'
 license: 不明
 attribution: 田村市「田村市 手当･助成」を加工して作成
 content_sha256: b94688e1b50fb154c26e74c1e33afa16067e01e0ee3fab056cbe58ea63125dc6

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tamura.lg.jp/site/shogai-manual/nanchoji.html
 source: tamura-d1
 source_id: nanchoji-1f804508
-source_updated: null
+source_updated: '2021-05-10'
 license: 不明
 attribution: 田村市「田村市 手当･助成」を加工して作成
 content_sha256: 20b0d303dda6d42932ae18cebbeadf6d218d2eace4705784dca655d5f3001797

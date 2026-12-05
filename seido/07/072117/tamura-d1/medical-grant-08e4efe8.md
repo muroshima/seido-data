@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tamura.lg.jp/nicotamu/entry/medical-grant.html
 source: tamura-d1
 source_id: medical-grant-08e4efe8
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 田村市「田村市 手当･助成」を加工して作成
 content_sha256: a1b65b1d2f79383fc27915bd9358a542cb6114036e48afab5a2e6ad68f5f2bd2

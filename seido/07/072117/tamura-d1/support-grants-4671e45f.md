@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tamura.lg.jp/nicotamu/entry/support-grants.html
 source: tamura-d1
 source_id: support-grants-4671e45f
-source_updated: null
+source_updated: '2022-03-07'
 license: 不明
 attribution: 田村市「田村市 手当･助成」を加工して作成
 content_sha256: 328fef1f129b9f005163ea2d7f3dd569f844970a0749018608429527003f66e7

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tamura.lg.jp/nicotamu/entry/medical-expense-subsidy.html
 source: tamura-d1
 source_id: medical-expense-subsidy-5ce25da0
-source_updated: null
+source_updated: '2026-10-21'
 license: 不明
 attribution: 田村市「田村市 手当･助成」を加工して作成
 content_sha256: 5a0a9a99ad2cf354d19a48d25aa9f867f77f1f4698d56303bb3c23cd2dae6aae

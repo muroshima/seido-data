@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shiroishi.miyagi.jp/site/kosodate/843.html
 source: shiroishi-d1
 source_id: 843-3bdce8da
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 白石市「白石市 手当・助成」を加工して作成
 content_sha256: 405b6839393695d4fe0443d99dddedf06344b9e0420275a066c763dfd419b993

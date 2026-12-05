@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yuza.yamagata.jp/genre/industry/subsidy
 source: yuza-d4
 source_id: subsidy-c45d2c33
-source_updated: null
+source_updated: '2025-02-06'
 license: 不明
 attribution: 遊佐町「遊佐町 助成・支援」を加工して作成
 content_sha256: d603c40151c1a484dc86e74293286a8a4db24636e94b2140cb01658211da277a

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.saitama.lg.jp/a0805/hitodebusoku/hojokin_1.html
 source: saitama-pref-jigyosha-shien
 source_id: hojokin_1-286ae623
-source_updated: null
+source_updated: '2024-08-23'
 license: 無断転載を禁止（転載は担当課の承認が必要）
 attribution: 埼玉県「埼玉県 中小企業支援」を加工して作成
 content_sha256: a022713f4a03a58e7020c92b13e1a60bc0c349a6fdfccec639d65ef710fa8124

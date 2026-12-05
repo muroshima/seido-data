@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kenko_fukushi/sonotafukushi/boshikateifushikatei/shienseido_teate/boshikatei_iryohi.html
 source: sabae-d1
 source_id: boshikatei_iryohi-a0801073
-source_updated: null
+source_updated: '2025-05-20'
 license: 不明
 attribution: 鯖江市「鯖江市 支援制度・手当」を加工して作成
 content_sha256: 3c7836455c295122fea9ddf88e233bfd08c9037ae3385979c357313633f24763

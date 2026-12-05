@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kosodate_kyoiku/ninshin_shussan/shienseido_teate/KosodateShien-omutsu.html
 source: sabae-d1
 source_id: KosodateShien-omutsu-4e3fb6c3
-source_updated: null
+source_updated: '2026-06-29'
 license: 不明
 attribution: 鯖江市「鯖江市 支援制度・手当」を加工して作成
 content_sha256: e75beca8b509d3d66df0e2f851065ce8822d14be7de3fcea155d90a9dc965661

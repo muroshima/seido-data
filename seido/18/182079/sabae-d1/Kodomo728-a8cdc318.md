@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kosodate_kyoiku/ninshin_shussan/shienseido_teate/Kodomo728.html
 source: sabae-d1
 source_id: Kodomo728-a8cdc318
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 鯖江市「鯖江市 支援制度・手当」を加工して作成
 content_sha256: 5a0b82a55b70b6a28f87253669d729faeb3b46447c766c8b030549fc37517e0b

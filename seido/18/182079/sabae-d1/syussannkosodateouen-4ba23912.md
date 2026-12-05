@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kosodate_kyoiku/ninshin_shussan/shienseido_teate/syussannkosodateouen.html
 source: sabae-d1
 source_id: syussannkosodateouen-4ba23912
-source_updated: null
+source_updated: '2025-05-22'
 license: 不明
 attribution: 鯖江市「鯖江市 支援制度・手当」を加工して作成
 content_sha256: afe875efd3887c939a946903200b77860c511677e92de3bf9bdee31c753205a4

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kosodate_kyoiku/ninshin_shussan/shienseido_teate/KodomoR7bukkadaka.html
 source: sabae-d1
 source_id: KodomoR7bukkadaka-4600a6e9
-source_updated: null
+source_updated: '2026-04-08'
 license: 不明
 attribution: 鯖江市「鯖江市 支援制度・手当」を加工して作成
 content_sha256: 85f758a166cab21eabb42df14e8afae3b15bde8b1b000be6a8b08ef2c4629609

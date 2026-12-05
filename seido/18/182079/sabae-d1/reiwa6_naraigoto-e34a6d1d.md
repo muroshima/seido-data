@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kosodate_kyoiku/ninshin_shussan/shienseido_teate/reiwa6_naraigoto.html
 source: sabae-d1
 source_id: reiwa6_naraigoto-e34a6d1d
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 鯖江市「鯖江市 支援制度・手当」を加工して作成
 content_sha256: 7e0480feb8994e60a3ee53a81be893cab3dc096e4f43008bd159dbf5218c708f

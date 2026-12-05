@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kosodate_kyoiku/ninshin_shussan/shienseido_teate/teikijosha1.html
 source: sabae-d1
 source_id: teikijosha1-21ca0ad0
-source_updated: null
+source_updated: '2025-01-23'
 license: 不明
 attribution: 鯖江市「鯖江市 支援制度・手当」を加工して作成
 content_sha256: 69ca0fa99b98fcda5c8ec378199635cf1ccfd84d09fb2c649f6508c1acdada26

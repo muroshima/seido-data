@@ -6,7 +6,7 @@ support: null
 url: https://www.city.uozu.toyama.jp/guide/svGuideDtl.aspx?servno=20846&cdkb=ctg&cd=2901&topkb=H
 source: uozu-d8
 source_id: svGuideDtl-06cc8872
-source_updated: null
+source_updated: '2024-06-28'
 license: 不明
 attribution: 魚津市「魚津市 骨髄バンクドナー支援助成事業のご案内」を加工して作成
 content_sha256: 39c6d3cc04cb9d46955191cf638b5031008572c4ce354644a4b5eb741b406369

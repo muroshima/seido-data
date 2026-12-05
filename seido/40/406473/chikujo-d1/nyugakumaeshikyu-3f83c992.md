@@ -6,7 +6,7 @@ support: null
 url: https://www.town.chikujo.fukuoka.jp/s044/010/020/020/060/nyugakumaeshikyu.html
 source: chikujo-d1
 source_id: nyugakumaeshikyu-3f83c992
-source_updated: null
+source_updated: '2025-12-18'
 license: 不明
 attribution: 築上町「築上町 補助・助成一覧」を加工して作成
 content_sha256: 378cb6ea03db7efa20266d6804bb754717a235e092a5f2f5c67cc96e28cffad7

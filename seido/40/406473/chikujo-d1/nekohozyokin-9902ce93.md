@@ -6,7 +6,7 @@ support: null
 url: https://www.town.chikujo.fukuoka.jp/s038/010/080/020/110/020/nekohozyokin.html
 source: chikujo-d1
 source_id: nekohozyokin-9902ce93
-source_updated: null
+source_updated: '2026-06-15'
 license: 不明
 attribution: 築上町「築上町 補助・助成一覧」を加工して作成
 content_sha256: 7b15b4073e8ab9d50f380fe7e94b9aea0800b72f1324bdc151deb1263f699bb5

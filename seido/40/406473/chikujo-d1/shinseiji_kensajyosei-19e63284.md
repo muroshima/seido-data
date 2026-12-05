@@ -6,7 +6,7 @@ support: null
 url: https://www.town.chikujo.fukuoka.jp/s013/050/030/020/shinseiji_kensajyosei.html
 source: chikujo-d1
 source_id: shinseiji_kensajyosei-19e63284
-source_updated: null
+source_updated: '2026-11-20'
 license: 不明
 attribution: 築上町「築上町 補助・助成一覧」を加工して作成
 content_sha256: f38bd0921f26a19aaf2312d3edb0c89f5901e99888b85dc84cf5457698f452c9

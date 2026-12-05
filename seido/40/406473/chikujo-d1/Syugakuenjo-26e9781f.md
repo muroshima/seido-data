@@ -6,7 +6,7 @@ support: null
 url: https://www.town.chikujo.fukuoka.jp/s044/010/020/020/010/Syugakuenjo.html
 source: chikujo-d1
 source_id: Syugakuenjo-26e9781f
-source_updated: null
+source_updated: '2026-04-10'
 license: 不明
 attribution: 築上町「築上町 補助・助成一覧」を加工して作成
 content_sha256: b78722840fff926673b30d47ea2eb0d9cb982997fb9e56f473925424b2ab8d00

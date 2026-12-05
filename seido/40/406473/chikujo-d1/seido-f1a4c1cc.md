@@ -6,7 +6,7 @@ support: null
 url: https://www.town.chikujo.fukuoka.jp/s058/040/020/370/seido.html
 source: chikujo-d1
 source_id: seido-f1a4c1cc
-source_updated: null
+source_updated: '2018-09-03'
 license: 不明
 attribution: 築上町「築上町 補助・助成一覧」を加工して作成
 content_sha256: 7cbbc4d9e104651f131a228db3ceaa6fba946273f8ed62a68910f0545706acd5

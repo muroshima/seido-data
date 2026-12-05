@@ -6,7 +6,7 @@ support: null
 url: https://www.town.chikujo.fukuoka.jp/s038/010/080/020/060/030/dogandcat.html
 source: chikujo-d1
 source_id: dogandcat-69e59bca
-source_updated: null
+source_updated: '2021-01-12'
 license: 不明
 attribution: 築上町「築上町 補助・助成一覧」を加工して作成
 content_sha256: f8d6dc356844b8e123a7f0246fcd1d501796317b486b95bfe9c664fe1d987e16

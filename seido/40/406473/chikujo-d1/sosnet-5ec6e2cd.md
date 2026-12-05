@@ -6,7 +6,7 @@ support: null
 url: https://www.town.chikujo.fukuoka.jp/s017/010/040/010/030/sosnet.html
 source: chikujo-d1
 source_id: sosnet-5ec6e2cd
-source_updated: null
+source_updated: '2017-10-20'
 license: 不明
 attribution: 築上町「築上町 補助・助成一覧」を加工して作成
 content_sha256: c7842156060d6e5255e6311dfbbfa3368438f10dd62bbc6a48c49f056a2ed85c

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.chikujo.fukuoka.jp/s008/030/020/010/010/jishuhennou.html
 source: chikujo-d1
 source_id: jishuhennou-934015b0
-source_updated: null
+source_updated: '2026-11-16'
 license: 不明
 attribution: 築上町「築上町 補助・助成一覧」を加工して作成
 content_sha256: 6a4e311fb5114b82de406b8c8f12ded5587c6e30429212919ebd8832dcc4388b

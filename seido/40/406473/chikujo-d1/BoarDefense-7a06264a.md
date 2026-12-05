@@ -6,7 +6,7 @@ support: null
 url: https://www.town.chikujo.fukuoka.jp/s023/050/070/010/010/BoarDefense.html
 source: chikujo-d1
 source_id: BoarDefense-7a06264a
-source_updated: null
+source_updated: '2026-09-07'
 license: 不明
 attribution: 築上町「築上町 補助・助成一覧」を加工して作成
 content_sha256: 7ce96ed93153698f10d6d8a2f9533aa789a2d846cec7fea77d78b4795d02399a

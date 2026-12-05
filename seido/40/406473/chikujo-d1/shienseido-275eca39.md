@@ -6,7 +6,7 @@ support: null
 url: https://www.town.chikujo.fukuoka.jp/s056/020/050/070/shienseido.html
 source: chikujo-d1
 source_id: shienseido-275eca39
-source_updated: null
+source_updated: '2026-09-24'
 license: 不明
 attribution: 築上町「築上町 補助・助成一覧」を加工して作成
 content_sha256: 4facc837641a7dfa42a3fd1322ecd82266f9b9b3f0f9ce5a6a50699a2dc9f365

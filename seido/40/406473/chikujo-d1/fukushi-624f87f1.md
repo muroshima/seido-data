@@ -6,7 +6,7 @@ support: null
 url: https://www.town.chikujo.fukuoka.jp/s018/010/040/020/020/fukushi.html
 source: chikujo-d1
 source_id: fukushi-624f87f1
-source_updated: null
+source_updated: '2026-04-08'
 license: 不明
 attribution: 築上町「築上町 補助・助成一覧」を加工して作成
 content_sha256: b6fe50544e8d314c8aa530b5c36896ba258b54b10695a0f9ff1396d4e87b408a

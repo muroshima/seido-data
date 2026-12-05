@@ -6,7 +6,7 @@ support: null
 url: https://www.town.chikujo.fukuoka.jp/s013/050/030/030/sangoCare.html
 source: chikujo-d1
 source_id: sangoCare-5d6e1b4e
-source_updated: null
+source_updated: '2025-11-01'
 license: 不明
 attribution: 築上町「築上町 補助・助成一覧」を加工して作成
 content_sha256: c7d0bd63d24a93c01bd2a1ca699af194c66321880b65e22e4ba01bc41228a79a

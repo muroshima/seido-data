@@ -6,7 +6,7 @@ support: null
 url: https://www.town.chikujo.fukuoka.jp/s029/010/080/050/160/130/gesuishiyouryougenmen.html
 source: chikujo-d1
 source_id: gesuishiyouryougenmen-c2cf4493
-source_updated: null
+source_updated: '2026-02-12'
 license: 不明
 attribution: 築上町「築上町 補助・助成一覧」を加工して作成
 content_sha256: ed93d50a3b939cd1befc1ae06c9cc8c6240686a8f01d5c1c113f8c5a4d5353ec

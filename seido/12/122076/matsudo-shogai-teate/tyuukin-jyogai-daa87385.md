@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kenko_fukushi/shougaifukushi/kakushuteate/genmen/tyuukin-jyogai.html
 source: matsudo-shogai-teate
 source_id: tyuukin-jyogai-daa87385
-source_updated: null
+source_updated: '2017-02-17'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 障害者 各種手当・助成・減免等」を加工して作成
 content_sha256: 1b345bd3185ff18c61e3815df796fd6845259922919ade32cc0164dcd09e22cd

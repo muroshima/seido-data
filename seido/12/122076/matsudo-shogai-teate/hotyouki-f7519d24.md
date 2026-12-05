@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kenko_fukushi/shougaifukushi/kakushuteate/yougu-jyosei/hotyouki.html
 source: matsudo-shogai-teate
 source_id: hotyouki-f7519d24
-source_updated: null
+source_updated: '2013-11-25'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 障害者 各種手当・助成・減免等」を加工して作成
 content_sha256: 2c201006b4dcef9dc762628eb576d7d5738e0e2f16dde06848a32331df9ab860

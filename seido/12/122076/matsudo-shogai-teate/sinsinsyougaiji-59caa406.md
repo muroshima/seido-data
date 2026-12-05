@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kenko_fukushi/shougaifukushi/kakushuteate/teate/sinsinsyougaiji.html
 source: matsudo-shogai-teate
 source_id: sinsinsyougaiji-59caa406
-source_updated: null
+source_updated: '2026-08-07'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 障害者 各種手当・助成・減免等」を加工して作成
 content_sha256: 90a5c6ada37a5b654e366b6b892a1ee0fbc3620c224b4971b50f168d319aec81

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kenko_fukushi/shougaifukushi/kakushuteate/yougu-jyosei/jinkoukokyuki_hojyo.html
 source: matsudo-shogai-teate
 source_id: jinkoukokyuki_hojyo-209519ef
-source_updated: null
+source_updated: '2026-11-30'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 障害者 各種手当・助成・減免等」を加工して作成
 content_sha256: 392341074d4a40b796f7a77e39cbc0abeb6c17d030a1c2ecac6f3adf0d45590a

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kenko_fukushi/shougaifukushi/kakushuteate/seinenkouken/housyuujosei.html
 source: matsudo-shogai-teate
 source_id: housyuujosei-5bb858cc
-source_updated: null
+source_updated: '2023-05-02'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 障害者 各種手当・助成・減免等」を加工して作成
 content_sha256: 717c121939556323c77831ae5770e655d955052a1ff669620d7c7d3d7f09b3a4

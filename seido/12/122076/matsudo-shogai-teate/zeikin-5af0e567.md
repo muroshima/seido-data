@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kenko_fukushi/shougaifukushi/kakushuteate/genmen/zeikin.html
 source: matsudo-shogai-teate
 source_id: zeikin-5af0e567
-source_updated: null
+source_updated: '2026-08-07'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 障害者 各種手当・助成・減免等」を加工して作成
 content_sha256: ef3a0d9b233c3b42b7a9d1dd44a3015c071ae57226b5fa0dcebba249cd44ae6b

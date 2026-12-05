@@ -6,7 +6,7 @@ support: null
 url: https://www.city.amagasaki.hyogo.jp/kurashi/kenko/josei/045koureisyou.html
 source: amagasaki-iryohi-josei
 source_id: 045koureisyou-deba7980
-source_updated: null
+source_updated: '2026-07-01'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 尼崎市「尼崎市 医療費の助成」を加工して作成
 content_sha256: 969e9b648d3653cdf1d526f697567751ed72f2d39bb996e7dc1e14d3416dbc9a

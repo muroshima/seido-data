@@ -6,7 +6,7 @@ support: null
 url: https://www.city.amagasaki.hyogo.jp/kurashi/kenko/josei/045kougakuiryou.html
 source: amagasaki-iryohi-josei
 source_id: 045kougakuiryou-5d1c96a2
-source_updated: null
+source_updated: '2026-07-01'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 尼崎市「尼崎市 医療費の助成」を加工して作成
 content_sha256: 5af84502ec8729f570f3c322a86f7ee90a31644b7edb169e3e868b29c4744fe6

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.amagasaki.hyogo.jp/kurashi/kenko/josei/045fukukanpu.html
 source: amagasaki-iryohi-josei
 source_id: 045fukukanpu-3c8188ba
-source_updated: null
+source_updated: '2026-07-01'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 尼崎市「尼崎市 医療費の助成」を加工して作成
 content_sha256: fd852d0ec5a755be4eb39612081459fdceedad92e6a6492aa77904acb41bc5cd

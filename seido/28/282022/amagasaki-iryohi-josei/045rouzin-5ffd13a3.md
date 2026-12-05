@@ -6,7 +6,7 @@ support: null
 url: https://www.city.amagasaki.hyogo.jp/kurashi/kenko/josei/045rouzin.html
 source: amagasaki-iryohi-josei
 source_id: 045rouzin-5ffd13a3
-source_updated: null
+source_updated: '2026-06-01'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 尼崎市「尼崎市 医療費の助成」を加工して作成
 content_sha256: 28b7e12c5b801b848338d539e8e0bf0bada1fb86042390cdc2a56ef5564adca9

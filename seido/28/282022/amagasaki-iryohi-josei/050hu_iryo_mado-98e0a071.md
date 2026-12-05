@@ -6,7 +6,7 @@ support: null
 url: https://www.city.amagasaki.hyogo.jp/kurashi/kenko/josei/050hu_iryo_mado.html
 source: amagasaki-iryohi-josei
 source_id: 050hu_iryo_mado-98e0a071
-source_updated: null
+source_updated: '2022-07-29'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 尼崎市「尼崎市 医療費の助成」を加工して作成
 content_sha256: e43408f214015d04f08f0a828dd712cbac54252d70e718c2e662f99c2d563ea3

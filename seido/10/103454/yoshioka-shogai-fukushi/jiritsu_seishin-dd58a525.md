@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/fukushi/syogai/iryo/jiritsu_seishin.html
 source: yoshioka-shogai-fukushi
 source_id: jiritsu_seishin-dd58a525
-source_updated: null
+source_updated: '2026-02-05'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 障害福祉」を加工して作成
 content_sha256: 8a5531e0db28b48de2380075b36968355de751b649119ba7eae58c91125d939a

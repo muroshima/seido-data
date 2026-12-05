@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/fukushi/syogai/service/houmon_kango.html
 source: yoshioka-shogai-fukushi
 source_id: houmon_kango-700eafdc
-source_updated: null
+source_updated: '2020-03-12'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 障害福祉」を加工して作成
 content_sha256: 486f46eb0026c2bd198f53537e12abeaefe05dd9d88948583585e73acc2b4eef

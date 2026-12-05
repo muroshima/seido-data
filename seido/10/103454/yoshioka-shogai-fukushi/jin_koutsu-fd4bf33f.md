@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/fukushi/syogai/service/jin_koutsu.html
 source: yoshioka-shogai-fukushi
 source_id: jin_koutsu-fd4bf33f
-source_updated: null
+source_updated: '2026-01-15'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 障害福祉」を加工して作成
 content_sha256: 83e2a37f6d15589856e0d1a79a3ec3642ac849f50b50d98f4f67266ceef07ab8

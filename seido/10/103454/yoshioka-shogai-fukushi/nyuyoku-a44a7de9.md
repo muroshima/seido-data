@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/fukushi/syogai/service/nyuyoku.html
 source: yoshioka-shogai-fukushi
 source_id: nyuyoku-a44a7de9
-source_updated: null
+source_updated: '2020-03-12'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 障害福祉」を加工して作成
 content_sha256: 112034455cd41a715af14ff8bb7b939cd8a4a89985854525066e5e023fbe8ecf

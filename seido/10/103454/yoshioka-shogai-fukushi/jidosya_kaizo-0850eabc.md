@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/fukushi/syogai/service/jidosya_kaizo.html
 source: yoshioka-shogai-fukushi
 source_id: jidosya_kaizo-0850eabc
-source_updated: null
+source_updated: '2020-03-12'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 障害福祉」を加工して作成
 content_sha256: de3327e9eb4c747bfa09738086ffe305604882987b14eff4f370bff110e8d2e4

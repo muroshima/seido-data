@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/fukushi/syogai/jigyosya.html
 source: yoshioka-shogai-fukushi
 source_id: jigyosya-865ae521
-source_updated: null
+source_updated: '2025-12-10'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 障害福祉」を加工して作成
 content_sha256: 3292eb3e17854d69c89c8ed25d6af70a59f5712dde89b483b7a36c1c8397f63b

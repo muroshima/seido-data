@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/fukushi/syogai/iryo/jiritsu_kousei.html
 source: yoshioka-shogai-fukushi
 source_id: jiritsu_kousei-07820894
-source_updated: null
+source_updated: '2026-01-15'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 障害福祉」を加工して作成
 content_sha256: 3639d42bda9d244fae1bd3c4c386c018a8d0c5f1cf381b19849e70a9374a5cb5

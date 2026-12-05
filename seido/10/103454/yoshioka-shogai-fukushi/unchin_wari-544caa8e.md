@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/fukushi/syogai/genmen/unchin_wari.html
 source: yoshioka-shogai-fukushi
 source_id: unchin_wari-544caa8e
-source_updated: null
+source_updated: '2026-01-15'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 障害福祉」を加工して作成
 content_sha256: aac4e3f7c6f68bd609392c04039ac7b8e4258fc1c93164687dc8a5a98da13ff9

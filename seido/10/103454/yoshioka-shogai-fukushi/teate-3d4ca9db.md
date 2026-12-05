@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/fukushi/syogai/mimaikin/teate.html
 source: yoshioka-shogai-fukushi
 source_id: teate-3d4ca9db
-source_updated: null
+source_updated: '2026-07-15'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 障害福祉」を加工して作成
 content_sha256: 8ac5f3e377b799efe12320b2cb0d647ad1f07361a546cec6d58f9aa4cac02022

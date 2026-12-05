@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/fukushi/syogai/mimaikin/mimaikin.html
 source: yoshioka-shogai-fukushi
 source_id: mimaikin-daf1455b
-source_updated: null
+source_updated: '2025-10-08'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 障害福祉」を加工して作成
 content_sha256: ca71330db185b89063546f7d3f2d220dc2e1de4a8f4ae6f0de590ca318229930

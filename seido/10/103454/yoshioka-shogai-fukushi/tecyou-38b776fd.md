@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/fukushi/syogai/tecyou.html
 source: yoshioka-shogai-fukushi
 source_id: tecyou-38b776fd
-source_updated: null
+source_updated: '2026-01-15'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 障害福祉」を加工して作成
 content_sha256: d2fc856a4e4c097b21d2096abe34e49e52b884ec1f6ef3267498e57b758bdcd8

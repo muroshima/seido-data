@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/fukushi/syogai/service/hochoki.html
 source: yoshioka-shogai-fukushi
 source_id: hochoki-0ba442c0
-source_updated: null
+source_updated: '2025-12-10'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 障害福祉」を加工して作成
 content_sha256: ffab431ffda3e1febb60f423ea80710abbe5db539c95a46256958188c5ee0a67

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/fukushi/syogai/genmen/zei_genmen.html
 source: yoshioka-shogai-fukushi
 source_id: zei_genmen-87afa946
-source_updated: null
+source_updated: '2026-12-01'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 障害福祉」を加工して作成
 content_sha256: 89ff1e7db66750d7bd403943a3c39816e7882ab1886169719d706d119dae2e53

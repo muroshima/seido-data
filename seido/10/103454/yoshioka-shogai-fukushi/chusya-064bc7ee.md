@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/fukushi/syogai/chusya.html
 source: yoshioka-shogai-fukushi
 source_id: chusya-064bc7ee
-source_updated: null
+source_updated: '2025-07-09'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 障害福祉」を加工して作成
 content_sha256: d7068d151a86a0f2682cddad80630573878422e3f2ec70257c677080654b28e6

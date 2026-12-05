@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/fukushi/syogai/service/seikatsu_yogu.html
 source: yoshioka-shogai-fukushi
 source_id: seikatsu_yogu-07117a99
-source_updated: null
+source_updated: '2026-07-29'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 障害福祉」を加工して作成
 content_sha256: d9803be77b46bc8dfa9c3bde64d32947434344f10fcca8288e97f049fb696f83

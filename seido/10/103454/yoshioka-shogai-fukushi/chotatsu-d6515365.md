@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/fukushi/syogai/chotatsu.html
 source: yoshioka-shogai-fukushi
 source_id: chotatsu-d6515365
-source_updated: null
+source_updated: '2026-08-04'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 障害福祉」を加工して作成
 content_sha256: 0771b36bcb75e1176eba050676ec962258e53978fc7125f00e4494ffa456a961

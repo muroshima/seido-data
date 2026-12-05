@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/fukushi/syogai/syuwa_gengo.html
 source: yoshioka-shogai-fukushi
 source_id: syuwa_gengo-b6bc16e6
-source_updated: null
+source_updated: '2026-07-29'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 障害福祉」を加工して作成
 content_sha256: 281f57f8c245a5722c506fbe5c7cbf7f77562cf5c85ee00655a5445e083a5a58

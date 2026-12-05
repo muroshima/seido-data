@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/fukushi/syogai/madoguchi.html
 source: yoshioka-shogai-fukushi
 source_id: madoguchi-00698d46
-source_updated: null
+source_updated: '2026-11-09'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 障害福祉」を加工して作成
 content_sha256: aaa6e07caced99a99017fb351b098175b6f71b599e02f8d9cbd1e1a7cbc78399

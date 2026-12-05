@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/fukushi/syogai/service/ichiji_shien.html
 source: yoshioka-shogai-fukushi
 source_id: ichiji_shien-cd8b8075
-source_updated: null
+source_updated: '2025-12-10'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 障害福祉」を加工して作成
 content_sha256: 9a696d8329fb4fe7cab531654d3b7ec2d504fc6010ee6440e4d85a516fe5907e

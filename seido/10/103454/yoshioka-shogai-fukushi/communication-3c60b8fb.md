@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/fukushi/syogai/service/communication.html
 source: yoshioka-shogai-fukushi
 source_id: communication-3c60b8fb
-source_updated: null
+source_updated: '2025-12-10'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 障害福祉」を加工して作成
 content_sha256: 27b203b8bc6fb5de1b240ce568431ad61e950e421656d5eec9f1d165a49fed77

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/fukushi/syogai/service/service_station.html
 source: yoshioka-shogai-fukushi
 source_id: service_station-3a682eda
-source_updated: null
+source_updated: '2020-03-12'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 障害福祉」を加工して作成
 content_sha256: 46287a998b3939a3c9e8c44ab510fe31049babb4eda733ab2f9a242e071fb1fb

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yoshioka.lg.jp/fukushi/syogai/post_86.html
 source: yoshioka-shogai-fukushi
 source_id: post_86-9cb0c1b0
-source_updated: null
+source_updated: '2025-07-16'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 障害福祉」を加工して作成
 content_sha256: 601a98e52ad6dc64cd612d290e3fea94f4c2ca9a568ac7772f0eed55790f9c0c

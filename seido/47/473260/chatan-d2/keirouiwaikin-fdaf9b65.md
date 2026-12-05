@@ -6,7 +6,7 @@ support: null
 url: https://www.chatan.jp/kenko_fukushi/koureishafukushi/oshirase/keirouiwaikin.html
 source: chatan-d2
 source_id: keirouiwaikin-fdaf9b65
-source_updated: null
+source_updated: '2026-07-27'
 license: 不明
 attribution: 北谷町「北谷町 敬老祝金について」を加工して作成
 content_sha256: 9b5ec453c2d4a6b809161e8b788b17803681a299c0b2624b7e68d3ff22470367

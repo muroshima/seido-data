@@ -6,7 +6,7 @@ support: null
 url: https://www.kitagawamura.jp/life/dtl.php?hdnKey=549
 source: kitagawamura-d3
 source_id: dtl-8fbce731
-source_updated: null
+source_updated: '2021-06-23'
 license: 不明
 attribution: 北川村「北川村 ひとり親家庭の医療費の助成」を加工して作成
 content_sha256: 5c8835b3176192a544ea0d5b39ad633c1dfab6776fd8968dc423402bf8e99c80

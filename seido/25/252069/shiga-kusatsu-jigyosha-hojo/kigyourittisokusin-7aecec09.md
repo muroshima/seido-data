@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kusatsu.shiga.jp/kurashi/sangyobusiness/sangyo/hojyo/kigyourittisokusin.html
 source: shiga-kusatsu-jigyosha-hojo
 source_id: kigyourittisokusin-7aecec09
-source_updated: null
+source_updated: '2021-04-01'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 補助金・助成金（産業）」を加工して作成
 content_sha256: 9b2e44e30946d6ebabb798fd132bdd19751b93dd57488f0069beb7e85c009783

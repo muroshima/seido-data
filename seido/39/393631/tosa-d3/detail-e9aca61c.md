@@ -6,7 +6,7 @@ support: null
 url: https://www.town.tosa.kochi.jp/life/detail.php?hdnKey=143
 source: tosa-d3
 source_id: detail-e9aca61c
-source_updated: null
+source_updated: '2026-01-10'
 license: 不明
 attribution: 土佐町「土佐町 乳幼児医療費助成制度」を加工して作成
 content_sha256: fe918f38ea0a6d359ebd0b8cc6396da8538d29295f16185e704a06a3c5e3b773

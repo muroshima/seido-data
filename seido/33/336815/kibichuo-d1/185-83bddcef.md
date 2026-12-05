@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kibichuo.lg.jp/soshiki/2/185.html
 source: kibichuo-d1
 source_id: 185-83bddcef
-source_updated: null
+source_updated: '2025-07-23'
 license: 不明
 attribution: 吉備中央町「吉備中央町 補助・助成」を加工して作成
 content_sha256: c4cc4dff981fd00afaac1cb240b893ae4ef7e2a20fdf9c4eaf1c1dab4b3e2298

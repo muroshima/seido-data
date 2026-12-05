@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kibichuo.lg.jp/life/sub/7/index-2.html
 source: kibichuo-d1
 source_id: index-2-33b500ad
-source_updated: null
+source_updated: '2026-11-01'
 license: 不明
 attribution: 吉備中央町「吉備中央町 補助・助成」を加工して作成
 content_sha256: 622868d1d0c8e67ed0d992a9d7895b4d2a932911c8b07505c22ff23085acacb1

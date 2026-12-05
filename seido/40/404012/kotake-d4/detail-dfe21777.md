@@ -6,7 +6,7 @@ support: null
 url: https://town.kotake.lg.jp/hpkiji/pub/detail.aspx?c_id=3&id=4191&class_set_id=1&class_id=500
 source: kotake-d4
 source_id: detail-dfe21777
-source_updated: null
+source_updated: '2026-10-29'
 license: 不明
 attribution: 小竹町「小竹町 小竹町化学肥料購入費補助金の交付について」を加工して作成
 content_sha256: b06ec7cfb84e22a7ede11cbd66c459bacc62b32ff04214dac1463de367a85f54

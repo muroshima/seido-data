@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tateyama.chiba.jp/shafuku/page100011.html
 source: tateyama-shogai-shien
 source_id: page100011-c6ecb0ee
-source_updated: null
+source_updated: '2012-06-13'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 館山市「館山市 障害者支援」を加工して作成
 content_sha256: 8ece32c003e945283dc36f7322cc361a8610a63567282a7306af21754c4a4e0a

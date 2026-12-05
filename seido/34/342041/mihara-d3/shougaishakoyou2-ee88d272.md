@@ -6,7 +6,7 @@ support: null
 url: https://www.city.mihara.hiroshima.jp/soshiki/24/shougaishakoyou2.html
 source: mihara-d3
 source_id: shougaishakoyou2-ee88d272
-source_updated: null
+source_updated: '2022-01-25'
 license: 不明
 attribution: 三原市「三原市 融資・助成」を加工して作成
 content_sha256: 7f3e4eef7fd16622a02ca9b715ad5548d92ee9c40782fbd0e3ef1b89f3a6f78c

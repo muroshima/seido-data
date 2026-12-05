@@ -6,7 +6,7 @@ support: null
 url: https://www.city.muroran.lg.jp/education/?content=5691
 source: muroran-d1
 source_id: education-58078ebf
-source_updated: null
+source_updated: '2026-05-22'
 license: 不明
 attribution: 室蘭市「室蘭市 助成・手当」を加工して作成
 content_sha256: 133c49f79a857baef651e78e214c2fb25991cd28a1087b768f413d07529fc179

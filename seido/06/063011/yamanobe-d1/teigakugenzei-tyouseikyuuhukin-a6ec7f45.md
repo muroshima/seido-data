@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yamanobe.yamagata.jp/soshiki/8/teigakugenzei-tyouseikyuuhukin.html
 source: yamanobe-d1
 source_id: teigakugenzei-tyouseikyuuhukin-a6ec7f45
-source_updated: null
+source_updated: '2024-08-15'
 license: 不明
 attribution: 山辺町「山辺町 助成制度」を加工して作成
 content_sha256: e1d8f1042cef2c865d3466609a6576dca64e2551ee2615483d8249206d8fb430

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yamanobe.yamagata.jp/soshiki/8/kintouwarinomisetai-rinjitokubetukyufukin.html
 source: yamanobe-d1
 source_id: kintouwarinomisetai-rinjitokubetukyufuki-da868d99
-source_updated: null
+source_updated: '2024-06-20'
 license: 不明
 attribution: 山辺町「山辺町 助成制度」を加工して作成
 content_sha256: c8626508dc312ec3b0b55d9565d725739f4e94d834ff696bbbc7038077b66265

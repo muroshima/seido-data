@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yamanobe.yamagata.jp/soshiki/7/josei-kasouryou.html
 source: yamanobe-d1
 source_id: josei-kasouryou-eaa1facc
-source_updated: null
+source_updated: '2025-04-15'
 license: 不明
 attribution: 山辺町「山辺町 助成制度」を加工して作成
 content_sha256: e9d0fe7cbde52de69a9a22fdb6c1f3ddd4bb6a20a92e35ba107b1076b19eb6e1

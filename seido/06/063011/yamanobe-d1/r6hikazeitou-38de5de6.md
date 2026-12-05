@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yamanobe.yamagata.jp/soshiki/8/r6hikazeitou.html
 source: yamanobe-d1
 source_id: r6hikazeitou-38de5de6
-source_updated: null
+source_updated: '2024-08-15'
 license: 不明
 attribution: 山辺町「山辺町 助成制度」を加工して作成
 content_sha256: c787402e986f7b5938a7c7527539d162a82a454d7b927923a14ff49318226219

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yamanobe.yamagata.jp/soshiki/8/r6-kodomokasan.html
 source: yamanobe-d1
 source_id: r6-kodomokasan-80bb9f2b
-source_updated: null
+source_updated: '2024-08-15'
 license: 不明
 attribution: 山辺町「山辺町 助成制度」を加工して作成
 content_sha256: 8d0c417b66016a5ed604bae610018fa223273725d7ba1267a158fc024861945f

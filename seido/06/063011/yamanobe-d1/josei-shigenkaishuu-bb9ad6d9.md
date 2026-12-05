@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yamanobe.yamagata.jp/soshiki/7/josei-shigenkaishuu.html
 source: yamanobe-d1
 source_id: josei-shigenkaishuu-bb9ad6d9
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 山辺町「山辺町 助成制度」を加工して作成
 content_sha256: 2998e89da9a15e6763edd39f83e5b3a33b727de982c4c6181e85cddbdbd85a1d

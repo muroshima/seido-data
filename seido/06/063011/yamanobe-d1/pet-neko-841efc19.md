@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yamanobe.yamagata.jp/soshiki/7/pet-neko.html
 source: yamanobe-d1
 source_id: pet-neko-841efc19
-source_updated: null
+source_updated: '2026-12-04'
 license: 不明
 attribution: 山辺町「山辺町 助成制度」を加工して作成
 content_sha256: 9d34d360271a6db2bbb5eac34988933e79b54bdb756149dba62b4878245bdc53

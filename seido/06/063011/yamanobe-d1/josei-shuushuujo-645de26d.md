@@ -6,7 +6,7 @@ support: null
 url: https://www.town.yamanobe.yamagata.jp/soshiki/7/josei-shuushuujo.html
 source: yamanobe-d1
 source_id: josei-shuushuujo-645de26d
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 山辺町「山辺町 助成制度」を加工して作成
 content_sha256: 5233151c55a7db0c095d93e6719edb5b8c647f93ce0bcc8187cc8738211001ae

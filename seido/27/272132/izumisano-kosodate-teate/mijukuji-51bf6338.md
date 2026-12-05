@@ -6,7 +6,7 @@ support: null
 url: https://www.city.izumisano.lg.jp/kosodate_kyouiku/kosodate/teate/mijukuji.html
 source: izumisano-kosodate-teate
 source_id: mijukuji-51bf6338
-source_updated: null
+source_updated: '2026-04-21'
 license: 無断使用・無断転載を禁止
 attribution: 泉佐野市「泉佐野市 手当・助成（子育て応援なび）」を加工して作成
 content_sha256: 8dfa6a8ad733d785fe38162fe1efeb6809bc1cc50b3f5a3ff484fae7069540c5

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.tabuse.lg.jp/life/sub/7/index-2.html
 source: tabuse-d2
 source_id: index-2-33b500ad
-source_updated: null
+source_updated: '2026-09-30'
 license: 不明
 attribution: 田布施町「田布施町 補助・助成のアイコン 補助・助成」を加工して作成
 content_sha256: afcd4dacc75973fa085a470551ea498b853d08ccb5ca29cd5bf65e3e9b6dfa3a

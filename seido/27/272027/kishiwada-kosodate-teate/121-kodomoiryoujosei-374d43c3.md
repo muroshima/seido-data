@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/121-kodomoiryoujosei.html
 source: kishiwada-kosodate-teate
 source_id: 121-kodomoiryoujosei-374d43c3
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 手当・助成（子育て）」を加工して作成
 content_sha256: 1ecfda81e5f97dc3eada56fe26f91246933506a4286656aafa60a25e3a80fe52

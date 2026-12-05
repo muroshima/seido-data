@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/121-jidou-hitorioya-iryou.html
 source: kishiwada-kosodate-teate
 source_id: 121-jidou-hitorioya-iryou-c2b8ee85
-source_updated: null
+source_updated: '2026-11-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 手当・助成（子育て）」を加工して作成
 content_sha256: 97c8e850dedf355d767f429312f9087896924010a4f16d8e532a4a52a83ec6d8

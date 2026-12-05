@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/121-jidousyokan.html
 source: kishiwada-kosodate-teate
 source_id: 121-jidousyokan-e4255de8
-source_updated: null
+source_updated: '2024-11-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 手当・助成（子育て）」を加工して作成
 content_sha256: c11ef70d10c53a5c60d1509ab1d651a751892e6802cbcd1a30cc3de514c15796

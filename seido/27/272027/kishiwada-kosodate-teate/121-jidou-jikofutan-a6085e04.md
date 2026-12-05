@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/121-jidou-jikofutan.html
 source: kishiwada-kosodate-teate
 source_id: 121-jidou-jikofutan-a6085e04
-source_updated: null
+source_updated: '2023-04-03'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 手当・助成（子育て）」を加工して作成
 content_sha256: 63b9963e98b9afbabcbc1c74ad83d6c6806a314ba164fd826c1dae7078a688fb

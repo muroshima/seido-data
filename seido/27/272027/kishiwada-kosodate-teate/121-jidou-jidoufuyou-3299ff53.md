@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/121-jidou-jidoufuyou.html
 source: kishiwada-kosodate-teate
 source_id: 121-jidou-jidoufuyou-3299ff53
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 手当・助成（子育て）」を加工して作成
 content_sha256: 2f39f6326d233fb1b5c65668d1d3dfd1e8739f664d5ee0c92fe24b1327e2ce5c

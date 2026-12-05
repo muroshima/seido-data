@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/121-mijyukuji.html
 source: kishiwada-kosodate-teate
 source_id: 121-mijyukuji-c3f8385c
-source_updated: null
+source_updated: '2026-12-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 手当・助成（子育て）」を加工して作成
 content_sha256: 9cc847e1fc7492b6d435d4982c4386cc611d5ff1c08b2b329ac121280465cd7c

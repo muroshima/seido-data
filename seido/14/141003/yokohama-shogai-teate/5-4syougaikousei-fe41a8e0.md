@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/kurashi/koseki-zei-hoken/nenkin/shurui/5-4syougaikousei.html
 source: yokohama-shogai-teate
 source_id: 5-4syougaikousei-fe41a8e0
-source_updated: null
+source_updated: '2026-04-01'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 手当・年金・給付金・貸付（障害福祉）」を加工して作成
 content_sha256: 47cb02bc56bbb29caa15da7f7af9449daa09add00b567c08bfe6245340fe55c7

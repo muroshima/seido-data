@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokohama.lg.jp/kurashi/koseki-zei-hoken/nenkin/shurui/5-0-2tokubetsukyuufu.html
 source: yokohama-shogai-teate
 source_id: 5-0-2tokubetsukyuufu-ba7e65ff
-source_updated: null
+source_updated: '2026-04-01'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 手当・年金・給付金・貸付（障害福祉）」を加工して作成
 content_sha256: 95302b63e041be76263bfe3b3b9110f391157b868c4001fa2f7248f2364c68be

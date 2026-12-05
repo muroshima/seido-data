@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iruma.saitama.jp/fukushi/shogaisha_fukushi/support_shogaisha/6904.html
 source: iruma-shogai-shien
 source_id: 6904-bceacb7c
-source_updated: null
+source_updated: '2024-10-16'
 license: 不明
 attribution: 入間市「入間市 障害者向けのサポート」を加工して作成
 content_sha256: 638e0a45dbdf281ea749b00c4d6d8c67369339dbc9248917f1eefa94fdfc9ca0

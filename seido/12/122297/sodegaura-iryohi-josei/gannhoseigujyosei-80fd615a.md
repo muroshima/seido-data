@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/soshiki/kenko/gannhoseigujyosei.html
 source: sodegaura-iryohi-josei
 source_id: gannhoseigujyosei-80fd615a
-source_updated: null
+source_updated: '2024-05-27'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 医療費助成」を加工して作成
 content_sha256: ac6c0856455d8240f3b528a1e1a5b3a156be4dc7ec1dc1ae3e36543df0fe538a

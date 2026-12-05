@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaizuka.lg.jp/kakuka/kenkohukushi/shogaifukushi/menu/teatejosei/kinkyutuuhousouti.html
 source: kaizuka-shogai-teate
 source_id: kinkyutuuhousouti-e99d88ac
-source_updated: null
+source_updated: '2022-03-16'
 license: 著作権法上認められる範囲で出典明示により転載・複製可
 attribution: 貝塚市「貝塚市 障害者の手当・助成」を加工して作成
 content_sha256: c3985f66c0d68ce93042d080b67af9ac1fcd6c84e12f9bd8bcd8286ce0a12482

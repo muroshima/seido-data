@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaizuka.lg.jp/kakuka/kenkohukushi/shogaifukushi/menu/teatejosei/judosyogaisyazaitakukaigosienkyuuhukin.html
 source: kaizuka-shogai-teate
 source_id: judosyogaisyazaitakukaigosienkyuuhukin-b67c14a3
-source_updated: null
+source_updated: '2022-03-16'
 license: 著作権法上認められる範囲で出典明示により転載・複製可
 attribution: 貝塚市「貝塚市 障害者の手当・助成」を加工して作成
 content_sha256: 8c99d6d593e19560f75c3f9f65464a9eb73a62dbb9c029a44410553d037888f4

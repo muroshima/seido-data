@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaizuka.lg.jp/kakuka/kenkohukushi/shogaifukushi/menu/teatejosei/hosougu.html
 source: kaizuka-shogai-teate
 source_id: hosougu-529b6dd3
-source_updated: null
+source_updated: '2022-03-16'
 license: 著作権法上認められる範囲で出典明示により転載・複製可
 attribution: 貝塚市「貝塚市 障害者の手当・助成」を加工して作成
 content_sha256: e759f47003c3402406dab587357da1356bb66a3a8df96b7b279e2b182f2b5634

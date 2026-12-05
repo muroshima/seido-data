@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaizuka.lg.jp/kakuka/kenkohukushi/shogaifukushi/menu/teatejosei/nitijyouseikatuyougu/syounimanseitokuteisippeijidouhenojosei.html
 source: kaizuka-shogai-teate
 source_id: syounimanseitokuteisippeijidouhenojosei-6337930f
-source_updated: null
+source_updated: '2022-04-05'
 license: 著作権法上認められる範囲で出典明示により転載・複製可
 attribution: 貝塚市「貝塚市 障害者の手当・助成」を加工して作成
 content_sha256: 4b9e67e2f8fbe760d5ad33167feafc50561b38657135aafc17e38ed6d5672c2f

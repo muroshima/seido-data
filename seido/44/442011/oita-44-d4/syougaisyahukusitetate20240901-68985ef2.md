@@ -6,7 +6,7 @@ support: null
 url: https://www.city.oita.oita.jp/o089/kenko/fukushi/syougaisyahukusitetate20240901.html
 source: oita-44-d4
 source_id: syougaisyahukusitetate20240901-68985ef2
-source_updated: null
+source_updated: '2026-08-24'
 license: 不明
 attribution: 大分市「大分市 手当・年金」を加工して作成
 content_sha256: d7c0015dc2cd73bf07e0a7179156f2fa71ae57a8120e5663787d26d1b989f4c0

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kurashi/kankyo-sumai/jutaku-tochi/saigaimimaikin.html
 source: ono-18-d5
 source_id: saigaimimaikin-87cbf7c7
-source_updated: null
+source_updated: '2026-09-07'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: 9611fa648b8276f541644e6cd84f70893c79b481612abcf6e5189413f7ffb16f

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/sangyo/hojokin2/seidoyushi.html
 source: ono-18-d5
 source_id: seidoyushi-b2433283
-source_updated: null
+source_updated: '2024-06-27'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: 6f55703cb626987a4bf16daad46f21d9aefcb3b91cd34e001bb6e46f41ef6efe

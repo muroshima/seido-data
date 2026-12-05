@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kenko/iryouhi-josei/sonota/BCkannenniryouhi.html
 source: ono-18-d5
 source_id: BCkannenniryouhi-a5fe8ffd
-source_updated: null
+source_updated: '2016-10-13'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: f2159d4f9a6123af142903f9afe2c6ef4f06bcef0bac4a97c4e3fb9b8ae8168a

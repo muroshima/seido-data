@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kosodate/shogaigakushu/seinenhojo.html
 source: ono-18-d5
 source_id: seinenhojo-74d3df0f
-source_updated: null
+source_updated: '2026-07-15'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: c9dd262363e52d6e5a39e0ee44ca54e11438ad39a99719eed5e9ce47957ab762

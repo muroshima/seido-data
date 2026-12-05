@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kenko/kyukyu-iryou/yobousesshu/koreisha-haienkyukin.html
 source: ono-18-d5
 source_id: koreisha-haienkyukin-56f7f8a7
-source_updated: null
+source_updated: '2026-11-01'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: b4490b6d19f20892645f274014c51c10f13a62a72f0e1c1f92d01b6bd024f753

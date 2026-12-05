@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kurashi/bousai-anzen/bouhan/bouhantou.html
 source: ono-18-d5
 source_id: bouhantou-c534dc81
-source_updated: null
+source_updated: '2025-04-15'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: 67eeb2d202cf72e49d4d515e001f2d755bbedb9adc72ae31c5d95be24e4e5262

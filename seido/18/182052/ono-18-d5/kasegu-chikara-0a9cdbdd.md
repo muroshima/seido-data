@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/sangyo/shokogyo/kasegu-chikara.html
 source: ono-18-d5
 source_id: kasegu-chikara-0a9cdbdd
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: 82b9ee5f3f155a4bc1e8b14c9571644614a0f9f348a62e747d71bceaaaac4f5d

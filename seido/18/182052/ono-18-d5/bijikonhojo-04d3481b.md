@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/sangyo/koyou-roudou/kigyo/bijikonhojo.html
 source: ono-18-d5
 source_id: bijikonhojo-04d3481b
-source_updated: null
+source_updated: '2025-03-27'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: aae4ee817705c3885df562ab459568abf80ce575e6dbe33ec37ed38e43f2664a

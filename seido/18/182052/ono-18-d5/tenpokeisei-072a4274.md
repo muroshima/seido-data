@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/sangyo/koyou-roudou/kigyo/tenpokeisei.html
 source: ono-18-d5
 source_id: tenpokeisei-072a4274
-source_updated: null
+source_updated: '2025-04-02'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: c2fd82beaea4f53fba99f089ad263abf6308dbbcd642c3e2c153e5bac5710f12

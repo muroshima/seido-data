@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kenko/kyukyu-iryou/yobousesshu/koreisha-influenza.html
 source: ono-18-d5
 source_id: koreisha-influenza-73a56a2c
-source_updated: null
+source_updated: '2026-08-24'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: 5dedd22c51feffa70d72bdf7f83234682f6d4164a747bb8703553b68fa0e4c3d

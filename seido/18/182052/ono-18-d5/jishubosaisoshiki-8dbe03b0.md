@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kurashi/bousai-anzen/bousai/joho/jishubosaisoshiki.html
 source: ono-18-d5
 source_id: jishubosaisoshiki-8dbe03b0
-source_updated: null
+source_updated: '2024-04-17'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: b064d3bad144d95fde51b07f544efab0a8cfa54c27855ed20d242b79ed73d1d7

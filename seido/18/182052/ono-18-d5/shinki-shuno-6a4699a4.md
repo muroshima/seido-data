@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/sangyo/noringyo/shinkishunou/shinki-shuno.html
 source: ono-18-d5
 source_id: shinki-shuno-6a4699a4
-source_updated: null
+source_updated: '2026-07-14'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: c5a29885d6b385b74d0aa0fe200635ef5ced855cffc2f6051d4b95b81785af24

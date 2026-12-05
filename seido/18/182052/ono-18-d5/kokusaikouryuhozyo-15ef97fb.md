@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/shisei/koryu/kokusai_koryu/kokusaikouryuhozyo.html
 source: ono-18-d5
 source_id: kokusaikouryuhozyo-15ef97fb
-source_updated: null
+source_updated: '2025-12-08'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: 0cb6175895a6ece4515ae9cd59e264470ba48b45899086400b0234f845489a91

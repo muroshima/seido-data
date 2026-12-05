@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kosodate/kosodate/r6handbook.html
 source: ono-18-d5
 source_id: r6handbook-5be75454
-source_updated: null
+source_updated: '2026-07-01'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: ea4afb7dad1e5be83b6cf136734608c0b3e794fac04d817e9fd45f5c4b8c2bc8

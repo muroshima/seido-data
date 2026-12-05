@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kurashi/kekkonshien/kekkonshinseikatsu.html
 source: ono-18-d5
 source_id: kekkonshinseikatsu-90c66998
-source_updated: null
+source_updated: '2026-08-25'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: dd9b341bba26457e24be298a815826795b51c3ef116e18e8cd705a12ab30f772

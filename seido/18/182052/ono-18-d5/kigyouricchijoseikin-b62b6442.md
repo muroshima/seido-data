@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/sangyo/kigyo-yuchi/kigyouricchijoseikin.html
 source: ono-18-d5
 source_id: kigyouricchijoseikin-b62b6442
-source_updated: null
+source_updated: '2024-10-22'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: b04a6f7768d6d7a41b676997182e3fb9aff26b9805f0d8f2e47b49b69747d097

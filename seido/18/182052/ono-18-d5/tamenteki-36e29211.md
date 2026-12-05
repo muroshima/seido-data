@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/sangyo/noringyo/chokusetsushiharai/tamenteki.html
 source: ono-18-d5
 source_id: tamenteki-36e29211
-source_updated: null
+source_updated: '2021-03-10'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: e7300943be462f77c06222779c0addae1c3b2fbc46a43bd05e62480820b90241

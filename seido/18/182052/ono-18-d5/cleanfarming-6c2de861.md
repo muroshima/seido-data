@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/sangyo/noringyo/josei/cleanfarming.html
 source: ono-18-d5
 source_id: cleanfarming-6c2de861
-source_updated: null
+source_updated: '2026-04-02'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: 7fdee46955c59d0388cd3e7e189376c68ca901104ce5c87557439327b905a014

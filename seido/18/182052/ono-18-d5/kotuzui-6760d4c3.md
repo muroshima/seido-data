@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kenko/kyukyu-iryou/yobousesshu/kotuzui.html
 source: ono-18-d5
 source_id: kotuzui-6760d4c3
-source_updated: null
+source_updated: '2026-05-22'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: a92fd9666ac157c36d7f39d39511daeb3612d92a47a545d67c5c220f7a138b59

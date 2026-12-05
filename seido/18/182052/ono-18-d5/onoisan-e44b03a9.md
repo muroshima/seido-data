@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kosodate/bunka-rekishi/onoisan/onoisan.html
 source: ono-18-d5
 source_id: onoisan-e44b03a9
-source_updated: null
+source_updated: '2021-08-20'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: bf92493956f6e8e0a48e4408be8530bb547cb8076e0bb6acdf117f8bdae74af0

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/sangyo/jigyosyamuke/jyosetsu.html
 source: ono-18-d5
 source_id: jyosetsu-50fac8dd
-source_updated: null
+source_updated: '2026-04-03'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: 31c4c9c3f5f7d3377caf420800cba209e1f737e9673f3158b7515f49692abd90

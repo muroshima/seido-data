@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/sangyo/noringyo/chokusetsushiharai/tyuusannkan.html
 source: ono-18-d5
 source_id: tyuusannkan-4de14b5c
-source_updated: null
+source_updated: '2024-08-31'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: ff8af3a23fc4bdc0fe4edf5c919159c2e714bff5b34332c19ce81fa3e738e023

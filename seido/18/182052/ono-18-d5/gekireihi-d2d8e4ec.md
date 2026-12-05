@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kosodate/bunka-shinko/gekireihi.html
 source: ono-18-d5
 source_id: gekireihi-d2d8e4ec
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: 6af9da17d8f31339436cdc1a7ee762c199dde9e3b0aba6d59b9f4844b97cb66f

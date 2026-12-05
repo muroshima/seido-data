@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kurashi/kankyo-sumai/animal/tiikineko.html
 source: ono-18-d5
 source_id: tiikineko-b4af522a
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: 1c7693be6b944f1190fc2602405209a0cb177a16b2cbd99a2d83d80dc7ff1747

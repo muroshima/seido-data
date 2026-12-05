@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kosodate/bunka-shinko/bunkajigyohojokin.html
 source: ono-18-d5
 source_id: bunkajigyohojokin-2057cb49
-source_updated: null
+source_updated: '2022-04-20'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: 2b4c5cf49535d2a2617188eb22fb7aff07c120bcdc6372ada142a673d8c678f5

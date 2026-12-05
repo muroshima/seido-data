@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kanko/jigyosha/hojokin/taizaigataryokou2024.html
 source: ono-18-d5
 source_id: taizaigataryokou2024-4603a318
-source_updated: null
+source_updated: '2026-03-30'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: b2dedd125214c5ad34e3fd2183a26281396dd77aebd8b4241810e84861882afd

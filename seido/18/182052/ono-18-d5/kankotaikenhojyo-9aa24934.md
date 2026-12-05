@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kanko/jigyosha/hojokin/kankotaikenhojyo.html
 source: ono-18-d5
 source_id: kankotaikenhojyo-9aa24934
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: 76b26e197412c369df53c6fcebdbcf437704e2e9437be65cfeb905a6bbfb78cc

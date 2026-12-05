@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/sangyo/noringyo/josei/tochiriyougata.html
 source: ono-18-d5
 source_id: tochiriyougata-3d3b2d7b
-source_updated: null
+source_updated: '2026-04-03'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: dae226ea07320114a6ef919ca3ce8ebedcb3becae04c50d2ded10d7cea541e5c

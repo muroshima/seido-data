@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kurashi/kankyo-sumai/zero_carbon/syouene.html
 source: ono-18-d5
 source_id: syouene-33acf1c5
-source_updated: null
+source_updated: '2026-04-30'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: 9e1938567108c9a861a3018688fb417c35450218a541b6c11e770fbe47330ac9

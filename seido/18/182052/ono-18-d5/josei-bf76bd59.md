@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/shisei/zaisei/sonota/josei.html
 source: ono-18-d5
 source_id: josei-bf76bd59
-source_updated: null
+source_updated: '2026-04-28'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: 60a4cc2e91a16339b2c993b6208aff1eb76382262f49c4f8c681515378cc4ee3

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kenko/korei/kaigohokenriyousha/kaizou.html
 source: ono-18-d5
 source_id: kaizou-9fad59b1
-source_updated: null
+source_updated: '2018-08-03'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: fd5aedb1722cbc3127efb8478ebf540b9e65613e98fc71121bc9fc8aed9f8f10

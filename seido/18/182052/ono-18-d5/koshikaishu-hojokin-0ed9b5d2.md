@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kurashi/kankyo-sumai/gomi-recycle/koshikaishu-hojokin.html
 source: ono-18-d5
 source_id: koshikaishu-hojokin-0ed9b5d2
-source_updated: null
+source_updated: '2025-03-26'
 license: 不明
 attribution: 大野市「大野市 手当・助成について」を加工して作成
 content_sha256: 3354bc5d7d77d7372313cd6c331d4332fb1833f73e9a3515beba6f130cb6b106

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ojiya.niigata.jp/soshiki/kenko/zjyosannsi-syuugyouhozyo.html
 source: ojiya-d6
 source_id: zjyosannsi-syuugyouhozyo-7f40ca0c
-source_updated: null
+source_updated: '2026-11-06'
 license: 不明
 attribution: 小千谷市「小千谷市 小千谷総合病院に新たに就業した助産師の方に、補助金を交付します」を加工して作成
 content_sha256: 79e011f183478bbc2d42a0dd99895e2adcf73f8c3bd8f716ce4f8dcb0a4f30c9

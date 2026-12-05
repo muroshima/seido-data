@@ -6,7 +6,7 @@ support: null
 url: https://www.city.unnan.shimane.jp/unnan/kurashi/sumai/juutaku/housing02.html
 source: unnan-d1
 source_id: housing02-feca57e2
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 雲南市「雲南市 定住支援（助成）」を加工して作成
 content_sha256: 03512f7a6f27dbdc313ebddd5986c9f4b4f77acac3c7ca179904121255badac8

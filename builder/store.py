@@ -121,6 +121,43 @@ def append_removed(root: Path, removed_on: str, source: str, rows: dict[str, str
             f.write(out.getvalue())
 
 
+OBSERVATIONS = Path("seido") / "observations.csv"
+OBSERVATION_COLUMNS = (
+    "source_id",
+    "last_attempted",
+    "last_result",
+    "last_error",
+    "last_observed",
+    "last_changed",
+)
+
+
+def write_observations(root: Path, day: str, results: dict[str, tuple[str, str, bool]]) -> None:
+    """取得元ごとの巡回の記録を seido/observations.csv に書く（#219）。
+
+    results は source_id → (結果 ok/failed, 失敗の種類, 書き換えたか)。この回に見に行かなかった
+    取得元（時間切れで次に回したものなど）の行は、前のまま残す。
+    """
+    path = root / OBSERVATIONS
+    rows: dict[str, dict[str, str]] = {}
+    if path.exists():
+        with path.open(encoding="utf-8", newline="") as f:
+            rows = {r["source_id"]: r for r in csv.DictReader(f)}
+    for sid, (result, error, changed) in results.items():
+        row = rows.setdefault(sid, {c: "" for c in OBSERVATION_COLUMNS} | {"source_id": sid})
+        row.update(last_attempted=day, last_result=result, last_error=error)
+        if result == "ok":
+            row["last_observed"] = day
+            if changed:
+                row["last_changed"] = day
+    out = io.StringIO()
+    writer = csv.DictWriter(out, OBSERVATION_COLUMNS, lineterminator="\n")
+    writer.writeheader()
+    writer.writerows(rows[sid] for sid in sorted(rows))
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(out.getvalue(), encoding="utf-8")
+
+
 def index_prefs(root: Path) -> list[str]:
     """制度ファイルのある都道府県のコード。"""
     return sorted({p.parent.parent.parent.name for p in (root / "seido").glob("*/*/*/*.md")})

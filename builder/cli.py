@@ -33,7 +33,15 @@ from . import map as map_
 from .model import SourceInfo
 from .sources import Fetched, loader_for, source_info, stopped_at, today
 from .sources.webindex import GONE, LG, PDF, SINGLE_PAGE
-from .store import Stats, append_removed, seido_dir, write_index, write_units
+from .store import (
+    OBSERVATIONS,
+    Stats,
+    append_removed,
+    seido_dir,
+    write_index,
+    write_observations,
+    write_units,
+)
 
 # 同時に取りに行く取得元の数。同じホストへの間隔は http が守るので、増やしても 1 つのサイトへの
 # 負荷は変わらない
@@ -373,6 +381,7 @@ def update(
 
     names = {e["id"].removeprefix("lg:"): e["name"] for e in entities if e["lg_code"]}
     failed = []
+    results: dict[str, tuple[str, str, bool]] = {}  # 巡回の記録（observations.csv）
     gpu_busy = False
     started = time.monotonic()
     budget = extract.EXTRACT_BUDGET
@@ -495,6 +504,7 @@ def update(
                     file=sys.stderr,
                 )
                 failed.append((sid, f"{type(e).__name__}: {e}"))
+                results[sid] = ("failed", type(e).__name__, False)
                 if do_commit:
                     # 途中まで書き換えたもの（戻ったページの gone.json の削除など）を戻す。残すと
                     # 次の取得元のコミットに混ざるか、汚れた作業ツリーで同期が止まる
@@ -502,8 +512,10 @@ def update(
                 continue
             summary = describe(seido_stats if not seido_stats.empty else raw_stats)
             print(f"{sid}: 自治体 {len(fetched.units)} / {summary or '変化なし'}")
+            changed = restored or not (raw_stats.empty and seido_stats.empty)
+            results[sid] = ("ok", "", changed)
             # コミットの失敗は取得元によらない（ディスクや git の不調）ので、ここで止める
-            if do_commit and (restored or not (raw_stats.empty and seido_stats.empty)):
+            if do_commit and changed:
                 commit(root, info, fetched, summary or "制度ページが戻った")
         if skipped:
             # 取りかけの取得元は http が次のリクエストで止める。まだ始まっていないものは取り消す
@@ -517,6 +529,10 @@ def update(
         # プロセスがキューに残った取得元を全部取り終えるまで終わらない
         http.STOP.set()
         pool.shutdown(cancel_futures=True)
+    if results:
+        write_observations(root, today().isoformat(), results)
+        if do_commit:
+            commit_observations(root, today())
     if FAILED_FILE and failed:
         with open(FAILED_FILE, "w", encoding="utf-8") as f:
             for sid, reason in failed:
@@ -620,6 +636,28 @@ def git(root: Path, *args: str) -> str:
     return subprocess.run(
         ["git", *args], cwd=root, check=True, capture_output=True, text=True
     ).stdout
+
+
+def commit_observations(root: Path, day: date) -> None:
+    """巡回の記録（seido/observations.csv）を 1 コミットにする。変わっていなければ何もしない。"""
+    path = OBSERVATIONS.as_posix()
+    if not changes(root, path):
+        return
+    observed = day.isoformat()
+    message = "\n".join(
+        [
+            f"巡回の記録（{observed} 観測）",
+            "",
+            f"Observed: {observed}",
+            f"Builder-Version: {BUILDER_VERSION}",
+        ]
+    )
+    when = f"{observed}T00:00:00+09:00"
+    env = {**os.environ, "GIT_AUTHOR_DATE": when, "GIT_COMMITTER_DATE": when}
+    subprocess.run(["git", "add", "--", path], cwd=root, check=True)
+    subprocess.run(
+        ["git", "commit", "--quiet", "-m", message, "--", path], cwd=root, env=env, check=True
+    )
 
 
 def commit(root: Path, info: SourceInfo, fetched: Fetched, summary: str) -> None:

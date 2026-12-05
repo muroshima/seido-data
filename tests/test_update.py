@@ -56,7 +56,7 @@ def test_one_failure_does_not_stop_others(repo):
     ids = ["tokyo-ods-support-132136", "tokyo-ods-support-131148", "tokyo-ods-support-132101"]
     assert cli.main(["--root", str(root), "update", *ids, "--commit"]) == 2
     log = subprocess.run(
-        ["git", "log", "-1", "--format=%ad%n%B", "--date=iso"],
+        ["git", "log", "-1", "--format=%ad%n%B", "--date=iso", "--", "raw"],
         cwd=root,
         capture_output=True,
         text=True,
@@ -105,7 +105,7 @@ def test_stopped_source_commits_at_stopped_date(repo, monkeypatch):
     )
     assert cli.main(["--root", str(root), "update", "tokyo-ods-support-131148", "--commit"]) == 0
     log = subprocess.run(
-        ["git", "log", "-1", "--format=%ad", "--date=short"],
+        ["git", "log", "-1", "--format=%ad", "--date=short", "--", "raw"],
         cwd=root,
         capture_output=True,
         text=True,
@@ -196,7 +196,7 @@ def test_ollama_failure_is_not_treated_as_busy_gpu(repo, monkeypatch):
         lambda row: SimpleNamespace(fetch=lambda _: Fetched(date(2026, 1, 1), {"131016": [r]})),
     )
     assert cli.main(["--root", str(root), "update", "chiyoda-teate-josei", "--extract"]) == 2
-    assert not (root / "seido").exists()
+    assert not list((root / "seido").glob("*/*/*/*.md"))
 
 
 def test_index_is_committed_with_the_source(repo):
@@ -204,7 +204,13 @@ def test_index_is_committed_with_the_source(repo):
     root, run = repo
     assert cli.main(["--root", str(root), "update", "tokyo-ods-support-132101", "--commit"]) == 0
     files = subprocess.run(
-        ["git", "show", "--name-only", "--format=", "HEAD"],
+        [
+            "git",
+            "show",
+            "--name-only",
+            "--format=",
+            "HEAD~1",
+        ],  # HEAD は巡回の記録（observations.csv）
         cwd=root,
         capture_output=True,
         text=True,
@@ -250,7 +256,8 @@ def test_removed_files_are_logged_with_reason(repo, monkeypatch):
         "removed_on,path,lg_code,lg_name,title,source,reason",
         f"2026-01-02,seido/13/132101/{sid}/b.md,132101,小金井市,b,{sid},listing",
     ]
-    files = run("show", "--name-only", "--format=", "HEAD").stdout.decode().split()
+    last = run("log", "-1", "--format=%H", "--", "raw").stdout.decode().strip()
+    files = run("show", "--name-only", "--format=", last).stdout.decode().split()
     assert "seido/13/removed.csv" in files
     assert not run("status", "--porcelain").stdout
 
@@ -418,10 +425,10 @@ def test_gone_counts_days_seen_not_calendar_days(repo, monkeypatch):
     assert cli.main(args) == 0
     assert not md.exists()
     # 削除したあとは、印に日を書き足さず、コミットも作らない
-    head = run("rev-parse", "HEAD").stdout
+    head = run("log", "-1", "--format=%H", "--", "raw", "seido/1*").stdout
     monkeypatch.setattr(cli, "today", lambda: date(2026, 1, 7))
     assert cli.main(args) == 0
-    assert run("rev-parse", "HEAD").stdout == head
+    assert run("log", "-1", "--format=%H", "--", "raw", "seido/1*").stdout == head
 
 
 def test_gone_count_restarts_when_url_is_fixed(repo, monkeypatch):
@@ -511,12 +518,12 @@ def test_failed_source_leaves_no_changes(repo, monkeypatch):
     assert cli.main(args) == 0
     fetch.fetch = gone
     assert cli.main(args) == 2  # 見つからなかった印をコミットする
-    head = run("rev-parse", "HEAD").stdout
+    head = run("log", "-1", "--format=%H", "--", "raw", "seido/1*").stdout
     fetch.fetch = lambda row: outside  # ページは戻ったが、取り込みは失敗する
     assert cli.main(args) == 2
     assert (root / "raw" / sid / "gone.json").exists()
     assert not run("status", "--porcelain").stdout
-    assert run("rev-parse", "HEAD").stdout == head
+    assert run("log", "-1", "--format=%H", "--", "raw", "seido/1*").stdout == head
 
 
 def test_error_outside_a_source_stops_remaining_fetches(repo, monkeypatch):
@@ -621,5 +628,23 @@ def test_failure_after_writing_is_a_source_failure(repo, monkeypatch):
     assert cli.main(["--root", str(root), "update", *ids, "--commit"]) == 2
     assert not run("status", "--porcelain").stdout
     assert len(calls) == 2
-    committed = run("log", "--format=%s").stdout.decode()
+    committed = run("log", "--format=%s", "--", "raw").stdout.decode()
     assert committed.count("観測") == 1
+
+
+def test_observations_record_each_source(repo, monkeypatch):
+    """取得元ごとに、見に行った日・結果・取り込めた日・変化した日を残す。見に行かなかった行は前のまま。"""
+    root, run = repo
+    ids = ["tokyo-ods-support-132101", "tokyo-ods-support-132136"]
+    monkeypatch.setattr(cli, "today", lambda: date(2026, 1, 1))
+    assert cli.main(["--root", str(root), "update", *ids, "--commit"]) == 2
+    monkeypatch.setattr(cli, "today", lambda: date(2026, 1, 2))
+    assert cli.main(["--root", str(root), "update", ids[0], "--commit"]) == 0  # 変化なし
+    rows = (root / "seido/observations.csv").read_text(encoding="utf-8").splitlines()
+    assert rows == [
+        "source_id,last_attempted,last_result,last_error,last_observed,last_changed",
+        "tokyo-ods-support-132101,2026-01-02,ok,,2026-01-02,2026-01-01",
+        "tokyo-ods-support-132136,2026-01-01,failed,OSError,,",
+    ]
+    assert run("log", "-1", "--format=%s").stdout.decode().startswith("巡回の記録（2026-01-02")
+    assert not run("status", "--porcelain").stdout

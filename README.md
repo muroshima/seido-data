@@ -75,6 +75,7 @@ git show "$(git rev-list -1 --before=2026-11-19T00:00:00+09:00 main)":seido/13/1
 ```
 seido/<都道府県コード2桁>/index.csv                      その都道府県の制度の一覧
 seido/<都道府県コード2桁>/removed.csv                    削除した制度と理由
+seido/observations.csv                                 取得元ごとの最後に見に行った日と結果
 seido/<都道府県コード2桁>/<団体コード6桁>/<source_id>/<ID>.md   制度 1 件
 raw/<source_id>/<団体コード6桁>/<ID>.json                     取得元のレコード
 registry/                                              団体と取得元の対応表

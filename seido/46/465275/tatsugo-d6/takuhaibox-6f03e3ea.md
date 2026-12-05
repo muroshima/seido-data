@@ -6,7 +6,7 @@ support: null
 url: https://www.town.tatsugo.lg.jp/seikatsu/takuhaibox.html
 source: tatsugo-d6
 source_id: takuhaibox-6f03e3ea
-source_updated: null
+source_updated: '2024-08-19'
 license: 不明
 attribution: 龍郷町「龍郷町 宅配ボックス設置補助」を加工して作成
 content_sha256: ba073af89a726f1088ca0448b6047df40209893faaa934d80d5f2538a3b71112

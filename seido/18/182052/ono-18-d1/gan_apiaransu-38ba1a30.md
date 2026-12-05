@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kenko/kenko/gan_apiaransu.html
 source: ono-18-d1
 source_id: gan_apiaransu-38ba1a30
-source_updated: null
+source_updated: '2026-08-05'
 license: 不明
 attribution: 大野市「大野市 医療費の助成・補助」を加工して作成
 content_sha256: de52c8325fde06154e90c33199632d59e232d41c8933f3a669f6440d8ae3ddc3

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kenko/shogai/iryojosei/juudoiryouhijosei.html
 source: ono-18-d1
 source_id: juudoiryouhijosei-0c236369
-source_updated: null
+source_updated: '2023-10-11'
 license: 不明
 attribution: 大野市「大野市 医療費の助成・補助」を加工して作成
 content_sha256: ee31566cb48aef94820193fe7d23d842c999fda97d859795d76ba246a1d437b2

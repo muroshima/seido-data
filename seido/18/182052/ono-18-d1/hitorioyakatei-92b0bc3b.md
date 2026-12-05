@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ono.fukui.jp/kosodate/kosodate/josei/hitorioyakatei.html
 source: ono-18-d1
 source_id: hitorioyakatei-92b0bc3b
-source_updated: null
+source_updated: '2026-06-29'
 license: 不明
 attribution: 大野市「大野市 医療費の助成・補助」を加工して作成
 content_sha256: 0fcccbb7d9b11565ba252b98c01535dec61103db0f298a5eee3f3c7fe73d8f36

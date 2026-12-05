@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/akiya/furatto.html
 source: fukui-sakai-d4
 source_id: furatto-69bc0c47
-source_updated: null
+source_updated: '2026-06-30'
 license: 不明
 attribution: 坂井市「坂井市 補助・助成」を加工して作成
 content_sha256: 2197351807624d9f80d40d582e471fc9249c053350c6994635d94ad27dfe4961

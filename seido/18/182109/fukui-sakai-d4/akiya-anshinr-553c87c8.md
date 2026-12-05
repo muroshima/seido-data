@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/hojo/akiya-anshinr.html
 source: fukui-sakai-d4
 source_id: akiya-anshinr-553c87c8
-source_updated: null
+source_updated: '2026-04-17'
 license: 不明
 attribution: 坂井市「坂井市 補助・助成」を加工して作成
 content_sha256: 6750e0fcb92e02c25030fbf1f99ac291d20f3cc96d5e5daeb27734be06c9e8c5

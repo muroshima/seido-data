@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/hojo/akiya-reform.html
 source: fukui-sakai-d4
 source_id: akiya-reform-80c2765f
-source_updated: null
+source_updated: '2026-06-15'
 license: 不明
 attribution: 坂井市「坂井市 補助・助成」を加工して作成
 content_sha256: c4b7cf2776c61e19aa08ec56490291bca509a926e55dc0fa031d21c6492369eb

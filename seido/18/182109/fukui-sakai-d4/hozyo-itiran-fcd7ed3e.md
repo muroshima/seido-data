@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/hojo/hozyo-itiran.html
 source: fukui-sakai-d4
 source_id: hozyo-itiran-fcd7ed3e
-source_updated: null
+source_updated: '2026-11-20'
 license: 不明
 attribution: 坂井市「坂井市 補助・助成」を加工して作成
 content_sha256: b5d5b0b5bc3be0f0771a21fd7bfe9cde76817c8a7977fa72901f7d00703c514d

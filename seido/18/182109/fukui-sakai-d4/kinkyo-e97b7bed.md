@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/hojo/kinkyo.html
 source: fukui-sakai-d4
 source_id: kinkyo-e97b7bed
-source_updated: null
+source_updated: '2026-04-17'
 license: 不明
 attribution: 坂井市「坂井市 補助・助成」を加工して作成
 content_sha256: bc229546f1937df7bbba64ef988fba7dfd20d06916f058e090e9ca5dcb916cd2

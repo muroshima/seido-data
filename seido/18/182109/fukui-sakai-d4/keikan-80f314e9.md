@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/toshi-keikaku/kurashi/sumai/sumai/hojo/keikan.html
 source: fukui-sakai-d4
 source_id: keikan-80f314e9
-source_updated: null
+source_updated: '2025-04-11'
 license: 不明
 attribution: 坂井市「坂井市 補助・助成」を加工して作成
 content_sha256: ae00ac542481442c37cf7f0382415203a2594eed28a1911be29edb2f8a9c20c2

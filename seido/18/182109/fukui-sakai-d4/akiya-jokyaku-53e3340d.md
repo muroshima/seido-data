@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/hojo/akiya-jokyaku.html
 source: fukui-sakai-d4
 source_id: akiya-jokyaku-53e3340d
-source_updated: null
+source_updated: '2026-11-20'
 license: 不明
 attribution: 坂井市「坂井市 補助・助成」を加工して作成
 content_sha256: 48df41e408d6830e54cc02a2eedec951353a08e4c833463089602ba791e6648b

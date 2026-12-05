@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/hojo/teiju-akiya.html
 source: fukui-sakai-d4
 source_id: teiju-akiya-48be7ac1
-source_updated: null
+source_updated: '2026-04-17'
 license: 不明
 attribution: 坂井市「坂井市 補助・助成」を加工して作成
 content_sha256: 562c0c2da0afaaa4c161de6db4571b3e34d148c286dd166d4d3dd49261f8442a

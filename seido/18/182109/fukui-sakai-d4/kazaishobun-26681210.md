@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/akiya/kazaishobun.html
 source: fukui-sakai-d4
 source_id: kazaishobun-26681210
-source_updated: null
+source_updated: '2026-11-20'
 license: 不明
 attribution: 坂井市「坂井市 補助・助成」を加工して作成
 content_sha256: d8963dc5d328918a8f099cc109c32a7d8d7fdddce5dbbf2c45f6485d127073d2

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/toshi-keikaku/kurashi/sumai/sumai/hojo/taishin-kaisyu.html
 source: fukui-sakai-d4
 source_id: taishin-kaisyu-0ea4a2a3
-source_updated: null
+source_updated: '2026-04-08'
 license: 不明
 attribution: 坂井市「坂井市 補助・助成」を加工して作成
 content_sha256: ecbb9693e2f264361e5f17ecd16c4f842ec0c9dcb9f9a8460adaa843d1abd3ed

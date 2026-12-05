@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/hojo/akiya-kanri.html
 source: fukui-sakai-d4
 source_id: akiya-kanri-453836d7
-source_updated: null
+source_updated: '2026-11-20'
 license: 不明
 attribution: 坂井市「坂井市 補助・助成」を加工して作成
 content_sha256: 7b6457bcb6cb3bf85dad3753d133a1fb2651ead75cc10608763d44a578a44cf1

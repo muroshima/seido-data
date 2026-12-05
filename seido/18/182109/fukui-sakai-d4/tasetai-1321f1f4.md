@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/hojo/tasetai.html
 source: fukui-sakai-d4
 source_id: tasetai-1321f1f4
-source_updated: null
+source_updated: '2026-04-17'
 license: 不明
 attribution: 坂井市「坂井市 補助・助成」を加工して作成
 content_sha256: 61711a64e80a57c19b99ef18f60f48bd50b16af1fddce8a83ab5ee908777d382

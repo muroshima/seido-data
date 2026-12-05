@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/hojo/akiya-sindan.html
 source: fukui-sakai-d4
 source_id: akiya-sindan-856c6a12
-source_updated: null
+source_updated: '2026-11-20'
 license: 不明
 attribution: 坂井市「坂井市 補助・助成」を加工して作成
 content_sha256: 2e6eec4ce46112bd68aff9005779de08f55b12d956bf42fb46f1353a036421a9

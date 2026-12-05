@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/toshi-keikaku/kurashi/kankyo/hojo/asbestos.html
 source: fukui-sakai-d4
 source_id: asbestos-e8294558
-source_updated: null
+source_updated: '2026-03-26'
 license: 不明
 attribution: 坂井市「坂井市 補助・助成」を加工して作成
 content_sha256: 93af6ff79c3eaf77e9fd28225422861e8361a4606d3653983e3aa25dad43b717

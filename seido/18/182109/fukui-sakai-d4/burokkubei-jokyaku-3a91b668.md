@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/toshi-keikaku/kurashi/sumai/sumai/hojo/burokkubei-jokyaku.html
 source: fukui-sakai-d4
 source_id: burokkubei-jokyaku-3a91b668
-source_updated: null
+source_updated: '2026-05-21'
 license: 不明
 attribution: 坂井市「坂井市 補助・助成」を加工して作成
 content_sha256: 88b3e0c208a3eca4836fa4cbea2102aec48340e7056555aa8ff194f0388dbfeb

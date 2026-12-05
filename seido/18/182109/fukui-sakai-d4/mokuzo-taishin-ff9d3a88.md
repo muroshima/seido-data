@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/toshi-keikaku/kurashi/sumai/sumai/hojo/mokuzo-taishin.html
 source: fukui-sakai-d4
 source_id: mokuzo-taishin-ff9d3a88
-source_updated: null
+source_updated: '2026-04-08'
 license: 不明
 attribution: 坂井市「坂井市 補助・助成」を加工して作成
 content_sha256: b8e50d4c4640af1ffccce5e3c9067f3d9364bf239eb37c90c581d1811e0f4d24

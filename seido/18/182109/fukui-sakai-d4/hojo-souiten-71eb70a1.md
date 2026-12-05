@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/iju/kurashi/sumai/sumai/hojo/hojo-souiten.html
 source: fukui-sakai-d4
 source_id: hojo-souiten-71eb70a1
-source_updated: null
+source_updated: '2026-03-22'
 license: 不明
 attribution: 坂井市「坂井市 補助・助成」を加工して作成
 content_sha256: 760fe696a21acdb44cc9f22c4a90609a93e0da35c3907c289de559dfde6e20b4

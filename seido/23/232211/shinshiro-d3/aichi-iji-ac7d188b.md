@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/kosodate/teate/aichi-iji.html
 source: shinshiro-d3
 source_id: aichi-iji-ac7d188b
-source_updated: null
+source_updated: '2025-09-16'
 license: 不明
 attribution: 新城市「新城市 子育て手当・助成」を加工して作成
 content_sha256: ceb7d382dd6d56e997a4d49384e0364cb6c776f7a59abf3e89aa8c64251fd7b1

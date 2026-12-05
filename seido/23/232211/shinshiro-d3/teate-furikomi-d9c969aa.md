@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/kosodate/teate/teate-furikomi.html
 source: shinshiro-d3
 source_id: teate-furikomi-d9c969aa
-source_updated: null
+source_updated: '2024-10-18'
 license: 不明
 attribution: 新城市「新城市 子育て手当・助成」を加工して作成
 content_sha256: 1310d71054e38798e636ec1f00794ab78d64c526374a720bb5a057a7ec65270f

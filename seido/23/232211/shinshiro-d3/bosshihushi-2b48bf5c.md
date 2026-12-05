@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/kosodate/teate/bosshihushi.html
 source: shinshiro-d3
 source_id: bosshihushi-2b48bf5c
-source_updated: null
+source_updated: '2026-08-20'
 license: 不明
 attribution: 新城市「新城市 子育て手当・助成」を加工して作成
 content_sha256: 38d1190b60a5a3e83bb6774892aa318968fbe5b6c1fdbb5e21b38ccc81afc632

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/kosodate/teate/jidoteate_r6.html
 source: shinshiro-d3
 source_id: jidoteate_r6-5e5f6a0c
-source_updated: null
+source_updated: '2025-08-13'
 license: 不明
 attribution: 新城市「新城市 子育て手当・助成」を加工して作成
 content_sha256: 561b29c467792f2ea42ee92ce974c598b450a7ddbdb0606ac442d99fc8c469cd

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/kosodate/teate/nenkin.html
 source: shinshiro-d3
 source_id: nenkin-2aaeaf0c
-source_updated: null
+source_updated: '2020-11-26'
 license: 不明
 attribution: 新城市「新城市 子育て手当・助成」を加工して作成
 content_sha256: 1d5f6752b044d924bcac26f381df35de5001fd42bc2f58a6748feececa155538

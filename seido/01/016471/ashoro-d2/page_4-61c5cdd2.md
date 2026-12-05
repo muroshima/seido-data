@@ -6,7 +6,7 @@ support: null
 url: https://www.town.ashoro.hokkaido.jp/kurashi/about-town/hojyokin/page_4.html
 source: ashoro-d2
 source_id: page_4-61c5cdd2
-source_updated: null
+source_updated: '2026-04-14'
 license: 不明
 attribution: 足寄町「足寄町 補助金」を加工して作成
 content_sha256: b1aafb490a197e81c08e5b4c6abb3b31359ed7f5b6413786c2916acbf1b23865

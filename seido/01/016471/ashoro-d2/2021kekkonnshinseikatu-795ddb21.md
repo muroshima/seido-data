@@ -6,7 +6,7 @@ support: null
 url: https://www.town.ashoro.hokkaido.jp/kurashi/about-town/hojyokin/2021kekkonnshinseikatu.html
 source: ashoro-d2
 source_id: 2021kekkonnshinseikatu-795ddb21
-source_updated: null
+source_updated: '2025-05-15'
 license: 不明
 attribution: 足寄町「足寄町 補助金」を加工して作成
 content_sha256: bf635b1d940db166c2ac47ef0a08c30d2c7c5879e8bf6aabc3d04f629b6255b4

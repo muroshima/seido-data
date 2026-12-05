@@ -6,7 +6,7 @@ support: null
 url: https://www.town.ashoro.hokkaido.jp/kurashi/about-town/hojyokin/hojo_jtenpo.html
 source: ashoro-d2
 source_id: hojo_jtenpo-30d14032
-source_updated: null
+source_updated: '2026-06-15'
 license: 不明
 attribution: 足寄町「足寄町 補助金」を加工して作成
 content_sha256: 68b0e856e7fa445618ab1abe3881708e874903795785d89396c754c45b4689c3

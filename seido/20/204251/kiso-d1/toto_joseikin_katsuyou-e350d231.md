@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.kiso.nagano.jp/gyoseijoho/shisaku_keikaku/toto_joseikin_katsuyou.html
 source: kiso-d1
 source_id: toto_joseikin_katsuyou-e350d231
-source_updated: null
+source_updated: '2026-08-31'
 license: 不明
 attribution: 木祖村「木祖村 スポーツ振興くじ助成金の活用」を加工して作成
 content_sha256: 654d5d4cdefd3ac579a351c98c59d73b7b0a641ba955179ac92da0dae5ac5654

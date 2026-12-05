@@ -6,7 +6,7 @@ support: null
 url: https://official.shinkamigoto.net/goto_kurashi_full.php?eid=07995&wcid=i00002x4
 source: official-d8
 source_id: goto_kurashi_full-83694f69
-source_updated: null
+source_updated: '2014-01-01'
 license: 不明
 attribution: 新上五島町「新上五島町 町税の減免について」を加工して作成
 content_sha256: e7fb55f6ab719feb63f99fab0edb88c1931d4c8734e55c9bbc47d58f05ed5fce

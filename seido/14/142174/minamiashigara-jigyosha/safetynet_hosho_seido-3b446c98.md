@@ -10,7 +10,7 @@ source_updated: null
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 商工業・企業情報」を加工して作成
 content_sha256: 773f1e060fd2d3d2728eb66f1f276ceef20708314f61abb67bbebbe4c51cdd0a
-facts_sha256: c683650f32b3320239f95ccda3978b2ae3311de51d3a076692fae857bb7d7a12
+facts_sha256: 773f1e060fd2d3d2728eb66f1f276ceef20708314f61abb67bbebbe4c51cdd0a
 ---
 
 # セーフティネット保証制度とは
@@ -19,11 +19,11 @@ facts_sha256: c683650f32b3320239f95ccda3978b2ae3311de51d3a076692fae857bb7d7a12
 
 ## 対象者
 
-経営に支障をきたす中小企業
+経営の安定に支障をきたす中小企業者
 
 ## 支援内容
 
-融資の保証
+融資を受けるための保証制度
 
 ## 利用方法
 

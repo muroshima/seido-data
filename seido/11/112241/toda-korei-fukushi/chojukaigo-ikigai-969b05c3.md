@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/soshiki/234/chojukaigo-ikigai.html
 source: toda-korei-fukushi
 source_id: chojukaigo-ikigai-969b05c3
-source_updated: null
+source_updated: '2024-11-14'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 高齢者福祉サービス」を加工して作成
 content_sha256: 9ec778abf2b17810c6953e4a35d303a83dc7a27aad238ca0f19c9014b4371ec2

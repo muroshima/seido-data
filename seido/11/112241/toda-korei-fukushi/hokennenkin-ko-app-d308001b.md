@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/soshiki/235/hokennenkin-ko-app.html
 source: toda-korei-fukushi
 source_id: hokennenkin-ko-app-d308001b
-source_updated: null
+source_updated: '2025-12-05'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 高齢者福祉サービス」を加工して作成
 content_sha256: 336e239726f0cd81882fc0e4a1ffa9041b100054a0029f5dab29e34fc1d6d9b9

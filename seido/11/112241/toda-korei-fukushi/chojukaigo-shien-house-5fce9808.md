@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/soshiki/234/chojukaigo-shien-house.html
 source: toda-korei-fukushi
 source_id: chojukaigo-shien-house-5fce9808
-source_updated: null
+source_updated: '2021-06-14'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 高齢者福祉サービス」を加工して作成
 content_sha256: e7700518c05e72fe84afe8d95d4d56446460dd5041162c26c82813970a57a41c

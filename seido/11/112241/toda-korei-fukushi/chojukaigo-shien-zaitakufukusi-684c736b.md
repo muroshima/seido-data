@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/soshiki/234/chojukaigo-shien-zaitakufukusi.html
 source: toda-korei-fukushi
 source_id: chojukaigo-shien-zaitakufukusi-684c736b
-source_updated: null
+source_updated: '2026-11-02'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 高齢者福祉サービス」を加工して作成
 content_sha256: 6cd6c64d28726d1396d5796b7602ee3ff7396b9f761f91be68a8d37705ac311a

@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.mihara.kochi.jp/life/detail.php?hdnKey=324
 source: mihara-39-d1
 source_id: detail-2c0f14d3
-source_updated: null
+source_updated: '2025-08-06'
 license: 不明
 attribution: 三原村「三原村 乳幼児・児童医療費助成」を加工して作成
 content_sha256: b17547f21ec08340d5f6d148d3d6976cbf54c65d09a926c609d5c5beff65bedf

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/koureisha/zaitakufukushi/koshigaya_contents_ribiyou.html
 source: koshigaya-korei-zaitaku
 source_id: koshigaya_contents_ribiyou-174d9046
-source_updated: null
+source_updated: '2026-04-01'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 在宅福祉サービス（高齢者）」を加工して作成
 content_sha256: f321a7e085851ba7781699d457d8b5976e2bba3975cde3ed9eb8dde37f2597b8

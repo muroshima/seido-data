@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/koureisha/zaitakufukushi/kaigoma-ku.html
 source: koshigaya-korei-zaitaku
 source_id: kaigoma-ku-63fa0a6e
-source_updated: null
+source_updated: '2024-06-28'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 在宅福祉サービス（高齢者）」を加工して作成
 content_sha256: f3a68a7d59c4439eaf1d4c9ed556ca5e883959c0c1a275c9e28eb88de293d39e

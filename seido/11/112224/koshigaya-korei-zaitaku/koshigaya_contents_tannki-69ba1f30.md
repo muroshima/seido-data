@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/koureisha/zaitakufukushi/koshigaya_contents_tannki.html
 source: koshigaya-korei-zaitaku
 source_id: koshigaya_contents_tannki-69ba1f30
-source_updated: null
+source_updated: '2018-01-17'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 在宅福祉サービス（高齢者）」を加工して作成
 content_sha256: cd678c5e3de1a6bdfa59bbdf97f51cbec41b1be7728738d64c598dd07e4d1f74

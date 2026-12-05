@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaminoyama.yamagata.jp/soshiki/6/shoene-uketsukejoukyo.html
 source: kaminoyama-d2
 source_id: shoene-uketsukejoukyo-1bf65533
-source_updated: null
+source_updated: '2026-12-04'
 license: 不明
 attribution: 上山市「上山市 補助・支援」を加工して作成
 content_sha256: a92f75b19d5ad482acc80a4db9535f9212b3a6fdffd0fcbd16dd634b7bda1a63

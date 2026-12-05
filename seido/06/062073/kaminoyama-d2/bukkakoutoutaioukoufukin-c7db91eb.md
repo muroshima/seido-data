@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaminoyama.yamagata.jp/soshiki/3/bukkakoutoutaioukoufukin.html
 source: kaminoyama-d2
 source_id: bukkakoutoutaioukoufukin-c7db91eb
-source_updated: null
+source_updated: '2026-09-16'
 license: 不明
 attribution: 上山市「上山市 補助・支援」を加工して作成
 content_sha256: 55012c9dcc4a1773eb36237878181e175a0f50014f9db8dbee3c00d11d7a8305

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaminoyama.yamagata.jp/soshiki/64/tihousyuusyokugakuseisiennkinn.html
 source: kaminoyama-d2
 source_id: tihousyuusyokugakuseisiennkinn-40888a09
-source_updated: null
+source_updated: '2026-07-15'
 license: 不明
 attribution: 上山市「上山市 補助・支援」を加工して作成
 content_sha256: c127381c7fc68810c658bd1aa8f9fa5ffee40084a4a65e065e652174baf6a35a

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaminoyama.yamagata.jp/soshiki/6/shoene.html
 source: kaminoyama-d2
 source_id: shoene-c7bec40c
-source_updated: null
+source_updated: '2026-11-27'
 license: 不明
 attribution: 上山市「上山市 補助・支援」を加工して作成
 content_sha256: c051418b37198686df267219e136d311edd62febb32562ea5bde4a344f360baa

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaminoyama.yamagata.jp/soshiki/6/takuhaijoukyou.html
 source: kaminoyama-d2
 source_id: takuhaijoukyou-8a20967b
-source_updated: null
+source_updated: '2026-11-13'
 license: 不明
 attribution: 上山市「上山市 補助・支援」を加工して作成
 content_sha256: 4a596d4753588f60d1cc251abd47e59dd9cd04b3c071a64c69a92d7b98ca5131

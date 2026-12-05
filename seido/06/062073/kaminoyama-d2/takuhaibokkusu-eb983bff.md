@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaminoyama.yamagata.jp/soshiki/6/takuhaibokkusu.html
 source: kaminoyama-d2
 source_id: takuhaibokkusu-eb983bff
-source_updated: null
+source_updated: '2026-05-08'
 license: 不明
 attribution: 上山市「上山市 補助・支援」を加工して作成
 content_sha256: 0f18d679b79e55dce0eea97521f57db62bb0907b80122d7c3eb3c414c9adde76

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaminoyama.yamagata.jp/soshiki/12/keikansien.html
 source: kaminoyama-d2
 source_id: keikansien-c7345b36
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 上山市「上山市 補助・支援」を加工して作成
 content_sha256: 8db0bbdbb3370ecb2d9304476fe3391e33e4c766667b9a873b25accc374a5370

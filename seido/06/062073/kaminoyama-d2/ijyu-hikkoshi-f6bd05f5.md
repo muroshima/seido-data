@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaminoyama.yamagata.jp/soshiki/12/ijyu-hikkoshi.html
 source: kaminoyama-d2
 source_id: ijyu-hikkoshi-f6bd05f5
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 上山市「上山市 補助・支援」を加工して作成
 content_sha256: 9e8275967144f89a50b08dcd51530c11f7e60212420ade8a592f90967b604a9c

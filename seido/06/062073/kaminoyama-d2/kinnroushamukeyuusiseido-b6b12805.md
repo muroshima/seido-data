@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaminoyama.yamagata.jp/soshiki/9/kinnroushamukeyuusiseido.html
 source: kaminoyama-d2
 source_id: kinnroushamukeyuusiseido-b6b12805
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 上山市「上山市 補助・支援」を加工して作成
 content_sha256: cbbcb67e0334c71b4789b8c142ff5bbee101d135eb841dce9300a7e581b98f36

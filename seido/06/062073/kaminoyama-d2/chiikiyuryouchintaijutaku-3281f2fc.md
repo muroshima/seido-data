@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaminoyama.yamagata.jp/soshiki/12/chiikiyuryouchintaijutaku.html
 source: kaminoyama-d2
 source_id: chiikiyuryouchintaijutaku-3281f2fc
-source_updated: null
+source_updated: '2026-04-21'
 license: 不明
 attribution: 上山市「上山市 補助・支援」を加工して作成
 content_sha256: 39d42a8c8da6b511000584d5de4c15c7c64cf7bb55799ca71516552d120b9baa

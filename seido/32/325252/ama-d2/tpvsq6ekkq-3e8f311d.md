@@ -6,7 +6,7 @@ support: null
 url: https://www.town.ama.shimane.jp/kurashi-tetsuduki/kosodate-kyoiku/jido-teate/tpvsq6ekkq
 source: ama-d2
 source_id: tpvsq6ekkq-3e8f311d
-source_updated: null
+source_updated: '2026-07-13'
 license: 不明
 attribution: 海士町「海士町 お手続き児童手当児童手当」を加工して作成
 content_sha256: 8333e52029fc372f645aa21844d23834017111da281c4a374af36aa778d8803b

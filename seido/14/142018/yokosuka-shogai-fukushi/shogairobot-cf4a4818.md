@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/2625/shogairobot.html
 source: yokosuka-shogai-fukushi
 source_id: shogairobot-cf4a4818
-source_updated: null
+source_updated: '2026-09-29'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 障害者福祉」を加工して作成
 content_sha256: 229144c596a0184080b3027dca4f54493ff3aedf0fda73178ae2a805c2a3afd5

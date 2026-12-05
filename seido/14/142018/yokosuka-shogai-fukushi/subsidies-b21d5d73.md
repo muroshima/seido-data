@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/2625/subsidies.html
 source: yokosuka-shogai-fukushi
 source_id: subsidies-b21d5d73
-source_updated: null
+source_updated: '2026-06-01'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 障害者福祉」を加工して作成
 content_sha256: e02d39a705a3a0be7f01d1a25e8417c8fab2fbaf08e8fad0bf1ec09cf6aa8c76

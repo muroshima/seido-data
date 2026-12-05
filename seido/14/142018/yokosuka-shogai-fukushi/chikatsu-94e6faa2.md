@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/2625/g_info/chikatsu.html
 source: yokosuka-shogai-fukushi
 source_id: chikatsu-94e6faa2
-source_updated: null
+source_updated: '2024-12-12'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 障害者福祉」を加工して作成
 content_sha256: 3350efabdbe25463048b2052c306a3578ceddd846df58c22c533bfe4bc5e8261

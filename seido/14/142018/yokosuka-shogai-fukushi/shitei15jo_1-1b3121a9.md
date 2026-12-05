@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/2625/g_info/shitei15jo_1.html
 source: yokosuka-shogai-fukushi
 source_id: shitei15jo_1-1b3121a9
-source_updated: null
+source_updated: '2026-11-06'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 障害者福祉」を加工して作成
 content_sha256: dac4c4eca64f975162c6b7bacfe19ab0fb86254e173d6bea8159340e281bbd40

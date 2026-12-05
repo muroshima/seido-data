@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/2625/dantai_kunrenkai.html
 source: yokosuka-shogai-fukushi
 source_id: dantai_kunrenkai-450341eb
-source_updated: null
+source_updated: '2025-06-03'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 障害者福祉」を加工して作成
 content_sha256: 1c339bc1060f54c7652e391a6cac95c60c92749bb9b4f03269a196e5f7262d02

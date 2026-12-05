@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/2625/r7bukkakoto.html
 source: yokosuka-shogai-fukushi
 source_id: r7bukkakoto-bd8e9552
-source_updated: null
+source_updated: '2026-04-01'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 障害者福祉」を加工して作成
 content_sha256: dce139c365c9d0283e5a52bb70e0abc509f7bd0bf75b7f5a1d6269dca45d7ef7

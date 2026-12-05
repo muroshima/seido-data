@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/2625/g_info/taxtop.html
 source: yokosuka-shogai-fukushi
 source_id: taxtop-28aa6cab
-source_updated: null
+source_updated: '2026-08-14'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 障害者福祉」を加工して作成
 content_sha256: f135ce397aa4c069c9849fe99a64ce518b87e8d2ea20d7fae297729f5d844afa

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/2625/sline_reminder.html
 source: yokosuka-shogai-fukushi
 source_id: sline_reminder-631c7061
-source_updated: null
+source_updated: '2026-08-19'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 障害者福祉」を加工して作成
 content_sha256: cad68deb140511881dd8d8fd0e431282f9c7c7be9477df3307ddd2e05dbbc92c

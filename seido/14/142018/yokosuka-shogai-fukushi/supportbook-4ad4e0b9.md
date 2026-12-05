@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/2625/supportbook.html
 source: yokosuka-shogai-fukushi
 source_id: supportbook-4ad4e0b9
-source_updated: null
+source_updated: '2026-06-12'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 障害者福祉」を加工して作成
 content_sha256: 2ef041d28bb0194b60492e83f8627e8479137a2c5faa95ce76751d5856efd387

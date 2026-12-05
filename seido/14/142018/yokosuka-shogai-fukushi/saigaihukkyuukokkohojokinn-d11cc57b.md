@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/2625/shakaifukushishisetsutoushisetsuseibihi/saigaihukkyuukokkohojokinn.html
 source: yokosuka-shogai-fukushi
 source_id: saigaihukkyuukokkohojokinn-d11cc57b
-source_updated: null
+source_updated: '2026-07-03'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 障害者福祉」を加工して作成
 content_sha256: 2e4870a88af47079062587a3401b1e52ac58a5577761ac53f369fd7f9a4b35dd

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/2625/syougaikeikaku/syougaikeikakuitiran.html
 source: yokosuka-shogai-fukushi
 source_id: syougaikeikakuitiran-3ac21821
-source_updated: null
+source_updated: '2026-04-01'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 障害者福祉」を加工して作成
 content_sha256: a79716773991456b91b0fcff9d845827c0c27ece04d69a485979a11f1bb90e98

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/2625/teate.html
 source: yokosuka-shogai-fukushi
 source_id: teate-ee1d0c65
-source_updated: null
+source_updated: '2026-10-22'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 障害者福祉」を加工して作成
 content_sha256: eda46f2a939d1bfc4f930160ee61557c2a867700db4536e22b417b7df2753d2c

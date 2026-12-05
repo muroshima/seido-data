@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/2625/ikuseihi_shogai.html
 source: yokosuka-shogai-fukushi
 source_id: ikuseihi_shogai-9e2a9869
-source_updated: null
+source_updated: '2026-11-13'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 障害者福祉」を加工して作成
 content_sha256: c67bbfef22a3f33e0f8e779f6cad8704930bf9e94b0bd458ba73ce5e37d934fe

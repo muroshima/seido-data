@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/2625/shahukuseibi.html
 source: yokosuka-shogai-fukushi
 source_id: shahukuseibi-573d9ffa
-source_updated: null
+source_updated: '2026-09-29'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 障害者福祉」を加工して作成
 content_sha256: 826804de09943afc60cbdf0b77dad549fcea7397bf99efe50bbe232e5297f38b

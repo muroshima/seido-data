@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/2625/kyouugikai.html
 source: yokosuka-shogai-fukushi
 source_id: kyouugikai-02a7e345
-source_updated: null
+source_updated: '2026-04-06'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 障害者福祉」を加工して作成
 content_sha256: c0044e43a3d70e0b100d7b67d098ac959039bf5241d7fd055d9394916916cf6a

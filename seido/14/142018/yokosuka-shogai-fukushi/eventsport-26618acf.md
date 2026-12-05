@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/2625/eventsport.html
 source: yokosuka-shogai-fukushi
 source_id: eventsport-26618acf
-source_updated: null
+source_updated: '2026-05-12'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 障害者福祉」を加工して作成
 content_sha256: 592e86a6edf27afc4f177767a5cd53801e9d3802064742664c4aeed1ec84c09b

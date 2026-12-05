@@ -6,7 +6,7 @@ support: null
 url: https://www.town.shimonita.lg.jp/hukushi/m01/m05/sanitary-s.html
 source: shimonita-fukushi
 source_id: sanitary-s-715b4a2a
-source_updated: null
+source_updated: '2024-10-08'
 license: 無断で複製・転載・改変等を禁止
 attribution: 下仁田町「下仁田町 福祉」を加工して作成
 content_sha256: 534c4462392151be1c6db183cc5cceb207eb5a0e6b9a3057092cb7e2a52ce8db

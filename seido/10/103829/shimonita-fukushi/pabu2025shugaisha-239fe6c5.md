@@ -6,7 +6,7 @@ support: null
 url: https://www.town.shimonita.lg.jp/hukushi/m01/m05/pabu2025shugaisha.html
 source: shimonita-fukushi
 source_id: pabu2025shugaisha-239fe6c5
-source_updated: null
+source_updated: '2025-03-04'
 license: 無断で複製・転載・改変等を禁止
 attribution: 下仁田町「下仁田町 福祉」を加工して作成
 content_sha256: 2eaf7fd2c61cf858fb64be9ab9a769d9c07fb8770dfbb2dbe950846e7ceea167

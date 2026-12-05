@@ -6,7 +6,7 @@ support: null
 url: https://www.town.shimonita.lg.jp/hukushi/m01/m03/pabu2025kosodate.html
 source: shimonita-fukushi
 source_id: pabu2025kosodate-7d6805ff
-source_updated: null
+source_updated: '2025-03-04'
 license: 無断で複製・転載・改変等を禁止
 attribution: 下仁田町「下仁田町 福祉」を加工して作成
 content_sha256: 839aac2f44bb7cff5abd651cb5a414b3f6c6f5ba10be1c192f14297fafbfb6dd

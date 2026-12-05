@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kawamata.lg.jp/site/kosodate-iryo/jidouteate.html
 source: kawamata-d2
 source_id: jidouteate-ea4ec171
-source_updated: null
+source_updated: '2025-02-25'
 license: 不明
 attribution: 川俣町「川俣町 児童手当」を加工して作成
 content_sha256: 82e9c4532a597ea1a1009270343a31139b16c23e81e5cf3542eb98cec7246ff3

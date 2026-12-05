@@ -6,7 +6,7 @@ support: null
 url: https://www.town.urausu.hokkaido.jp/kosodate/kenshin/nyuuyoujikenshin.html
 source: urausu-d1
 source_id: nyuuyoujikenshin-f50fd045
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 浦臼町「浦臼町 子育て 支援制度」を加工して作成
 content_sha256: 67b28cac70208b627cfbaf703571835337ef7a4f64539b060224620e1a33d78c

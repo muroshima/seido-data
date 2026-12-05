@@ -6,7 +6,7 @@ support: null
 url: https://www.town.urausu.hokkaido.jp/kosodate/school_education/koukoutsugaku.html
 source: urausu-d1
 source_id: koukoutsugaku-ca3561fe
-source_updated: null
+source_updated: '2026-08-06'
 license: 不明
 attribution: 浦臼町「浦臼町 子育て 支援制度」を加工して作成
 content_sha256: adc11f15146da0125278140907f190d7c95d838bbec7a647356b855b4eeabb58

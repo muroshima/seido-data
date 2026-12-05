@@ -6,7 +6,7 @@ support: null
 url: https://www.town.urausu.hokkaido.jp/kosodate/shien/kosodate_keikaku.html
 source: urausu-d1
 source_id: kosodate_keikaku-dc97d90b
-source_updated: null
+source_updated: '2025-04-03'
 license: 不明
 attribution: 浦臼町「浦臼町 子育て 支援制度」を加工して作成
 content_sha256: 4f5d569981e1db58db793dc40ca2fba4ccf9ada09f3189d002d0c1530bf96d2c

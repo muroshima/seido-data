@@ -6,7 +6,7 @@ support: null
 url: https://www.town.urausu.hokkaido.jp/kosodate/school_education/kyoukasyo.html
 source: urausu-d1
 source_id: kyoukasyo-f4ca2be1
-source_updated: null
+source_updated: '2024-09-04'
 license: 不明
 attribution: 浦臼町「浦臼町 子育て 支援制度」を加工して作成
 content_sha256: 24202782d1333627c49ad19715d9da2680499762ea1233ce0b72f07da99258cb

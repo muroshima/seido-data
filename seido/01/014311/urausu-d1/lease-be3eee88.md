@@ -6,7 +6,7 @@ support: null
 url: https://www.town.urausu.hokkaido.jp/kosodate/shien/lease.html
 source: urausu-d1
 source_id: lease-be3eee88
-source_updated: null
+source_updated: '2025-03-25'
 license: 不明
 attribution: 浦臼町「浦臼町 子育て 支援制度」を加工して作成
 content_sha256: 3d1225174be7428a6f9046b17ef0de68629be8cea91dfa58204f2950f361a885

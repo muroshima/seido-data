@@ -6,7 +6,7 @@ support: null
 url: https://www.town.urausu.hokkaido.jp/kosodate/school_education/tablet.html
 source: urausu-d1
 source_id: tablet-d1c15061
-source_updated: null
+source_updated: '2026-04-13'
 license: 不明
 attribution: 浦臼町「浦臼町 子育て 支援制度」を加工して作成
 content_sha256: 20bd10dbcad895249a6ffe2e38e30e594a7af1e1bfc3d711d8ccfd537ffb7361

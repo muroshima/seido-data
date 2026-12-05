@@ -6,7 +6,7 @@ support: null
 url: https://www.town.urausu.hokkaido.jp/kosodate/shisetsu/hotstation.html
 source: urausu-d1
 source_id: hotstation-783e8f7d
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 浦臼町「浦臼町 子育て 支援制度」を加工して作成
 content_sha256: fca9465f7bb4f3554c5c5d81eb6aea50d424aa2e13a26b417693fa3969ccf710

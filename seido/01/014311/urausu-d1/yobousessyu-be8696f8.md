@@ -6,7 +6,7 @@ support: null
 url: https://www.town.urausu.hokkaido.jp/kosodate/kenshin/yobousessyu.html
 source: urausu-d1
 source_id: yobousessyu-be8696f8
-source_updated: null
+source_updated: '2026-11-10'
 license: 不明
 attribution: 浦臼町「浦臼町 子育て 支援制度」を加工して作成
 content_sha256: 36b7535ef6f8dade4a9490c5d8de87467d02ff27b986c4f4475748e983dde059

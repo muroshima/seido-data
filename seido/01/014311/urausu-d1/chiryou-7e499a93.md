@@ -6,7 +6,7 @@ support: null
 url: https://www.town.urausu.hokkaido.jp/kosodate/shien/chiryou.html
 source: urausu-d1
 source_id: chiryou-7e499a93
-source_updated: null
+source_updated: '2024-06-09'
 license: 不明
 attribution: 浦臼町「浦臼町 子育て 支援制度」を加工して作成
 content_sha256: d4e1df0c6051ef9c75a82a235a7dc0bb374409982472fdbc5bcb1be8899240eb

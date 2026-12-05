@@ -6,7 +6,7 @@ support: null
 url: https://www.town.urausu.hokkaido.jp/kosodate/school_education/nyuugaku-syuugaku.html
 source: urausu-d1
 source_id: nyuugaku-syuugaku-db7d6a6e
-source_updated: null
+source_updated: '2026-02-09'
 license: 不明
 attribution: 浦臼町「浦臼町 子育て 支援制度」を加工して作成
 content_sha256: 7d2ca32ab06ac37cb2b9d0beff6f33673792c5d95302818114e32c49c38e7310

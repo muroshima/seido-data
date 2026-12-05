@@ -6,7 +6,7 @@ support: null
 url: https://www.town.urausu.hokkaido.jp/kosodate/kenshin/ninpu_shikakenshin.html
 source: urausu-d1
 source_id: ninpu_shikakenshin-c6bede0a
-source_updated: null
+source_updated: '2024-05-07'
 license: 不明
 attribution: 浦臼町「浦臼町 子育て 支援制度」を加工して作成
 content_sha256: 11cc63a3d245121d5339ef768ac6b3ac62446e65ecc8a0eb0aba177f9cac844e

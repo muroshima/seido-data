@@ -6,7 +6,7 @@ support: null
 url: https://www.town.urausu.hokkaido.jp/kosodate/shisetsu/ninteikodomoen.html
 source: urausu-d1
 source_id: ninteikodomoen-044701bd
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 浦臼町「浦臼町 子育て 支援制度」を加工して作成
 content_sha256: 401b381f2df20db69fcda6f4199e5e2a09add3467cbce0ca2a9152ae334a7ac5

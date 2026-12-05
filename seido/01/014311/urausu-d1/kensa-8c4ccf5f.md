@@ -6,7 +6,7 @@ support: null
 url: https://www.town.urausu.hokkaido.jp/kosodate/shien/kensa.html
 source: urausu-d1
 source_id: kensa-8c4ccf5f
-source_updated: null
+source_updated: '2026-04-03'
 license: 不明
 attribution: 浦臼町「浦臼町 子育て 支援制度」を加工して作成
 content_sha256: db6f48ac5d5809ee358bac0f3e63a6b2fe17c3da130de3cc0de7ff08293884ef

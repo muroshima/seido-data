@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/skenkou/wig.html
 source: kamakura-kenko-josei
 source_id: wig-61ecf9f9
-source_updated: null
+source_updated: '2026-07-13'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 助成（健康）」を加工して作成
 content_sha256: 05df6d5bfb8cd8a62cb71743b50a71f770c702d3c22c80047a1791bedc1e6e16

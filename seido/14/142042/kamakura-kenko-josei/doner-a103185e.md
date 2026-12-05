@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/skenkou/doner.html
 source: kamakura-kenko-josei
 source_id: doner-a103185e
-source_updated: null
+source_updated: '2026-05-13'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 助成（健康）」を加工して作成
 content_sha256: 664805f51b33edeff33db6d57c39c26009a52ac8d6670d8b2cf16224b22d3a65

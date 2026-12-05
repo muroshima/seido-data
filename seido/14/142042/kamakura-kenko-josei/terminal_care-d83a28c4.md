@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/skenkou/terminal_care.html
 source: kamakura-kenko-josei
 source_id: terminal_care-d83a28c4
-source_updated: null
+source_updated: '2026-02-13'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 助成（健康）」を加工して作成
 content_sha256: c2c5f5a5c7054b33d542c7663308eef1334ac29ac3ee4c9dd4d2e2941d4d2a95

@@ -6,7 +6,7 @@ support: null
 url: https://www.maoi-net.jp/kenko_fukushi/shogaishafukushi/teate_josei_kyosai/shogaishafuyokyosai.html
 source: maoi-net-d2
 source_id: shogaishafuyokyosai-02129234
-source_updated: null
+source_updated: '2020-09-10'
 license: 不明
 attribution: 長沼町「長沼町 手当て・助成・共済制度」を加工して作成
 content_sha256: 0b90a4f00d1423ea4ee7e1b752020ae1b6744ead5ce9275fa723eb12f72fdc55

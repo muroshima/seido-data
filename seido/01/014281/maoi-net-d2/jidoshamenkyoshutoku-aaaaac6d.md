@@ -6,7 +6,7 @@ support: null
 url: https://www.maoi-net.jp/kenko_fukushi/shogaishafukushi/teate_josei_kyosai/jidoshamenkyoshutoku.html
 source: maoi-net-d2
 source_id: jidoshamenkyoshutoku-aaaaac6d
-source_updated: null
+source_updated: '2020-09-10'
 license: 不明
 attribution: 長沼町「長沼町 手当て・助成・共済制度」を加工して作成
 content_sha256: 097a92b34849e510a8965b5fd6edcff67e996087c60c81e172b8f99b144e3e46

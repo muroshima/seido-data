@@ -6,7 +6,7 @@ support: null
 url: https://www.maoi-net.jp/kenko_fukushi/shogaishafukushi/teate_josei_kyosai/nhk_genmen.html
 source: maoi-net-d2
 source_id: nhk_genmen-bceacbbd
-source_updated: null
+source_updated: '2020-09-10'
 license: 不明
 attribution: 長沼町「長沼町 手当て・助成・共済制度」を加工して作成
 content_sha256: 7862c65aca69238c2e09ff43e08b5c02c7eab1c07ef5195a4d1af49cd0719df0

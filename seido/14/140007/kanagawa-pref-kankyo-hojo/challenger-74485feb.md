@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kanagawa.jp/docs/ap4/cnt/f6674/challenger.html
 source: kanagawa-pref-kankyo-hojo
 source_id: challenger-74485feb
-source_updated: null
+source_updated: '2026-10-16'
 license: 著作権法の範囲で利用可（転載等の二次利用は事前問い合わせ）
 attribution: 神奈川県「神奈川県 かながわ脱炭素ポータル 補助金・支援」を加工して作成
 content_sha256: 3343dd3b49db5e8a8babd4101542ed51326dc5e6bad8b114057c6c50b53a2a22

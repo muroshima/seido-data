@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kanagawa.jp/docs/ap4/cnt/f7226/dounyuteian.html
 source: kanagawa-pref-kankyo-hojo
 source_id: dounyuteian-6549a7dc
-source_updated: null
+source_updated: '2026-12-02'
 license: 著作権法の範囲で利用可（転載等の二次利用は事前問い合わせ）
 attribution: 神奈川県「神奈川県 かながわ脱炭素ポータル 補助金・支援」を加工して作成
 content_sha256: 49ddd13a9749a91b17a6282a04b63d28789c01e8062bce33a742557e684ae20d

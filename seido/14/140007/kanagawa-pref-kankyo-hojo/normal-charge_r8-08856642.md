@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kanagawa.jp/docs/ap4/cnt/f4259/normal-charge_r8.html
 source: kanagawa-pref-kankyo-hojo
 source_id: normal-charge_r8-08856642
-source_updated: null
+source_updated: '2026-11-24'
 license: 著作権法の範囲で利用可（転載等の二次利用は事前問い合わせ）
 attribution: 神奈川県「神奈川県 かながわ脱炭素ポータル 補助金・支援」を加工して作成
 content_sha256: ac7ed43e0c95da80c5ff40a0021ff1bddf9db7111193c879d98db0b2373e007d

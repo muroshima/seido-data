@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kanagawa.jp/docs/ap4/cnt/f7600/saieneauction-joint.html
 source: kanagawa-pref-kankyo-hojo
 source_id: saieneauction-joint-f5370da3
-source_updated: null
+source_updated: '2026-05-15'
 license: 著作権法の範囲で利用可（転載等の二次利用は事前問い合わせ）
 attribution: 神奈川県「神奈川県 かながわ脱炭素ポータル 補助金・支援」を加工して作成
 content_sha256: ce3cceac5525744117f94fa291f7fcd748adcbebdc33219f5282fed8b4c5c8f2

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kanagawa.jp/docs/ap4/cnt/f4259/fcfl-r8.html
 source: kanagawa-pref-kankyo-hojo
 source_id: fcfl-r8-565f90ee
-source_updated: null
+source_updated: '2026-04-30'
 license: 著作権法の範囲で利用可（転載等の二次利用は事前問い合わせ）
 attribution: 神奈川県「神奈川県 かながわ脱炭素ポータル 補助金・支援」を加工して作成
 content_sha256: 02b9529a5db10feeac455cdd011e9e83c656f0a33e2d5865f97712d71f5289f5

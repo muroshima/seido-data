@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kanagawa.jp/docs/ap4/cnt/f7226/syoueneshindan.html
 source: kanagawa-pref-kankyo-hojo
 source_id: syoueneshindan-98ae051f
-source_updated: null
+source_updated: '2026-11-24'
 license: 著作権法の範囲で利用可（転載等の二次利用は事前問い合わせ）
 attribution: 神奈川県「神奈川県 かながわ脱炭素ポータル 補助金・支援」を加工して作成
 content_sha256: 7a9d078527e3d260f51afb43b89138a2f63d87e263ad1fa183b53df878808759

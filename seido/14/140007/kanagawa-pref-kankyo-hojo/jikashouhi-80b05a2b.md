@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kanagawa.jp/docs/ap4/images/jikashouhi.html
 source: kanagawa-pref-kankyo-hojo
 source_id: jikashouhi-80b05a2b
-source_updated: null
+source_updated: '2026-09-03'
 license: 著作権法の範囲で利用可（転載等の二次利用は事前問い合わせ）
 attribution: 神奈川県「神奈川県 かながわ脱炭素ポータル 補助金・支援」を加工して作成
 content_sha256: dc31cb2c54f1a1b9c48bd1cc329ace1db2e8eb29a65f6cefb91e0f034206fca4

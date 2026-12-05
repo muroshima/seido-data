@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kanagawa.jp/docs/ap4/cnt/f7226/shouenesetubihojokin.html
 source: kanagawa-pref-kankyo-hojo
 source_id: shouenesetubihojokin-baae65ba
-source_updated: null
+source_updated: '2026-10-20'
 license: 著作権法の範囲で利用可（転載等の二次利用は事前問い合わせ）
 attribution: 神奈川県「神奈川県 かながわ脱炭素ポータル 補助金・支援」を加工して作成
 content_sha256: 30792fc7e674fecd82003710d50e628f51c924d4908d11759a590010f2f4fdde

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kanagawa.jp/docs/ap4/cnt/f4259/suiso-station-unei-r8.html
 source: kanagawa-pref-kankyo-hojo
 source_id: suiso-station-unei-r8-dfc37980
-source_updated: null
+source_updated: '2026-05-28'
 license: 著作権法の範囲で利用可（転載等の二次利用は事前問い合わせ）
 attribution: 神奈川県「神奈川県 かながわ脱炭素ポータル 補助金・支援」を加工して作成
 content_sha256: 27df05a96f11e48839711c601f03d5480bd98f5c1ab394c47468cb57eb23dd7c

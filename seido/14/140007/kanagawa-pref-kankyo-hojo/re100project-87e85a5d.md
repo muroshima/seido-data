@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kanagawa.jp/docs/ap4/cnt/f7600/re100project.html
 source: kanagawa-pref-kankyo-hojo
 source_id: re100project-87e85a5d
-source_updated: null
+source_updated: '2026-12-04'
 license: 著作権法の範囲で利用可（転載等の二次利用は事前問い合わせ）
 attribution: 神奈川県「神奈川県 かながわ脱炭素ポータル 補助金・支援」を加工して作成
 content_sha256: 095a6015a6a7317dfa8db472683056759d3fac31a0d5ff5f6007bd84b36fef1f

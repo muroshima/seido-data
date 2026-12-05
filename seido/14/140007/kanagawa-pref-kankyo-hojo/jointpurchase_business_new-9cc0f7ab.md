@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kanagawa.jp/docs/ap4/images/jointpurchase_business_new.html
 source: kanagawa-pref-kankyo-hojo
 source_id: jointpurchase_business_new-9cc0f7ab
-source_updated: null
+source_updated: '2026-10-20'
 license: 著作権法の範囲で利用可（転載等の二次利用は事前問い合わせ）
 attribution: 神奈川県「神奈川県 かながわ脱炭素ポータル 補助金・支援」を加工して作成
 content_sha256: d1563a146257ea4309523db4f77140773f0b89d5cace57743e9615e52f48525b

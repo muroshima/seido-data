@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kanagawa.jp/docs/ap4/cnt/f4259/commercial-fcv.html
 source: kanagawa-pref-kankyo-hojo
 source_id: commercial-fcv-fcac8fcc
-source_updated: null
+source_updated: '2026-10-22'
 license: 著作権法の範囲で利用可（転載等の二次利用は事前問い合わせ）
 attribution: 神奈川県「神奈川県 かながわ脱炭素ポータル 補助金・支援」を加工して作成
 content_sha256: c340c0b9148a64a1de9e91a8fc85c1dabee8ac6502f0add1ca24437819afaeb2

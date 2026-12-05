@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kanagawa.jp/docs/ap4/cnt/f460114/suiso-st-r8.html
 source: kanagawa-pref-kankyo-hojo
 source_id: suiso-st-r8-b2f09d8d
-source_updated: null
+source_updated: '2026-07-03'
 license: 著作権法の範囲で利用可（転載等の二次利用は事前問い合わせ）
 attribution: 神奈川県「神奈川県 かながわ脱炭素ポータル 補助金・支援」を加工して作成
 content_sha256: e91bad0ea55a644c836c2f72ad8fbefee2e4eb904917477a81b6183fcc0b0bac

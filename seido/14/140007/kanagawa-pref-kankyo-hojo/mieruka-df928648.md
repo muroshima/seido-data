@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kanagawa.jp/docs/ap4/cnt/f7226/mieruka.html
 source: kanagawa-pref-kankyo-hojo
 source_id: mieruka-df928648
-source_updated: null
+source_updated: '2026-11-25'
 license: 著作権法の範囲で利用可（転載等の二次利用は事前問い合わせ）
 attribution: 神奈川県「神奈川県 かながわ脱炭素ポータル 補助金・支援」を加工して作成
 content_sha256: 9afb2f9ddebba8b946933de669707e003f37f290a22bb0bfed4a0917ee2515e8

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kagoshima.lg.jp/kosodate/boshihoken/kosodate/ninshin/boshieyo.html
 source: kagoshima-46-d2
 source_id: boshieyo-eec2ab43
-source_updated: null
+source_updated: '2026-02-20'
 license: 不明
 attribution: 鹿児島市「鹿児島市 子育て支援の手当・助成」を加工して作成
 content_sha256: cf1e38af68b7984190ac5c14000a244e9fb19b1fbc7cd0afd478d6d0c021b0a2

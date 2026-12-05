@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kagoshima.lg.jp/kosodate/kodomofuku/kosodate/kosodate/teate/tokubetsu.html
 source: kagoshima-46-d2
 source_id: tokubetsu-6fe203c6
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 鹿児島市「鹿児島市 子育て支援の手当・助成」を加工して作成
 content_sha256: d2aa59cea0f0a9e6ae04facf4f1d709d7b9a06b9afe53a10e9a6d868adf27336

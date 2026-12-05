@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kagoshima.lg.jp/kodomofuku/hikazeisetai.html
 source: kagoshima-46-d2
 source_id: hikazeisetai-24dcdca8
-source_updated: null
+source_updated: '2025-11-30'
 license: 不明
 attribution: 鹿児島市「鹿児島市 子育て支援の手当・助成」を加工して作成
 content_sha256: c8ec7d128c4f788228b0db8e7f8dd179af1116d94594188a8a48eb287513adeb

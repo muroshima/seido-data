@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kagoshima.lg.jp/kosodate/boshihoken/kosodate/ninshin/teate/ikkagetsu.html
 source: kagoshima-46-d2
 source_id: ikkagetsu-6778fa0e
-source_updated: null
+source_updated: '2024-10-09'
 license: 不明
 attribution: 鹿児島市「鹿児島市 子育て支援の手当・助成」を加工して作成
 content_sha256: d82716e6c6ca0159e622598d1e896e0fa916bc3d7c1fcd3af642db6f2ba98a76

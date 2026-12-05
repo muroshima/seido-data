@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kagoshima.lg.jp/kosodate/boshihoken/kosodate/kosodate/teate/haraimodoshi/sanpusyoukan.html
 source: kagoshima-46-d2
 source_id: sanpusyoukan-ef77ddd5
-source_updated: null
+source_updated: '2026-03-24'
 license: 不明
 attribution: 鹿児島市「鹿児島市 子育て支援の手当・助成」を加工して作成
 content_sha256: 7784437df169f8ea5266c850b9de2e38e15280576e27c3b068c433bcaba49d68

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kagoshima.lg.jp/kosodate/kodomofuku/kosodate/kosodate/teate/fuyo.html
 source: kagoshima-46-d2
 source_id: fuyo-902af88e
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 鹿児島市「鹿児島市 子育て支援の手当・助成」を加工して作成
 content_sha256: ebf6bb914542c1bf5384eb62ff0d96f5aad87ff7edc3bbd7b68e91c7f0d07bbc

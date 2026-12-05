@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kagoshima.lg.jp/kosodate/kodomofuku/kosodate/kosodate/teate/jifu.html
 source: kagoshima-46-d2
 source_id: jifu-2617ba3b
-source_updated: null
+source_updated: '2025-03-28'
 license: 不明
 attribution: 鹿児島市「鹿児島市 子育て支援の手当・助成」を加工して作成
 content_sha256: 22c1b36e3e4e03ea6b6503be559c47775cacad204bf31b88aede807beb7db001

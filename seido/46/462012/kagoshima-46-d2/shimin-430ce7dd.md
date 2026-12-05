@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kagoshima.lg.jp/kosodate/kodomofuku/kosodate/kosodate/teate/shimin.html
 source: kagoshima-46-d2
 source_id: shimin-430ce7dd
-source_updated: null
+source_updated: '2026-08-07'
 license: 不明
 attribution: 鹿児島市「鹿児島市 子育て支援の手当・助成」を加工して作成
 content_sha256: dd94d0f9823703418f598f6d593cc568a0cf2d5f6190b653e7663c214b990fae

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kagoshima.lg.jp/kosodate/boshihoken/kosodate/kosodate/teate/haraimodoshi/haraimodohi.html
 source: kagoshima-46-d2
 source_id: haraimodohi-fdd548c6
-source_updated: null
+source_updated: '2026-03-31'
 license: 不明
 attribution: 鹿児島市「鹿児島市 子育て支援の手当・助成」を加工して作成
 content_sha256: d835abac4b8192004f6b00e939b2fa64a3853823226c9a1e7abaf5e345f8dec8

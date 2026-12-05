@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kagoshima.lg.jp/boshihoken/choukakuharaimodoshi.html
 source: kagoshima-46-d2
 source_id: choukakuharaimodoshi-6409c184
-source_updated: null
+source_updated: '2026-03-31'
 license: 不明
 attribution: 鹿児島市「鹿児島市 子育て支援の手当・助成」を加工して作成
 content_sha256: 573341322fff4946fb962ad8cca933fb86bc2252ed87b3632380b492b5e0e7a0

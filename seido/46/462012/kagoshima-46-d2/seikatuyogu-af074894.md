@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kagoshima.lg.jp/kosodate/boshihoken/kosodate/ninshin/teate/shoni/seikatuyogu.html
 source: kagoshima-46-d2
 source_id: seikatuyogu-af074894
-source_updated: null
+source_updated: '2026-10-13'
 license: 不明
 attribution: 鹿児島市「鹿児島市 子育て支援の手当・助成」を加工して作成
 content_sha256: 042e06bb1346722bad7d54b9fa39cde5af324dafb408e64ac75b16d1f3c6306e

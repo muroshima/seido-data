@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nishitokyo.lg.jp/kurasi/nenkin/syougaikisonenkin.html
 source: nishitokyo-shogai-teate
 source_id: syougaikisonenkin-952a444a
-source_updated: null
+source_updated: '2026-08-26'
 license: 法律で認められた場合を除き無断転用・引用を禁止
 attribution: 西東京市「西東京市 手当・年金（障害者支援）」を加工して作成
 content_sha256: f1d8762c76d4dc43050d8dfb0e1258f5fc1bac3c6fc2d8830507eeb9ec7e1050

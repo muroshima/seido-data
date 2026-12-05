@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nishitokyo.lg.jp/kenko_hukusi/syogaisyasien/teate_nenkin/judoteate.html
 source: nishitokyo-shogai-teate
 source_id: judoteate-4a2bbdd1
-source_updated: null
+source_updated: '2020-02-25'
 license: 法律で認められた場合を除き無断転用・引用を禁止
 attribution: 西東京市「西東京市 手当・年金（障害者支援）」を加工して作成
 content_sha256: 18f4eb2d3e2ecd3fd4944c21669ddb763fdf0c52d170c259978973168ff72a77

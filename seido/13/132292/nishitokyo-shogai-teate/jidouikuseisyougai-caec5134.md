@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nishitokyo.lg.jp/kosodate/teate_zyosei/jidouikuseisyougai.html
 source: nishitokyo-shogai-teate
 source_id: jidouikuseisyougai-caec5134
-source_updated: null
+source_updated: '2026-10-01'
 license: 法律で認められた場合を除き無断転用・引用を禁止
 attribution: 西東京市「西東京市 手当・年金（障害者支援）」を加工して作成
 content_sha256: 9e7bd3a549d86ce2c8293f8f6d615e6722728e9371b46efda5d4bb7c724cdb5c

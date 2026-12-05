@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nishitokyo.lg.jp/kosodate/teate_zyosei/zidouikusei.html
 source: nishitokyo-shogai-teate
 source_id: zidouikusei-cd22e62f
-source_updated: null
+source_updated: '2026-10-01'
 license: 法律で認められた場合を除き無断転用・引用を禁止
 attribution: 西東京市「西東京市 手当・年金（障害者支援）」を加工して作成
 content_sha256: 0331f78fed8e821398a5985e3f283d5c063b3a87d9b5098cb3747608a2ec5b0a

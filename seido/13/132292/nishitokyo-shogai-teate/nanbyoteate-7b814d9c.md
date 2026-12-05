@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nishitokyo.lg.jp/kenko_hukusi/syogaisyasien/teate_nenkin/nanbyoteate.html
 source: nishitokyo-shogai-teate
 source_id: nanbyoteate-7b814d9c
-source_updated: null
+source_updated: '2026-09-04'
 license: 法律で認められた場合を除き無断転用・引用を禁止
 attribution: 西東京市「西東京市 手当・年金（障害者支援）」を加工して作成
 content_sha256: 15b1aba4067279421c97471abae4ff6c9eb74fca27871d37c1bc4e652ee130da

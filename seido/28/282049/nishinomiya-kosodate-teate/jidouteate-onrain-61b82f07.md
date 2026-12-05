@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/kosodate/teate/jidoteate/jidouteate-onrain.html
 source: nishinomiya-kosodate-teate
 source_id: jidouteate-onrain-61b82f07
-source_updated: null
+source_updated: '2026-09-01'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 手当・助成（子育て）」を加工して作成
 content_sha256: 5e0a2b6f01431fea8cf26f6b28606410b3c7670795a8cbefa7897a0f08db35a3

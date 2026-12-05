@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/kosodate/teate/jidofuyoteate/KoutekiNenkinHeikyuu.html
 source: nishinomiya-kosodate-teate
 source_id: KoutekiNenkinHeikyuu-2f0fadeb
-source_updated: null
+source_updated: '2026-03-24'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 手当・助成（子育て）」を加工して作成
 content_sha256: e09c011e560cc5f5ec2349c92b010b78cb007f95cace361dec883cdbb7f7c8f7

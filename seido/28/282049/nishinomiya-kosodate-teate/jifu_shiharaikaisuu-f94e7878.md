@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/kosodate/teate/jidofuyoteate/jifu_shiharaikaisuu.html
 source: nishinomiya-kosodate-teate
 source_id: jifu_shiharaikaisuu-f94e7878
-source_updated: null
+source_updated: '2018-11-15'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 手当・助成（子育て）」を加工して作成
 content_sha256: 4dba9510c1fd0a51b2d14c6fdf91151cfcd11577b7f429923348dd0d713b4f99

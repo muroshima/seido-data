@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/kosodate/teate/jidofuyoteate/2025_gakukaitei.html
 source: nishinomiya-kosodate-teate
 source_id: 2025_gakukaitei-f0afaf67
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 手当・助成（子育て）」を加工して作成
 content_sha256: 18c8412f87cc52b5a65d542b65df477505d9f8d18993b39ec672151d9f87c7f0

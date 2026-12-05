@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/kosodate/teate/jidoteate/zitegennkyouhaisi.html
 source: nishinomiya-kosodate-teate
 source_id: zitegennkyouhaisi-853eb6dc
-source_updated: null
+source_updated: '2025-09-24'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 手当・助成（子育て）」を加工して作成
 content_sha256: 7d6c245a616f55764f9fd18ceb72df1b8a00a466b72c8c5bdd07d9aabb9e05bf

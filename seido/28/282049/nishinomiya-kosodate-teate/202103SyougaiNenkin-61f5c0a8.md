@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/kosodate/teate/jidofuyoteate/202103SyougaiNenkin.html
 source: nishinomiya-kosodate-teate
 source_id: 202103SyougaiNenkin-61f5c0a8
-source_updated: null
+source_updated: '2021-01-26'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 手当・助成（子育て）」を加工して作成
 content_sha256: c4352f6f58f2245fd39c6faea5d982b4af1ea3afbf202583aa03b4a5d7d1e071

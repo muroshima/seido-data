@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/kosodate/teate/jidofuyoteate/kotekinenkin.html
 source: nishinomiya-kosodate-teate
 source_id: kotekinenkin-77a5a981
-source_updated: null
+source_updated: '2026-03-25'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 手当・助成（子育て）」を加工して作成
 content_sha256: 61b02b6dcbaf123e6031e89fe6a67abeaeb72418659e94c46701603bcfee8758

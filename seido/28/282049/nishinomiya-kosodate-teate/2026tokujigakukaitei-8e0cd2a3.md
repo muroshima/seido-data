@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/kosodate/teate/tokubetsujidoufuyou/2026tokujigakukaitei.html
 source: nishinomiya-kosodate-teate
 source_id: 2026tokujigakukaitei-8e0cd2a3
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 手当・助成（子育て）」を加工して作成
 content_sha256: b70ae5fb3ba61d3a7928b03a9bb748d4a92f9dbb596f7488a9bc63ae773f0867

@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/kosodate/teate/jidofuyoteate/jihuGenkyou.html
 source: nishinomiya-kosodate-teate
 source_id: jihuGenkyou-e7d792da
-source_updated: null
+source_updated: '2026-07-25'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 手当・助成（子育て）」を加工して作成
 content_sha256: a89c70a9aacc9deda850e916b8b011d9b33583814101608484484e821dadc168

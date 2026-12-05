@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kudamatsu.lg.jp/kenkou/jyuumin.html
 source: kudamatsu-d1
 source_id: jyuumin-f348790b
-source_updated: null
+source_updated: '2024-03-27'
 license: 不明
 attribution: 下松市「下松市 相談支援・助成」を加工して作成
 content_sha256: 01ed293618320866726071c586b1dcfe18307e582a43b1f9cf38d17df2659532

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kudamatsu.lg.jp/kodomokatei/koutoushokugyoukunnrenn-jiritsushienkyouikukunnrenn.html
 source: kudamatsu-d1
 source_id: koutoushokugyoukunnrenn-jiritsushienkyou-ba47b5de
-source_updated: null
+source_updated: '2025-02-06'
 license: 不明
 attribution: 下松市「下松市 相談支援・助成」を加工して作成
 content_sha256: cd55b105283b48ab5542095c238cc7e46503cea62e7b2d15e460bd536ef829bf

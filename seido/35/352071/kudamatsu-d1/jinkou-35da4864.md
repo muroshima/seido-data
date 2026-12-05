@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kudamatsu.lg.jp/kenkou/fukushi/hoken/jinkou.html
 source: kudamatsu-d1
 source_id: jinkou-35da4864
-source_updated: null
+source_updated: '2026-03-09'
 license: 不明
 attribution: 下松市「下松市 相談支援・助成」を加工して作成
 content_sha256: e5af6667f71e2c31436dfc4ffb09635b998d1398c5a879c5edb077052d3fb258

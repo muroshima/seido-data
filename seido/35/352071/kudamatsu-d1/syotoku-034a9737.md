@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kudamatsu.lg.jp/kenkou/syotoku.html
 source: kudamatsu-d1
 source_id: syotoku-034a9737
-source_updated: null
+source_updated: '2026-03-16'
 license: 不明
 attribution: 下松市「下松市 相談支援・助成」を加工して作成
 content_sha256: 0cb435d3b9b1d14cdc7fd8838537b76ffb9555282afa1d90b88fa8f106cb491a

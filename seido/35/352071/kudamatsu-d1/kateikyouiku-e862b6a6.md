@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kudamatsu.lg.jp/gakusyuu/kyouiku/syakyou/kateikyouiku/kateikyouiku.html
 source: kudamatsu-d1
 source_id: kateikyouiku-e862b6a6
-source_updated: null
+source_updated: '2026-09-09'
 license: 不明
 attribution: 下松市「下松市 相談支援・助成」を加工して作成
 content_sha256: a72549f782ff79e7ed9ee2bd909786468e7c9620f0e95c07aba0caa4cc3a174a

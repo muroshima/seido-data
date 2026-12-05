@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kudamatsu.lg.jp/kodomokatei/funintiryou.html
 source: kudamatsu-d1
 source_id: funintiryou-1ccfb70e
-source_updated: null
+source_updated: '2026-03-09'
 license: 不明
 attribution: 下松市「下松市 相談支援・助成」を加工して作成
 content_sha256: 788b3a3bbb80178b9d873c4fa986b6845659d54f2505f57ac1d36b4a762d3aaa

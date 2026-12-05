@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kudamatsu.lg.jp/kenkou/fukushi/hoken/ippannhuninn.html
 source: kudamatsu-d1
 source_id: ippannhuninn-90d3954f
-source_updated: null
+source_updated: '2026-08-21'
 license: 不明
 attribution: 下松市「下松市 相談支援・助成」を加工して作成
 content_sha256: a4861030799b74a7964ab0ee9686e6726f1b7b393ed740a7da73c22fa9a7ec3f

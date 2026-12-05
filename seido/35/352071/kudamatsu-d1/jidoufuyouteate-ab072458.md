@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kudamatsu.lg.jp/kosodateshien/fukushi/jidou/jidoufuyouteate.html
 source: kudamatsu-d1
 source_id: jidoufuyouteate-ab072458
-source_updated: null
+source_updated: '2026-04-03'
 license: 不明
 attribution: 下松市「下松市 相談支援・助成」を加工して作成
 content_sha256: 01b0820b9cfdf0fe0fee8d2ae489fc0613b8101cb341ab7ea12869a20679b5e9

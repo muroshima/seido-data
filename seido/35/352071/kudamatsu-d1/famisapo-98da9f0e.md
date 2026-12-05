@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kudamatsu.lg.jp/kosodateshien/fukushi/jidou/famisapo.html
 source: kudamatsu-d1
 source_id: famisapo-98da9f0e
-source_updated: null
+source_updated: '2026-05-12'
 license: 不明
 attribution: 下松市「下松市 相談支援・助成」を加工して作成
 content_sha256: c8b399ad00f15cbd88ee3e241d839ac0023d3bababa47173405350c1e64dfb8f

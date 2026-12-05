@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukushima-date.lg.jp/site/hajimete/menseki.html
 source: fukushima-date-d3
 source_id: menseki-6eb07fab
-source_updated: null
+source_updated: '2013-10-16'
 license: 不明
 attribution: 伊達市「伊達市 支援制度」を加工して作成
 content_sha256: 89e899cc4445ba53aa177d79019f6ee4db8d85de1ce40ae7998bd4fcaaebdf6a

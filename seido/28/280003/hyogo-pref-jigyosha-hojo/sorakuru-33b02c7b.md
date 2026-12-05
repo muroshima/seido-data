@@ -6,7 +6,7 @@ support: null
 url: https://web.pref.hyogo.lg.jp/sr10/sorakuru.html
 source: hyogo-pref-jigyosha-hojo
 source_id: sorakuru-33b02c7b
-source_updated: null
+source_updated: '2026-11-30'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 兵庫県「兵庫県 補助・融資（しごと・産業）」を加工して作成
 content_sha256: abd0c8e8d77a4c705320b06e5d31f9bb9c462f2a239378f9dd6d176ef57e6e0f

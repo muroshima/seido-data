@@ -6,7 +6,7 @@ support: null
 url: https://web.pref.hyogo.lg.jp/sr07/tokubetsukouatsu7.html
 source: hyogo-pref-jigyosha-hojo
 source_id: tokubetsukouatsu7-df1f04d7
-source_updated: null
+source_updated: '2026-11-16'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 兵庫県「兵庫県 補助・融資（しごと・産業）」を加工して作成
 content_sha256: 1996e7a9775d2d4733a582ed5ac2bc352d7778c76160f0a9181b597c21d230cf

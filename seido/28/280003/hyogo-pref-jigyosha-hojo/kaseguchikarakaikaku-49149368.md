@@ -6,7 +6,7 @@ support: null
 url: https://web.pref.hyogo.lg.jp/sr07/kaseguchikarakaikaku.html
 source: hyogo-pref-jigyosha-hojo
 source_id: kaseguchikarakaikaku-49149368
-source_updated: null
+source_updated: '2026-11-27'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 兵庫県「兵庫県 補助・融資（しごと・産業）」を加工して作成
 content_sha256: 107cf3735902f155ece625d8dc0528cad963fd18c21bf22d04208e84ad4cdc1d

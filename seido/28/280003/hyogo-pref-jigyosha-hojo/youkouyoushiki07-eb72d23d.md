@@ -6,7 +6,7 @@ support: null
 url: https://web.pref.hyogo.lg.jp/sr07/youkouyoushiki07.html
 source: hyogo-pref-jigyosha-hojo
 source_id: youkouyoushiki07-eb72d23d
-source_updated: null
+source_updated: '2026-07-14'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 兵庫県「兵庫県 補助・融資（しごと・産業）」を加工して作成
 content_sha256: 6653263545b150ae73523c5dc1b3d4dd0474573a0f7f247c4f1c9def4d7aa181

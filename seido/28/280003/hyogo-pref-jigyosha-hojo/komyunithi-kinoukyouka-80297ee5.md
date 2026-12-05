@@ -6,7 +6,7 @@ support: null
 url: https://web.pref.hyogo.lg.jp/sr07/komyunithi-kinoukyouka.html
 source: hyogo-pref-jigyosha-hojo
 source_id: komyunithi-kinoukyouka-80297ee5
-source_updated: null
+source_updated: '2026-05-08'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 兵庫県「兵庫県 補助・融資（しごと・産業）」を加工して作成
 content_sha256: 9279f57e0a7fa5e5d323398cd03317db130168abf7df0dfa7795593e86055ec8

@@ -6,7 +6,7 @@ support: null
 url: https://web.pref.hyogo.lg.jp/sr06/tokureikogaisya.html
 source: hyogo-pref-jigyosha-hojo
 source_id: tokureikogaisya-faa116c7
-source_updated: null
+source_updated: '2025-10-09'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 兵庫県「兵庫県 補助・融資（しごと・産業）」を加工して作成
 content_sha256: e6a5d53a0188d3b1da145d2b2b2f6f9158a59cc1ff45ec3e7a5298a7f583dc2c

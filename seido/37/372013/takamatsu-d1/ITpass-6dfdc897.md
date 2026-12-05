@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takamatsu.kagawa.jp/jigyosha/sangyou/shoukougyou/seityousokushin/ITpass.html
 source: takamatsu-d1
 source_id: ITpass-6dfdc897
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 高松市「高松市 各種支援・助成」を加工して作成
 content_sha256: 8cb44a3254af7c6c76f7cccf72ef679a772e6c592c1069b57c857c623d0b2ed9

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takamatsu.kagawa.jp/jigyosha/sangyou/shoukougyou/tokusan/tenjikaihojyo.html
 source: takamatsu-d1
 source_id: tenjikaihojyo-445049c1
-source_updated: null
+source_updated: '2026-10-21'
 license: 不明
 attribution: 高松市「高松市 各種支援・助成」を加工して作成
 content_sha256: 048dc5bcdb023e191ab8bede704a26f49ec3b9e1c153f2b7046977dbe1b78ad6

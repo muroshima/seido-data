@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takamatsu.kagawa.jp/jigyosha/shien_josei/past/bukkakoutousien.html
 source: takamatsu-d1
 source_id: bukkakoutousien-11e98265
-source_updated: null
+source_updated: '2026-03-01'
 license: 不明
 attribution: 高松市「高松市 各種支援・助成」を加工して作成
 content_sha256: 541f174311570c38d9243d7f4e50ad2df51be87c1f4dbe1b01bf703343708b4d

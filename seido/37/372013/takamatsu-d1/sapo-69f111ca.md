@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takamatsu.kagawa.jp/jigyosha/sangyou/shoukougyou/sougyousienn/sapo.html
 source: takamatsu-d1
 source_id: sapo-69f111ca
-source_updated: null
+source_updated: '2026-11-05'
 license: 不明
 attribution: 高松市「高松市 各種支援・助成」を加工して作成
 content_sha256: 3d203264e40c9938595922946cdcf6dabb266f28791b389e23b6c7954e82c7ec

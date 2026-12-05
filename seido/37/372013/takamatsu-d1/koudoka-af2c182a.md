@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takamatsu.kagawa.jp/jigyosha/sangyou/shoukougyou/seityousokushin/koudoka.html
 source: takamatsu-d1
 source_id: koudoka-af2c182a
-source_updated: null
+source_updated: '2026-11-06'
 license: 不明
 attribution: 高松市「高松市 各種支援・助成」を加工して作成
 content_sha256: cf21bdea752b0796153a81d6e6ea045a60a2e714d57d674d9fd89295f7abac3e

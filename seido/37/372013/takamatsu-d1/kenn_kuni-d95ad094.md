@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takamatsu.kagawa.jp/jigyosha/shien_josei/kagawasienn/kenn_kuni.html
 source: takamatsu-d1
 source_id: kenn_kuni-d95ad094
-source_updated: null
+source_updated: '2026-08-17'
 license: 不明
 attribution: 高松市「高松市 各種支援・助成」を加工して作成
 content_sha256: 594912da2fece2a7a95f6e09f124377c6e28e618030313a767e0c2059efda74e

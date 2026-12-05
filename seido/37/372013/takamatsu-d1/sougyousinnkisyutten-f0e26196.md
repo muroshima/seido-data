@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takamatsu.kagawa.jp/jigyosha/sangyou/shoukougyou/syoutenngai/syoutenngaisien/sougyousinnkisyutten.html
 source: takamatsu-d1
 source_id: sougyousinnkisyutten-f0e26196
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 高松市「高松市 各種支援・助成」を加工して作成
 content_sha256: 16eab34cb510eb6c4f0a04e5d4a183e88bcea81847b6ab063031d4d0c49c53c6

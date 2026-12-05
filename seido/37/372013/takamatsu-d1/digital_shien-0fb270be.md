@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takamatsu.kagawa.jp/jigyosha/shien_josei/digital_shien/digital_shien.html
 source: takamatsu-d1
 source_id: digital_shien-0fb270be
-source_updated: null
+source_updated: '2026-10-16'
 license: 不明
 attribution: 高松市「高松市 各種支援・助成」を加工して作成
 content_sha256: d71596f2c91118c547d0f4a4a75f6c2bf7fdb7ed104a9ca6f68bc74bba151a1e

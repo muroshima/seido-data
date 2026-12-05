@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takamatsu.kagawa.jp/jigyosha/sangyou/shoukougyou/seityousokushin/gaikokujinzai.html
 source: takamatsu-d1
 source_id: gaikokujinzai-033c3999
-source_updated: null
+source_updated: '2026-04-20'
 license: 不明
 attribution: 高松市「高松市 各種支援・助成」を加工して作成
 content_sha256: b1f93f637a55eeb3b53aaf11e7bef31bbe9e09cf4d9a7dd7f248531b12314439

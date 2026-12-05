@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takamatsu.kagawa.jp/jigyosha/shien_josei/sonota/inoves_up2019070rito.html
 source: takamatsu-d1
 source_id: inoves_up2019070rito-9ff2583e
-source_updated: null
+source_updated: '2023-08-23'
 license: 不明
 attribution: 高松市「高松市 各種支援・助成」を加工して作成
 content_sha256: 4a01839760a460bf089a55edabf7e777ccd874a933084f06e45c4d3e7717e20f

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takamatsu.kagawa.jp/jigyosha/shien_josei/yushi/keieianteiyushi.html
 source: takamatsu-d1
 source_id: keieianteiyushi-e6c63140
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 高松市「高松市 各種支援・助成」を加工して作成
 content_sha256: 6e982de892272c44474ac78d72feae96a3d04ac396c8ef87a467840f0389fcdf

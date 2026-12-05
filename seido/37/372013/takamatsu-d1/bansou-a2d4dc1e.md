@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takamatsu.kagawa.jp/jigyosha/sangyou/shoukougyou/syoutenngai/syoutenngaisien/bansou.html
 source: takamatsu-d1
 source_id: bansou-a2d4dc1e
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 高松市「高松市 各種支援・助成」を加工して作成
 content_sha256: 81ffcece5bec1ba7a1a7f133c8071ced171d2a226c8d5febd03f32ff26eaa206

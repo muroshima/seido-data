@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takamatsu.kagawa.jp/jigyosha/sangyou/shoukougyou/seityousokushin/kennkyuukaihatsu.html
 source: takamatsu-d1
 source_id: kennkyuukaihatsu-601b5c56
-source_updated: null
+source_updated: '2026-07-28'
 license: 不明
 attribution: 高松市「高松市 各種支援・助成」を加工して作成
 content_sha256: 0a551b850f641eeb03b28757ee0b6ed6e9af227f6478838bc73fc36c6b045ad0

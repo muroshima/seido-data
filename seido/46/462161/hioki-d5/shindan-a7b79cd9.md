@@ -6,7 +6,7 @@ support: null
 url: https://www.city.hioki.kagoshima.jp/kenchiku/kurashi/tetsuzuki/sumai/taishin/shindan.html
 source: hioki-d5
 source_id: shindan-a7b79cd9
-source_updated: null
+source_updated: '2026-03-24'
 license: 不明
 attribution: 日置市「日置市 木造住宅耐震診断・耐震改修工事補助」を加工して作成
 content_sha256: 4adfbf79ec07553033c67d0c7b82fe5589ca353e74d00bb5b6de2211adfc56d6

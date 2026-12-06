@@ -6,7 +6,7 @@ support: null
 url: https://www.kesennuma.miyagi.jp/sec/s081/kaihatsu.html
 source: kesennuma-d2
 source_id: kaihatsu-184fb8fe
-source_updated: null
+source_updated: '2026-07-01'
 license: 不明
 attribution: 気仙沼市「気仙沼市 事業者支援制度」を加工して作成
 content_sha256: 7ccdc638c0d2125bef5c9238d5110f3eace585fa8ee4a85c59563607c476a3bf

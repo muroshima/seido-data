@@ -6,7 +6,7 @@ support: null
 url: https://www.kesennuma.miyagi.jp/sec/s020/puroguramingzyugyouryo.html
 source: kesennuma-d2
 source_id: puroguramingzyugyouryo-208960c4
-source_updated: null
+source_updated: '2026-06-01'
 license: 不明
 attribution: 気仙沼市「気仙沼市 事業者支援制度」を加工して作成
 content_sha256: ab724883f2adfabcd9e0c03fad6c1f0195a82c4fdfdf7c0f3e60edd87167dc3a

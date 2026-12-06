@@ -6,7 +6,7 @@ support: null
 url: https://www.city.adachi.tokyo.jp/oyako/fukushi-kenko/shinshin/kodomoiryo-27shokuji.html
 source: adachi-kosodate-teate
 source_id: kodomoiryo-27shokuji-8f250eec
-source_updated: null
+source_updated: '2026-02-16'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「手当・医療費助成（子育て）」を加工して作成
 content_sha256: 7678302e8dd66c3220f7c6ae76df32cbab24793a7c93293185c28a50e77312bc

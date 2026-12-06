@@ -6,7 +6,7 @@ support: null
 url: https://www.city.adachi.tokyo.jp/hoken/k-kyoiku/kosodate/teate-mijukuji.html
 source: adachi-kosodate-teate
 source_id: teate-mijukuji-f60851da
-source_updated: null
+source_updated: '2025-12-08'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「手当・医療費助成（子育て）」を加工して作成
 content_sha256: dc4f8ddb4570033a103afa2b7fced96f4cccbdcbd072e5c15c8341e31e1cbb68

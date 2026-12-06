@@ -6,7 +6,7 @@ support: null
 url: https://www.city.adachi.tokyo.jp/oyako/k-kyoiku/kosodate/teate-kanpusekyu.html
 source: adachi-kosodate-teate
 source_id: teate-kanpusekyu-fabdb95e
-source_updated: null
+source_updated: '2026-02-05'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「手当・医療費助成（子育て）」を加工して作成
 content_sha256: 05056166d0ee6284a85f95bde069fc34905271daec46ff24cb5d4ef5a9e733a0

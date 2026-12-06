@@ -6,7 +6,7 @@ support: null
 url: https://www.city.adachi.tokyo.jp/oyako/jidouteate-shiharai.html
 source: adachi-kosodate-teate
 source_id: jidouteate-shiharai-d091100c
-source_updated: null
+source_updated: '2026-11-15'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「手当・医療費助成（子育て）」を加工して作成
 content_sha256: b27af0748b5662fc0f0b06cafd25ed1dd2eb8dc73d972dc58e1ff426b97b0fb0

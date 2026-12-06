@@ -6,7 +6,7 @@ support: null
 url: https://www.city.adachi.tokyo.jp/oyako/k-kyoiku/kosodate/teate-kangosoutou-seikeihihutan.html
 source: adachi-kosodate-teate
 source_id: teate-kangosoutou-seikeihihutan-c28f8703
-source_updated: null
+source_updated: '2026-03-05'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「手当・医療費助成（子育て）」を加工して作成
 content_sha256: ce215bbe7773f355137ce369a6c0d4f414ad70784afb16facb14adac25b7c4b6

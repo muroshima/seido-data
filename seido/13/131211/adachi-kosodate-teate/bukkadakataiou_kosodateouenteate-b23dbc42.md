@@ -6,7 +6,7 @@ support: null
 url: https://www.city.adachi.tokyo.jp/oyako/bukkadakataiou_kosodateouenteate.html
 source: adachi-kosodate-teate
 source_id: bukkadakataiou_kosodateouenteate-b23dbc42
-source_updated: null
+source_updated: '2026-08-03'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「手当・医療費助成（子育て）」を加工して作成
 content_sha256: dc8f56af471388b9122e80adb9e84138374bd267867e89a513392a6bc529c265

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.adachi.tokyo.jp/oyako/tokujitodokede.html
 source: adachi-kosodate-teate
 source_id: tokujitodokede-98ab7c88
-source_updated: null
+source_updated: '2026-09-07'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「手当・医療費助成（子育て）」を加工して作成
 content_sha256: 19861477d59b56cdfa20816b6325d18b60e68d14b1dd3baeb99767983b63256d

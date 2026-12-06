@@ -6,7 +6,7 @@ support: null
 url: https://www.city.adachi.tokyo.jp/oyako/k-kyoiku/kosodate/teate-shinse-henko.html
 source: adachi-kosodate-teate
 source_id: teate-shinse-henko-9cfdc9ca
-source_updated: null
+source_updated: '2025-03-23'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「手当・医療費助成（子育て）」を加工して作成
 content_sha256: 154cabca0162b6e78195da3c2a28833e207a734e5c738e96dfdaa8706cd158c3

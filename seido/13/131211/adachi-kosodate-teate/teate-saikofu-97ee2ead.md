@@ -6,7 +6,7 @@ support: null
 url: https://www.city.adachi.tokyo.jp/oyako/k-kyoiku/kosodate/teate-saikofu.html
 source: adachi-kosodate-teate
 source_id: teate-saikofu-97ee2ead
-source_updated: null
+source_updated: '2025-11-12'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「手当・医療費助成（子育て）」を加工して作成
 content_sha256: ed419ecdda09d2daa252c4c63e95b6826cf225f2979b2249acb41a5c45ad42cf

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.adachi.tokyo.jp/oyako/31ikuseishougai.html
 source: adachi-kosodate-teate
 source_id: 31ikuseishougai-26743991
-source_updated: null
+source_updated: '2026-08-01'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「手当・医療費助成（子育て）」を加工して作成
 content_sha256: bd0e0ed15eebeb8404d95ba86478f07aa6877057a650c7b709738478b475fb06

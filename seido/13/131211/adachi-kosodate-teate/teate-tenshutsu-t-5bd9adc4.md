@@ -6,7 +6,7 @@ support: null
 url: https://www.city.adachi.tokyo.jp/oyako/k-kyoiku/kosodate/teate-tenshutsu-t.html
 source: adachi-kosodate-teate
 source_id: teate-tenshutsu-t-5bd9adc4
-source_updated: null
+source_updated: '2024-06-11'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「手当・医療費助成（子育て）」を加工して作成
 content_sha256: c5d27b6429658c32732c1e1fc850fc15f16445147476aeb712fc77fe2a20a0e3

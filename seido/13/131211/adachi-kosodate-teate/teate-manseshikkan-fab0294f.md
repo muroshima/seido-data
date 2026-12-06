@@ -6,7 +6,7 @@ support: null
 url: https://www.city.adachi.tokyo.jp/hoken/k-kyoiku/kosodate/teate-manseshikkan.html
 source: adachi-kosodate-teate
 source_id: teate-manseshikkan-fab0294f
-source_updated: null
+source_updated: '2026-09-03'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「手当・医療費助成（子育て）」を加工して作成
 content_sha256: 6451b6ce2f20661e882b2d9e70a27e087d950c1a68dd420a704067810e05ddc8

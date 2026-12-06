@@ -6,7 +6,7 @@ support: null
 url: https://www.city.adachi.tokyo.jp/oyako/kurashi/todokede/n-kodomoiryou.html
 source: adachi-kosodate-teate
 source_id: n-kodomoiryou-77d34484
-source_updated: null
+source_updated: '2023-04-01'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「手当・医療費助成（子育て）」を加工して作成
 content_sha256: 49cf52f10debb941e3e231c5a381f8f1174d3b6ee0bf726e0d3d19e9312ce76d

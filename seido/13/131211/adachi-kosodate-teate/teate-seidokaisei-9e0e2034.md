@@ -6,7 +6,7 @@ support: null
 url: https://www.city.adachi.tokyo.jp/oyako/k-kyoiku/kosodate/teate-seidokaisei.html
 source: adachi-kosodate-teate
 source_id: teate-seidokaisei-9e0e2034
-source_updated: null
+source_updated: '2025-09-10'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「手当・医療費助成（子育て）」を加工して作成
 content_sha256: e63092ab972dec3e40d13338aab09d2143ef995654d4d1c4db2bfadfef39b25e

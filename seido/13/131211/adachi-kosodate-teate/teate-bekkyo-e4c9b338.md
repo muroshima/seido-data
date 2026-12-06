@@ -6,7 +6,7 @@ support: null
 url: https://www.city.adachi.tokyo.jp/oyako/k-kyoiku/kosodate/teate-bekkyo.html
 source: adachi-kosodate-teate
 source_id: teate-bekkyo-e4c9b338
-source_updated: null
+source_updated: '2024-12-02'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「手当・医療費助成（子育て）」を加工して作成
 content_sha256: 6b308dc035b8741783e25ead825704673bae8a12bc03f28069fde045f42d8d55

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.adachi.tokyo.jp/chuo-h/k-kyoiku/kosodate/teate-seshinshogai.html
 source: adachi-kosodate-teate
 source_id: teate-seshinshogai-c97820d5
-source_updated: null
+source_updated: '2026-08-03'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「手当・医療費助成（子育て）」を加工して作成
 content_sha256: b84db1f95b65a5525e9b2b02c555179778c92bfad46b9c2393dda0c307945ba8

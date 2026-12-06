@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ibaraki.osaka.jp/hojokin_joseikin/kosodate_kyoiku/ninshin_syussan/63822.html
 source: ibarakishi-kosodate-hojo
 source_id: 63822-edffa3ca
-source_updated: null
+source_updated: '2025-04-01'
 license: 無断複製・転用を禁止
 attribution: 茨木市「茨木市 補助金・助成金（子育て・教育）」を加工して作成
 content_sha256: 12c9af7d5bd71576dc2cf0016a7e2a7a972d9c047b37dbe194e8ee56d06ce36a

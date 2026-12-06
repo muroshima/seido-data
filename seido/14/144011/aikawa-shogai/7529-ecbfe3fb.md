@@ -6,7 +6,7 @@ support: null
 url: https://www.town.aikawa.kanagawa.jp/fukushi_iryo/hukushi/syougaisya/iryou/7529.html
 source: aikawa-shogai
 source_id: 7529-ecbfe3fb
-source_updated: null
+source_updated: '2023-03-01'
 license: 不明
 attribution: 愛川町「愛川町 障がい者・難病患者」を加工して作成
 content_sha256: f5e1a6ae1dea4b49b637d7e3d618c4a060fe259bc43976578d0fce5626b7d3de

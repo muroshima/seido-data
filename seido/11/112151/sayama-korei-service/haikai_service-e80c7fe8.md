@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/fukushi/koreifukushi/service/haikai_service.html
 source: sayama-korei-service
 source_id: haikai_service-e80c7fe8
-source_updated: null
+source_updated: '2026-10-27'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 高齢者向けサービス」を加工して作成
 content_sha256: baeeafb9478600ac2a6936327696e18d4aef35afe69e8ed2ba73ae35c73ed642

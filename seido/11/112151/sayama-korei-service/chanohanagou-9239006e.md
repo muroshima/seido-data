@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/fukushi/koreifukushi/service/chanohanagou.html
 source: sayama-korei-service
 source_id: chanohanagou-9239006e
-source_updated: null
+source_updated: '2026-06-08'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 高齢者向けサービス」を加工して作成
 content_sha256: d053bb0ab80333ac032eb2f5c248227ab0da8f6bbd665ecc7deb179660ae7fc5

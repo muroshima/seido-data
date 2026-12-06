@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/fukushi/koreifukushi/service/seinenkouken.html
 source: sayama-korei-service
 source_id: seinenkouken-ea0752f7
-source_updated: null
+source_updated: '2022-11-16'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 高齢者向けサービス」を加工して作成
 content_sha256: 43d0e1c9bb38aacff92709975dd3cbde5b5cacad157bbf088e7ae5142c2ea360

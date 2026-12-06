@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/fukushi/koreifukushi/service/emergency_call.html
 source: sayama-korei-service
 source_id: emergency_call-68fb9944
-source_updated: null
+source_updated: '2026-11-12'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 高齢者向けサービス」を加工して作成
 content_sha256: 442d8a48d7952c14fa06c8cfac6d6929269a84f5b90e0f26a3cdd253c01c0b2a

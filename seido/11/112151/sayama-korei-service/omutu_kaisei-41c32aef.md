@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/fukushi/koreifukushi/service/omutu_kaisei.html
 source: sayama-korei-service
 source_id: omutu_kaisei-41c32aef
-source_updated: null
+source_updated: '2025-11-20'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 高齢者向けサービス」を加工して作成
 content_sha256: 2e86a95d70f47f0db4d248adf82eae2fb449a5467bf90bcf9319a989f71a5b5a

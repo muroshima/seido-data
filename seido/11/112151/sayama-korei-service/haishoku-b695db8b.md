@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/fukushi/koreifukushi/service/haishoku.html
 source: sayama-korei-service
 source_id: haishoku-b695db8b
-source_updated: null
+source_updated: '2026-07-15'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 高齢者向けサービス」を加工して作成
 content_sha256: dda9eabaf2e2b8b9670faa7bcc70e860531221c866240948da0dd3e66ea2029d

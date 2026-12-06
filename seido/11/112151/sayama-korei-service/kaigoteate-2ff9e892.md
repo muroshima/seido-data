@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/fukushi/koreifukushi/service/kaigoteate.html
 source: sayama-korei-service
 source_id: kaigoteate-2ff9e892
-source_updated: null
+source_updated: '2026-09-18'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 高齢者向けサービス」を加工して作成
 content_sha256: ac9efcbc39d138c1f36640000cf5d4ba4d053127828dd3b0c128aba169018af1

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/fukushi/koreifukushi/service/ansin_seal.html
 source: sayama-korei-service
 source_id: ansin_seal-1a18af68
-source_updated: null
+source_updated: '2026-11-02'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 高齢者向けサービス」を加工して作成
 content_sha256: 45b7fbc1d6731d2dce8da33c2f30c1af09d0358d5fd6de8e7da15d75a8f4bf75

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.wakkanai.hokkaido.jp/fukushi/kosodate/teatejosei/saigaiijiteate.html
 source: wakkanai-d2
 source_id: saigaiijiteate-be966879
-source_updated: null
+source_updated: '2024-10-11'
 license: 不明
 attribution: 稚内市「稚内市 手当・助成」を加工して作成
 content_sha256: 5b04358794876bd2926d96dcae6c4691a7e8582e05fbabfa773f1db2f1a67f43

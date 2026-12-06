@@ -6,7 +6,7 @@ support: null
 url: https://www.city.wakkanai.hokkaido.jp/fukushi/kosodate/teatejosei/hitorioya.html
 source: wakkanai-d2
 source_id: hitorioya-bb0f0f3e
-source_updated: null
+source_updated: '2024-11-11'
 license: 不明
 attribution: 稚内市「稚内市 手当・助成」を加工して作成
 content_sha256: 9f2d2d573fd86eb25d77c687169ad21b7e8f0f5c007e9428713b72168d8ef8d7

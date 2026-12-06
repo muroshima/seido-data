@@ -6,7 +6,7 @@ support: null
 url: https://www.town.setouchi.lg.jp/yobou/cho/kenko/funinjosei.html
 source: setouchi-d5
 source_id: funinjosei-1aa6d4b7
-source_updated: null
+source_updated: '2025-04-28'
 license: 不明
 attribution: 瀬戸内町「瀬戸内町 妊娠を希望する方へ（不妊治療助成）」を加工して作成
 content_sha256: e78b6a0aa06cf7c28691291f8372fb22b1f65e8ac473f9bbc9b04f1c72c3150b

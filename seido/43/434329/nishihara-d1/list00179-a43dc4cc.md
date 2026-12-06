@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.nishihara.kumamoto.jp/list00179.html
 source: nishihara-d1
 source_id: list00179-a43dc4cc
-source_updated: null
+source_updated: '2026-04-06'
 license: 不明
 attribution: 西原村「西原村 手当・支援・助成」を加工して作成
 content_sha256: caf370aa47c9102c18394b5931e65a923a39da070e3f4caf7bc24711155374c9

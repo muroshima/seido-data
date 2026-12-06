@@ -6,7 +6,7 @@ support: null
 url: https://www.town.inagawa.lg.jp/iryo_kenko_fukushi/shogaisha/1/5/3945.html
 source: inagawa-shogai-support
 source_id: 3945-efccbdcd
-source_updated: null
+source_updated: '2024-10-02'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 猪名川町「猪名川町 障害者向けのサポート」を加工して作成
 content_sha256: cc886fa75c6a5f0dd9b089c6dd908fbc6f472bdaa3b4a904a6edb5642c54171e

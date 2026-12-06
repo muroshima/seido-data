@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sakai.lg.jp/kosodate/hughug/hitorioya/boshifushi/kotsuiji.html
 source: sakai-hitorioya-shien
 source_id: kotsuiji-5b1635aa
-source_updated: null
+source_updated: '2022-07-29'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: 4cb579c3491085732832222cc659c02ca0f1a07905b087f7846d19458bbbe839
+content_sha256: dece5600d9bfdab091b2bb5a546de05c6a4ab5d80272daffb77a2241be8edacd
 facts_sha256: 4cb579c3491085732832222cc659c02ca0f1a07905b087f7846d19458bbbe839
 ---
 

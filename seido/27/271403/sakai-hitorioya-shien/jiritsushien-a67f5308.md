@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sakai.lg.jp/kosodate/hughug/sodan/boshi/jiritsushien.html
 source: sakai-hitorioya-shien
 source_id: jiritsushien-a67f5308
-source_updated: null
+source_updated: '2026-08-17'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: 7ca77b93e0d02302e15bdc27fe280f622038c482e5373602099983cdf7de3ba3
+content_sha256: a7a9876e78ed535107b27d0d1285c6bab53f9cf16f488235316baff9823a54f8
 facts_sha256: 7ca77b93e0d02302e15bdc27fe280f622038c482e5373602099983cdf7de3ba3
 ---
 

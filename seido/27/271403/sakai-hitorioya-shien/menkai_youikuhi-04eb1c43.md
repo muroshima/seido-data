@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sakai.lg.jp/kosodate/hughug/hitorioya/menkai_youikuhi.html
 source: sakai-hitorioya-shien
 source_id: menkai_youikuhi-04eb1c43
-source_updated: null
+source_updated: '2023-03-28'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: f819c58f9b3fe8e2851232744a154b123ec86682f819bca5ff6dd55e68277055
+content_sha256: 728d3498dbe004fb6d1d91753388fc59965a89729293337d51a0063788d0292a
 facts_sha256: f819c58f9b3fe8e2851232744a154b123ec86682f819bca5ff6dd55e68277055
 ---
 

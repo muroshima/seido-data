@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sakai.lg.jp/kosodate/hughug/hitorioya/rikonzengosemina-.html
 source: sakai-hitorioya-shien
 source_id: rikonzengosemina--c24c7b2a
-source_updated: null
+source_updated: '2026-11-20'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: 472845aaa61623ee5c2525c2dd6273320d73610035d15e1ab64bed7ea10d4c47
+content_sha256: 714fe355cac1a476d693f4f9d618b0bfccc06b21af1730cb9d72173b96df5625
 facts_sha256: 472845aaa61623ee5c2525c2dd6273320d73610035d15e1ab64bed7ea10d4c47
 ---
 

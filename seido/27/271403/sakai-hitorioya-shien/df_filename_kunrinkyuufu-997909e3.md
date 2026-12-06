@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sakai.lg.jp/kosodate/hughug/hitorioya/boshifushi/df_filename_kunrinkyuufu.html
 source: sakai-hitorioya-shien
 source_id: df_filename_kunrinkyuufu-997909e3
-source_updated: null
+source_updated: '2025-10-03'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: 7ca9b24568c5e918f4a59d69c68b49915ce8006adf316302e425bd95775b1726
+content_sha256: 12823aed798b0cde5cc8e3b57a9154a56b890503c826bd35be83992f57ea20d5
 facts_sha256: 7ca9b24568c5e918f4a59d69c68b49915ce8006adf316302e425bd95775b1726
 ---
 

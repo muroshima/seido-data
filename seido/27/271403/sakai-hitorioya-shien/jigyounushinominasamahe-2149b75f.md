@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sakai.lg.jp/kosodate/hughug/boshu/jigyousha_boshu/jigyounushinominasamahe.html
 source: sakai-hitorioya-shien
 source_id: jigyounushinominasamahe-2149b75f
-source_updated: null
+source_updated: '2026-02-27'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: 498ee49e3fe04a38c353b1a94440e298dcbb99d8cbff585d2e6b1ef5776b9261
+content_sha256: 97e1ee443b9fadb3f59a46456020f2e44e0fc9fbadacf2b06a75d3d1cb45b7ef
 facts_sha256: 498ee49e3fe04a38c353b1a94440e298dcbb99d8cbff585d2e6b1ef5776b9261
 ---
 

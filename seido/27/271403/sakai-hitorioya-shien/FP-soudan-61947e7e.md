@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sakai.lg.jp/kosodate/hughug/hitorioya/FP-soudan.html
 source: sakai-hitorioya-shien
 source_id: FP-soudan-61947e7e
-source_updated: null
+source_updated: '2026-11-11'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: 30027bc7e0bf89ab224dc9b61d4af32506cbbb78d0a43e37e2b36eddf3d81427

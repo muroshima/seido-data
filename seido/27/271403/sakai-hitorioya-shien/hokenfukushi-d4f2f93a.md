@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sakai.lg.jp/kosodate/hughug/sodan/boshi/hokenfukushi.html
 source: sakai-hitorioya-shien
 source_id: hokenfukushi-d4f2f93a
-source_updated: null
+source_updated: '2018-10-26'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: 9543a71d2f46fde165b68301397920e58b3bb6d57e310b2fe92cf8809c9df77d
+content_sha256: a21cd1a971cadd007d9a7bbe7a3bae8ef383be3e9942ad51c65653aa20d4d737
 facts_sha256: 9543a71d2f46fde165b68301397920e58b3bb6d57e310b2fe92cf8809c9df77d
 ---
 

@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sakai.lg.jp/kosodate/hughug/hitorioya/boshifushi/hitorioya_koutoukasituke.html
 source: sakai-hitorioya-shien
 source_id: hitorioya_koutoukasituke-e8ca5490
-source_updated: null
+source_updated: '2026-08-03'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: 4e40d3f025fddbafb8432dd299df2c1a7cf45d3b5c8731da2161d9477da5cdf4
+content_sha256: f99ed30d5b72e5735c35800853a0079ad5ad9bcf8d476af1841645531ffb0511
 facts_sha256: 4e40d3f025fddbafb8432dd299df2c1a7cf45d3b5c8731da2161d9477da5cdf4
 ---
 

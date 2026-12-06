@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sakai.lg.jp/kenko/iryokusuri/iryo/iryojigyou/josei/hitorioya.html
 source: sakai-hitorioya-shien
 source_id: hitorioya-d5a0a3fa
-source_updated: null
+source_updated: '2026-03-05'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: d088dd2fc1b85c63227674bbd20c1eba7d982001f06096ef5fce4c2b286f9e24
+content_sha256: 283a293ba2c7b9ac4e372e2434dbbc8299a2cb181af2f6eb3643c76b3b462ca5
 facts_sha256: d088dd2fc1b85c63227674bbd20c1eba7d982001f06096ef5fce4c2b286f9e24
 ---
 

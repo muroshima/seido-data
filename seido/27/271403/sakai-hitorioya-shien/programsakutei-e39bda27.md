@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sakai.lg.jp/kosodate/hughug/hitorioya/boshifushi/programsakutei.html
 source: sakai-hitorioya-shien
 source_id: programsakutei-e39bda27
-source_updated: null
+source_updated: '2020-02-05'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: 27cbae40ecac675515bc330dd3fbe9eaa0c29d375e805c09f15ac1580f4f3300
+content_sha256: f8e17c70c461c2f9a70a9dcb97338f617e4cbed8f93d417fd2b787e830e3375d
 facts_sha256: 27cbae40ecac675515bc330dd3fbe9eaa0c29d375e805c09f15ac1580f4f3300
 ---
 

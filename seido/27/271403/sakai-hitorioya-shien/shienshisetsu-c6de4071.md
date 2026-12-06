@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sakai.lg.jp/kosodate/hughug/hitorioya/shienshisetsu.html
 source: sakai-hitorioya-shien
 source_id: shienshisetsu-c6de4071
-source_updated: null
+source_updated: '2012-12-19'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: 70f89245ecd0407cb80500e7b55bba175159a53ea7181d9e253266f728b1face
+content_sha256: 71b07d3d637fc3cb389cb4f79a7e55c273b9632fd04cc92f738e35358d160160
 facts_sha256: 70f89245ecd0407cb80500e7b55bba175159a53ea7181d9e253266f728b1face
 ---
 

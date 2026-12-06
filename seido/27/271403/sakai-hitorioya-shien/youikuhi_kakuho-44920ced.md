@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sakai.lg.jp/kosodate/hughug/sodan/youikuhi_kakuho.html
 source: sakai-hitorioya-shien
 source_id: youikuhi_kakuho-44920ced
-source_updated: null
+source_updated: '2025-12-24'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: 9e29d814d966edfd45237698943a061fa6dc8b5742d535777b0509b35384aa4a
+content_sha256: c461655aa790f83f308864904198f97840e8a6fd5f65b33096ea11695fba1083
 facts_sha256: 9e29d814d966edfd45237698943a061fa6dc8b5742d535777b0509b35384aa4a
 ---
 

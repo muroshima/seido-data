@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sakai.lg.jp/kosodate/hughug/hitorioya/boshifushi/boshinichijoshien.html
 source: sakai-hitorioya-shien
 source_id: boshinichijoshien-4126cf5c
-source_updated: null
+source_updated: '2026-09-01'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: d48804a0a7877819715eff6b8f5fa417ac1c129512b4025a810bada1ab24bcaa
+content_sha256: 804229c957038eba006ee9fe72afa13e1e0b2e47cd427302cf986d23d961d0ff
 facts_sha256: d48804a0a7877819715eff6b8f5fa417ac1c129512b4025a810bada1ab24bcaa
 ---
 

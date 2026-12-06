@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.mihara.kochi.jp/life/detail.php?hdnKey=335
 source: mihara-39-d3
 source_id: detail-8a8f81a6
-source_updated: null
+source_updated: '2025-08-28'
 license: 不明
 attribution: 三原村「三原村 児童扶養手当」を加工して作成
 content_sha256: 715b194b71f370e685ff4dbc01bf7593b9d2c2815d14aa15d0a23e24f7483d65

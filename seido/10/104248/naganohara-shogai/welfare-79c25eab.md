@@ -6,7 +6,7 @@ support: null
 url: https://www.town.naganohara.gunma.jp/welfare/?content=115
 source: naganohara-shogai
 source_id: welfare-79c25eab
-source_updated: null
+source_updated: '2026-03-24'
 license: 不明
 attribution: 長野原町「長野原町 障害者福祉」を加工して作成
 content_sha256: 00e3e1f0754d253054f2860c9984953efb321042dffb095e2c939c21e14b0385

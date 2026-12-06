@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kodomomirai/satooya.html
 source: saijo-d1
 source_id: satooya-7bbbb929
-source_updated: null
+source_updated: '2025-09-05'
 license: 不明
 attribution: 西条市「西条市 手当・助成」を加工して作成
 content_sha256: 17960b843b143b69723316502ebf899499c3b50c9345c465986a8a7cf4b03be6

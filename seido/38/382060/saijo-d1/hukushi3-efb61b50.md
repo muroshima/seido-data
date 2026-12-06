@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kokuhoiryo/hukushi3.html
 source: saijo-d1
 source_id: hukushi3-efb61b50
-source_updated: null
+source_updated: '2025-04-21'
 license: 不明
 attribution: 西条市「西条市 手当・助成」を加工して作成
 content_sha256: e087cf258a3cd2fd4b10bdf1b71ca4c6f63f0f9a73c81a032372643e6d0368dc

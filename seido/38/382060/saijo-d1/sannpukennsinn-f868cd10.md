@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kodomomirai/sannpukennsinn.html
 source: saijo-d1
 source_id: sannpukennsinn-f868cd10
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 西条市「西条市 手当・助成」を加工して作成
 content_sha256: 88bd270fbecd093a22dc1ab44ec62e42b92815dcf4aa5d641aabc92405b34aec

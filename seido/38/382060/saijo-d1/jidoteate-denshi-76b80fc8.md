@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kosodateshien/jidoteate-denshi.html
 source: saijo-d1
 source_id: jidoteate-denshi-76b80fc8
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 西条市「西条市 手当・助成」を加工して作成
 content_sha256: 1ff30bc920332dbe5dbbc9350d13d18b81a6b0508caa404e65cb812e56c15d87

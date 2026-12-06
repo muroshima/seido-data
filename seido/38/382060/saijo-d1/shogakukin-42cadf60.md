@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/iryo/shogakukin.html
 source: saijo-d1
 source_id: shogakukin-42cadf60
-source_updated: null
+source_updated: '2026-04-22'
 license: 不明
 attribution: 西条市「西条市 手当・助成」を加工して作成
 content_sha256: 5f0d6ab1b15db6ac62c9aebcdf898b81f3a3f5304ba73d2eba414a3869bd4a5a

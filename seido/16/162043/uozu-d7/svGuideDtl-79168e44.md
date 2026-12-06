@@ -6,7 +6,7 @@ support: null
 url: https://www.city.uozu.toyama.jp/guide/svGuideDtl.aspx?servno=659&cdkb=ctg&cd=0303&topkb=H
 source: uozu-d7
 source_id: svGuideDtl-79168e44
-source_updated: null
+source_updated: '2016-10-28'
 license: 不明
 attribution: 魚津市「魚津市 障害者福祉手当・障害者等介護手当」を加工して作成
 content_sha256: 0a7e4d9be9535df71f1624b37abbd2aec474df204653a3f49a944a2a8a13ede0

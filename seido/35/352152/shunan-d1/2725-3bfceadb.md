@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shunan.lg.jp/site/kodomosien/2725.html
 source: shunan-d1
 source_id: 2725-3bfceadb
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 周南市「周南市 支援・助成・手当」を加工して作成
 content_sha256: 0abad333d8f89679693d931bcb91f6ca5a3a2a7006e919fb43f212c67a89c895

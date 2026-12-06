@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shiga-konan.lg.jp/iryo/shogaisha/6/39429.html
 source: shiga-konan-shogai-josei
 source_id: 39429-6ffeeecd
-source_updated: null
+source_updated: '2026-03-09'
 license: 無断使用・転載・二次使用を原則禁止（個人的・非営利の利用のみ可）
 attribution: 湖南市「湖南市 障がい者福祉 助成・給付・支援など」を加工して作成
 content_sha256: b942591b930697f8ea2978d4772682fae8bc538ea21535f407d73c8c9880c336

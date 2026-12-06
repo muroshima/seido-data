@@ -6,7 +6,7 @@ support: null
 url: https://www.town.asahi.toyama.jp/kosodate/nenrei/2/4/2096.html
 source: asahi-16-d2
 source_id: 2096-facbefb6
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 朝日町「朝日町 閲覧補助」を加工して作成
 content_sha256: 3c9ce51c26aca28c00e9d41c75b1fdb6a01f4a71f6cd698b51f29661ebec170c

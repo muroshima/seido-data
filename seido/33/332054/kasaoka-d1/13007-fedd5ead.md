@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kasaoka.okayama.jp/soshiki/20/13007.html
 source: kasaoka-d1
 source_id: 13007-fedd5ead
-source_updated: null
+source_updated: '2025-04-07'
 license: 不明
 attribution: 笠岡市「笠岡市 支援・助成の一覧」を加工して作成
 content_sha256: ab3da2c3b06271ab3e34b2eda561a3950ef8ef4ca09311e17c49ae046fdfffc9

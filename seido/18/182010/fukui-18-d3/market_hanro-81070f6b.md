@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/sigoto/syoukou/hojo/market_hanro.html
 source: fukui-18-d3
 source_id: market_hanro-81070f6b
-source_updated: null
+source_updated: '2025-05-02'
 license: 不明
 attribution: 福井市「福井市 中小企業者への補助金」を加工して作成
 content_sha256: a325e5d3fe28680e4b14dc39ea70847948235c8df32bc087c9aedc8f0fb51a09

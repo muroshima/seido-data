@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sakata.lg.jp/kenko/kokuminnenkin/shienkyuhu/nennkinnseikatusha.html
 source: sakata-d5
 source_id: nennkinnseikatusha-18be90dc
-source_updated: null
+source_updated: '2026-09-03'
 license: 不明
 attribution: 酒田市「酒田市 年金生活者支援給付金」を加工して作成
 content_sha256: 6a06bf8a028d13dc12651fc736ade711cf7722c56982ba82a8629d1c78a3a2e0

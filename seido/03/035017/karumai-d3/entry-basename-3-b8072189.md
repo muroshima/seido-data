@@ -6,7 +6,7 @@ support: null
 url: https://www.town.karumai.iwate.jp/article/kurashitetsuduki/zeikin/zeisyoumei/entry-basename-3.html
 source: karumai-d3
 source_id: entry-basename-3-b8072189
-source_updated: null
+source_updated: '2025-12-15'
 license: 不明
 attribution: 軽米町「軽米町 手続き助成」を加工して作成
 content_sha256: 4d23eaab9ae0be58f08dd82647128bfc63cb161d818f606512f2d1af42b255e4

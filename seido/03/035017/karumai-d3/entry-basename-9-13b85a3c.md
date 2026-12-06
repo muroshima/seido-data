@@ -6,7 +6,7 @@ support: null
 url: https://www.town.karumai.iwate.jp/article/gyosei/kakukaoshirase/oshirase-chomin/entry-basename-9.html
 source: karumai-d3
 source_id: entry-basename-9-13b85a3c
-source_updated: null
+source_updated: '2024-07-10'
 license: 不明
 attribution: 軽米町「軽米町 手続き助成」を加工して作成
 content_sha256: 3383b9bd44be34972f5db53f6007dd1c8b85ff5c41ed7a2b40bf54eff0c718e8

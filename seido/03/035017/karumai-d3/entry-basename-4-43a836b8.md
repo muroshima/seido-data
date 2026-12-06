@@ -6,7 +6,7 @@ support: null
 url: https://www.town.karumai.iwate.jp/article/gyosei/kakukaoshirase/oshirase-seisaku/entry-basename-4.html
 source: karumai-d3
 source_id: entry-basename-4-43a836b8
-source_updated: null
+source_updated: '2024-05-20'
 license: 不明
 attribution: 軽米町「軽米町 手続き助成」を加工して作成
 content_sha256: 7aaf552b182c3787f057185f58ff26bacf030c8c07b5140360e1b3a291c2a3a7

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.karumai.iwate.jp/article/kurashibenricho/tetsudukijosei/entry-basename.html
 source: karumai-d3
 source_id: entry-basename-137185be
-source_updated: null
+source_updated: '2020-05-22'
 license: 不明
 attribution: 軽米町「軽米町 手続き助成」を加工して作成
 content_sha256: 188064486b4e7847bc48647c86f652b6fa0e5e6698405590a1417f6c874e2ddf

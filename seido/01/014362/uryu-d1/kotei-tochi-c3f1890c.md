@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/kotei-tochi.html
 source: uryu-d1
 source_id: kotei-tochi-c3f1890c
-source_updated: null
+source_updated: '2021-09-01'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: 4eac972857eb63cc5c7b187e7218c4d9f184eb3149e7692ec37443f1ff00737b

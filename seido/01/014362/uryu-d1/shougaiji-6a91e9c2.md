@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/shougaiji.html
 source: uryu-d1
 source_id: shougaiji-6a91e9c2
-source_updated: null
+source_updated: '2016-10-01'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: e54550221ee2926336ed8718a3e90af63b744a7b97dd328fc849e2b63a2f44c7

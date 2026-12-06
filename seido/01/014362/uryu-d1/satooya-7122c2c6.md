@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/satooya.html
 source: uryu-d1
 source_id: satooya-7122c2c6
-source_updated: null
+source_updated: '2018-02-07'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: cdcd3590f9bc77c8c257009bac980aa45daecac7ab91ab7a84b785ac0af9480b

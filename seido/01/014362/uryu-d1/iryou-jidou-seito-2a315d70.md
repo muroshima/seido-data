@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/iryou-jidou-seito.html
 source: uryu-d1
 source_id: iryou-jidou-seito-2a315d70
-source_updated: null
+source_updated: '2026-08-06'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: 608a5cd03f1f977cb39c82160bd6a2bc8b19578167e5a9bf8eedd887175d0bde

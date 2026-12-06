@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/minnjihouritufujyoseido.html
 source: uryu-d1
 source_id: minnjihouritufujyoseido-89ab08f1
-source_updated: null
+source_updated: '2018-09-14'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: 379221719219f03d6920e6d3ba902f6ff98a830fef77d677097a605d097222bd

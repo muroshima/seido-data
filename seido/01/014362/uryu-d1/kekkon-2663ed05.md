@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/kekkon.html
 source: uryu-d1
 source_id: kekkon-2663ed05
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: 572313ef8b3db46ef4efabeb0b0a83713b54b33acea7404562c8a7f9143eb63e

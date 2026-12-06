@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/kotei-gaiyou.html
 source: uryu-d1
 source_id: kotei-gaiyou-e282d9bb
-source_updated: null
+source_updated: '2021-09-01'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: efab2e529eb639eb00ef21b404ff6d925c263679de16101222a26bffab305e7c

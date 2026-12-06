@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/kokuhozei-gaiyou.html
 source: uryu-d1
 source_id: kokuhozei-gaiyou-9f6aaf57
-source_updated: null
+source_updated: '2026-05-25'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: fa40ef383c211a7960c099e60e8695756ce2feacf087ce11603f6b05d384446a

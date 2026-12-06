@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/kotei-shoukyaku.html
 source: uryu-d1
 source_id: kotei-shoukyaku-4f5eed86
-source_updated: null
+source_updated: '2022-12-15'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: 4d05da1c022c6439a84fe4d7940c5b85109f3995f02c60668508bfb52425f218

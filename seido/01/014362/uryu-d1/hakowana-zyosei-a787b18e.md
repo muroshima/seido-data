@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/hakowana-zyosei.html
 source: uryu-d1
 source_id: hakowana-zyosei-a787b18e
-source_updated: null
+source_updated: '2020-04-16'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: d17c892780afd5370a9167ac883da6c0f508bf80385c7304568a3a3e05c43026

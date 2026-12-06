@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/kokuho.html
 source: uryu-d1
 source_id: kokuho-6f6643e1
-source_updated: null
+source_updated: '2016-08-25'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: 67097e75842cc158e698e32f5cac3b235e55e5072aa31759ec267a702feab8a3

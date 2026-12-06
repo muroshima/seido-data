@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/jifu-teate.html
 source: uryu-d1
 source_id: jifu-teate-a5add530
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: f56160e899f7719910d0f9dbcda91032deb5e6e39d2470af427375e7e56d594b

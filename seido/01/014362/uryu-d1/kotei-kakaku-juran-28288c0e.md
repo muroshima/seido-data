@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/kotei-kakaku-juran.html
 source: uryu-d1
 source_id: kotei-kakaku-juran-28288c0e
-source_updated: null
+source_updated: '2022-12-15'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: 1af05103568e2028ec05edccbd841d2169197aae65738c920f76e2b5b4806c0c

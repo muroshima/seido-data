@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/tabacozei.html
 source: uryu-d1
 source_id: tabacozei-bca1bb9d
-source_updated: null
+source_updated: '2026-03-18'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: 111078807fa87bdce03605db449114eacc9cd33ea404f1385463da0d2cb1e78d

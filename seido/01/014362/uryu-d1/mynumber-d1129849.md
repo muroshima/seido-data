@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/mynumber.html
 source: uryu-d1
 source_id: mynumber-d1129849
-source_updated: null
+source_updated: '2016-08-25'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: d5e0093b8e37202b4175906f0843965d2a94f263464a78ecc5213fcc873a8438

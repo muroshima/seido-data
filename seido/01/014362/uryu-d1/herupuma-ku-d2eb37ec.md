@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/herupuma-ku.html
 source: uryu-d1
 source_id: herupuma-ku-d2eb37ec
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: 690fa1c1ac4e05116b32a691612b04d9d4faa38ce8e25d8a453c54b1c55366d9

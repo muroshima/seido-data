@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/koushousyuukann.html
 source: uryu-d1
 source_id: koushousyuukann-84a0e22b
-source_updated: null
+source_updated: '2018-09-12'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: 4e5b6d1ba84946df4b3f508ee2492d30c51cc8a0ec8042e590d62af837e816d1

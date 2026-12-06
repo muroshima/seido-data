@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/disability-certificate.html
 source: uryu-d1
 source_id: disability-certificate-9093295c
-source_updated: null
+source_updated: '2020-04-01'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: 25f1a964a260b7c92515e80c7e8665bbe99405e5aee3fbc07fef4140a40a9aa3

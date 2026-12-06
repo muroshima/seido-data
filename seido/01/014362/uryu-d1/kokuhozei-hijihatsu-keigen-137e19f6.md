@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/kokuhozei-hijihatsu-keigen.html
 source: uryu-d1
 source_id: kokuhozei-hijihatsu-keigen-137e19f6
-source_updated: null
+source_updated: '2025-03-28'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: 7df40ef649950806794bdec862126e74196a03b3548af3abe975c320203b14ed

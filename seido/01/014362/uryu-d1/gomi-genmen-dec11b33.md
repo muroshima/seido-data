@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/gomi-genmen.html
 source: uryu-d1
 source_id: gomi-genmen-dec11b33
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: 4c7aa76ea92ab963ff10079ab167142a25adf169d92178bc1ba3f0edf4c13ab5

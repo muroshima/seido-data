@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/kouki-seido.html
 source: uryu-d1
 source_id: kouki-seido-7c4a2c89
-source_updated: null
+source_updated: '2016-08-25'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: 61f81730df815cb7bc930e173c155041fcf301bfd9613352d3dce8b1a1fd832c

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/kotei-shinsa.html
 source: uryu-d1
 source_id: kotei-shinsa-c5d4c087
-source_updated: null
+source_updated: '2022-12-15'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: 5f99f8e20e4161b698db2d41112d3cf83ec46366ab31e2d7d1352f39f744213a

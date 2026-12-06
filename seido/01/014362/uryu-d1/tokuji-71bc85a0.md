@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/tokuji.html
 source: uryu-d1
 source_id: tokuji-71bc85a0
-source_updated: null
+source_updated: '2016-10-01'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: 701a806a6bf0730a18d462cdf9f00b6b1095289be791101df8e4aa493fdb4e34

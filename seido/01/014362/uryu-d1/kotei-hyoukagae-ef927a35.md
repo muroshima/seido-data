@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/kotei-hyoukagae.html
 source: uryu-d1
 source_id: kotei-hyoukagae-ef927a35
-source_updated: null
+source_updated: '2021-09-01'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: 267a107be3e9124cb87c08bb18f73232a5538766a93b4aa430ccf099fdd5f629

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/houjin-gaiyou.html
 source: uryu-d1
 source_id: houjin-gaiyou-8e73264f
-source_updated: null
+source_updated: '2021-09-01'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: dd2bdb11b1fd6533b8b00d065da429981f02bca3bf010b3e4e1bf5363575c925

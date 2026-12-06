@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/kotei-kaoku.html
 source: uryu-d1
 source_id: kotei-kaoku-144205af
-source_updated: null
+source_updated: '2021-09-01'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: 88fb462473066f8151e159a05417f62591fd49798180d3f10e095979cc5a4275

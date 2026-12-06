@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/zyutakuryo-hozyo.html
 source: uryu-d1
 source_id: zyutakuryo-hozyo-3d3bc460
-source_updated: null
+source_updated: '2020-04-10'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: ae7a05d549e9a92155dfa09634362bfc0ca79ede20390058f488468cfbb0e74d

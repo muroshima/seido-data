@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/teiju-shusan.html
 source: uryu-d1
 source_id: teiju-shusan-6d44807c
-source_updated: null
+source_updated: '2022-04-01'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: 0464647e129e99882e7df36621a617056526a7e5b54b696b2d424353c01d08b9

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/oiwake.html
 source: uryu-d1
 source_id: oiwake-4ed65904
-source_updated: null
+source_updated: '2024-03-31'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: 85b091453764a27630f2b15f30a5f27b7fd024d193a982c49d6077035327ee8c

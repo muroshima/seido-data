@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/yugai-tyouzyu-housyo.html
 source: uryu-d1
 source_id: yugai-tyouzyu-housyo-2a4d9a12
-source_updated: null
+source_updated: '2020-04-16'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: cd3d006529f8f7ac516cbbbef8df21d572abb359fe88bf6cd3b2cf78a4f6b7f5

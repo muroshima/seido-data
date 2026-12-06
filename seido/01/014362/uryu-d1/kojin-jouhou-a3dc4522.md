@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/kojin-jouhou.html
 source: uryu-d1
 source_id: kojin-jouhou-a3dc4522
-source_updated: null
+source_updated: '2019-06-28'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: 4a58ec7c2d4496bbf701f738917e54542ec3f3ed1d01754d8f1d0839a35ee9f6

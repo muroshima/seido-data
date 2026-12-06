@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/eltax.html
 source: uryu-d1
 source_id: eltax-e27ce1c3
-source_updated: null
+source_updated: '2021-09-05'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: 58d975b42d1d910c07312d3715317627b9cdf9d70c38c36d3c97ff00be9a2c7d

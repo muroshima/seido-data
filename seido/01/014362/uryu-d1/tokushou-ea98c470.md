@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/tokushou.html
 source: uryu-d1
 source_id: tokushou-ea98c470
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: ab518ffd19ef3bca734b0efe6d1d5eea73c30271f9db1cbace60e026c08b6bde

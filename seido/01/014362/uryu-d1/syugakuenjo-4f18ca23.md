@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/syugakuenjo.html
 source: uryu-d1
 source_id: syugakuenjo-4f18ca23
-source_updated: null
+source_updated: '2018-04-02'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: 4abebe89729d755416b70544224396a1d5b0fc2877ca81409dc1fe8e25844404

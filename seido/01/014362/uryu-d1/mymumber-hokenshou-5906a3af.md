@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/mymumber-hokenshou.html
 source: uryu-d1
 source_id: mymumber-hokenshou-5906a3af
-source_updated: null
+source_updated: '2025-07-28'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: 9c2340ac918df49ed6c0c90e34e87da8f1861862b06f0addb9b136d10801698a

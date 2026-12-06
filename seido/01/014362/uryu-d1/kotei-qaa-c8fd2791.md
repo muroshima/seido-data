@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/kotei-qaa.html
 source: uryu-d1
 source_id: kotei-qaa-c8fd2791
-source_updated: null
+source_updated: '2022-12-15'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: 23906784b1be672eda48cae479b857128a6466f8fd5ce068f19b2c3c49060b6a

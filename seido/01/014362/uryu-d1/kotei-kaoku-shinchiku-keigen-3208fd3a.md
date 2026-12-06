@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/kotei-kaoku-shinchiku-keigen.html
 source: uryu-d1
 source_id: kotei-kaoku-shinchiku-keigen-3208fd3a
-source_updated: null
+source_updated: '2021-09-01'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: c7f1c33bdffa37f5bc548c41b90ab6993f0abf1457b8760e6f08e41c9954c12a

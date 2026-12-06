@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/shuryomenkyo.html
 source: uryu-d1
 source_id: shuryomenkyo-b88764e9
-source_updated: null
+source_updated: '2026-05-01'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: ca170cb01a547bd3a3e46a1b61d751dc25d07d0f722e9efb7f45cf0ecef8496d

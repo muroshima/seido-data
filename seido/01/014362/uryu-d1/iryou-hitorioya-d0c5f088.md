@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/iryou-hitorioya.html
 source: uryu-d1
 source_id: iryou-hitorioya-d0c5f088
-source_updated: null
+source_updated: '2026-08-06'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
 content_sha256: 9a9e8ee611c0f8907d7c1c7958d16b99773b63c72017fedfbe6ff900e7f96655

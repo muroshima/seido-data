@@ -6,7 +6,7 @@ support: null
 url: https://www.town.sayo.lg.jp/cms-sypher/www/service/detail.jsp?id=8324
 source: sayo-ikuji-tetsuzuki
 source_id: detail-c4a8a7a4
-source_updated: null
+source_updated: '2025-08-21'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 佐用町「佐用町 育児・教育の手続き・申請・業務一覧」を加工して作成
 content_sha256: 488a87c2f386b30cea32856cbd4929d68defb65a300e4bf29506c9ee4cba1b18

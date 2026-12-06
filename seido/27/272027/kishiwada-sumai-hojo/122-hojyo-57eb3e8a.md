@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/122-hojyo.html
 source: kishiwada-sumai-hojo
 source_id: 122-hojyo-57eb3e8a
-source_updated: null
+source_updated: '2024-03-25'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 住宅の補助・助成」を加工して作成
 content_sha256: a55d9f03d2560471d4d637c8f13ae69e6154d76097385d2abf3adfd0094b3513

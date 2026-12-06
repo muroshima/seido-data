@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/122-taishin-information.html
 source: kishiwada-sumai-hojo
 source_id: 122-taishin-information-d3d21162
-source_updated: null
+source_updated: '2025-06-20'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 住宅の補助・助成」を加工して作成
 content_sha256: fd3c8cb5ef7dc5f2a50efd7fb386034936ca5335ea0050a67001b7e374d69931

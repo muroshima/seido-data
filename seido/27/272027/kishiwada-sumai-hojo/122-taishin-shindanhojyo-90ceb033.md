@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/122-taishin-shindanhojyo.html
 source: kishiwada-sumai-hojo
 source_id: 122-taishin-shindanhojyo-90ceb033
-source_updated: null
+source_updated: '2026-04-30'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 住宅の補助・助成」を加工して作成
 content_sha256: 747627bf9e284927c0f7f03946fc7f9605adf74150bcb0985b241a7dd004305d

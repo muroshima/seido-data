@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kishiwada.lg.jp/page/122-furyoakiya-hojo.html
 source: kishiwada-sumai-hojo
 source_id: 122-furyoakiya-hojo-9c49a258
-source_updated: null
+source_updated: '2026-12-01'
 license: 無断複製・転用を禁止
 attribution: 岸和田市「岸和田市 住宅の補助・助成」を加工して作成
 content_sha256: 56c78dd2bb075407cced06fd4b5a8b276d8eee6f3b2717bb6ac3efa345916eea

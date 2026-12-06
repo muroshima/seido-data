@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/12/namagomisyori-1.html
 source: kami-39-d2
 source_id: namagomisyori-1-16b96e88
-source_updated: null
+source_updated: '2026-07-14'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: 0735db43c85029b9cdc929bb190eb32d34bd2c52f41d5b26b4573a8ab05e2138

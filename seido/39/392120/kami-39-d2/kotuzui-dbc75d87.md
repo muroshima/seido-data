@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/18/kotuzui.html
 source: kami-39-d2
 source_id: kotuzui-dbc75d87
-source_updated: null
+source_updated: '2023-12-15'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: 462e1524b03115ae28735afc7efcfc2a8e8fec047cb76e61b8b2e1ab33733307

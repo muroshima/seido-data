@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/26-1/kigyouyuuchi.html
 source: kami-39-d2
 source_id: kigyouyuuchi-0495d99c
-source_updated: null
+source_updated: '2025-08-25'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: b6b9637c83e299854f7a6fffd2ae875df582fb8ec923b90b18ddfc26b4cfa033

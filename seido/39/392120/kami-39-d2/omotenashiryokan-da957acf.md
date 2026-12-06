@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/26-1/omotenashiryokan.html
 source: kami-39-d2
 source_id: omotenashiryokan-da957acf
-source_updated: null
+source_updated: '2020-11-12'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: 27101b1ee98023d2d80f18105543c0391b1e481b7ac1598d93cd761993590c44

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/22/zyuutaku.html
 source: kami-39-d2
 source_id: zyuutaku-c3429e32
-source_updated: null
+source_updated: '2012-10-01'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: 04657dc7edb33f6b094c18790183ee3170cb9862679cd635f403d6312fd69ebf

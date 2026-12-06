@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/22/fukushishikin.html
 source: kami-39-d2
 source_id: fukushishikin-7f7adee2
-source_updated: null
+source_updated: '2025-08-29'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: 11a6a408f3d24609e0e995c302b77bd8baf4cc0e584ca9fbcaf7e588bea44773

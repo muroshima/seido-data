@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/20/haishoku.html
 source: kami-39-d2
 source_id: haishoku-a2314e92
-source_updated: null
+source_updated: '2025-05-19'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: 8553392974ae52b0a16982e99151fafd6ca10fe9294d3326491e0cf8d5cb3ce0

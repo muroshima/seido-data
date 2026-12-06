@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/12/jyoukasou3.html
 source: kami-39-d2
 source_id: jyoukasou3-22846f75
-source_updated: null
+source_updated: '2026-02-13'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: 6f761387c29ca188a62a955993f836ff331422b5cacfaf11a5cefa9d23594f9a

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/10/bosai-sskk.html
 source: kami-39-d2
 source_id: bosai-sskk-3bb1e97b
-source_updated: null
+source_updated: '2025-10-29'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: e1e8674411ed54a26adfa2ff6c8dfda35dfc4905926d68379c1165e73b42a2f9

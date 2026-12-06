@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/31-1/ringyoninaite.html
 source: kami-39-d2
 source_id: ringyoninaite-6ee0cc1b
-source_updated: null
+source_updated: '2026-04-09'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: f53cea0d1805f346e7b67ba150fe9a2db8eb638571bac43737aad3f2c44bb889

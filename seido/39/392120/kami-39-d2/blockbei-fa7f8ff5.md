@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/9/blockbei.html
 source: kami-39-d2
 source_id: blockbei-fa7f8ff5
-source_updated: null
+source_updated: '2026-11-25'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: ec15d8db43c8d5f3ba4341e2420bcc5aaf98eeb99fb4b085a4340508dd781e0c

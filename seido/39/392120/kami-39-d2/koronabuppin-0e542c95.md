@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/26-1/koronabuppin.html
 source: kami-39-d2
 source_id: koronabuppin-0e542c95
-source_updated: null
+source_updated: '2021-02-17'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: 78c9159026f3908659dbb006d6bb84fc2b7a25aad83130f883a2cd3af7f02681

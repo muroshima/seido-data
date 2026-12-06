@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/31-1/tunagumori.html
 source: kami-39-d2
 source_id: tunagumori-03a35659
-source_updated: null
+source_updated: '2025-12-23'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: b718263165afb0ef536de87dfa16a460cd0d19dda4aa1578c3576358090e9c3c

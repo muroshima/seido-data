@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/24-1/wanawan.html
 source: kami-39-d2
 source_id: wanawan-962e1ff3
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: 7fb685ab41bad463f997b9802aa7a8249d3abf7dc3977304240dcbd7279714be

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/10/ido.html
 source: kami-39-d2
 source_id: ido-d7c57b3d
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: dd886611659cb80405ca1b84a18814fb0321ce9efa85585e9cdb6acecb418e82

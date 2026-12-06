@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/22/zyosanseido.html
 source: kami-39-d2
 source_id: zyosanseido-4df6e51e
-source_updated: null
+source_updated: '2024-10-24'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: d9c8ef79d450547c55ef84df71be5ba8513ace94cfd1916daa5b80dd4565a715

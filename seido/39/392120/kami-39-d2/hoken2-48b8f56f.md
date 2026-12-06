@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/17/hoken2.html
 source: kami-39-d2
 source_id: hoken2-48b8f56f
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: 10c265681bd227749558a7356db67ca282fb35f9e77ea32f6664da208dc5ea9f

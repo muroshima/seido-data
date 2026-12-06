@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/11/ghihousouseiijuu.html
 source: kami-39-d2
 source_id: ghihousouseiijuu-678f56ec
-source_updated: null
+source_updated: '2023-04-12'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: cbf49c2c09a72264ab39c2f20647b09aedd44b60239bb0a2d4d20a0449340f8d

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/4/shougakukinhenkan.html
 source: kami-39-d2
 source_id: shougakukinhenkan-2d4196f2
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: c4d28c970eba4a406be6515db0240613c9ce482317053d9040c1f6338bad6f55

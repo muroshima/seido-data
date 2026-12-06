@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/4/kamicome.html
 source: kami-39-d2
 source_id: kamicome-d295015f
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: ebccec3fd794d6de432dec0a882d7c3ad88b2a5c1a3b090f6858c24a2fcde30e

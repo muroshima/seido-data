@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/47/fukushokuhi2026.html
 source: kami-39-d2
 source_id: fukushokuhi2026-3ec74b13
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: 36d845403e8065eb9da8d0651e17c37fbefd4688651f02dfb629de3dd08229e6

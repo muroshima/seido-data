@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/11/fbc.html
 source: kami-39-d2
 source_id: fbc-e02e2ea8
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: 163fc5936aaf33103a877b16923fb1c0e86783782241c3d9a7332f3be2ae7632

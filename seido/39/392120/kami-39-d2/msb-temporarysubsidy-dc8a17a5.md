@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/11/msb-temporarysubsidy.html
 source: kami-39-d2
 source_id: msb-temporarysubsidy-dc8a17a5
-source_updated: null
+source_updated: '2026-11-19'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: 6270155f3d5e16e56131520079e13f1f33c227a5b1284c0a238f8bf12a9f0619

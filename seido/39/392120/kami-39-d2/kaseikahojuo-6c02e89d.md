@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/11/kaseikahojuo.html
 source: kami-39-d2
 source_id: kaseikahojuo-6c02e89d
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: 12e6d41977cee1a78f1d15f093940c0c3f06afb4e36b909a9648940f729193cf

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/10/saitoirehozyokin.html
 source: kami-39-d2
 source_id: saitoirehozyokin-2acadf55
-source_updated: null
+source_updated: '2026-03-26'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: 6b93ef1cac4db1a199b0dbb91ad7a41a1ec26539a5f9fee65ce490721ebcf32d

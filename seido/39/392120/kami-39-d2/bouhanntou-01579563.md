@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/10/bouhanntou.html
 source: kami-39-d2
 source_id: bouhanntou-01579563
-source_updated: null
+source_updated: '2019-05-01'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: d07c4ad1e55d331ac8dfbc452bdab52d416c060d02e659f342e42c8de75fc1a8

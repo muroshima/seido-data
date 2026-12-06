@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/25-1/shuuraku02.html
 source: kami-39-d2
 source_id: shuuraku02-bbe11feb
-source_updated: null
+source_updated: '2026-04-03'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: 438ed3557fd6ca8280371145cda2c7cbd3f0cd4f5480933b6db9cc50a5a54960

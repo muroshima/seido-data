@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/site/navi/yobosessyu.html
 source: kami-39-d2
 source_id: yobosessyu-52ba636f
-source_updated: null
+source_updated: '2025-02-12'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: 143dafc46e92a7dcac2f784e9a6ab39790d951bb86f37fec71f7d74085ba7249

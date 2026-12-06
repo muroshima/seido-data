@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/4/teianngatashisakekka.html
 source: kami-39-d2
 source_id: teianngatashisakekka-ffea946a
-source_updated: null
+source_updated: '2026-07-03'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: bb7a0083d8d614486f52eac9f2a41dccf66d9827c2f870b7933fc73af8badbb9

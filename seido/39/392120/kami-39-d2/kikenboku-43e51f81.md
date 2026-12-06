@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/31-1/kikenboku.html
 source: kami-39-d2
 source_id: kikenboku-43e51f81
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: 2bc00924fdcec4d5a8abd9fbebaf1903602c5c71387aa30fb6405dd8c6d84f4b

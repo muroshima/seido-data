@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/22/kunrensokushin.html
 source: kami-39-d2
 source_id: kunrensokushin-a28d8d2d
-source_updated: null
+source_updated: '2025-07-28'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: f4152041a7ace4074b14082c3ccd05ca8a1e05a854dec509fbe23cccdafab4d6

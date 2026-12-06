@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/20/kaigojinzaikauho.html
 source: kami-39-d2
 source_id: kaigojinzaikauho-90e2f896
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: 970741ba507d3497d017a1e28d89200d30c21a44c429d6aaa597af330d675118

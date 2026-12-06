@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/4/kamisinohojyokinn.html
 source: kami-39-d2
 source_id: kamisinohojyokinn-417b8dc9
-source_updated: null
+source_updated: '2026-05-02'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: 0c0a5e13ddc9067671decff90a4b8c9c9e46679768dd794c38eab5a4b395044d

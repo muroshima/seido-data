@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/22/shuryoshien.html
 source: kami-39-d2
 source_id: shuryoshien-fe42e3dc
-source_updated: null
+source_updated: '2023-09-11'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: 9a8431684cdd8f58546774e8924697cfa30481957df0ef058287d933c1e511ef

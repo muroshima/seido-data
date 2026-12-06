@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/10/jisyubousai.html
 source: kami-39-d2
 source_id: jisyubousai-1da80b83
-source_updated: null
+source_updated: '2026-01-14'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: 1c4f29e648f2b9733b701284673908fdf2e6d21b87784b5a490da1a710b71d18

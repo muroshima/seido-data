@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/11/pto-temporarysubsidy.html
 source: kami-39-d2
 source_id: pto-temporarysubsidy-b50a05aa
-source_updated: null
+source_updated: '2026-11-19'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: 57c941f5ef37903cdbd2db6eca24224c194c4a6bec3ac624ffcef61c7f9d0793

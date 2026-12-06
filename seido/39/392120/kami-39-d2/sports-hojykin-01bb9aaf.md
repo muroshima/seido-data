@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/51/sports-hojykin.html
 source: kami-39-d2
 source_id: sports-hojykin-01bb9aaf
-source_updated: null
+source_updated: '2026-08-19'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: 9811d8e1ca6e67e9c3a343befe4ad8ea797ae8b36e10e1c4be84363b879a50c6

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/9/akiyahojo.html
 source: kami-39-d2
 source_id: akiyahojo-065aed66
-source_updated: null
+source_updated: '2023-04-12'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: 66f694158c27bae8d6fc8156610365592fd466aaf230648a4741fe24d40d6a18

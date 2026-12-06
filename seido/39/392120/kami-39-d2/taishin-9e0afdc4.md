@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/9/taishin.html
 source: kami-39-d2
 source_id: taishin-9e0afdc4
-source_updated: null
+source_updated: '2026-05-01'
 license: 不明
 attribution: 香美市「香美市 補助金・助成金」を加工して作成
 content_sha256: 6a9eb113e23ca952f3c3e7e33604f1444761a1bc21ef69910af40e068f014051

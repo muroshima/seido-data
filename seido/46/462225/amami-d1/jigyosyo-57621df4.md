@@ -6,7 +6,7 @@ support: null
 url: https://www.city.amami.lg.jp/shosui/jigyosyo/jigyosyo.html
 source: amami-d1
 source_id: jigyosyo-57621df4
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 奄美市「奄美市 奄美市物価高騰対策事業所支援給付金」を加工して作成
 content_sha256: c0505e7878e04e8f276be94b64b8aa6820544aeaa0c8faabe277f604a1c2d6fb

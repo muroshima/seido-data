@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujimi.saitama.jp/kosodate_kyoiku/kosodate_oen/2017-1208-1037-97/R7bukkadakaoenteate.html
 source: fujimi-saitama-kosodate-teate
 source_id: R7bukkadakaoenteate-232614a4
-source_updated: null
+source_updated: '2026-07-01'
 license: 無断使用・複製・転載・改変を禁止（使用は許可申請）
 attribution: 富士見市「富士見市 手当・助成（すくすく子育てFUJIMI）」を加工して作成
 content_sha256: 171c90ff733b4f754161272cd19cd5e90b025a8da0a04a703c009dce0f1c1bbe

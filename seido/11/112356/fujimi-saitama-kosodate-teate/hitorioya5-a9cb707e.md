@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujimi.saitama.jp/kosodate_kyoiku/kosodate_oen/2017-1208-1037-97/hitorioya5.html
 source: fujimi-saitama-kosodate-teate
 source_id: hitorioya5-a9cb707e
-source_updated: null
+source_updated: '2024-04-01'
 license: 無断使用・複製・転載・改変を禁止（使用は許可申請）
 attribution: 富士見市「富士見市 手当・助成（すくすく子育てFUJIMI）」を加工して作成
 content_sha256: 0c71900a4b4c75143e4dc4fc378cc04d450ae1cdec46adfe3fc08ce9afc36dc6

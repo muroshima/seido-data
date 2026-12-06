@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/shokoshien/shien/shogyo_sankaonegai.html
 source: niigata-15-d1
 source_id: shogyo_sankaonegai-3f567eed
-source_updated: null
+source_updated: '2018-12-04'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 07f91a0f5df9211dfab109ddba689078b18e2fa850a857c36b8b0020556a2850

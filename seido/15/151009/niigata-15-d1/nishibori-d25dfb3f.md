@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/nishiborichika/nishibori.html
 source: niigata-15-d1
 source_id: nishibori-d25dfb3f
-source_updated: null
+source_updated: '2023-05-22'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 6ee4d8c870aca4ad42cc58ef179533f3f2294bf3d9d59d6f01f16da619f50b28

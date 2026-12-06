@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/iryo/shofuku/shuro_koyo/shuro_koyo/mitsubachi-plate/networkmitsubachi.html
 source: niigata-15-d1
 source_id: networkmitsubachi-a37d5cb5
-source_updated: null
+source_updated: '2026-10-21'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: ba0530a5e819789bf44cc413f2d3d10204e51ce85cfee7624d24bcacabe98ba9

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/iryo/kenko/hokenkenko/hatarakiyasuisyokuba.html
 source: niigata-15-d1
 source_id: hatarakiyasuisyokuba-055b97c2
-source_updated: null
+source_updated: '2026-03-19'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 34af88a98bc9a95dc8b7a1800aa95c0a650a64faaf54aac09f6222df815841a4

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/kurashi/shigoto/sokushin/shurousokushin/gakusei_R7.html
 source: niigata-15-d1
 source_id: gakusei_R7-90f04be2
-source_updated: null
+source_updated: '2026-06-01'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: c46f727888a72fbc08e25dac8a5f5d1f5448fccf2d1addd753facc7d12bdcd5b

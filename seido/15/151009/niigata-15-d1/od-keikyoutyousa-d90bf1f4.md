@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/shisei/seisaku/it/open-data/opendata-keizai/od-keikyoutyousa.html
 source: niigata-15-d1
 source_id: od-keikyoutyousa-d90bf1f4
-source_updated: null
+source_updated: '2021-09-02'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 35d77253fba7779991109b2e78bf1c12bc6a7ed0ef68abeb910d4d0238128ca8

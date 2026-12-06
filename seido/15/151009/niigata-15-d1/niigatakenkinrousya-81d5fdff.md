@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/koyo_link/niigatakenkinrousya.html
 source: niigata-15-d1
 source_id: niigatakenkinrousya-81d5fdff
-source_updated: null
+source_updated: '2025-04-18'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 589c146915edee943421dbc95459e0e233c24616419040425f306a2dd8abbc5d

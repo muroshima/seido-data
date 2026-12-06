@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/shokoshien/kigyo_jinzaiikusei.html
 source: niigata-15-d1
 source_id: kigyo_jinzaiikusei-852cb871
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 961145eedc492bae1bc4a7e0738071699197bc9a4d3e9c5e61acc8f2e36c3027

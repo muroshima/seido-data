@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/kurashi/shigoto/oshirse/kyusyokusyasien.html
 source: niigata-15-d1
 source_id: kyusyokusyasien-beee77ac
-source_updated: null
+source_updated: '2021-09-07'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: c022a890e581e3e95e252911245d8cb20537abd7133ad4d7c9f1bf2bea65df7f

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/shokoshien/kanzeisoudan.html
 source: niigata-15-d1
 source_id: kanzeisoudan-18e1c418
-source_updated: null
+source_updated: '2026-06-29'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 699ec55b2e08334a0f664dfe1d2616b326020bfaa8c961e4905d9e6c5bf38eeb

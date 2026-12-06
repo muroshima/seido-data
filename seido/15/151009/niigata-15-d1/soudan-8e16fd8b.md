@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/shokoshien/jigyoshokei/soudan.html
 source: niigata-15-d1
 source_id: soudan-8e16fd8b
-source_updated: null
+source_updated: '2026-05-18'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 17949b112a8a3eaaa726ecb2b48e37c38a43577a8868d6e743a82085c5466a5b

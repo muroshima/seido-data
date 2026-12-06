@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/kurashi/shigoto/jigyousha/r06saiyouryokukoujyo.html
 source: niigata-15-d1
 source_id: r06saiyouryokukoujyo-d943d6f8
-source_updated: null
+source_updated: '2026-08-31'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 4105479c3aebda81340838f078b3949ea23993175247fd17cd2f52fbed8b999d

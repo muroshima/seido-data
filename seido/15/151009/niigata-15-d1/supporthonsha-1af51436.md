@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/kigyo/shienseido_ritchi/supporthonsha.html
 source: niigata-15-d1
 source_id: supporthonsha-1af51436
-source_updated: null
+source_updated: '2026-06-03'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 10fc25644a6ba09f70f345eee2eebf38842e24772f79768a9ca7c2c7c32ac0fa

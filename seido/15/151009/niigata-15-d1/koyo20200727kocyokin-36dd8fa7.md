@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/jigyousha_covid19/koyo20200727kocyokin.html
 source: niigata-15-d1
 source_id: koyo20200727kocyokin-36dd8fa7
-source_updated: null
+source_updated: '2022-03-28'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: ceee158f62ca2c64761c947da91b0bfbbc55f77740d3e5a6841c3be777fac01c

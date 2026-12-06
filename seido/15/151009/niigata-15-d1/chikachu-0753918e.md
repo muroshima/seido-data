@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/shisetsu_sangyo/chikachu.html
 source: niigata-15-d1
 source_id: chikachu-0753918e
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 85a426c3975f6eb8268679c78074413d29ebe6c95a88d7af1c6a30f8c42c246d

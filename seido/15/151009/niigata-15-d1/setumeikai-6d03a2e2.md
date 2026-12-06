@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/iryo/kenko/hokenkenko/setumeikai.html
 source: niigata-15-d1
 source_id: setumeikai-6d03a2e2
-source_updated: null
+source_updated: '2026-10-09'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 3bf0ae8706bdf3a2785cff0105e1ed37507e5205047fcb5905e542ac0757b76d

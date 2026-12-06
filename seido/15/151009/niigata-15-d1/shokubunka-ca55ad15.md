@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoku_hana/shokubunkasozo/shokubunka.html
 source: niigata-15-d1
 source_id: shokubunka-ca55ad15
-source_updated: null
+source_updated: '2026-10-22'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 583a14c0b42fe1a66059c9acc4d601ba02e8151bd081caf948ec8d0af8253984

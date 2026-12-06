@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/growing/seichoshien/digitalmatching.html
 source: niigata-15-d1
 source_id: digitalmatching-9ad4cecd
-source_updated: null
+source_updated: '2026-01-14'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 47e00104e65505f16c9d0cac1b2b8348ba04f59ae0e6010191a6f4c14abf6b87

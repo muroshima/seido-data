@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/notohantojishin/notojisin.html
 source: niigata-15-d1
 source_id: notojisin-0a7912e0
-source_updated: null
+source_updated: '2024-01-04'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 4de1e7265bde1fd5963c5e39bfad05b806f02cf19cb91d00de377bdaaf528e21

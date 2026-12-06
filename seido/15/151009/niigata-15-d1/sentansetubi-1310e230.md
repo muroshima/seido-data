@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/shokoshien/sentansetubi.html
 source: niigata-15-d1
 source_id: sentansetubi-1310e230
-source_updated: null
+source_updated: '2026-02-17'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 86f46951dd2dcf71750bde50cd13924a6fa0aac89d0ca7c03392e14e294ad1f0

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/nishiborichika/chika_arikata.html
 source: niigata-15-d1
 source_id: chika_arikata-ca23aed3
-source_updated: null
+source_updated: '2026-10-30'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: fe849add829886725eaeaf6e0b4405663c0abe28c4a0c67ab611a9a041614d89

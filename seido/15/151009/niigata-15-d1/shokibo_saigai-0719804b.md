@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/notohantojishin/shokibo_saigai.html
 source: niigata-15-d1
 source_id: shokibo_saigai-0719804b
-source_updated: null
+source_updated: '2024-02-01'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 8459d17e92710fc316ac9e746a37c64a4de3672abb6bdf41e44913cfb6ae8127

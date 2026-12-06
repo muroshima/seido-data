@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/shokoshien/shien/shogyo_led.html
 source: niigata-15-d1
 source_id: shogyo_led-01564b45
-source_updated: null
+source_updated: '2025-12-15'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: f81776bbb378828a5523de3426577f59e345700884861d40a1a79b3d57b97ec0

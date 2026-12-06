@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/shisei/gyoseiunei/hojyokin/gyoseikeihi/toshiseisaku/kowankuko/kontenahojyokin.html
 source: niigata-15-d1
 source_id: kontenahojyokin-5270c6ac
-source_updated: null
+source_updated: '2026-04-08'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 9af3e89d3d5115fc0257b4a3aa1dacfe047dd6b1df9c38985e3a4f80f2092138

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/kurashi/shigoto/roudouchousa/jittai.html
 source: niigata-15-d1
 source_id: jittai-ab6ab99b
-source_updated: null
+source_updated: '2026-08-06'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 153477313e592eeda3eca5a08cb64d90fe460c24c514fd599b96e7ab39ebc308

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/allNewsList.html
 source: niigata-15-d1
 source_id: allNewsList-cb124203
-source_updated: null
+source_updated: '2026-06-16'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 0b130d8d0270d9929b11ffb4c878da650dbcfc3c0e13db6294169d71ccb7d241

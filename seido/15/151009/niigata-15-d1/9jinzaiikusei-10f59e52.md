@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/chusyo_shien/9jinzaiikusei.html
 source: niigata-15-d1
 source_id: 9jinzaiikusei-10f59e52
-source_updated: null
+source_updated: '2026-04-02'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 0097a14587a7164de1f0b7365cdd7687db83ea139e26e3cb6edaea36337a0e9a

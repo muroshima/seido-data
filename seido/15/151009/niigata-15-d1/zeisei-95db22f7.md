@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/shokoshien/jigyoshokei/zeisei.html
 source: niigata-15-d1
 source_id: zeisei-95db22f7
-source_updated: null
+source_updated: '2023-08-14'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 9fcc2296eea21a65c520df0e69bc05d777e987bbb8a14875f9b450d82a31dcf2

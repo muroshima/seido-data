@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/notohantojishin/tsunagi.html
 source: niigata-15-d1
 source_id: tsunagi-6fb5250b
-source_updated: null
+source_updated: '2025-04-09'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: ef04245bb2280e24c7e5db457a0c54a9b5e5273495982ee9b86d60c490f6bab3

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/koyo_link/niigataCMB_open.html
 source: niigata-15-d1
 source_id: niigataCMB_open-7d4bb11a
-source_updated: null
+source_updated: '2026-07-06'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 4effea01f288ee13bdab860bea9b0b6d53de08da77dcce91dbcb970e1ea38107

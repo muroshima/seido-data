@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/kurashi/shigoto/jigyousha/saichin.html
 source: niigata-15-d1
 source_id: saichin-d81f38f1
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: bbfe57566ca96ccb1521bfd1cb775193e8fc6d684251c12f30917acb771620c4

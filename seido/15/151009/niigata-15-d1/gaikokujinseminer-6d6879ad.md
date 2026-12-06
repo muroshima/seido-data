@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/koyo_link/gaikokujinseminer.html
 source: niigata-15-d1
 source_id: gaikokujinseminer-6d6879ad
-source_updated: null
+source_updated: '2026-11-26'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 40c9b47119d0eeaa08ad9688a6e5579afa52b763478b6121c15da6cc0885397d

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/shokoshien/syokuno15.html
 source: niigata-15-d1
 source_id: syokuno15-2fa2bad3
-source_updated: null
+source_updated: '2026-06-16'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 5b4498ffd3a280cbe4f2deb84144e83de53eec3931ff73726ccca0590006a8b0

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/sangyo/shi_sangyo/shinosangyo.html
 source: niigata-15-d1
 source_id: shinosangyo-cfa4230d
-source_updated: null
+source_updated: '2026-03-30'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 56ff5966082763dab7add68783bb8604d131aa81f67c2c67530101b96d41e533

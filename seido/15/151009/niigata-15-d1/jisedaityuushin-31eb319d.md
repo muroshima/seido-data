@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/shokoshien/shien/jisedaityuushin.html
 source: niigata-15-d1
 source_id: jisedaityuushin-31eb319d
-source_updated: null
+source_updated: '2026-11-11'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: ee96559c76d5abdf0844b4a09e38741a42276b0a5ed15b57cb2ec01ed6fb1ae1

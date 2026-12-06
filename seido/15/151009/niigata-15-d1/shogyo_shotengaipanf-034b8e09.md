@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/shokoshien/shien/shogyo_shotengaipanf.html
 source: niigata-15-d1
 source_id: shogyo_shotengaipanf-034b8e09
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 8d2fc06df5e8a586144124e80d3de2eeb790fac174e802ab7397d0d3dbdf5a6e

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/kurashi/shigoto/sokushin/shurousokushin/syougakukinn.html
 source: niigata-15-d1
 source_id: syougakukinn-dc25d434
-source_updated: null
+source_updated: '2026-10-27'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: a211751b629028ba7886809621e7622ebf8907015376a8878039222d6391871d

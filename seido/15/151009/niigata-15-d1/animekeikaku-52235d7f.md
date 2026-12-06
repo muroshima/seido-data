@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/shokoshien/animekeikaku.html
 source: niigata-15-d1
 source_id: animekeikaku-52235d7f
-source_updated: null
+source_updated: '2026-08-28'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: b2498ee5db0ce7f8c72350f8cfbfb56564981dccd2c5e64986c1e447bb2437ab

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/jorei/chusyo_jyourei/chusyo-shinko.html
 source: niigata-15-d1
 source_id: chusyo-shinko-ca97dae2
-source_updated: null
+source_updated: '2023-03-31'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 2ffcb166886fb90002aa17d14458f50aaecfb857572d5e66a28c780df0e550d9

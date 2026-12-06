@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/shisetsu_sangyo/biocenter.html
 source: niigata-15-d1
 source_id: biocenter-b949f6a3
-source_updated: null
+source_updated: '2026-02-12'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: ecfa2957cb81c5871b6ad1a053eaefd035464e08dca8fca05cd43b7e4bc27ee5

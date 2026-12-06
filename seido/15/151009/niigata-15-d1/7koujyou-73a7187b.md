@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/chusyo_shien/7koujyou.html
 source: niigata-15-d1
 source_id: 7koujyou-73a7187b
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 24e520a947f25cd61c15d94ed92a8eca634c02b7c81e8840acb83648ae03e2bc

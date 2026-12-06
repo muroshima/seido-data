@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/iryo/shofuku/shuro_koyo/shuro_koyo/coresupport.html
 source: niigata-15-d1
 source_id: coresupport-4079379f
-source_updated: null
+source_updated: '2026-03-25'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 3e02e1de85bdd9879babcc9be35b88937e7360d0fb3cafdde7383185a0ea21c2

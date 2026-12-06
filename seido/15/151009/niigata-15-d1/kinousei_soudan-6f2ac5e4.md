@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoku_hana/shisetsuannai/nougyokasseika/jigyo/kinousei_soudan.html
 source: niigata-15-d1
 source_id: kinousei_soudan-6f2ac5e4
-source_updated: null
+source_updated: '2025-03-19'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 0c4234c3f2e77dad0a6eaf4aea5e03fe7d7ae73013db00f0263871d1d35b19d7

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/shokoshien/shien/shoutengai_zirei.html
 source: niigata-15-d1
 source_id: shoutengai_zirei-2e9486c5
-source_updated: null
+source_updated: '2025-01-14'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 9abe8d36d9f7f418624879c94d11c72198b496c826f050bc7f9f8c267fd96f34

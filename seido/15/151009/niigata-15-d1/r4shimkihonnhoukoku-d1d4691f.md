@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/sangyo/keijyoutyousa/r4shimkihonnhoukoku.html
 source: niigata-15-d1
 source_id: r4shimkihonnhoukoku-d1d4691f
-source_updated: null
+source_updated: '2023-08-25'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 3b71afbec64f47660a45423acdc30bbc50d6a30e4f6996fd4187d59b83c2bdd1

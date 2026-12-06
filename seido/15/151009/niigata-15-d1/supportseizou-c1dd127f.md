@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/kigyo/shienseido_ritchi/supportseizou.html
 source: niigata-15-d1
 source_id: supportseizou-c1dd127f
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 389fbcb27a47998b37b67c79da258b9a33c2c29e9bd2c28f1e01d89561ebb95e

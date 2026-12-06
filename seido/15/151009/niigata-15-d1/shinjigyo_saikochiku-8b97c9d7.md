@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/shokoshien/shinjigyo_saikochiku.html
 source: niigata-15-d1
 source_id: shinjigyo_saikochiku-8b97c9d7
-source_updated: null
+source_updated: '2024-05-16'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 9f9c4d4917c8a9637ee771111bb0584f7186dcd430e85044bfedacd4e7d759c2

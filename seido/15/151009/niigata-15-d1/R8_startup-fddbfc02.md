@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/shokoshien/sogyoshien/R8_startup.html
 source: niigata-15-d1
 source_id: R8_startup-fddbfc02
-source_updated: null
+source_updated: '2026-07-08'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: f45b3068adef43e25a3d2790f04f29265e19fbf5abed2139edf664f60345cab5

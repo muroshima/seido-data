@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/chusyo_shien/5seidoyuusi.html
 source: niigata-15-d1
 source_id: 5seidoyuusi-0ff63562
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 4411ca49400bee1a38318b9077bdcc9806209e62489d72b09a7cc8a464caa465

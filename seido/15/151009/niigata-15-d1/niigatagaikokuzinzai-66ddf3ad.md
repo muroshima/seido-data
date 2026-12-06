@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/koyo_link/niigatagaikokuzinzai.html
 source: niigata-15-d1
 source_id: niigatagaikokuzinzai-66ddf3ad
-source_updated: null
+source_updated: '2026-10-22'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: d0c437e6645e6877dc0a562eaf2bf341c004f37f779f6e19e76150b01f11ba04

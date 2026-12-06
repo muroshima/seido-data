@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/shokoshien/shien/tunagaru.html
 source: niigata-15-d1
 source_id: tunagaru-7bf8df0c
-source_updated: null
+source_updated: '2026-08-10'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: c18475e787b11da9a25392f40e88d44a0f7db6be1f5b9894ad65224700f01fc0

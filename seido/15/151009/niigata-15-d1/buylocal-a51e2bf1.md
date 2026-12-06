@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/shokoshien/sogyoshien/buylocal.html
 source: niigata-15-d1
 source_id: buylocal-a51e2bf1
-source_updated: null
+source_updated: '2026-03-16'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 8a648975f94893a5c3ab58e7f9fde6916c895cc705cddc552186bb1814222667

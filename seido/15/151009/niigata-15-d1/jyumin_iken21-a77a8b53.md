@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/jorei/koriten/jyumin_iken21.html
 source: niigata-15-d1
 source_id: jyumin_iken21-a77a8b53
-source_updated: null
+source_updated: '2020-09-10'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 03f62eca62798f3bbfe08890cf212f3c87de4d45faf7098ef57abfa9199cc876

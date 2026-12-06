@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/shokoshien/jigyoshokei/yuzuriwatashi.html
 source: niigata-15-d1
 source_id: yuzuriwatashi-04edf814
-source_updated: null
+source_updated: '2026-08-10'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 26c7593321f1f7a71936d387865a0c25c4d8a1c0b76c37908618e9136c051301

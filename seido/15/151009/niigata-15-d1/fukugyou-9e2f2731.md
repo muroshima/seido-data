@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/koyo_link/fukugyou.html
 source: niigata-15-d1
 source_id: fukugyou-9e2f2731
-source_updated: null
+source_updated: '2026-10-27'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
 content_sha256: 90006817936c10f13fd0cbb4d6cd3664f44b0c5050715629e029d7ac7f86bb17

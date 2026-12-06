@@ -6,7 +6,7 @@ support: null
 url: https://www.town.namie.fukushima.jp/soshiki/20/227.html
 source: namie-d2
 source_id: 227-8ceccbbb
-source_updated: null
+source_updated: '2019-11-28'
 license: 不明
 attribution: 浪江町「浪江町 医療費助成制度」を加工して作成
 content_sha256: da7e8eb18478bb45ee87391cb93f2d8edf7a6633d297ecf7e48fa6316010251b

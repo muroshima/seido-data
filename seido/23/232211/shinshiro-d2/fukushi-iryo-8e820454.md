@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/kenko/fukushi/iryohi-jyosei/fukushi-iryo.html
 source: shinshiro-d2
 source_id: fukushi-iryo-8e820454
-source_updated: null
+source_updated: '2026-03-01'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: 4606c4686534a6be8623f4602870311380a2c8907de02cb43fdf7315a20e5b8d

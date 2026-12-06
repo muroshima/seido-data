@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/kenko/fukushi/shougaishahukushi/yogu/keidotyuutoudo.html
 source: shinshiro-d2
 source_id: keidotyuutoudo-69f746e8
-source_updated: null
+source_updated: '2026-03-18'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: 4f30455a9eff18fb7e1bd70027385523581b2068fe0afb9b138ae546a16c7c86

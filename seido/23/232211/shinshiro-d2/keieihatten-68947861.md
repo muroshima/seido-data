@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/sangyo/nogyo-ringyo/nogyo/keieihatten.html
 source: shinshiro-d2
 source_id: keieihatten-68947861
-source_updated: null
+source_updated: '2026-09-02'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: 90dd9b519a661f5b84f1033e941250a432e0abcc71d375155cd1c809676f4659

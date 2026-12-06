@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/kenko/kenko-iryo/yobou/otafukunkazewakuchin.html
 source: shinshiro-d2
 source_id: otafukunkazewakuchin-b90e61e3
-source_updated: null
+source_updated: '2026-03-31'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: b530f26f4e28229b3fadb7c2058285532155357df240b2dd6fca93d5888701f6

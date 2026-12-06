@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/kurashi/kankyo/energy/hojyoseido/r8-hojokin-ondanka.html
 source: shinshiro-d2
 source_id: r8-hojokin-ondanka-7f9c044f
-source_updated: null
+source_updated: '2026-11-20'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: be0287a3250449533da83d90fb1eb4ff336dc4edb96e7777dac5909226fd1fe3

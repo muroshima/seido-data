@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/sangyo/sangyo/shien/jigyomuke-yushi/shi-yushi.html
 source: shinshiro-d2
 source_id: shi-yushi-1d359494
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: 6bd5efc7f3e095cc4df2ad1ebef54414feaa0989eb8c294e736fed3683e7889e

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/sangyo/ritchi/richi-shien/butsuryusogo.html
 source: shinshiro-d2
 source_id: butsuryusogo-847c6be9
-source_updated: null
+source_updated: '2026-07-22'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: b5a04b25818d11b30b5412fe114baed379e79bfbce16e90b8b1fd3c531894a8c

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/sangyo/ritchi/richi-shien/kibankyoka.html
 source: shinshiro-d2
 source_id: kibankyoka-265f0374
-source_updated: null
+source_updated: '2026-07-22'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: 36e8468455cd65bd3a1d7661905e7118ce73288ce2a37ef6d2db0f8999fcbe76

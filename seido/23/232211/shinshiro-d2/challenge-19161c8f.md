@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/shisei/machidukuri/wakamono-sogo/challenge.html
 source: shinshiro-d2
 source_id: challenge-19161c8f
-source_updated: null
+source_updated: '2026-05-28'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: 8d5c35b5e5f4631b61fde6291c50629aa9667276efe4c6d4b19295870c763875

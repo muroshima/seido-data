@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/kosodate/kosodateshien/kyusyoku-hojo.html
 source: shinshiro-d2
 source_id: kyusyoku-hojo-cee1300b
-source_updated: null
+source_updated: '2026-09-30'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: e68835d5e501d7e06c323fd669a093b88a084f17dce3dddb44ad414ed8ec7655

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/sangyo/nogyo-ringyo/nogyo/chikusanshinkou.html
 source: shinshiro-d2
 source_id: chikusanshinkou-ebd3b990
-source_updated: null
+source_updated: '2026-07-15'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: 095bbd66793126e0978f10a7d851627743bd3d318efa45bdec6d6742e08dda7a

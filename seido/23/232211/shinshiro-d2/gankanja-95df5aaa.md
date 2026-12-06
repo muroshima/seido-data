@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/kenko/kenko-iryo/gankanja.html
 source: shinshiro-d2
 source_id: gankanja-95df5aaa
-source_updated: null
+source_updated: '2026-04-07'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: 922aa2169995e3eb4b7ddbdc324361a77dd525ccae94761bc6143aad196c3621

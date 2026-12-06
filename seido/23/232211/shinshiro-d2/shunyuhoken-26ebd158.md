@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/sangyo/nogyo-ringyo/nogyo/shunyuhoken.html
 source: shinshiro-d2
 source_id: shunyuhoken-26ebd158
-source_updated: null
+source_updated: '2026-09-18'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: ddd02876e7b87a567cec16e3e3b82fd1e71fe4c2070672de52f1e62610a4e6ba

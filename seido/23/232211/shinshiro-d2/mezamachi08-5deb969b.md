@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/kurashi/community/npo/mezamachi08.html
 source: shinshiro-d2
 source_id: mezamachi08-5deb969b
-source_updated: null
+source_updated: '2026-11-19'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: 716dba612cbd20ff31c4dfd4b1f69ba06b48e446dfbdd0d34eec2c8c7b511225

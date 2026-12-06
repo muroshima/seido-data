@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/sangyo/kensetsu-toshiseibi/toshi/toshiryokuka.html
 source: shinshiro-d2
 source_id: toshiryokuka-aac6f9d6
-source_updated: null
+source_updated: '2024-01-10'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: 5387759c5524d2c8992e13ce8fef886573cfc61239a4eb79299c98a756b577ef

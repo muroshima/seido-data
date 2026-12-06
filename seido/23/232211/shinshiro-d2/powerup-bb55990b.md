@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/sangyo/nogyo-ringyo/nogyo/powerup.html
 source: shinshiro-d2
 source_id: powerup-bb55990b
-source_updated: null
+source_updated: '2026-09-02'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: 7f141817585bedfd6352d99348874fd2d1e5798435cfc3e6ab39704b94b51c1e

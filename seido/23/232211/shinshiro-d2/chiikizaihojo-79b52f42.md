@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/sangyo/nogyo-ringyo/ringyo/chiikizaihojo.html
 source: shinshiro-d2
 source_id: chiikizaihojo-79b52f42
-source_updated: null
+source_updated: '2026-06-30'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: afed6b8976711a6e318ca8cc35ad500d61635ac31e85c5aff3452ea151552071

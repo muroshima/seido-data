@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/kenko/fukushi/chiiki/nantyoukorei.html
 source: shinshiro-d2
 source_id: nantyoukorei-0d9982e7
-source_updated: null
+source_updated: '2026-11-26'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: 04dd3f0693eb92eb4748142c5b3be5d17f7e1477c3d9478eb8fef1a959c57d12

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/kenko/fukushi/shougaishahukushi/kotsu/syutoku-jyosei.html
 source: shinshiro-d2
 source_id: syutoku-jyosei-e87bcb05
-source_updated: null
+source_updated: '2025-06-01'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: 0f87524b258df502341cee17cdc6bba128da5d54012481cfdabf32d36ea4f20d

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/sangyo/nogyo-ringyo/ringyo/hansyutukanbatsuhojo.html
 source: shinshiro-d2
 source_id: hansyutukanbatsuhojo-760ba0ce
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: c53a4632796bca511f66d31b569af175bca7a84840b6b67a4b4087d7df697858

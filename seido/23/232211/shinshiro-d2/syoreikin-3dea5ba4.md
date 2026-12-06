@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/sangyo/ritchi/richi-shien/syoreikin.html
 source: shinshiro-d2
 source_id: syoreikin-3dea5ba4
-source_updated: null
+source_updated: '2026-07-22'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: fd0940756ea8002f0facbec56060071fcdf3aeeb828a2ac573b4e99871e161b7

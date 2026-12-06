@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/sangyo/nogyo-ringyo/ringyo/kanbatsuzai.html
 source: shinshiro-d2
 source_id: kanbatsuzai-257d7b61
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: 354934aeaa7ede844c6fe231c7b18496e54bca7564b4c0bf8ca36165992bb468

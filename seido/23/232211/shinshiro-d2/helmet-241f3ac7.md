@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/kurashi/seikatsu/kotsuanzen/helmet.html
 source: shinshiro-d2
 source_id: helmet-241f3ac7
-source_updated: null
+source_updated: '2026-04-02'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: ad32f929aac132ee65d07d3240d343aa0014f063a5f1974426fc26a64c96db06

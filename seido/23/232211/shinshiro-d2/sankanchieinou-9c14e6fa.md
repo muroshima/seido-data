@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/sangyo/nogyo-ringyo/nogyo/sankanchieinou.html
 source: shinshiro-d2
 source_id: sankanchieinou-9c14e6fa
-source_updated: null
+source_updated: '2026-09-02'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: 01c5e3a9fe2ac0341d97c51e8d2942b74d410839c0480b8ea662154586a20a1b

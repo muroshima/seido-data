@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/kurashi/seikatsu/bohan/anzento.html
 source: shinshiro-d2
 source_id: anzento-da5cefae
-source_updated: null
+source_updated: '2026-04-02'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: 64b56b12e73e36c78c6eb264879330052dd95b7828483432ee61a31cb94fc157

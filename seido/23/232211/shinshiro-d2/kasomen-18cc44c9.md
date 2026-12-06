@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/sangyo/ritchi/richi-shien/kasomen.html
 source: shinshiro-d2
 source_id: kasomen-18cc44c9
-source_updated: null
+source_updated: '2026-03-31'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: ee79c1e19b177b6b09bd06f908e1aba74fc130bb0023c87252b0c18417c49327

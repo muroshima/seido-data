@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/sangyo/sangyo/shien/jigyomuke-yushi/syokibo-shikin.html
 source: shinshiro-d2
 source_id: syokibo-shikin-790354d8
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: dafa67a0a8cc2ab9e9247c6a27edec57ac1543d2aa86f0788ee066911b7226b7

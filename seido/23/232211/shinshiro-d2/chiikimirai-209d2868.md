@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/sangyo/ritchi/richi-shien/chiikimirai.html
 source: shinshiro-d2
 source_id: chiikimirai-209d2868
-source_updated: null
+source_updated: '2026-07-22'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: c2c8e9d209a8c179bf61b6b347065d637f39e692db709bf8c28661610f6fdad2

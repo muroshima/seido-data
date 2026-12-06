@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/sangyo/nogyo-ringyo/nogyo/senshintekiyuki.html
 source: shinshiro-d2
 source_id: senshintekiyuki-a82ff58b
-source_updated: null
+source_updated: '2026-09-02'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: e5f0d7047d05ebae6d8ea1ebbd447cf0c55f408b70a1e351716e0d6930ce1336

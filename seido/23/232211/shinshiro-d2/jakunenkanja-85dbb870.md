@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/kenko/kenko-iryo/jakunenkanja.html
 source: shinshiro-d2
 source_id: jakunenkanja-85dbb870
-source_updated: null
+source_updated: '2024-04-08'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: ea5a9e2d7c63f931ed7b7b8e2d3708146611c8df581617f18d0c3be82c071d9b

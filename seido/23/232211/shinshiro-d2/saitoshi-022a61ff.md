@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/sangyo/ritchi/richi-shien/saitoshi.html
 source: shinshiro-d2
 source_id: saitoshi-022a61ff
-source_updated: null
+source_updated: '2026-07-22'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: 5fc7c89098f60a76a3822543dcbf8b406d2d07872cc15085e4193b2b27143caa

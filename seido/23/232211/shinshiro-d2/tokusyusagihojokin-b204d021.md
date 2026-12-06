@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/kurashi/seikatsu/bohan/tokusyusagihojokin.html
 source: shinshiro-d2
 source_id: tokusyusagihojokin-b204d021
-source_updated: null
+source_updated: '2026-04-02'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: fd31d9143a5bdc75be9fdd73a34f324a03924236083ec1e2ddb967b7c24dc16e

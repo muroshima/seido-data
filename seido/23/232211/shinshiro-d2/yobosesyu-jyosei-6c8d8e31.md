@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/kenko/kenko-iryo/yobou/yobosesyu-jyosei.html
 source: shinshiro-d2
 source_id: yobosesyu-jyosei-6c8d8e31
-source_updated: null
+source_updated: '2025-08-25'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: 3f58f1f317bd4663d8549654142c41161e8677bde818781c3f791c95b2738cf0

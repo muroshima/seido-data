@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/kurashi/seikatsu/bohan/bohan-camera.html
 source: shinshiro-d2
 source_id: bohan-camera-a45f8b74
-source_updated: null
+source_updated: '2026-04-02'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: 08cade20b4b1dfa64b7f59b0c0e7ac0cf7e118b5d2c5f1141f3e64a8e0cd277e

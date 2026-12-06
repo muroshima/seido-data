@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/kurashi/seikatsu/gesuido/jyokaso/hojyoseido.html
 source: shinshiro-d2
 source_id: hojyoseido-9d5971ee
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: bd3e617ee5a60c559368d98139d6753507f51b299e7e7d8f0dac5907cba0f252

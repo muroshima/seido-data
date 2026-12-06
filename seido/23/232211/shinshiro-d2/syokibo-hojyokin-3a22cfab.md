@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/sangyo/sangyo/shien/jigyomuke-yushi/syokibo-hojyokin.html
 source: shinshiro-d2
 source_id: syokibo-hojyokin-3a22cfab
-source_updated: null
+source_updated: '2025-06-01'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: c2d99569418dd05da7823e6d21e1facf16d8f51181b173deb7f4af7ac1988093

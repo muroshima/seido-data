@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/kosodate/shugaku/syugakushikin.html
 source: shinshiro-d2
 source_id: syugakushikin-f2d445d5
-source_updated: null
+source_updated: '2025-04-09'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
 content_sha256: 714fddb9529846b9bc0f0db7a0e2d10e6c0140b2779387d4539232603c9f28e5

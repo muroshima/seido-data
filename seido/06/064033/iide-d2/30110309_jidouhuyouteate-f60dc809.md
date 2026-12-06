@@ -6,7 +6,7 @@ support: null
 url: https://www.town.iide.yamagata.jp/007/30110309_jidouhuyouteate.html
 source: iide-d2
 source_id: 30110309_jidouhuyouteate-f60dc809
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 飯豊町「飯豊町 子育て支援制度」を加工して作成
 content_sha256: c710f662ab0cd38ed503fcaebdf299b78bf1b70b644194f9d1ccae44120e81b3

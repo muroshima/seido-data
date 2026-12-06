@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/102211/0609puropo_kekka.html
 source: toyama-pref-d2
 source_id: 0609puropo_kekka-e96437f9
-source_updated: null
+source_updated: '2026-06-09'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: 88793b8d50fdcf8cbabd223da812f8cb28fcb4e52fb80af42a6fbac5516d637a

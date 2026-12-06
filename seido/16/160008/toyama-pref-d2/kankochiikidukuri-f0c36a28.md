@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/810111/hojokin/kankochiikidukuri.html
 source: toyama-pref-d2
 source_id: kankochiikidukuri-f0c36a28
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: 6391a091c6f7863bf79c82b723d95519d0d3aaf9d14a2f3be57b50a2b7f3c639

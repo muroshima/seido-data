@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/1300/sangyou/shoukoukensetsu/shoukougyou/202601syouhikanki.html
 source: toyama-pref-d2
 source_id: 202601syouhikanki-2a22992f
-source_updated: null
+source_updated: '2026-01-30'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: c48c8050fab12e21d645b9bdc18eb3f0772c1e4e65b1dc57056ac212d8a1e4ab

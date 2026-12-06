@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/102221/kensei/carbonneutral/kyoutei.html
 source: toyama-pref-d2
 source_id: kyoutei-2945d9f7
-source_updated: null
+source_updated: '2023-10-21'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: bddf1e4cba7a55490743dd2831571374e0aed1cc9cc8d6fbfbabb47f1a842ca4

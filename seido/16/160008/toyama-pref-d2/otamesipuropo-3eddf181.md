@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/102211/otamesipuropo.html
 source: toyama-pref-d2
 source_id: otamesipuropo-3eddf181
-source_updated: null
+source_updated: '2026-08-26'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: 2ae2577ad2176ae5b29af5a3c2ea943a6ff189e73a1b6404a21960704dcfaabd

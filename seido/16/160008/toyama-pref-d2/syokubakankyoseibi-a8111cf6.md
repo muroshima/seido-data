@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/140631/gaikokujinzai/syokubakankyoseibi.html
 source: toyama-pref-d2
 source_id: syokubakankyoseibi-a8111cf6
-source_updated: null
+source_updated: '2026-07-30'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: 08333f1ca8d67050b9730976e8d853527fb0d761a4a5c3abda2472aabc0a98d2

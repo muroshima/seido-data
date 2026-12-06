@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/140631/gaikokujinzai/gaikokujinzaikatuyouteityakusokusin.html
 source: toyama-pref-d2
 source_id: gaikokujinzaikatuyouteityakusokusin-893b72ce
-source_updated: null
+source_updated: '2026-04-09'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: dcdac557c5d1a9ff891a4ca532e308a71b0e25fd5c01ae1837e3ca17cb6017b5

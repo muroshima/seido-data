@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/102221/kensei/carbonneutral/cnlogo.html
 source: toyama-pref-d2
 source_id: cnlogo-ab1d09c4
-source_updated: null
+source_updated: '2025-08-28'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: 88f6e0d9ced363e9e160a4cccfde7db1321a05950dd7b21fce586651a68725af

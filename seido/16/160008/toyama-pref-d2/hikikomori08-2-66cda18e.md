@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/120501/hikikomori/hikikomori08-2.html
 source: toyama-pref-d2
 source_id: hikikomori08-2-66cda18e
-source_updated: null
+source_updated: '2026-06-12'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: 19a5e7989639cc24ec0f7f2193884ecfd8697f376e1128560755069bf9a31e33

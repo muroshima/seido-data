@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/3002/freeschooltsuusyosienr7.html
 source: toyama-pref-d2
 source_id: freeschooltsuusyosienr7-ded18ac6
-source_updated: null
+source_updated: '2026-08-04'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: f941463ab1031bc19ae647d199ab1350cc1b27dcd62957873f5c903a74a00ebb

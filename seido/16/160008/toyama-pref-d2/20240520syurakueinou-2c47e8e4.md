@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/1611/20240520syurakueinou.html
 source: toyama-pref-d2
 source_id: 20240520syurakueinou-2c47e8e4
-source_updated: null
+source_updated: '2026-06-08'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: d05386c00c9c4d90cc6b7adcb20d7dad7d25f1c42bf349f77eadc1429dea545f

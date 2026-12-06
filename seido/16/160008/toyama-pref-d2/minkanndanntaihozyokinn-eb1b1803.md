@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/120501/jisatsu/minkanndanntaihozyokinn.html
 source: toyama-pref-d2
 source_id: minkanndanntaihozyokinn-eb1b1803
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: b64348cf45b9e34b35dfc6eb456f0ce0f3a2e9a32728e5531b257196fa63c38e

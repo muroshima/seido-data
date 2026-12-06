@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/1300/sangyou/nyuusatsu/koubo/energy-kouritsukasuishin-hojokin.html
 source: toyama-pref-d2
 source_id: energy-kouritsukasuishin-hojokin-6672c24c
-source_updated: null
+source_updated: '2026-06-10'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: eeaf07a50a057d75a62aac41b9af080e0da0c6970d0c0c6c5fc1cf03ac9e7e22

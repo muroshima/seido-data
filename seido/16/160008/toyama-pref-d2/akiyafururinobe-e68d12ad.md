@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/1507/kurashi/seikatsu/sumai/akiyafururinobe.html
 source: toyama-pref-d2
 source_id: akiyafururinobe-e68d12ad
-source_updated: null
+source_updated: '2026-07-23'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: 9d6bdc46e49bb846385f143f970c73b3e970f0d066aaba65a583fcc1ab1f79ca

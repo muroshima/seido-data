@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/1307/richitsusho/220112onlinezadankai.html
 source: toyama-pref-d2
 source_id: 220112onlinezadankai-a191991f
-source_updated: null
+source_updated: '2023-01-16'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: b992726b1e548e6b7d3ac597247e41925f9fb8c9309504199590a8cb64051829

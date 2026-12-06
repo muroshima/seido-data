@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/120511/r9sisetu-setubi-hojyokin.html
 source: toyama-pref-d2
 source_id: r9sisetu-setubi-hojyokin-d23f8f8e
-source_updated: null
+source_updated: '2026-09-16'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: aba3bbb4c5310ebdc0e8ad601c1c7192ef50ae3307b70e1cd2571471656183eb

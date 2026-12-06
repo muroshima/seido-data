@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/1204/kurashi/kenkou/iryou/shienkin/aaaaaaaaaaa.html
 source: toyama-pref-d2
 source_id: aaaaaaaaaaa-1c97e2d6
-source_updated: null
+source_updated: '2026-05-28'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: 8ed169500406325643bd5354551a36b702a3d0b0ae43ef0620e66491e4add0cd

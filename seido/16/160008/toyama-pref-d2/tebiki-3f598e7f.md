@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/3002/tebiki.html
 source: toyama-pref-d2
 source_id: tebiki-3f598e7f
-source_updated: null
+source_updated: '2026-04-23'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: 293c4f1cbc20721d458a072872ae56869454f82ef119d8d9f432937ece9c8b1e

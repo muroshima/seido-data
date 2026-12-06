@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/102211/kankeizinkou1.html
 source: toyama-pref-d2
 source_id: kankeizinkou1-9710b8d9
-source_updated: null
+source_updated: '2025-12-26'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: 178211962067d63a31fc491409ce20cf01475ac6c1a32cb436a52929f6224240

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/140631/gaikokujinzai/teicyakuhojyokin.html
 source: toyama-pref-d2
 source_id: teicyakuhojyokin-9902439a
-source_updated: null
+source_updated: '2026-10-19'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: 19977b1e0ed9ce26b1b22e2e197e997e64f0703fe7fb8febe5107eec7da208f3

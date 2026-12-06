@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/130331/kurashi/kyousei/zyoseikatsuyaku/2024hatarakikatajoseikatuyaku.html
 source: toyama-pref-d2
 source_id: 2024hatarakikatajoseikatuyaku-e9ba7d8f
-source_updated: null
+source_updated: '2026-06-24'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: 4aed0d46a9fea1874ac2e0d6dcff33ed5f90e13acf47c9d30539d30ed864b8fb

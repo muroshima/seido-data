@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/1501/kendodukuri/dourokouwan/douro/2026zyosetuoperetaikuseisiennzigyo.html
 source: toyama-pref-d2
 source_id: 2026zyosetuoperetaikuseisiennzigyo-5b30ade3
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: 37b48e56ae1c9d20118df437e46afed86f356dd32d351268a43778f43fc2e4e1

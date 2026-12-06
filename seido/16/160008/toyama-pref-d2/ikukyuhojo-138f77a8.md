@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/130331/sangyou/roudou/roudoukoyou/ikukyuhojo.html
 source: toyama-pref-d2
 source_id: ikukyuhojo-138f77a8
-source_updated: null
+source_updated: '2026-07-16'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: 446b21de426f555bc2aa0f92a8d5da9436cc099675bc16627f1c8ccd2b0e40e0

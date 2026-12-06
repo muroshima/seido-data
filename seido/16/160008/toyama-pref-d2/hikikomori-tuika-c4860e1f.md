@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/120501/hikikomori-tuika.html
 source: toyama-pref-d2
 source_id: hikikomori-tuika-c4860e1f
-source_updated: null
+source_updated: '2024-10-18'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: e05721b48f4f1f453a44b42de8475f657ee461451454c735a6814d5ab9c42fc7

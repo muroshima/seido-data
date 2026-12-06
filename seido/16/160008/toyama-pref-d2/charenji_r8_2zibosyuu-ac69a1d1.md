@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/140406/sangyou/nourinsuisan/nousangyoson/charenji_r8_2zibosyuu.html
 source: toyama-pref-d2
 source_id: charenji_r8_2zibosyuu-ac69a1d1
-source_updated: null
+source_updated: '2026-05-27'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: 17383e210497dae4d92700ded135795bf257471fcece6b7fe23db47825ad6ea4

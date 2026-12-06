@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/1211/kurashi/kenkou/iryou/kaigobihin.html
 source: toyama-pref-d2
 source_id: kaigobihin-16a94f84
-source_updated: null
+source_updated: '2026-11-09'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: be745c606863ca472b5790f4772d2956a82be91774a4f621c7abd47715885d7e

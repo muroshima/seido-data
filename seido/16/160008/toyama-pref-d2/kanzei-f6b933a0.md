@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/1301/sangyou/shoukoukensetsu/shoukougyou/kanzei.html
 source: toyama-pref-d2
 source_id: kanzei-f6b933a0
-source_updated: null
+source_updated: '2026-06-23'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: 7d852e247886450740baf0830bd2d72bbe99053374b1460f34afcc8097b1ad23

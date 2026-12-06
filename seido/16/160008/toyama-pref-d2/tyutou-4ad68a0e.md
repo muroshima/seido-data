@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/tyutou.html
 source: toyama-pref-d2
 source_id: tyutou-4ad68a0e
-source_updated: null
+source_updated: '2026-09-03'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: aac5a9bc744ddec01a2273df769c4b590dfec806edd283b3fa06f59245917eaa

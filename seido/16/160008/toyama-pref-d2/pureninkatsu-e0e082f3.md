@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/120101/kurashi/kenkou/kenkou/pureninkatsu.html
 source: toyama-pref-d2
 source_id: pureninkatsu-e0e082f3
-source_updated: null
+source_updated: '2026-03-17'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: 5ed92d5579765eb85a694df5ede40156264f8a15c980e3a17f822c174deec7ab

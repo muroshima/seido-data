@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/1300/sangyou/shoukoukensetsu/shoukougyou/kakakutenka_support_hojokin.html
 source: toyama-pref-d2
 source_id: kakakutenka_support_hojokin-5dba5578
-source_updated: null
+source_updated: '2026-03-27'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: 3016b75daa953305cbaf0706b937c30add9df3f458f7083d1a5f8feb4367f608

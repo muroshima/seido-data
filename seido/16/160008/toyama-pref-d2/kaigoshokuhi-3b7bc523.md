@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/1211/kurashi/kenkou/iryou/kaigoshokuhi.html
 source: toyama-pref-d2
 source_id: kaigoshokuhi-3b7bc523
-source_updated: null
+source_updated: '2026-04-17'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: dca6bf151adac19405f8481251f84e64503a9a099491c3167058f29cb53d1968

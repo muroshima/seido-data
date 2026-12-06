@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/1718/basutour2026.html
 source: toyama-pref-d2
 source_id: basutour2026-d3e4b9a4
-source_updated: null
+source_updated: '2026-10-29'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: 89c2c2490899cdbd79093e68ddebffb22368d820bf801f1fcc4c9e390af32cd0

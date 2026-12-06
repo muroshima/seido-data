@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/120101/huikusyo.html
 source: toyama-pref-d2
 source_id: huikusyo-6dff44ab
-source_updated: null
+source_updated: '2025-11-12'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: 0c42fcef1a29236049544cd88db553236e6e53de8c3a74fd55062cced82d3043

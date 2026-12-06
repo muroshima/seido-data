@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/1303/sangyou/roudou/roudoukoyou/chinagesupport.html
 source: toyama-pref-d2
 source_id: chinagesupport-a7303d8c
-source_updated: null
+source_updated: '2026-09-04'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: 0e7360ce5a36dd55f49d66945daf2fdf335e8e1f3dbca979d9443e989be47631

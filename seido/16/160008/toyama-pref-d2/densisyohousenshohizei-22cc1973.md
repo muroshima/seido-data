@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.toyama.jp/1208/densisyohousenshohizei.html
 source: toyama-pref-d2
 source_id: densisyohousenshohizei-22cc1973
-source_updated: null
+source_updated: '2026-08-19'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
 content_sha256: 5c84a04284cf9ba55e927ce92bc11f4e0caf14c32f0ea863803ae2431de373c5

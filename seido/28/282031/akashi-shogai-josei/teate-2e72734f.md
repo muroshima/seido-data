@@ -6,7 +6,7 @@ support: null
 url: https://www.city.akashi.lg.jp/fukushi/shougai_fu_ka/shiori/teate.html
 source: akashi-shogai-josei
 source_id: teate-2e72734f
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複製・転用不可
 attribution: 明石市「明石市 障害のある人の福祉 助成制度」を加工して作成
 content_sha256: ebe69ee3b7df954c647f15665dadb70ad18b852e4c424ca1fb482657947508c5

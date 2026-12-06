@@ -6,7 +6,7 @@ support: null
 url: https://www.city.akashi.lg.jp/fukushi/shougai_fu_ka/kouseikunren.html
 source: akashi-shogai-josei
 source_id: kouseikunren-68256961
-source_updated: null
+source_updated: '2025-03-07'
 license: 無断で複製・転用不可
 attribution: 明石市「明石市 障害のある人の福祉 助成制度」を加工して作成
 content_sha256: 286e0f2b90008e710f4a0203c5aed666b08759f90376ef291570085adbc23589

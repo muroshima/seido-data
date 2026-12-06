@@ -6,7 +6,7 @@ support: null
 url: https://www.city.akashi.lg.jp/fukushi/shougai_fu_ka/shiori/jyutaku-kaizou.html
 source: akashi-shogai-josei
 source_id: jyutaku-kaizou-8b568faf
-source_updated: null
+source_updated: '2026-09-04'
 license: 無断で複製・転用不可
 attribution: 明石市「明石市 障害のある人の福祉 助成制度」を加工して作成
 content_sha256: efddcac3f2a8cf52dbfafa4408476d51876f0d29de2762e0358e2849eeb9de4a

@@ -6,7 +6,7 @@ support: null
 url: http://www.city.akashi.lg.jp/fukushi/shougai_fu_ka/yatinjosei.html
 source: akashi-shogai-josei
 source_id: yatinjosei-540f23f8
-source_updated: null
+source_updated: '2025-05-19'
 license: 無断で複製・転用不可
 attribution: 明石市「明石市 障害のある人の福祉 助成制度」を加工して作成
 content_sha256: 367ecc16bbbee8c6c96ff65cdbc5b9b8f7bdadc68266c5cb662e098a35fd1bc4

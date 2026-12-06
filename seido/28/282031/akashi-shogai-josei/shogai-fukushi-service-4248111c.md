@@ -6,7 +6,7 @@ support: null
 url: https://www.city.akashi.lg.jp/fukushi/shougai_fu_ka/hp-index/shogai-fukushi-service.html
 source: akashi-shogai-josei
 source_id: shogai-fukushi-service-4248111c
-source_updated: null
+source_updated: '2026-04-03'
 license: 無断で複製・転用不可
 attribution: 明石市「明石市 障害のある人の福祉 助成制度」を加工して作成
 content_sha256: e782c8610c449a481b8e117ed809a3938ec9326443397523f0d3e8b832e772a6

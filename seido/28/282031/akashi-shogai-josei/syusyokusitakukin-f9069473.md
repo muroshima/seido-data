@@ -6,7 +6,7 @@ support: null
 url: https://www.city.akashi.lg.jp/fukushi/shougai_fu_ka/syusyokusitakukin.html
 source: akashi-shogai-josei
 source_id: syusyokusitakukin-f9069473
-source_updated: null
+source_updated: '2025-03-07'
 license: 無断で複製・転用不可
 attribution: 明石市「明石市 障害のある人の福祉 助成制度」を加工して作成
 content_sha256: dc8c8d4377176f42c4cb77500b28ddd0446b0ac946218c99bbb1d5aa4b96c8f3

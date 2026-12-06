@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/kounen/mimamorishisutemu.html
 source: ashiya-koreisha-fukushi
 source_id: mimamorishisutemu-493b3453
-source_updated: null
+source_updated: '2024-08-06'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 高齢者福祉」を加工して作成
 content_sha256: ee5ff5042da1cd32537cef8ecfc52780dee78f899f7f38137b32904de37719d1

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/kounen/mimamorisos.html
 source: ashiya-koreisha-fukushi
 source_id: mimamorisos-7eb7eeff
-source_updated: null
+source_updated: '2023-10-01'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 高齢者福祉」を加工して作成
 content_sha256: c1414e49b7d36d72811c5cf02318a1cbfbcc948d2fed7c5be8062ed4f7891c6f

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/kounen/kounen/ninntisyouhottonabi.html
 source: ashiya-koreisha-fukushi
 source_id: ninntisyouhottonabi-4a5e36df
-source_updated: null
+source_updated: '2026-08-10'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 高齢者福祉」を加工して作成
 content_sha256: dbf6c0a3586197be5672860b5811a7fff729c06f4242b4e8d513ae2e9ba531c9

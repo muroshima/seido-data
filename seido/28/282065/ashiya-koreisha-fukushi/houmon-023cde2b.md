@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/kounen/houmon.html
 source: ashiya-koreisha-fukushi
 source_id: houmon-023cde2b
-source_updated: null
+source_updated: '2024-08-06'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 高齢者福祉」を加工して作成
 content_sha256: d810a638dd0286ec8f1f057e6b836022b4b212cbc9c8eb901dff116fa8e98f59

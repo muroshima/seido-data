@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/kounen/kit.html
 source: ashiya-koreisha-fukushi
 source_id: kit-3a8c21c4
-source_updated: null
+source_updated: '2024-08-06'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 高齢者福祉」を加工して作成
 content_sha256: d881c1f688285e643d8f9fdb1a287fe71ec3bbe792e008afd76e238530e146d7

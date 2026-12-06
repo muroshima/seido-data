@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/kounen/ikigaiday.html
 source: ashiya-koreisha-fukushi
 source_id: ikigaiday-b4328685
-source_updated: null
+source_updated: '2023-05-08'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 高齢者福祉」を加工して作成
 content_sha256: a796dcd5d14cec4f7c684f6ffbadd51698ac8c8530016ebad30e7bd82ddef98e

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/kounen/seikatsuyougu.html
 source: ashiya-koreisha-fukushi
 source_id: seikatsuyougu-9dc2b9df
-source_updated: null
+source_updated: '2024-08-06'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 高齢者福祉」を加工して作成
 content_sha256: ed5320e9c2a527bbdeaeec6a249a46a212c9e16925eeb2ac449cda2e61b11ce8

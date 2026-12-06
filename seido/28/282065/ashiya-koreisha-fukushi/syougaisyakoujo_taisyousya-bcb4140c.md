@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/kounen/syougaisyakoujo_taisyousya.html
 source: ashiya-koreisha-fukushi
 source_id: syougaisyakoujo_taisyousya-bcb4140c
-source_updated: null
+source_updated: '2024-01-22'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 高齢者福祉」を加工して作成
 content_sha256: 6d59d8201ee5646ac55da1a2d5e91f3e87185419d4deb5901d53e59cddd63ac4

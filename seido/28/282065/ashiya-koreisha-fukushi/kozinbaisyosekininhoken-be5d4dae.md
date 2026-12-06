@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/kounen/kozinbaisyosekininhoken.html
 source: ashiya-koreisha-fukushi
 source_id: kozinbaisyosekininhoken-be5d4dae
-source_updated: null
+source_updated: '2024-01-16'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 高齢者福祉」を加工して作成
 content_sha256: 2d0be7b51cf43b7231c863d3a28ec43dc92e7b0eb40ab27ee95cbb23e180299d

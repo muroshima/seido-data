@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/kounen/shoumei.html
 source: ashiya-koreisha-fukushi
 source_id: shoumei-03a6fb81
-source_updated: null
+source_updated: '2024-08-06'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 高齢者福祉」を加工して作成
 content_sha256: 8579fada1d5832cd14e5082dbf436cd32895322220e36e52d884cfd3dc538f01

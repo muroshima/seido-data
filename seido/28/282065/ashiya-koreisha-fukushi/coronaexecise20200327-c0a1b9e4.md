@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/kounen/ivent/coronaexecise20200327.html
 source: ashiya-koreisha-fukushi
 source_id: coronaexecise20200327-c0a1b9e4
-source_updated: null
+source_updated: '2022-10-21'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 高齢者福祉」を加工して作成
 content_sha256: c625c15fe6071c3ecbeb95472f522d38a6106d0c85529a740412ea09601889c6

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/kounen/nintimimamori.html
 source: ashiya-koreisha-fukushi
 source_id: nintimimamori-9195e0ee
-source_updated: null
+source_updated: '2018-04-01'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 高齢者福祉」を加工して作成
 content_sha256: 63850a4d61447bda4e8579e1c91bf02cb0ea722f68d9e96df0109f78f312ff4c

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/kounen/ict-of-dementia.html
 source: ashiya-koreisha-fukushi
 source_id: ict-of-dementia-379e3412
-source_updated: null
+source_updated: '2024-08-06'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 高齢者福祉」を加工して作成
 content_sha256: eeccff6dbd1f9962db8272da8fb6d9e943bcf7d41d37d97eee3ef22df56fcdbd

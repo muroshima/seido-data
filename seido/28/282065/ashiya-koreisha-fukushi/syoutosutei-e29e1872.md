@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/kounen/syoutosutei.html
 source: ashiya-koreisha-fukushi
 source_id: syoutosutei-e29e1872
-source_updated: null
+source_updated: '2024-08-06'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 高齢者福祉」を加工して作成
 content_sha256: bddedc70920d37e2e7acd97d9b0c1ee6315a3a75cf838d422459208ca1aa4053

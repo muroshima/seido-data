@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/kaigo/koureikaigo/torenahaken.html
 source: ashiya-koreisha-fukushi
 source_id: torenahaken-b5abe272
-source_updated: null
+source_updated: '2023-06-09'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 高齢者福祉」を加工して作成
 content_sha256: 7eccc87fa81c53cfee15dd8c260a9fec44b95ecf9962988315af3edf784992a2

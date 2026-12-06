@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/kounen/juutakuannsinn.html
 source: ashiya-koreisha-fukushi
 source_id: juutakuannsinn-c398e7dc
-source_updated: null
+source_updated: '2024-08-06'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 高齢者福祉」を加工して作成
 content_sha256: 8fe4dc6a396b1c749e41e853c8ab1c856ca84de3dc7cb416ac22b04171168124

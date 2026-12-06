@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/kounen/yuuyuu.html
 source: ashiya-koreisha-fukushi
 source_id: yuuyuu-ade6df9f
-source_updated: null
+source_updated: '2023-05-08'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 高齢者福祉」を加工して作成
 content_sha256: f2d858a86b9e325d5f38b2e4d2e5d3d7b18a56e1f02097c8504f7a4367376210

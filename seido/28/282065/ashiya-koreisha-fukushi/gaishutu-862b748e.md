@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/kounen/gaishutu.html
 source: ashiya-koreisha-fukushi
 source_id: gaishutu-862b748e
-source_updated: null
+source_updated: '2026-09-30'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 高齢者福祉」を加工して作成
 content_sha256: 344bf545ac33e88b6e2713b74c770bbde24c27d41546ba0f025a557d66cd3f16

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashiya.lg.jp/kaigo/ninchisyou/nintisyoucheck.html
 source: ashiya-koreisha-fukushi
 source_id: nintisyoucheck-47d7ce7f
-source_updated: null
+source_updated: '2025-11-04'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 高齢者福祉」を加工して作成
 content_sha256: d29efd4e926ac067c22d381a99ac76f4340193643fc3563c7de2dcbea1d2931a

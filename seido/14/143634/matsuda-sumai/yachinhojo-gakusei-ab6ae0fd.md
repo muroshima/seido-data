@@ -6,7 +6,7 @@ support: null
 url: https://town.matsuda.kanagawa.jp/site/teiju-syoushi/yachinhojo-gakusei.html
 source: matsuda-sumai
 source_id: yachinhojo-gakusei-ab6ae0fd
-source_updated: null
+source_updated: '2022-06-27'
 license: 私的使用・引用を除き無断複製・転載不可
 attribution: 松田町「松田町 住宅」を加工して作成
 content_sha256: 88347cb69e6cc1a55d75590ddad1dc4ac5d0fcabf8d133219e0613ef32acf7d5

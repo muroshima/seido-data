@@ -6,7 +6,7 @@ support: null
 url: https://town.matsuda.kanagawa.jp/site/teiju-syoushi/h26koufuseido.html
 source: matsuda-sumai
 source_id: h26koufuseido-567133ad
-source_updated: null
+source_updated: '2024-09-02'
 license: 私的使用・引用を除き無断複製・転載不可
 attribution: 松田町「松田町 住宅」を加工して作成
 content_sha256: 53311221a57caeca9cb822d5798e8e7fdf04d723b26887006d8fc81312236526

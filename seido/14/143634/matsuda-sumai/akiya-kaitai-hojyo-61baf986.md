@@ -6,7 +6,7 @@ support: null
 url: https://town.matsuda.kanagawa.jp/site/teiju-syoushi/akiya-kaitai-hojyo.html
 source: matsuda-sumai
 source_id: akiya-kaitai-hojyo-61baf986
-source_updated: null
+source_updated: '2024-09-03'
 license: 私的使用・引用を除き無断複製・転載不可
 attribution: 松田町「松田町 住宅」を加工して作成
 content_sha256: 43df40d66e712516b3d17613015683f481df4a7488b3a5e62af356063a61fc62

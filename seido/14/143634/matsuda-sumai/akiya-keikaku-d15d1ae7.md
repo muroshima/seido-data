@@ -6,7 +6,7 @@ support: null
 url: https://town.matsuda.kanagawa.jp/soshiki/2/akiya-keikaku.html
 source: matsuda-sumai
 source_id: akiya-keikaku-d15d1ae7
-source_updated: null
+source_updated: '2024-04-30'
 license: 私的使用・引用を除き無断複製・転載不可
 attribution: 松田町「松田町 住宅」を加工して作成
 content_sha256: 25780e323bbcc0bc5455fdbf4ca569fefade54ea2fb3855e40f73eb8aba0aa95

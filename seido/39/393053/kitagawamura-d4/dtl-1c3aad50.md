@@ -6,7 +6,7 @@ support: null
 url: https://www.kitagawamura.jp/life/dtl.php?hdnKey=540
 source: kitagawamura-d4
 source_id: dtl-1c3aad50
-source_updated: null
+source_updated: '2021-06-23'
 license: 不明
 attribution: 北川村「北川村 障害・高齢障害の医療費の助成」を加工して作成
 content_sha256: 6ef74767373b9a58c0a8d5ee227a864809d9a61bd0ce661b62dc47d009b913c6

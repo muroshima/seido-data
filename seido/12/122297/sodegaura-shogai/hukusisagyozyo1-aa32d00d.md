@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/soshiki/shogaifukushi/hukusisagyozyo1.html
 source: sodegaura-shogai
 source_id: hukusisagyozyo1-aa32d00d
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 障害福祉」を加工して作成
 content_sha256: ffd3a6f11852def1ccfa20987f0ffb9b052afb6b471225eb2179bd4d77b68816

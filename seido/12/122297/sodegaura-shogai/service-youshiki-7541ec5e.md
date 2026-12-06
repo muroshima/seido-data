@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/soshiki/shogaifukushi/service-youshiki.html
 source: sodegaura-shogai
 source_id: service-youshiki-7541ec5e
-source_updated: null
+source_updated: '2026-11-18'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 障害福祉」を加工して作成
 content_sha256: 3d5d0a074a4de7c37eecb45926542b598fa41a2c737b7b74a28743920d9973f2

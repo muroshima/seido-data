@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/soshiki/shogaifukushi/yusenchotatsu-2024.html
 source: sodegaura-shogai
 source_id: yusenchotatsu-2024-22d878f6
-source_updated: null
+source_updated: '2025-08-21'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 障害福祉」を加工して作成
 content_sha256: cbd4ff70f0c1b3f6007619b07ffc35640610c78c7aa47fcb0990e090cd57c9d7

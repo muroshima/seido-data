@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/soshiki/shogaifukushi/syougaisyahouteikoyouritu.html
 source: sodegaura-shogai
 source_id: syougaisyahouteikoyouritu-3dca39a8
-source_updated: null
+source_updated: '2024-03-01'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 障害福祉」を加工して作成
 content_sha256: e08968979873a65c0a88b7be5a654162654a318257f1f99f8773cde3d60c6e8d

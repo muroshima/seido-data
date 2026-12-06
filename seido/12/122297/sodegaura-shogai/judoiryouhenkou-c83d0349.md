@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/soshiki/shogaifukushi/judoiryouhenkou.html
 source: sodegaura-shogai
 source_id: judoiryouhenkou-c83d0349
-source_updated: null
+source_updated: '2024-06-01'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 障害福祉」を加工して作成
 content_sha256: 9158c392bdb2a09f90466527b88afd56bb5dc7a7817753b7cb03fdde0cfe9b5b

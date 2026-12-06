@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/soshiki/shogaifukushi/shurouikousien-shuroukeizokusien-zaitakuriyou.html
 source: sodegaura-shogai
 source_id: shurouikousien-shuroukeizokusien-zaitaku-844d56ef
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 障害福祉」を加工して作成
 content_sha256: f47574a5a12fd43e2850bf97581b5931d8eaf995b72c86b3960c91cc7e67f57d

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/soshiki/shogaifukushi/monitoring.html
 source: sodegaura-shogai
 source_id: monitoring-e41c4079
-source_updated: null
+source_updated: '2025-12-01'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 障害福祉」を加工して作成
 content_sha256: 8344be42376cc46a4749dc577b884cb3fb100c5aedf339927efa8b7b4fd5f70e

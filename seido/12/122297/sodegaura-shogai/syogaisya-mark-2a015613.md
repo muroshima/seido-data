@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/soshiki/shogaifukushi/syogaisya-mark.html
 source: sodegaura-shogai
 source_id: syogaisya-mark-2a015613
-source_updated: null
+source_updated: '2015-03-02'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 障害福祉」を加工して作成
 content_sha256: 73771fdba6783ef7df87105e97dea776f559d236fa73ed79fd822affe2a4ecb1

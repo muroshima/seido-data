@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/soshiki/shogaifukushi/kamiomutu-denshi.html
 source: sodegaura-shogai
 source_id: kamiomutu-denshi-ca50a7e9
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 障害福祉」を加工して作成
 content_sha256: 2e7860c94bde6e68b976bb6e2dc9dea3055ab083ca9a95e78f81334d175de045

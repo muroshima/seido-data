@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/soshiki/shogaifukushi/seikatsushidurasa4.html
 source: sodegaura-shogai
 source_id: seikatsushidurasa4-66c95cee
-source_updated: null
+source_updated: '2026-11-01'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 障害福祉」を加工して作成
 content_sha256: cac38704ffd493b5abd4213340a22ef776de8ea8a56155dc4f5ab164006f3870

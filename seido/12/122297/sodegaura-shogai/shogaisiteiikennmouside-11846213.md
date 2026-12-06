@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/soshiki/shogaifukushi/shogaisiteiikennmouside.html
 source: sodegaura-shogai
 source_id: shogaisiteiikennmouside-11846213
-source_updated: null
+source_updated: '2026-04-21'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 障害福祉」を加工して作成
 content_sha256: d97fba1e49928a4f299f482c2252ae0b5f091a051b88fbf6a755011ae29ff204

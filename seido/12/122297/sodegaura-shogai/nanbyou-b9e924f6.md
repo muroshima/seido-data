@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/soshiki/shogaifukushi/nanbyou.html
 source: sodegaura-shogai
 source_id: nanbyou-b9e924f6
-source_updated: null
+source_updated: '2024-04-01'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 障害福祉」を加工して作成
 content_sha256: 841909ad6b51dcd03d0b5f19e845e05a75621b5f2212e7033aa423550458ccdb

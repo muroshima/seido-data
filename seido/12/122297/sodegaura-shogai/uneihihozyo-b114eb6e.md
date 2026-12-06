@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/soshiki/shogaifukushi/uneihihozyo.html
 source: sodegaura-shogai
 source_id: uneihihozyo-b114eb6e
-source_updated: null
+source_updated: '2026-09-08'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 障害福祉」を加工して作成
 content_sha256: ffc5f5519abfb26d57631f91d0cd36e4e4824278c444b1160dd3fd579513b1a4

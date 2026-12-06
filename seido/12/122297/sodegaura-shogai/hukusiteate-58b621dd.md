@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sodegaura.lg.jp/soshiki/shogaifukushi/hukusiteate.html
 source: sodegaura-shogai
 source_id: hukusiteate-58b621dd
-source_updated: null
+source_updated: '2026-06-01'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 障害福祉」を加工して作成
 content_sha256: 8d118397b4d439e9318976ad45e9eaadc6b406218e822635731af7631b784cb0

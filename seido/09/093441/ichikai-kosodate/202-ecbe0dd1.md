@@ -6,7 +6,7 @@ support: null
 url: https://www.town.ichikai.tochigi.jp/info/202
 source: ichikai-kosodate
 source_id: 202-ecbe0dd1
-source_updated: null
+source_updated: '2024-05-01'
 license: 無断で複製・転用することを禁止
 attribution: 市貝町「市貝町 子育て」を加工して作成
 content_sha256: d03b8a2ecbfef06e4ae3eb99b0b87e782c3b68f00619d8b34a5a4d936622dcdb

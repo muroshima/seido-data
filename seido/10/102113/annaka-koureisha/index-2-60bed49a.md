@@ -6,7 +6,7 @@ support: null
 url: https://www.city.annaka.lg.jp/life/2/18/74/index-2.html
 source: annaka-koureisha
 source_id: index-2-60bed49a
-source_updated: null
+source_updated: '2026-10-01'
 license: 許可なく使用・複製・転載・改変を禁止
 attribution: 安中市「安中市 高齢者」を加工して作成
 content_sha256: 4aa4a024aa1145eea2970d8a9900c06d4b5bdf99299e61b498d30a98a64011b8

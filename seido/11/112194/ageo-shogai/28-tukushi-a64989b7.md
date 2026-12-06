@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ageo.lg.jp/page/28-tukushi.html
 source: ageo-shogai
 source_id: 28-tukushi-a64989b7
-source_updated: null
+source_updated: '2023-04-01'
 license: 無断使用・転載・二次利用を禁止
 attribution: 上尾市「上尾市 障害者」を加工して作成
 content_sha256: 1b46493681cebbcc68679a3c3baa4d9a9f2199d66a96a3e77443f2571da832c2

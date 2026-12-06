@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ageo.lg.jp/page/27-nannbyou.html
 source: ageo-shogai
 source_id: 27-nannbyou-0b73b22b
-source_updated: null
+source_updated: '2025-04-01'
 license: 無断使用・転載・二次利用を禁止
 attribution: 上尾市「上尾市 障害者」を加工して作成
 content_sha256: 94b9a286979ba22fc8328a863c10996c08a3fc6492cd4e4cd17d288e9eeba62b

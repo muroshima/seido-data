@@ -6,7 +6,7 @@ support: null
 url: https://www.city.numazu.shizuoka.jp/kurashi/fukushi/shogaifukushi/zeiteate/jyutaku.htm
 source: numazu-d1
 source_id: jyutaku-0ec50577
-source_updated: null
+source_updated: '2020-04-01'
 license: 不明
 attribution: 沼津市「沼津市 住宅に関する補助制度一覧」を加工して作成
 content_sha256: f2dcecb1171b53e710e946aba0c04ce78438cab64b8baed1831f70ac894e44b3

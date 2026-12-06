@@ -6,7 +6,7 @@ support: null
 url: https://www.city.numazu.shizuoka.jp/kurashi/sumai/kankyo/topics/ppa_hojokin_shimin.htm
 source: numazu-d1
 source_id: ppa_hojokin_shimin-c9c4dfd4
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 沼津市「沼津市 住宅に関する補助制度一覧」を加工して作成
 content_sha256: 0c8f84b66137fcf2b17a9c47f49a6ed1babb1b60f491dfeacd45e3c99993b920

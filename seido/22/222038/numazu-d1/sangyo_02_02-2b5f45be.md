@@ -6,7 +6,7 @@ support: null
 url: https://www.city.numazu.shizuoka.jp/faq/answer/seikatu/sangyo_02_02.htm
 source: numazu-d1
 source_id: sangyo_02_02-2b5f45be
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 沼津市「沼津市 住宅に関する補助制度一覧」を加工して作成
 content_sha256: caaa68dfd4b5d21d4a677bf48f0a60f6d1f85bf7f1ec2d9326abc16f2d0fc2f1

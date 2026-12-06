@@ -6,7 +6,7 @@ support: null
 url: https://www.city.numazu.shizuoka.jp/kurashi/sumai/kankyo/hojyo/shinene.htm
 source: numazu-d1
 source_id: shinene-ff9803a4
-source_updated: null
+source_updated: '2026-12-02'
 license: 不明
 attribution: 沼津市「沼津市 住宅に関する補助制度一覧」を加工して作成
 content_sha256: f3e9460009b9b98f1cd6a999121c22d1f559f3b3d50d2f76c140970209b6c8cb

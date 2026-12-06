@@ -6,7 +6,7 @@ support: null
 url: https://www.city.numazu.shizuoka.jp/shisei/office/ichiran/toshikei/jyutakuseisaku/taishinka.htm
 source: numazu-d1
 source_id: taishinka-0a750eae
-source_updated: null
+source_updated: '2026-10-21'
 license: 不明
 attribution: 沼津市「沼津市 住宅に関する補助制度一覧」を加工して作成
 content_sha256: a910855e0d12b198b6d582695304a50a2825a86a073bab4cb4e07eacde9d74fe

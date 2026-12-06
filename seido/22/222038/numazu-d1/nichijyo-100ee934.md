@@ -6,7 +6,7 @@ support: null
 url: https://www.city.numazu.shizuoka.jp/kurashi/fukushi/shogaifukushi/service/nichijyo.htm
 source: numazu-d1
 source_id: nichijyo-100ee934
-source_updated: null
+source_updated: '2024-09-26'
 license: 不明
 attribution: 沼津市「沼津市 住宅に関する補助制度一覧」を加工して作成
 content_sha256: dface436e2866b2d7defb35852d77a2dd1fb74a562f30dc9cf4d93abab6b7301

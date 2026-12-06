@@ -6,7 +6,7 @@ support: null
 url: https://www.city.numazu.shizuoka.jp/kurashi/sumai/kankyo/hojyo/juten_kojin.htm
 source: numazu-d1
 source_id: juten_kojin-64666865
-source_updated: null
+source_updated: '2026-05-29'
 license: 不明
 attribution: 沼津市「沼津市 住宅に関する補助制度一覧」を加工して作成
 content_sha256: 98982a259d320ef57a9df9b554b88cbc527ec04003777c6cdf6e432b6471821c

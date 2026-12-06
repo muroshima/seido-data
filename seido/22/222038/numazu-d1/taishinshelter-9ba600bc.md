@@ -6,7 +6,7 @@ support: null
 url: https://www.city.numazu.shizuoka.jp/shisei/office/ichiran/toshikei/jyutakuseisaku/taishinshelter.htm
 source: numazu-d1
 source_id: taishinshelter-9ba600bc
-source_updated: null
+source_updated: '2025-04-23'
 license: 不明
 attribution: 沼津市「沼津市 住宅に関する補助制度一覧」を加工して作成
 content_sha256: b76dbf6156fcbb29206f8a173bcf86597fe5370e58afc48f90065ff34ba94f82

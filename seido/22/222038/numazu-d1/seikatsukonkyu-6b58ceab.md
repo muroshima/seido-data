@@ -6,7 +6,7 @@ support: null
 url: https://www.city.numazu.shizuoka.jp/kurashi/fukushi/seikatsu/seikatsukonkyu.htm
 source: numazu-d1
 source_id: seikatsukonkyu-6b58ceab
-source_updated: null
+source_updated: '2025-10-01'
 license: 不明
 attribution: 沼津市「沼津市 住宅に関する補助制度一覧」を加工して作成
 content_sha256: e70151ca1728f34f982470a5e7525413b15717314d631e176b06599952102272

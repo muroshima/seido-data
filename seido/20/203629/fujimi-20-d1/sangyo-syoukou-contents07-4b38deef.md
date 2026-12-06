@@ -6,7 +6,7 @@ support: null
 url: https://www.town.fujimi.lg.jp/page/sangyo-syoukou-contents07.html
 source: fujimi-20-d1
 source_id: sangyo-syoukou-contents07-4b38deef
-source_updated: null
+source_updated: '2018-04-01'
 license: 不明
 attribution: 富士見町「富士見町 補助・助成」を加工して作成
 content_sha256: 287cc8bc70982412c30c5de6342ac190ab8caab652e46f7f958611c494638896

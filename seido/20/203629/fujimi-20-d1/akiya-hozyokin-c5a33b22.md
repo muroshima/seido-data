@@ -6,7 +6,7 @@ support: null
 url: https://www.town.fujimi.lg.jp/page/akiya-hozyokin.html
 source: fujimi-20-d1
 source_id: akiya-hozyokin-c5a33b22
-source_updated: null
+source_updated: '2026-03-26'
 license: 不明
 attribution: 富士見町「富士見町 補助・助成」を加工して作成
 content_sha256: c998cfeb22e5df56e8a529be47f745159b54a8da95efae60d65cd3b530493ed9

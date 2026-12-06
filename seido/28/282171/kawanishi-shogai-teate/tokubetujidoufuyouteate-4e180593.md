@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kawanishi.hyogo.jp/kurashi/kosodate/1000689/tokubetujidoufuyouteate.html
 source: kawanishi-shogai-teate
 source_id: tokubetujidoufuyouteate-4e180593
-source_updated: null
+source_updated: '2026-06-24'
 license: 許可なく複製・転用・販売・改変などの二次利用を禁止
 attribution: 川西市「川西市 障がい福祉 助成・手当・貸付」を加工して作成
 content_sha256: 8a245b0c6cd5b82932e91ac9a820af4e8ea5b3888f506a0ae660daa39e9098ef

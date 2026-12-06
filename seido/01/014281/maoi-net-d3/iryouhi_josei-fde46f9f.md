@@ -6,7 +6,7 @@ support: null
 url: https://www.maoi-net.jp/kosodate_kyoiku/ninshin_shussan_kosodate/teate_josei/iryouhi_josei.html
 source: maoi-net-d3
 source_id: iryouhi_josei-fde46f9f
-source_updated: null
+source_updated: '2024-09-19'
 license: 不明
 attribution: 長沼町「長沼町 子育ての手当・助成制度」を加工して作成
 content_sha256: 9b56347c2499fd8a8882cba701b5fb2a935f72ddb95f9a9dc5ec4f27992f075e

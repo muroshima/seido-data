@@ -6,7 +6,7 @@ support: null
 url: https://www.maoi-net.jp/kosodate_kyoiku/ninshin_shussan_kosodate/teate_josei/tokubetsujidofuyo.html
 source: maoi-net-d3
 source_id: tokubetsujidofuyo-f8325335
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 長沼町「長沼町 子育ての手当・助成制度」を加工して作成
 content_sha256: 7117e7fce6123fa80894e4d8a327717f120437e098e96bcccde32ec5de1daf29

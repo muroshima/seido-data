@@ -6,7 +6,7 @@ support: null
 url: https://www.maoi-net.jp/kosodate_kyoiku/ninshin_shussan_kosodate/teate_josei/childseat_konyu.html
 source: maoi-net-d3
 source_id: childseat_konyu-3336f724
-source_updated: null
+source_updated: '2024-11-11'
 license: 不明
 attribution: 長沼町「長沼町 子育ての手当・助成制度」を加工して作成
 content_sha256: 82f5d6f9aba25d2f92c707404eee5cde8faa96f4d3de4451ee1a4509bcc2e880

@@ -6,7 +6,7 @@ support: null
 url: https://www.maoi-net.jp/kosodate_kyoiku/ninshin_shussan_kosodate/teate_josei/jidofuyoteate.html
 source: maoi-net-d3
 source_id: jidofuyoteate-a2dab8a9
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 長沼町「長沼町 子育ての手当・助成制度」を加工して作成
 content_sha256: 0371f27da65d1016d43c146ecdca68ace9b91ecf3890970d46509bd1c032db1c

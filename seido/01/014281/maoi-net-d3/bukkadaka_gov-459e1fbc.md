@@ -6,7 +6,7 @@ support: null
 url: https://www.maoi-net.jp/kosodate_kyoiku/ninshin_shussan_kosodate/teate_josei/bukkadaka_gov.html
 source: maoi-net-d3
 source_id: bukkadaka_gov-459e1fbc
-source_updated: null
+source_updated: '2026-04-21'
 license: 不明
 attribution: 長沼町「長沼町 子育ての手当・助成制度」を加工して作成
 content_sha256: bb020a3f9711a1ddf7bea1355c802f6e3860bd3335aa20736ce02a5480a91a7b

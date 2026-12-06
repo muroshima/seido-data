@@ -6,7 +6,7 @@ support: null
 url: https://www.maoi-net.jp/kosodate_kyoiku/ninshin_shussan_kosodate/teate_josei/hokkaido.html
 source: maoi-net-d3
 source_id: hokkaido-ee937759
-source_updated: null
+source_updated: '2025-05-29'
 license: 不明
 attribution: 長沼町「長沼町 子育ての手当・助成制度」を加工して作成
 content_sha256: 009533025d97d038bc2ee92c67f77b30e562c32d49a050b75b289b9ce3340cd4

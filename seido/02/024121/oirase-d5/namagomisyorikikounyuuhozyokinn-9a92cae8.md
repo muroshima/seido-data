@@ -6,7 +6,7 @@ support: null
 url: https://www.town.oirase.aomori.jp/soshiki/1131/namagomisyorikikounyuuhozyokinn.html
 source: oirase-d5
 source_id: namagomisyorikikounyuuhozyokinn-9a92cae8
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: おいらせ町「おいらせ町 補助制度」を加工して作成
 content_sha256: b03970b41b92c345e3b7b12585ce54066496c1d7ed60a4c4371e7b7f1ae12121

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.shichinohe.lg.jp/jigyo/shien/ijushien/post-123.html
 source: shichinohe-d2
 source_id: post-123-64b5aab0
-source_updated: null
+source_updated: '2023-01-17'
 license: 不明
 attribution: 七戸町「七戸町 「支援・助成」内のカテゴリ一覧ページへ移動する」を加工して作成
 content_sha256: e2b20044dd4f6501e45afc62d59aef1b20c9f75cfd8725086018dc54caa827e7

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kaminoyama.yamagata.jp/life/6/index-2.html
 source: kaminoyama-d1
 source_id: index-2-7ace6f3c
-source_updated: null
+source_updated: '2026-11-30'
 license: 不明
 attribution: 上山市「上山市 補助金」を加工して作成
 content_sha256: 58db0798c17e9d997b67ba27b6a88f7f33dc63ebe7ae85db86ab4eac2ecc5ddf

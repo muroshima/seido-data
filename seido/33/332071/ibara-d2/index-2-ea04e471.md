@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ibara.okayama.jp/life/sub/8/index-2.html
 source: ibara-d2
 source_id: index-2-ea04e471
-source_updated: null
+source_updated: '2026-12-04'
 license: 不明
 attribution: 井原市「井原市 補助・助成」を加工して作成
 content_sha256: 18295f76ddb42bc18bca9a86132ab51910e13088b498dbe6c7d2b5d324c66ec8

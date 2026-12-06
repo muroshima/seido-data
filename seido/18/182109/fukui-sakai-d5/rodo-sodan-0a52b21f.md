@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/syoukou/jigyosha/koyo/shien/rodo-sodan.html
 source: fukui-sakai-d5
 source_id: rodo-sodan-0a52b21f
-source_updated: null
+source_updated: '2026-07-24'
 license: 不明
 attribution: 坂井市「坂井市 支援制度」を加工して作成
 content_sha256: 6bdb808bae2386d95ab80e5d367aaff706dced434a3d4977a58fa3c767713070

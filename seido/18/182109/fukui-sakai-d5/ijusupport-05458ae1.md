@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/iju/work/ijusupport.html
 source: fukui-sakai-d5
 source_id: ijusupport-05458ae1
-source_updated: null
+source_updated: '2026-08-25'
 license: 不明
 attribution: 坂井市「坂井市 支援制度」を加工して作成
 content_sha256: c87738cce6f236be6b46426366029ab1f69481d851ab43b8c2a28bedbe0d6cab

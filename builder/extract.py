@@ -63,6 +63,8 @@ class GPUBusy(Exception):
 @dataclass
 class Facts:
     sections: dict[str, str]
+    # 金額を聞き直したか、本文に金額が無くて聞く必要が無かったか（#228）
+    numbers_settled: bool = True
 
 
 class Ollama:
@@ -104,20 +106,36 @@ def extract(llm, title: str, text: str) -> Facts:
             "原文と違う言葉で短く要約してください。",
         )
         answer.update({k: retry.get(k, "") for k in copied})
-    if MONEY.search(text) and not DIGIT.search(str(answer.get("支援内容") or "")):
-        # 本文に金額があるのに、支援内容に数字が無い。小さなモデルは短くまとめるときに数字を
-        # 落とすので、名指しで聞き直す（#223）。検査を通った項目だけ置き換える
-        retry = llm.ask(title, text, note=ASK_NUMBERS)
-        for key in NUMERIC_FIELDS:
-            value = clean(retry.get(key))
-            if DIGIT.search(value) and usable(value, text):
-                answer[key] = value
+    asked = lacks_numbers(text, answer.get("支援内容"))
+    if asked:
+        answer.update(ask_numbers(llm, title, text))
     sections = {}
     for key in FACT_SECTIONS:
         value = clean(answer.get(key))
         if value and usable(value, text):
             sections[key] = value
-    return Facts(sections=sections)
+    # 最初の答えの支援内容に数字があっても、検査で落ちたら聞き直していない
+    settled = asked or not lacks_numbers(text, sections.get("支援内容"))
+    return Facts(sections=sections, numbers_settled=settled)
+
+
+def lacks_numbers(text: str, support) -> bool:
+    """本文に金額があるのに、支援内容に数字が無い。"""
+    return bool(MONEY.search(text)) and not DIGIT.search(str(support or ""))
+
+
+def ask_numbers(llm, title: str, text: str) -> dict[str, str]:
+    """数字を名指しで聞き直す。数字が入って検査を通った項目だけを返す。
+
+    小さなモデルは短くまとめるときに数字を落とす（#223）。
+    """
+    retry = llm.ask(title, text, note=ASK_NUMBERS)
+    found = {}
+    for key in NUMERIC_FIELDS:
+        value = clean(retry.get(key))
+        if DIGIT.search(value) and usable(value, text):
+            found[key] = value
+    return found
 
 
 def clean(value) -> str:

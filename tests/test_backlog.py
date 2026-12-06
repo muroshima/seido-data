@@ -75,6 +75,14 @@ def test_fills_page_whose_text_is_unchanged(repo, llm, monkeypatch):
     assert (repo / f"raw/{SID}/131016/a.json").read_text() == raw_before  # 観測は書き換えない
     assert git(repo, "status", "--porcelain") == ""
     assert "制度の情報を取り出す" in git(repo, "log", "-1", "--format=%s")
+    assert llm.calls == [""]  # 支援内容に数字があるので、聞き直さない
+
+
+def test_page_with_numbers_is_not_asked_again(repo, llm, monkeypatch):
+    monkeypatch.setattr(backlog, "page_text", lambda url, fmt: PAGE)
+    assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
+    assert not (repo / f"raw/{SID}/{backlog.ASKED}").exists()  # 数字で外れるので記録しない
+    assert backlog.lacking_numbers(repo, SID) == []
 
 
 def test_skips_page_whose_text_changed_since_crawl(repo, llm, monkeypatch):
@@ -159,6 +167,8 @@ def test_sync_skips_source_filled_by_another_machine(repo, llm, monkeypatch):
         md.write_text(
             md.read_text().replace("facts_sha256: null", f"facts_sha256: {front['content_sha256']}")
         )
+        asked = root / "raw/chuo-kosodate-teate" / backlog.ASKED
+        asked.write_text(json.dumps({"131024/a": front["content_sha256"]}))
         return 0
 
     monkeypatch.setattr(backlog.gitsync, "sync", other_machine_filled)
@@ -167,7 +177,8 @@ def test_sync_skips_source_filled_by_another_machine(repo, llm, monkeypatch):
     git(repo, "add", "--all")
     git(repo, "commit", "-qm", "chuo")
     assert cli.main(["--root", str(repo), "fill", "--commit", "--sync-every", "0"]) == 0
-    assert synced == ["upstream", "upstream"]  # fill 同士は先に push された方を残す
+    # 1 つ目の取得元の前の取り込みで、2 つ目はほかの機械が取り出し済みになり、取り込まずに飛ばす
+    assert synced == ["upstream"]  # fill 同士は先に push された方を残す
     assert fetched == [f"https://example.invalid/{SID}.html"]
 
 
@@ -220,6 +231,8 @@ def test_pending_is_taken_again_for_each_source(repo, llm, monkeypatch):
                     "facts_sha256: null", f"facts_sha256: {front['content_sha256']}"
                 )
             )
+            asked = repo / "raw/chuo-kosodate-teate" / backlog.ASKED
+            asked.write_text(json.dumps({"131024/a": front["content_sha256"]}))
         return PAGE
 
     monkeypatch.setattr(backlog, "page_text", page)
@@ -264,3 +277,183 @@ def test_written_pages_are_committed_when_llm_fails_to_start(repo, monkeypatch):
     assert "前回の巡回で取った本文から" in git(repo, "log", "-1", "--format=%s")
     a = read_front(repo / f"seido/13/131016/{SID}/a.md")
     assert a["facts_sha256"] == a["content_sha256"]
+
+
+# 取り出し済みで、支援内容に数字が無いページ（#228）
+VAGUE = {**GOOD, "支援内容": "児童手当を支給"}
+NUMBERS = {"対象者": "中学生までの子どもを育てる人", "支援内容": "月額10,000円から15,000円"}
+
+
+@pytest.fixture
+def filled_vague(repo, monkeypatch):
+    """前回までに取り出し済みで、支援内容に金額が抜けている状態。"""
+    monkeypatch.setattr(backlog, "page_text", lambda url, fmt: PAGE)
+    fake = FakeLLM(VAGUE, VAGUE)  # 取り出しの聞き直しも金額を落とした
+
+    @contextlib.contextmanager
+    def session():
+        yield fake
+
+    monkeypatch.setattr(extract, "session", session)
+    assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
+    assert "児童手当を支給" in (repo / MD).read_text()
+    # 聞き直しの記録が無かったころ（#228 より前）に取り出したページにする
+    git(repo, "rm", "-q", f"raw/{SID}/{backlog.ASKED}")
+    git(repo, "commit", "-qm", "記録の無いころ")
+    return repo
+
+
+def use_llm(monkeypatch, *answers):
+    fake = FakeLLM(*answers)
+
+    @contextlib.contextmanager
+    def session():
+        yield fake
+
+    monkeypatch.setattr(extract, "session", session)
+    return fake
+
+
+def test_asks_numbers_again_for_filled_page(filled_vague, monkeypatch):
+    repo = filled_vague
+    before = read_front(repo / MD)
+    fake = use_llm(monkeypatch, NUMBERS)
+    assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
+    assert fake.calls == [extract.ASK_NUMBERS]
+    text = (repo / MD).read_text()
+    assert "月額10,000円から15,000円" in text
+    assert text.index("## 対象者") < text.index("## 支援内容") < text.index("## 利用方法")
+    assert read_front(repo / MD)["facts_sha256"] == before["facts_sha256"]
+    assert not (repo / f"raw/{SID}/{backlog.ASKED}").exists()
+    assert git(repo, "status", "--porcelain") == ""
+    assert "金額が抜けていた項目を聞き直す" in git(repo, "log", "-1", "--format=%s")
+    # 同じ本文では二度と聞かない
+    fake = use_llm(monkeypatch)
+    assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
+    assert fake.calls == []
+
+
+def test_records_page_even_when_answer_has_no_numbers(filled_vague, monkeypatch):
+    repo = filled_vague
+    fake = use_llm(monkeypatch, VAGUE)
+    assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
+    assert fake.calls == [extract.ASK_NUMBERS]
+    assert "児童手当を支給" in (repo / MD).read_text()
+    assert (repo / f"raw/{SID}/{backlog.ASKED}").exists()
+    assert git(repo, "status", "--porcelain") == ""
+    fake = use_llm(monkeypatch)
+    assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
+    assert fake.calls == []
+
+
+def test_does_not_ask_when_page_has_no_money(filled_vague, monkeypatch):
+    repo = filled_vague
+    text = PAGE.replace("円", "")
+    sha = hashlib.sha256(text.encode()).hexdigest()
+    old = read_front(repo / MD)["content_sha256"]
+    for path in (repo / MD, repo / f"raw/{SID}/131016/a.json"):
+        path.write_text(path.read_text().replace(old, sha))
+    git(repo, "commit", "-qam", "金額の無い本文")
+    monkeypatch.setattr(backlog, "page_text", lambda url, fmt: text)
+    fake = use_llm(monkeypatch)
+    assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
+    assert fake.calls == []
+    assert json.loads((repo / f"raw/{SID}/{backlog.ASKED}").read_text()) == {"131016/a": sha}
+
+
+def test_does_not_ask_when_text_changed_since_crawl(filled_vague, monkeypatch):
+    repo = filled_vague
+    fetched = []
+    monkeypatch.setattr(
+        backlog, "page_text", lambda url, fmt: fetched.append(url) or PAGE + "（改定）"
+    )
+    fake = use_llm(monkeypatch)
+    assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
+    assert fake.calls == []
+    assert (repo / f"raw/{SID}/{backlog.ASKED}").exists()  # 取るたびに変わるページを毎回取らない
+    assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
+    assert len(fetched) == 1
+
+
+def test_asks_again_when_crawl_dropped_the_numbers(filled_vague, monkeypatch):
+    """書き足した金額が巡回の書き換えとの衝突で消えたら、また聞き直す。"""
+    repo = filled_vague
+    vague = (repo / MD).read_text()
+    use_llm(monkeypatch, NUMBERS)
+    assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
+    (repo / MD).write_text(vague)
+    git(repo, "commit", "-qam", "巡回の版が残った")
+    fake = use_llm(monkeypatch, NUMBERS)
+    assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
+    assert fake.calls == [extract.ASK_NUMBERS]
+
+
+def test_unpublishable_answer_is_not_asked_again(filled_vague, monkeypatch):
+    repo = filled_vague
+    before = (repo / MD).read_text()
+
+    def refuse(record, info):
+        raise ValueError("書き写し")
+
+    monkeypatch.setattr(backlog, "check_publishable", refuse)
+    fake = use_llm(monkeypatch, NUMBERS)
+    assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
+    assert fake.calls == [extract.ASK_NUMBERS]
+    assert (repo / MD).read_text() == before
+    fake = use_llm(monkeypatch)
+    assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
+    assert fake.calls == []
+
+
+def test_page_whose_numbers_failed_the_check_is_asked_later(repo, monkeypatch):
+    """最初の答えの金額が検査で落ちたページは、取り出しの中で聞き直していない。"""
+    monkeypatch.setattr(backlog, "page_text", lambda url, fmt: PAGE)
+    ungrounded = {**GOOD, "支援内容": "年額99,999円の商品券を郵送で配布"}
+    fake = use_llm(monkeypatch, ungrounded, NUMBERS)
+    assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
+    assert fake.calls == ["", extract.ASK_NUMBERS]
+    assert "月額10,000円から15,000円" in (repo / MD).read_text()
+
+
+def test_filled_page_is_not_asked_again_in_the_same_run(repo, monkeypatch):
+    monkeypatch.setattr(backlog, "page_text", lambda url, fmt: PAGE)
+    fake = use_llm(monkeypatch, VAGUE, VAGUE)
+    assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
+    assert fake.calls == ["", extract.ASK_NUMBERS]  # 取り出しの中の聞き直しだけ
+    assert (repo / f"raw/{SID}/{backlog.ASKED}").exists()
+    assert git(repo, "status", "--porcelain") == ""
+
+
+def test_pending_pages_come_before_asking_numbers(filled_vague, monkeypatch):
+    repo = filled_vague
+    add_pending(repo, "chuo-kosodate-teate", "131024", "中央区")
+    git(repo, "add", "--all")
+    git(repo, "commit", "-qm", "待ち")
+    fake = use_llm(monkeypatch, GOOD, NUMBERS)
+    assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
+    assert fake.calls == ["", extract.ASK_NUMBERS]
+    subjects = git(repo, "log", "-2", "--format=%s").splitlines()
+    assert "制度の情報を取り出す" in subjects[1]
+    assert "金額が抜けていた項目を聞き直す" in subjects[0]
+
+
+def test_does_not_ask_numbers_when_gpu_was_given_back(filled_vague, monkeypatch):
+    repo = filled_vague
+    add_pending(repo, "chuo-kosodate-teate", "131024", "中央区")
+    git(repo, "add", "--all")
+    git(repo, "commit", "-qm", "待ち")
+    starts = []
+
+    @contextlib.contextmanager
+    def session():
+        starts.append(1)
+        if len(starts) == 2:  # Kaggle のジョブが取った。そのあと空いても戻らない
+            raise extract.GPUBusy()
+        yield FakeLLM(GOOD)
+
+    monkeypatch.setattr(extract, "session", session)
+    monkeypatch.setattr(backlog, "CHUNK", 0)
+    monkeypatch.setattr(backlog, "YIELD_SECONDS", 0)
+    assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
+    assert "児童手当を支給" in (repo / MD).read_text()  # 聞き直していない
+    assert len(starts) == 2

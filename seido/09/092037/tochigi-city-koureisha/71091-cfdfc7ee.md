@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tochigi.lg.jp/soshiki/103/71091.html
 source: tochigi-city-koureisha
 source_id: 71091-cfdfc7ee
-source_updated: null
+source_updated: '2026-04-30'
 license: 無断使用・転載・引用を禁止
 attribution: 栃木市「栃木市 高齢者の方へ」を加工して作成
 content_sha256: e1be6d5f8fdcfb56863c1d5c296b0526f2f6a0feeeb27a880cd229f3757ad60f

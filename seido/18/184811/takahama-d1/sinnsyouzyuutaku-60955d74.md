@@ -6,7 +6,7 @@ support: null
 url: https://www.town.takahama.fukui.jp/page/hokennfukushi/sinnsyouzyuutaku.html
 source: takahama-d1
 source_id: sinnsyouzyuutaku-60955d74
-source_updated: null
+source_updated: '2026-09-30'
 license: 不明
 attribution: 高浜町「高浜町 助成・手当」を加工して作成
 content_sha256: d7d2278118abfce4e1db1f93febcbfb0a44914ab646c55e739d817dc3ccf2e1e

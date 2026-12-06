@@ -6,7 +6,7 @@ support: null
 url: https://www.town.takahama.fukui.jp/page/hokennfukushi/sinkyousai.html
 source: takahama-d1
 source_id: sinkyousai-c5dba5cf
-source_updated: null
+source_updated: '2026-09-30'
 license: 不明
 attribution: 高浜町「高浜町 助成・手当」を加工して作成
 content_sha256: 047daf7ace660b9cc576aebdb3d7bbc22081e152a2ebc1e48d9328bc3e92da8c

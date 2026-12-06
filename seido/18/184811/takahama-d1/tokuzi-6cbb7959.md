@@ -6,7 +6,7 @@ support: null
 url: https://www.town.takahama.fukui.jp/page/kodomomirai/tokuzi.html
 source: takahama-d1
 source_id: tokuzi-6cbb7959
-source_updated: null
+source_updated: '2026-09-17'
 license: 不明
 attribution: 高浜町「高浜町 助成・手当」を加工して作成
 content_sha256: f38b6c9f1d3d2e621ba70145e9b7b2c576307a33f90a3314b4ae1c2cd2121030

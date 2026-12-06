@@ -6,7 +6,7 @@ support: null
 url: https://www.town.takahama.fukui.jp/page/hokennfukushi/tokusyouteate.html
 source: takahama-d1
 source_id: tokusyouteate-10cf3809
-source_updated: null
+source_updated: '2026-09-30'
 license: 不明
 attribution: 高浜町「高浜町 助成・手当」を加工して作成
 content_sha256: cccbe93e3c4bbc17450bb0c44024c39fa78b553e96cdf8d75073276b7424b279

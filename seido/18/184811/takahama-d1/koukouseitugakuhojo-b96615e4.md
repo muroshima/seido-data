@@ -6,7 +6,7 @@ support: null
 url: https://www.town.takahama.fukui.jp/page/kyouiku/iinkai/koukouseitugakuhojo.html
 source: takahama-d1
 source_id: koukouseitugakuhojo-b96615e4
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 高浜町「高浜町 助成・手当」を加工して作成
 content_sha256: fb161bc13a13d4ccd6e4e943f50dbcacc638c329e5a2a84720e635ec6257c325

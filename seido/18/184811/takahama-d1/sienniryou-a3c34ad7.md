@@ -6,7 +6,7 @@ support: null
 url: https://www.town.takahama.fukui.jp/page/hokennfukushi/sienniryou.html
 source: takahama-d1
 source_id: sienniryou-a3c34ad7
-source_updated: null
+source_updated: '2026-09-30'
 license: 不明
 attribution: 高浜町「高浜町 助成・手当」を加工して作成
 content_sha256: 8b54912f23b8eee69d3adfac1af80bcab666d990fb784a39469f4817ef728343

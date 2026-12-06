@@ -6,7 +6,7 @@ support: null
 url: https://www.town.takahama.fukui.jp/page/tiikifukusisuishinnshitsu/seikatsuhogo.html
 source: takahama-d1
 source_id: seikatsuhogo-ee0245dd
-source_updated: null
+source_updated: '2026-04-20'
 license: 不明
 attribution: 高浜町「高浜町 助成・手当」を加工して作成
 content_sha256: 41e77d9124b46f89c3fb82e3d9da8fd7bd7171bd22effa2b4effd7effabc1c7f

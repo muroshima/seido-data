@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/58/seikatusienin.html
 source: asaka-korei
 source_id: seikatusienin-c41fc4d3
-source_updated: null
+source_updated: '2026-09-09'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: 3c49e35c2bc659607b36d5b13973e74ac808d06e3169971d67a48fe529a563c5

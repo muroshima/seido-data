@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/24/kenkousaron.html
 source: asaka-korei
 source_id: kenkousaron-b5776c6c
-source_updated: null
+source_updated: '2026-09-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: 991aeb0fac4df3eb0d6f9059bc1e8686df3c41720f20eeab1b397b3bfea32908

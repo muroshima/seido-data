@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/24/kokorosoudan.html
 source: asaka-korei
 source_id: kokorosoudan-ca74df82
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: bde3f69cd896409f5a55c7e6ee4e4ad28a570ba9f0edda34e66522070f385ab1

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/24/kourei-haien-teiki.html
 source: asaka-korei
 source_id: kourei-haien-teiki-3e0fb3f2
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: 88735b7dbfa127b8e85cc8f973222d27fde0645d622041888eb9cf46ca005513

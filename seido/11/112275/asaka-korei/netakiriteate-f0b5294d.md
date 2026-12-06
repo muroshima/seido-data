@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/58/netakiriteate.html
 source: asaka-korei
 source_id: netakiriteate-f0b5294d
-source_updated: null
+source_updated: '2026-09-09'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: 45072cf248c00890676707b205156f77800d3cd7513e544b2b76fd0d1528f163

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/59/kokuho-koreijukyu.html
 source: asaka-korei
 source_id: kokuho-koreijukyu-5a05c797
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: 1dbd43a2a39fafbb83bb0ed1b281a8f0bfa04783de672122dfe266810bd2ace5

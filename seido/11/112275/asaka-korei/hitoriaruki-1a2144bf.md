@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/58/hitoriaruki.html
 source: asaka-korei
 source_id: hitoriaruki-1a2144bf
-source_updated: null
+source_updated: '2026-09-09'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: ffaa7667a00ebde817c5daaf8a42a15648870fc06781db478f52bce9544424a5

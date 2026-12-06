@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/58/kamiomutu.html
 source: asaka-korei
 source_id: kamiomutu-8f81c8ee
-source_updated: null
+source_updated: '2026-09-09'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: 38dd2debdb5c7af558b9ff4a78f020445e05d760f4672b40a3a0f780492e7466

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/60/kaigosabisuh3008.html
 source: asaka-korei
 source_id: kaigosabisuh3008-3a0c5c21
-source_updated: null
+source_updated: '2026-07-10'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: 8df366bf7924b711f984ce40c1cd30aa2cd3933bfe90897c6e8f2def22534c3c

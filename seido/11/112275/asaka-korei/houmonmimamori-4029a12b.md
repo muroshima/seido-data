@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/58/houmonmimamori.html
 source: asaka-korei
 source_id: houmonmimamori-4029a12b
-source_updated: null
+source_updated: '2026-11-13'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: bcebb9f274b55ae7c4c2495184bf4322e12f3b86f1dadea92a7aaa15c873bd2b

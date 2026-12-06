@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/60/kourei-kaigo-pla8-gosyoku.html
 source: asaka-korei
 source_id: kourei-kaigo-pla8-gosyoku-94f192a0
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: a42f3ed9a7a3329b12f91bd4c3c4cf3b2806c9abb66df10646bd8221ea795abd

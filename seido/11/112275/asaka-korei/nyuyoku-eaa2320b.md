@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/58/nyuyoku.html
 source: asaka-korei
 source_id: nyuyoku-eaa2320b
-source_updated: null
+source_updated: '2026-10-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: 55a6ee2bdb7ff7d8ab34d44cdbb3b2d94f5a69fb0ee3839f6bc635c450724dc6

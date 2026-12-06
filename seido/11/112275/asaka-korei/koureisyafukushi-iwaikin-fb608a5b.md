@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/58/koureisyafukushi-iwaikin.html
 source: asaka-korei
 source_id: koureisyafukushi-iwaikin-fb608a5b
-source_updated: null
+source_updated: '2026-11-13'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: 4e0010bb55b8d52d283d5ea05ddc76e1e75f1bbb7d3e2733c10054025471a942

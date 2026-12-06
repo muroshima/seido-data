@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/57/seinen-kouken-dvd.html
 source: asaka-korei
 source_id: seinen-kouken-dvd-2635a904
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: a2131f49f76ad0a733923be04d1269c0048969f9d23e5c932c62a42afe16d97a

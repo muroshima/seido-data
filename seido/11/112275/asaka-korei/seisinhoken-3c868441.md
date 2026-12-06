@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/24/seisinhoken.html
 source: asaka-korei
 source_id: seisinhoken-3c868441
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: 0007f15816ed33b9c28b9713fbed038efafe8a41d752e097e9b2bb2790189b3d

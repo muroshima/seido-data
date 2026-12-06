@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/60/dai9ki-koureisyakeikaku.html
 source: asaka-korei
 source_id: dai9ki-koureisyakeikaku-e6341f0d
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: fbc258fb8945ba3478fde24a8eb7d36e4a508183a8c9af9dd48f9600c691ad24

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/60/kaigokanyu.html
 source: asaka-korei
 source_id: kaigokanyu-588e49e6
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: 9e56411ed4d6de89f1f940a710e6380a19bcb0de1ddc4ca8c787dcf514917310

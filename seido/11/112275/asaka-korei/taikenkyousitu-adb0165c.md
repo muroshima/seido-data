@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kyoiku/taikenkyousitu.html
 source: asaka-korei
 source_id: taikenkyousitu-adb0165c
-source_updated: null
+source_updated: '2026-11-26'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: 370b23292a1be860d9f5c399c7df4b8f20a908be19b3f61103ec259e1511f1ff

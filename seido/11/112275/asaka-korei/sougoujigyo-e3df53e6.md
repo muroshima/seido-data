@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/60/sougoujigyo.html
 source: asaka-korei
 source_id: sougoujigyo-e3df53e6
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: 6a19768de1c419830675f1acf8e75d2cb475669f0e380e51987a3fd1c888d2cc

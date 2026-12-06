@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/24/gannsapo-tohanndobukku.html
 source: asaka-korei
 source_id: gannsapo-tohanndobukku-14effe74
-source_updated: null
+source_updated: '2017-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: b4190134ef5c2a7dded0a00e5779ab375c07789059af33d5c3e621eb584fb033

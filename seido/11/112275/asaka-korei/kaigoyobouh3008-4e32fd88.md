@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/60/kaigoyobouh3008.html
 source: asaka-korei
 source_id: kaigoyobouh3008-4e32fd88
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: ef6a67d3e841f37ea54506d37bbb954735386b29885c74824b4172e2059af83c

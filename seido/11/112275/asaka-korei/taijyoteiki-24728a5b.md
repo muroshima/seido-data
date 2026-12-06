@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/24/taijyoteiki.html
 source: asaka-korei
 source_id: taijyoteiki-24728a5b
-source_updated: null
+source_updated: '2026-03-27'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: afd29598ab7da4f4e7c188e71dd7663dcd70ff4583855d6a68488f963ae0b734

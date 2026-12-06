@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/60/kaigo-zyuusyohennkou.html
 source: asaka-korei
 source_id: kaigo-zyuusyohennkou-317db7fb
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: f5ecd81e9227af615ff79c1da3449b89bbc18b090043bc40b8f3de9be3c48498

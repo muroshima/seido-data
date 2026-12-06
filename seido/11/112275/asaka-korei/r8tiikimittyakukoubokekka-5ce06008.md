@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/60/r8tiikimittyakukoubokekka.html
 source: asaka-korei
 source_id: r8tiikimittyakukoubokekka-5ce06008
-source_updated: null
+source_updated: '2026-09-04'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: 8a2e7d535df2f88702e585041b48b3575b8402bcacc1613d132486c2cf94884c

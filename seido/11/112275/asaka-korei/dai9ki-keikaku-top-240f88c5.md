@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/60/dai9ki-keikaku-top.html
 source: asaka-korei
 source_id: dai9ki-keikaku-top-240f88c5
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: 5a8d05215b79d084357266841591b24066af245a19e1157b8a397870ce53541b

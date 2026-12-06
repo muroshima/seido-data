@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/58/haisyoku.html
 source: asaka-korei
 source_id: haisyoku-a2bc73d4
-source_updated: null
+source_updated: '2026-10-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: a59c19d4412a9306eab75b3e1b895f0f29325f41accda4e6eeb080712be6334c

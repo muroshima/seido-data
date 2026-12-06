@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/24/sijinnsika.html
 source: asaka-korei
 source_id: sijinnsika-f13f9e15
-source_updated: null
+source_updated: '2026-11-25'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: 9a48cda7886058ae06f39b6e76d07e7a9aa43bb4732a75ba9d1dd6cd36b22fba

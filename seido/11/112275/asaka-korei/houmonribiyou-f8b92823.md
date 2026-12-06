@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/58/houmonribiyou.html
 source: asaka-korei
 source_id: houmonribiyou-f8b92823
-source_updated: null
+source_updated: '2026-09-09'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: 54c58d192487c6fe39daab6b2f22ca4f8934c52080052c9e720e04e5bec61f14

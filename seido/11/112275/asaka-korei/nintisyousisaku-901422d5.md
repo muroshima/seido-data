@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/57/nintisyousisaku.html
 source: asaka-korei
 source_id: nintisyousisaku-901422d5
-source_updated: null
+source_updated: '2026-10-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: 5fdddb8a0b38704674f25d8c203c97090865a446e646647bcbe958bcccb05da7

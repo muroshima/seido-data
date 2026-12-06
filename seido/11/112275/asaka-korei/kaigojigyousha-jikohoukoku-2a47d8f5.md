@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/60/kaigojigyousha-jikohoukoku.html
 source: asaka-korei
 source_id: kaigojigyousha-jikohoukoku-2a47d8f5
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: 59b667cc45036985556eee780fd115c11f2862d03166157ab9f35c0ccf68df80

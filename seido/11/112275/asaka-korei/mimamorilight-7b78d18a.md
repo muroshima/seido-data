@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/58/mimamorilight.html
 source: asaka-korei
 source_id: mimamorilight-7b78d18a
-source_updated: null
+source_updated: '2026-11-13'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: c97385d2646d2841d32ba58062520ce7a69866881debb6f203b7ef195c27dcae

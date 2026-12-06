@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/59/koukikourei.html
 source: asaka-korei
 source_id: koukikourei-c45912ba
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: 0a9759592923b953ee0073b9af20a32376ca60c0949c6a982e26009a3f82d35d

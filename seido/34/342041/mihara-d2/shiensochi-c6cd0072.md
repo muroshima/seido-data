@@ -6,7 +6,7 @@ support: null
 url: https://www.city.mihara.hiroshima.jp/soshiki/18/shiensochi.html
 source: mihara-d2
 source_id: shiensochi-c6cd0072
-source_updated: null
+source_updated: '2021-02-17'
 license: 不明
 attribution: 三原市「三原市 手当・助成」を加工して作成
 content_sha256: 5329725c7e86ed52deba8a008a2ba3fb9b2b581620020e3c6e0de48fce0825f8

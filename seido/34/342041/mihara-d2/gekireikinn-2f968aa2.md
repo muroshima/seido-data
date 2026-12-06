@@ -6,7 +6,7 @@ support: null
 url: https://www.city.mihara.hiroshima.jp/site/kyouiku/gekireikinn.html
 source: mihara-d2
 source_id: gekireikinn-2f968aa2
-source_updated: null
+source_updated: '2024-12-23'
 license: 不明
 attribution: 三原市「三原市 手当・助成」を加工して作成
 content_sha256: a0491b33248f4c13e37f8c85ea47fba363bbc8c9a9dd7fb62982eaedda2b5638

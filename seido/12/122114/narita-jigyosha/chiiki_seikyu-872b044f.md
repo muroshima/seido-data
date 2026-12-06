@@ -6,7 +6,7 @@ support: null
 url: https://www.city.narita.chiba.jp/kenko_fukushi/chiiki_seikyu.html
 source: narita-jigyosha
 source_id: chiiki_seikyu-872b044f
-source_updated: null
+source_updated: '2021-10-08'
 license: 無断での転用・転載はご遠慮ください（サイトのフッター表記）
 attribution: 成田市「成田市 事業者の方へ」を加工して作成
 content_sha256: ee1757d56007c6327bd13c51f9f18d92cff7052c58adacb5e6eb5109439cbbfe

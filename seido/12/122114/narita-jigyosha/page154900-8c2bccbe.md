@@ -6,7 +6,7 @@ support: null
 url: https://www.city.narita.chiba.jp/business/page154900.html
 source: narita-jigyosha
 source_id: page154900-8c2bccbe
-source_updated: null
+source_updated: '2024-04-01'
 license: 無断での転用・転載はご遠慮ください（サイトのフッター表記）
 attribution: 成田市「成田市 事業者の方へ」を加工して作成
 content_sha256: b4e1c737b3f2af19ff2913f0c37a307f322c319542871506c6ddfc335890be69

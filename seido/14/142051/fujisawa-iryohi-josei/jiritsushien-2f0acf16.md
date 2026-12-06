@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/shogaifu/kenko/kenko/iryohi/jiritsushien.html
 source: fujisawa-iryohi-josei
 source_id: jiritsushien-2f0acf16
-source_updated: null
+source_updated: '2025-12-02'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 医療費助成」を加工して作成
 content_sha256: d3fef9d3bc7f83cf0a23acbb49a72e765ae9160fc261a146c24f68c14cbe002e

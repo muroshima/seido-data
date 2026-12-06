@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/shogaifu/seisin/keikatokurei2024.html
 source: fujisawa-iryohi-josei
 source_id: keikatokurei2024-edae849c
-source_updated: null
+source_updated: '2025-08-21'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 医療費助成」を加工して作成
 content_sha256: 16a70de0d191c73b034a5c3dda7a1cc864d7fab2d2af43bdce1a41c20b0154db

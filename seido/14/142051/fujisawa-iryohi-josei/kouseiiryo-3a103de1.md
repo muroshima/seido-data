@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/shogaifu/kenko/fukushi/shogai/documents/kouseiiryo.html
 source: fujisawa-iryohi-josei
 source_id: kouseiiryo-3a103de1
-source_updated: null
+source_updated: '2025-12-02'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 医療費助成」を加工して作成
 content_sha256: 047f54b366507b673843fa13a5df549fe9c24b4c211a5d1e9f2a1192594e1d04

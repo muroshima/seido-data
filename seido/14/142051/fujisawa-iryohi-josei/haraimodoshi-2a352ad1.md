@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/shogaifu/kenko/kenko/iryohi/haraimodoshi.html
 source: fujisawa-iryohi-josei
 source_id: haraimodoshi-2a352ad1
-source_updated: null
+source_updated: '2025-12-02'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 医療費助成」を加工して作成
 content_sha256: 4be606f81aa01d9b17d4b9abeda9a85e0cdd61c8bb08f21587be0e6a16bc354e

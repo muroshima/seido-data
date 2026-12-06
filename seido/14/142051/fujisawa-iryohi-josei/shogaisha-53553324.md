@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/shogaifu/kenko/kenko/iryohi/fukuju/shogaisha.html
 source: fujisawa-iryohi-josei
 source_id: shogaisha-53553324
-source_updated: null
+source_updated: '2026-05-01'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 医療費助成」を加工して作成
 content_sha256: 9ce635df141aa0293c06d8bebe3c605f5cd24458e2dd7dbe4749cf1f854a8e75

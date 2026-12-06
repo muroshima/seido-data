@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/shogaifu/kenko/kenko/iryohi/kouhifutan.html
 source: fujisawa-iryohi-josei
 source_id: kouhifutan-328d4f7a
-source_updated: null
+source_updated: '2025-08-21'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 医療費助成」を加工して作成
 content_sha256: 93a49a69dd6da989842aa23112c8cc5d4814172465724ef4e7394bd2c333dcfe

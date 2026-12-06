@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/hoken-j/kotsuzuidonor.html
 source: fujisawa-iryohi-josei
 source_id: kotsuzuidonor-f76c95e5
-source_updated: null
+source_updated: '2026-05-19'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 医療費助成」を加工して作成
 content_sha256: c724ec2c35099e2663ca691bf776b3a380090467a419dc07e84e61f7ae918f99

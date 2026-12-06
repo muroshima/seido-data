@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kagoshima.jp/ae10/kenko-fukushi/yakuji-eisei/mayaku/mayakutoriatukai/mayakutyuudokukouhihutan.html
 source: kagoshima-pref-d4
 source_id: mayakutyuudokukouhihutan-b2ada9a5
-source_updated: null
+source_updated: '2022-03-11'
 license: 不明
 attribution: 鹿児島県「鹿児島県 医療費公費負担制度」を加工して作成
 content_sha256: 1f4eb1112a1360c97cc357fa56c8671d39556b33339270827fca8c4e717d1458

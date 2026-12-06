@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kagoshima.jp/ae06/kenko-fukushi/kenko-iryo/nanbyo/ketuyuubyou.html
 source: kagoshima-pref-d4
 source_id: ketuyuubyou-a721bc97
-source_updated: null
+source_updated: '2025-03-25'
 license: 不明
 attribution: 鹿児島県「鹿児島県 医療費公費負担制度」を加工して作成
 content_sha256: 04422d040c3143b2d7ea19a27b3a1c7e4db34de53ddd7f82730338dec2eb638c

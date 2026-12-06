@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kagoshima.jp/ae08/kenko-fukushi/kodomo/shisetu/sotiiryou.html
 source: kagoshima-pref-d4
 source_id: sotiiryou-a242c983
-source_updated: null
+source_updated: '2025-10-22'
 license: 不明
 attribution: 鹿児島県「鹿児島県 医療費公費負担制度」を加工して作成
 content_sha256: 08669acc11b34b057acf1fda0ca48c81a9f81dcbbcb655d83828e623e03b468d

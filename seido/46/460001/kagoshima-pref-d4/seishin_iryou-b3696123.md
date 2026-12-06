@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kagoshima.jp/ae07/kenko-fukushi/syogai-syakai/ziritushien/riyousya/seishin_iryou.html
 source: kagoshima-pref-d4
 source_id: seishin_iryou-b3696123
-source_updated: null
+source_updated: '2022-03-14'
 license: 不明
 attribution: 鹿児島県「鹿児島県 医療費公費負担制度」を加工して作成
 content_sha256: 7858d8f33dbd8baf6fc8ba3e157164c8f281c273c4f85536d641991ce731c3ec

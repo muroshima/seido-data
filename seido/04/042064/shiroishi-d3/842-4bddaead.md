@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shiroishi.miyagi.jp/soshiki/11/842.html
 source: shiroishi-d3
 source_id: 842-4bddaead
-source_updated: null
+source_updated: '2026-10-27'
 license: 不明
 attribution: 白石市「白石市 保険・年金・給付金」を加工して作成
 content_sha256: e0a7a4b6e264db7152f058dbb38797bcd2c33fb18245fdf822c87325f482f3b8

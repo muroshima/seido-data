@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shiroishi.miyagi.jp/life/1/4/index-2.html
 source: shiroishi-d3
 source_id: index-2-3f1f8cb9
-source_updated: null
+source_updated: '2026-11-05'
 license: 不明
 attribution: 白石市「白石市 保険・年金・給付金」を加工して作成
 content_sha256: 88fc2788619fd195e5cd095d414d715a105f7a5c72053e953d5935e0cebcb989

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/h11/town/jyuutaku/jyuutaku/05_sien12sakura.html
 source: tochigi-pref-jutaku-shien
 source_id: 05_sien12sakura-85dfa544
-source_updated: null
+source_updated: '2026-05-19'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 個人住宅向け支援制度（補助金等）について」を加工して作成
 content_sha256: 32e73355b30f7e1b4dffc300dd736d55f1a2b5e99e96a4a6c825af7bc43996d7

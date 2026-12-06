@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/h11/town/jyuutaku/jyuutaku/05_sien05kanuma.html
 source: tochigi-pref-jutaku-shien
 source_id: 05_sien05kanuma-4efbe914
-source_updated: null
+source_updated: '2026-05-27'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 個人住宅向け支援制度（補助金等）について」を加工して作成
 content_sha256: 340189faa11bbd603dc5067be50b74e20f535d2fce21a731a93816b11b41b85d

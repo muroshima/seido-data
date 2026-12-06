@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/saijo-bunkazaitiikibunkazai2jibosyu.html
 source: saijo-d3
 source_id: saijo-bunkazaitiikibunkazai2jibosyu-7ee427a1
-source_updated: null
+source_updated: '2023-04-25'
 license: 不明
 attribution: 西条市「西条市 手当・助成」を加工して作成
 content_sha256: d0f7170b2e4e6950bb4892052c029f342bf8ee68004c5ea9e501fcea1127f3f9

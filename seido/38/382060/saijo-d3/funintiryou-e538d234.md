@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kodomomirai/funintiryou.html
 source: saijo-d3
 source_id: funintiryou-e538d234
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 西条市「西条市 手当・助成」を加工して作成
 content_sha256: a1d5bd91d2c4cb982b57d4aae30e4897c48af3be4bc1f1a8b5b728dcbcb3d0df

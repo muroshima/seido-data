@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kodomomirai/tokuteihunintiryousensiniryo.html
 source: saijo-d3
 source_id: tokuteihunintiryousensiniryo-121b22ff
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 西条市「西条市 手当・助成」を加工して作成
 content_sha256: 953ced78f1f56fa2deb6491c18afa7a9d6762f598babdd6faec2e334d5509186

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kenkoiryo/gantaisaku.html
 source: saijo-d3
 source_id: gantaisaku-75d992bb
-source_updated: null
+source_updated: '2026-04-07'
 license: 不明
 attribution: 西条市「西条市 手当・助成」を加工して作成
 content_sha256: f6d1b0710c8d85da2ef69d2167ba7e9135112a866d8d7a51be294e8910cb586e

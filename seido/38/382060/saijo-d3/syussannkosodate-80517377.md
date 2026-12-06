@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kodomomirai/syussannkosodate.html
 source: saijo-d3
 source_id: syussannkosodate-80517377
-source_updated: null
+source_updated: '2026-10-13'
 license: 不明
 attribution: 西条市「西条市 手当・助成」を加工して作成
 content_sha256: 9094be431bb28296ee915571ea9f09a8ec119086bc09b2edbab3b46967c3c4e6

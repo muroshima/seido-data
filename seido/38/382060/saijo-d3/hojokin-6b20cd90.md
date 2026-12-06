@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/jinkenyogo/hojokin.html
 source: saijo-d3
 source_id: hojokin-6b20cd90
-source_updated: null
+source_updated: '2015-01-15'
 license: 不明
 attribution: 西条市「西条市 手当・助成」を加工して作成
 content_sha256: ca12c07e9a69e12aebee5ba0263220b3c67a519a697d4086a787b25b633055c6

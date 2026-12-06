@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/ijyusuishin/iju-support-recruitment.html
 source: saijo-d3
 source_id: iju-support-recruitment-4c61403b
-source_updated: null
+source_updated: '2020-10-01'
 license: 不明
 attribution: 西条市「西条市 手当・助成」を加工して作成
 content_sha256: 35ba23eb0349a87439d07f5c16fafb49a8a26a356559428581a5d89ed686f725

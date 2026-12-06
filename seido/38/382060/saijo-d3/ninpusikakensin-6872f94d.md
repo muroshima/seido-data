@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kodomomirai/ninpusikakensin.html
 source: saijo-d3
 source_id: ninpusikakensin-6872f94d
-source_updated: null
+source_updated: '2026-06-01'
 license: 不明
 attribution: 西条市「西条市 手当・助成」を加工して作成
 content_sha256: 857371e5fcad359aea80a313bc68a35ed42a49fa3d209e0a7f11c5c7ec47c04c

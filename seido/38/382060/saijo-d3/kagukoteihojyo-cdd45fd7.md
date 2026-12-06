@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kikikanri/kagukoteihojyo.html
 source: saijo-d3
 source_id: kagukoteihojyo-cdd45fd7
-source_updated: null
+source_updated: '2026-07-30'
 license: 不明
 attribution: 西条市「西条市 手当・助成」を加工して作成
 content_sha256: 9cecd818238ad97319200ccb069b4cf6e7d0de04df687357be609e4163a8ddc6

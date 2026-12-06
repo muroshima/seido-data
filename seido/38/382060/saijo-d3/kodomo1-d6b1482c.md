@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kosodateshien/kodomo1.html
 source: saijo-d3
 source_id: kodomo1-d6b1482c
-source_updated: null
+source_updated: '2026-04-03'
 license: 不明
 attribution: 西条市「西条市 手当・助成」を加工して作成
 content_sha256: b1dd2cb2a4a1491c40542609c18d37e9ff36c8ec554013991435df921cfa8087

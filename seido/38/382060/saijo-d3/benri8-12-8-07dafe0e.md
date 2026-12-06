@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/chiikifukushi/benri8-12-8.html
 source: saijo-d3
 source_id: benri8-12-8-07dafe0e
-source_updated: null
+source_updated: '2026-05-20'
 license: 不明
 attribution: 西条市「西条市 手当・助成」を加工して作成
 content_sha256: b43a44be040fa506284a57fee2724d2c049a0bca6a0f77aec0c2af8d0b2d3052

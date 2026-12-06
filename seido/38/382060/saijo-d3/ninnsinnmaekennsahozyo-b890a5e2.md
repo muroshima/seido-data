@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kodomomirai/ninnsinnmaekennsahozyo.html
 source: saijo-d3
 source_id: ninnsinnmaekennsahozyo-b890a5e2
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 西条市「西条市 手当・助成」を加工して作成
 content_sha256: 4813acf9a79edaa65c77b653dc7a65017f1aa4488f0f13bec98d470767283ac8

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/syakaikyoiku/dentou8.html
 source: saijo-d3
 source_id: dentou8-c84c4c0c
-source_updated: null
+source_updated: '2025-12-02'
 license: 不明
 attribution: 西条市「西条市 手当・助成」を加工して作成
 content_sha256: 35445fe03cd5454686697f3b897d85b5fe0fbdd7d29dc350564de7b6eab1f845

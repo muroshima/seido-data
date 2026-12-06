@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kosodateshien/benri-kodomo2-7.html
 source: saijo-d3
 source_id: benri-kodomo2-7-77f856db
-source_updated: null
+source_updated: '2021-03-31'
 license: 不明
 attribution: 西条市「西条市 手当・助成」を加工して作成
 content_sha256: 655682f80cf27560725343b3372f48e20a85f98656c15b700e4e97a17aaa56c7

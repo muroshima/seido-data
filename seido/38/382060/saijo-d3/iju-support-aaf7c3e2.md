@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/ijyusuishin/iju-support.html
 source: saijo-d3
 source_id: iju-support-aaf7c3e2
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 西条市「西条市 手当・助成」を加工して作成
 content_sha256: 2ac18cc05515a247759ae2436df3f9b94f0865ccf183ab6b037b1fe248abb3e2

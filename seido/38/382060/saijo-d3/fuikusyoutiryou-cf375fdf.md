@@ -6,7 +6,7 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kodomomirai/fuikusyoutiryou.html
 source: saijo-d3
 source_id: fuikusyoutiryou-cf375fdf
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 西条市「西条市 手当・助成」を加工して作成
 content_sha256: 2a6c634a9a19b28fea9ca324d84d35eaad079952bfe43d50c15c7819be7a7e1c

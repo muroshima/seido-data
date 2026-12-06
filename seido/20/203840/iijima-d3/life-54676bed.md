@@ -6,7 +6,7 @@ support: null
 url: https://www.town.iijima.lg.jp/life/?content=186
 source: iijima-d3
 source_id: life-54676bed
-source_updated: null
+source_updated: '2022-04-08'
 license: 不明
 attribution: 飯島町「飯島町 民間宅地開発に関する補助」を加工して作成
 content_sha256: 5d6ea8a6ceb28d0739018559e90faa11ca1280c31305396f5228a28cc833ed43

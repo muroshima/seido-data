@@ -6,7 +6,7 @@ support: null
 url: https://www.city.hioki.kagoshima.jp/kenkou/apiarannsu.html
 source: hioki-d6
 source_id: apiarannsu-2a6f5e9f
-source_updated: null
+source_updated: '2026-04-10'
 license: 不明
 attribution: 日置市「日置市 日置市アピアランスケア用品購入費助成事業」を加工して作成
 content_sha256: b0bc0785cb7aeda926f39233f403bbb983320d6268a5dac72df948f846b75c96

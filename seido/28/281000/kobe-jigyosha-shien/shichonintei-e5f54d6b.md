@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kobe.lg.jp/a31812/business/sangyoshinko/shokogyo/financing/shichonintei.html
 source: kobe-jigyosha-shien
 source_id: shichonintei-e5f54d6b
-source_updated: null
+source_updated: '2026-12-01'
 license: 政府標準利用規約（第2.0版）準拠（CC BY 4.0互換）
 attribution: 神戸市「神戸市 事業者向け支援」を加工して作成
 content_sha256: f7e39b56fb34d7f3703f776ff6353ae4d4b2915bbc103b77f1b39fd52e8e6683

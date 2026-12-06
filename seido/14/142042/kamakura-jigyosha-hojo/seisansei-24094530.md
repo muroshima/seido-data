@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/shoukou/sien/seisansei.html
 source: kamakura-jigyosha-hojo
 source_id: seisansei-24094530
-source_updated: null
+source_updated: '2026-09-15'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 創業・企業支援」を加工して作成
 content_sha256: 9eed64ed58868c078abe3d557d715f258a613d191d98f501855740a29e53ba55

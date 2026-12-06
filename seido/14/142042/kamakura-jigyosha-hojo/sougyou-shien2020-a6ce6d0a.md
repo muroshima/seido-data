@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/shoukou/sien/sougyou-shien2020.html
 source: kamakura-jigyosha-hojo
 source_id: sougyou-shien2020-a6ce6d0a
-source_updated: null
+source_updated: '2026-09-15'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 創業・企業支援」を加工して作成
 content_sha256: c6a329f2882ab0c21ca734a5041b50b4a473f731cb12c97ddc914f25b098ba96

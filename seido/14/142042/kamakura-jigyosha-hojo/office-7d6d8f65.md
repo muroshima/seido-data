@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/shoukou/sien/office.html
 source: kamakura-jigyosha-hojo
 source_id: office-7d6d8f65
-source_updated: null
+source_updated: '2026-10-05'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 創業・企業支援」を加工して作成
 content_sha256: 3702fe517c3e0788e27d73c385244c3bc3beda73a0fbdde7645183a90e381867

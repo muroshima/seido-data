@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/shoukou/consultation.html
 source: kamakura-jigyosha-hojo
 source_id: consultation-7c035c59
-source_updated: null
+source_updated: '2026-09-15'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 創業・企業支援」を加工して作成
 content_sha256: 6453a479fe61fdc393ce42fe2794ff1251f9a67f7c01e7edcd6d023ad5f06a23

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/shoukou/keieikiban.html
 source: kamakura-jigyosha-hojo
 source_id: keieikiban-2c64f1f9
-source_updated: null
+source_updated: '2026-12-01'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 創業・企業支援」を加工して作成
 content_sha256: f4bd422a99f53087a005848aca3a199b8c1db249d301b13464b1647219923454

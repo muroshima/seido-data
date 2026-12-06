@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/shoukou/sien/keiei-soudan.html
 source: kamakura-jigyosha-hojo
 source_id: keiei-soudan-9b02a7b0
-source_updated: null
+source_updated: '2026-11-25'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 創業・企業支援」を加工して作成
 content_sha256: e953bb8cf533dabb4c452fad6ea156e9da72585cdd124e5c67a02fca5605ebe8

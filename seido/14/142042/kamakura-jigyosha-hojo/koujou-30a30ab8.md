@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/shoukou/link/koujou.html
 source: kamakura-jigyosha-hojo
 source_id: koujou-30a30ab8
-source_updated: null
+source_updated: '2026-09-15'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 創業・企業支援」を加工して作成
 content_sha256: a51967bb6f1741fa5b24f69e8aa28f069f9bb3f4ae756aa67d138e445adab747

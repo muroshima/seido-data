@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/shoukou/sien/shinyouhoshouryouhojo.html
 source: kamakura-jigyosha-hojo
 source_id: shinyouhoshouryouhojo-cd636692
-source_updated: null
+source_updated: '2026-10-05'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 創業・企業支援」を加工して作成
 content_sha256: 40b3fc0aa9d24afebbdae71fecfb3474dd86e3e77e8e6d306974824e1e90d793

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/shoukou/startup_p.html
 source: kamakura-jigyosha-hojo
 source_id: startup_p-0d660b92
-source_updated: null
+source_updated: '2026-10-05'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 創業・企業支援」を加工して作成
 content_sha256: d78e7f0456055990c1bebcf9b5d8176dfa746bc4d435f055e484cc85030a442a

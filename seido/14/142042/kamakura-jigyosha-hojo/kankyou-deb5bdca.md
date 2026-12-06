@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/shoukou/kankyou.html
 source: kamakura-jigyosha-hojo
 source_id: kankyou-deb5bdca
-source_updated: null
+source_updated: '2026-09-15'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 創業・企業支援」を加工して作成
 content_sha256: 40bdfe35a37cd3932b0ac89dd83726129202a6a95002b5a63b6fe86dd5be7df6

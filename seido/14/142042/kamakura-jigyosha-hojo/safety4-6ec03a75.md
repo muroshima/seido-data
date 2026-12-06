@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/shoukou/sien/safety4.html
 source: kamakura-jigyosha-hojo
 source_id: safety4-6ec03a75
-source_updated: null
+source_updated: '2026-09-15'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 創業・企業支援」を加工して作成
 content_sha256: f934fd2c615549f1c13b4a5a4544671a844c7b9edc6f81b51e2a96180a0e46f8

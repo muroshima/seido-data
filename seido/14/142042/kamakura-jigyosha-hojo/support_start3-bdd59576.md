@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/shoukou/sien/support_start3.html
 source: kamakura-jigyosha-hojo
 source_id: support_start3-bdd59576
-source_updated: null
+source_updated: '2026-09-15'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 創業・企業支援」を加工して作成
 content_sha256: 50a5c36c0acaa5adaac25712caf546b06b1a692f60a96265f5d3d9af14c9ac55

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/shoukou/keieianteikanrenhosyou.html
 source: kamakura-jigyosha-hojo
 source_id: keieianteikanrenhosyou-32d706d8
-source_updated: null
+source_updated: '2026-09-15'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 創業・企業支援」を加工して作成
 content_sha256: 93b3747eacbc7112836567c41eab849718ecf24d1f88af5aadbe1abeb91a50e6

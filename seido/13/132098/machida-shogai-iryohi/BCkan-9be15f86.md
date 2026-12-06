@@ -6,7 +6,7 @@ support: null
 url: https://www.city.machida.tokyo.jp/iryo/syougai_hukushi/iryohijosei/BCkan.html
 source: machida-shogai-iryohi
 source_id: BCkan-9be15f86
-source_updated: null
+source_updated: '2026-08-03'
 license: 無断転載を禁止
 attribution: 町田市「障がい者の医療費助成」を加工して作成
 content_sha256: 9084e42c027eb2845caad8c8002a40a0e988df11415b465517659a93e2b93786

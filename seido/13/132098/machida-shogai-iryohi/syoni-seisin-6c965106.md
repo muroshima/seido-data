@@ -6,7 +6,7 @@ support: null
 url: https://www.city.machida.tokyo.jp/iryo/syougai_hukushi/iryohijosei/syoni-seisin.html
 source: machida-shogai-iryohi
 source_id: syoni-seisin-6c965106
-source_updated: null
+source_updated: '2022-02-08'
 license: 無断転載を禁止
 attribution: 町田市「障がい者の医療費助成」を加工して作成
 content_sha256: e64563f0bdd233a3780fe68e69c140e490cb0913578be1c118ed80f4d4f34083

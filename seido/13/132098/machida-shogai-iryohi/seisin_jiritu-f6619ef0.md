@@ -6,7 +6,7 @@ support: null
 url: https://www.city.machida.tokyo.jp/iryo/syougai_hukushi/iryohijosei/seisin_jiritu.html
 source: machida-shogai-iryohi
 source_id: seisin_jiritu-f6619ef0
-source_updated: null
+source_updated: '2025-01-15'
 license: 無断転載を禁止
 attribution: 町田市「障がい者の医療費助成」を加工して作成
 content_sha256: 85f39dd67486c9a2e4519102bace0d68d856b48722c9b224b53425dff742effe

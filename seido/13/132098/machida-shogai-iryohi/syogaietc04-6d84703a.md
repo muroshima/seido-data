@@ -6,7 +6,7 @@ support: null
 url: https://www.city.machida.tokyo.jp/iryo/syougai_hukushi/iryohijosei/syogaietc04.html
 source: machida-shogai-iryohi
 source_id: syogaietc04-6d84703a
-source_updated: null
+source_updated: '2026-08-03'
 license: 無断転載を禁止
 attribution: 町田市「障がい者の医療費助成」を加工して作成
 content_sha256: 9357aa58bea56eb73d9175160cdf4ade78187410f02e261c00ae109edfe51fee

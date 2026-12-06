@@ -6,7 +6,7 @@ support: null
 url: https://www.city.machida.tokyo.jp/iryo/syougai_hukushi/iryohijosei/marusyou.html
 source: machida-shogai-iryohi
 source_id: marusyou-44b73b86
-source_updated: null
+source_updated: '2026-11-27'
 license: 無断転載を禁止
 attribution: 町田市「障がい者の医療費助成」を加工して作成
 content_sha256: 5ccf70a4f14bd56e6908cca1ada5cf9827cb94c0dd610dbddefe46f65cc22e5c

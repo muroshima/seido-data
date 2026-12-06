@@ -6,7 +6,7 @@ support: null
 url: https://www.city.machida.tokyo.jp/iryo/syougai_hukushi/iryohijosei/koseiiryo.html
 source: machida-shogai-iryohi
 source_id: koseiiryo-5288d984
-source_updated: null
+source_updated: '2026-04-22'
 license: 無断転載を禁止
 attribution: 町田市「障がい者の医療費助成」を加工して作成
 content_sha256: 8aa205512887013f0b1614f37808586ec0df24968d229b312e239bf3719f0f0e

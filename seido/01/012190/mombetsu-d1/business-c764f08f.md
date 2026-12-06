@@ -6,7 +6,7 @@ support: null
 url: https://mombetsu.jp/business/?content=554
 source: mombetsu-d1
 source_id: business-c764f08f
-source_updated: null
+source_updated: '2023-01-18'
 license: 不明
 attribution: 紋別市「紋別市 各種助成」を加工して作成
 content_sha256: 55a8a1f414b4f753f8e9b09251d12bf46ec6aaa5d7e74dccd86f858d3925050d

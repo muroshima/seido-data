@@ -6,7 +6,7 @@ support: null
 url: https://www.town.chonan.chiba.jp/kenkoufukusi/koureisya/262/
 source: chonan-koreisha
 source_id: 262-edba19ba
-source_updated: null
+source_updated: '2021-02-16'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 長南町「長南町 高齢者」を加工して作成
 content_sha256: e23e3fd9665af4eae9383b8ba0c9f059764ee988303740508829c41f1e389af3

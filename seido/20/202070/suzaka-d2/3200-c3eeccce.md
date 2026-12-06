@@ -6,7 +6,7 @@ support: null
 url: https://www.city.suzaka.nagano.jp/mokuteki/hojokin_joseikin/4/3200.html
 source: suzaka-d2
 source_id: 3200-c3eeccce
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 須坂市「須坂市 お金を持つ手のアイコン 補助金・助成金」を加工して作成
 content_sha256: 9279da0ad01b812fbc34453ed64991a7bc88c028995c18c3d170ddaaf3473c19

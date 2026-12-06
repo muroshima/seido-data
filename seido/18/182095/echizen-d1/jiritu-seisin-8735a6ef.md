@@ -6,7 +6,7 @@ support: null
 url: https://www.city.echizen.lg.jp/office/050/010/iryou/jiritu-seisin.html
 source: echizen-d1
 source_id: jiritu-seisin-8735a6ef
-source_updated: null
+source_updated: '2025-08-13'
 license: 不明
 attribution: 越前市「越前市 医療費助成」を加工して作成
 content_sha256: 24559e24aaa1052ef3b1a585a1b59eb6b6ada3121a6a194697d115cd99783174

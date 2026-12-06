@@ -6,7 +6,7 @@ support: null
 url: https://www.city.echizen.lg.jp/office/050/010/kousei.html
 source: echizen-d1
 source_id: kousei-dbf5e391
-source_updated: null
+source_updated: '2025-11-12'
 license: 不明
 attribution: 越前市「越前市 医療費助成」を加工して作成
 content_sha256: 47d82760020c5da5af7e44622358c574b8b01ef5c403cf331241fa1df21f5fc1

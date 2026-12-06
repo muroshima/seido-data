@@ -6,7 +6,7 @@ support: null
 url: https://www.city.echizen.lg.jp/office/050/010/ziritusienniryou.html
 source: echizen-d1
 source_id: ziritusienniryou-bfcfe474
-source_updated: null
+source_updated: '2025-08-08'
 license: 不明
 attribution: 越前市「越前市 医療費助成」を加工して作成
 content_sha256: 45899d00eab7f44a3017c32bbfb6a8a99ed01ce84a9887f61ed12983cd004e7c

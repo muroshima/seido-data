@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/hitorioyairyou-syotokukaisei.html
 source: asaka-iryohi-josei
 source_id: hitorioyairyou-syotokukaisei-a70af3ec
-source_updated: null
+source_updated: '2024-12-16'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 医療費助成」を加工して作成
 content_sha256: 18c190a776373b4007f5fa986574de79666597dc6ab01407d5d22ebb5d5f2b6e

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/22/hitorioyaq-and-a.html
 source: asaka-iryohi-josei
 source_id: hitorioyaq-and-a-a388b7b6
-source_updated: null
+source_updated: '2024-12-02'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 医療費助成」を加工して作成
 content_sha256: 429a97c646f3b27ee48080b69759c9fe86be0a19c9eca8d60f36257cece3d696

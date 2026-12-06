@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/61/huninntiryouhokennsinnryou.html
 source: asaka-iryohi-josei
 source_id: huninntiryouhokennsinnryou-ed079b2b
-source_updated: null
+source_updated: '2026-12-04'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 医療費助成」を加工して作成
 content_sha256: 2d2195863f221b016490db5b5c0f6afd4ce10f78b63de4da625f3831deee264d

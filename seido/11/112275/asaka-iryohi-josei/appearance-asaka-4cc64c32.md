@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/24/appearance-asaka.html
 source: asaka-iryohi-josei
 source_id: appearance-asaka-4cc64c32
-source_updated: null
+source_updated: '2025-07-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 医療費助成」を加工して作成
 content_sha256: 12b9d921b9f5624f58eeabbdacdec54c6735e743357056e583fce7b9eca8d55a

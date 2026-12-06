@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/syogai-jiritusien2021.html
 source: asaka-iryohi-josei
 source_id: syogai-jiritusien2021-034bbcc4
-source_updated: null
+source_updated: '2026-08-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 医療費助成」を加工して作成
 content_sha256: a1e3619da346eb52de5007836d886d196bf3db89f889ef36a0efbddebe205cc8

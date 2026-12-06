@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/22/hitoriiryou.html
 source: asaka-iryohi-josei
 source_id: hitoriiryou-ede657bd
-source_updated: null
+source_updated: '2023-06-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 医療費助成」を加工して作成
 content_sha256: 2e3555b81ce73f89696245c1e7a7da8346d06aec0aa0819e20d0ee46c8922633

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/24/kotuzui-dona.html
 source: asaka-iryohi-josei
 source_id: kotuzui-dona-6dbe253d
-source_updated: null
+source_updated: '2021-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 医療費助成」を加工して作成
 content_sha256: ce653d709315d30f9094acebc4adbbc08604e6735b442fd8cd6b852aed903fba

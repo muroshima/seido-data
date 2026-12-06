@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/22/kodomoiryoudoc.html
 source: asaka-iryohi-josei
 source_id: kodomoiryoudoc-9275e769
-source_updated: null
+source_updated: '2025-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 医療費助成」を加工して作成
 content_sha256: e30d2ba6efaebaefd37e05cd6c7ce59675644feb9f8488dbe0cb9d26e4773759

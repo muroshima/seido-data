@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minoh.lg.jp/kaigo/ji/kouhukin.html
 source: minoh-josei-teate
 source_id: kouhukin-bb8f4223
-source_updated: null
+source_updated: '2026-05-07'
 license: 文章は出所明示で引用・転載・複製可（それ以外の無断転載は禁止）
 attribution: 箕面市「箕面市 助成・手当（こんなときは）」を加工して作成
 content_sha256: cb5d08fc1d3c9f8ad6e41b2ce1a760e636a9521ba9cab8c6263ead5066625f1c

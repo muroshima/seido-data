@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minoh.lg.jp/nousei/midori/sanrokubu.html
 source: minoh-josei-teate
 source_id: sanrokubu-b45e6251
-source_updated: null
+source_updated: '2024-01-04'
 license: 文章は出所明示で引用・転載・複製可（それ以外の無断転載は禁止）
 attribution: 箕面市「箕面市 助成・手当（こんなときは）」を加工して作成
 content_sha256: 79521d5241c4d0c4dc2003525d46eabe9d09fb9130959710feb6f797191688e6

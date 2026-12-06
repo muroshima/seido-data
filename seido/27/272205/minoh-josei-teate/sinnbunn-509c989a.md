@@ -6,7 +6,7 @@ support: null
 url: https://www.city.minoh.lg.jp/seibi/sinnbunn.html
 source: minoh-josei-teate
 source_id: sinnbunn-509c989a
-source_updated: null
+source_updated: '2026-10-30'
 license: 文章は出所明示で引用・転載・複製可（それ以外の無断転載は禁止）
 attribution: 箕面市「箕面市 助成・手当（こんなときは）」を加工して作成
 content_sha256: 9fd8fd2129b512ac095ac31a42742a698f41c9997d807825f14b47828ccc82fb

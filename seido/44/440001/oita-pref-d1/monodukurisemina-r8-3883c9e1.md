@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/14340/monodukurisemina-r8.html
 source: oita-pref-d1
 source_id: monodukurisemina-r8-3883c9e1
-source_updated: null
+source_updated: '2026-11-02'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: cdf9361116a84af63f958c21897fa717ca699a00d7db10a6f1233ef62072da93

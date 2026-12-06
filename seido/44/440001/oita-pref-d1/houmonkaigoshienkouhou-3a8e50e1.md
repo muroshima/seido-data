@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/12300/houmonkaigoshienkouhou.html
 source: oita-pref-d1
 source_id: houmonkaigoshienkouhou-3a8e50e1
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: a9f0ee040acfc5380da184b96e28fee9fa641321b90c8e281cc12c135858c4ff

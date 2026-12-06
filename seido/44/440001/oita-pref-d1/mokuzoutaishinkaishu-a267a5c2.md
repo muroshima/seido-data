@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/18500/mokuzoutaishinkaishu.html
 source: oita-pref-d1
 source_id: mokuzoutaishinkaishu-a267a5c2
-source_updated: null
+source_updated: '2016-08-31'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 6e598ea3d9f4775ada73cc6cd3e3a90149ba4874690984aae36665427df158b6

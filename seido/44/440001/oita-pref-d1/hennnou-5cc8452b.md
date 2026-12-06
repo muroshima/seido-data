@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/13000/hennnou.html
 source: oita-pref-d1
 source_id: hennnou-5cc8452b
-source_updated: null
+source_updated: '2026-09-30'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: e341b295092dff6e5e44d34ad3ca26f1cfbbcddeadaddd08cebcbd97ba248af4

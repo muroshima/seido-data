@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/13090/kyutoki-hojyo-2026.html
 source: oita-pref-d1
 source_id: kyutoki-hojyo-2026-75fd8b1d
-source_updated: null
+source_updated: '2026-11-17'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: f5877cc08e5ab04994bf140064c5bbe26642b2cbd2dd74d26c8243ea1506f6f4

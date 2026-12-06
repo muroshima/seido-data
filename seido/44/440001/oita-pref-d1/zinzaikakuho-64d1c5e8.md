@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/12500/zinzaikakuho.html
 source: oita-pref-d1
 source_id: zinzaikakuho-64d1c5e8
-source_updated: null
+source_updated: '2025-08-19'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 99f1118006495d555347433ec57cea6455c617700a25d8d4ff478a9555c2d8b5

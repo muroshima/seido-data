@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/12520/sankairyouhosho.html
 source: oita-pref-d1
 source_id: sankairyouhosho-00db12a0
-source_updated: null
+source_updated: '2016-02-08'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 744d46ff3da38a97e6d16ca1de56d1365ac4a15b3aa4c2c863f8099b8e7b0115

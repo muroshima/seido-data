@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/site/funinpotal/fuiku-josei.html
 source: oita-pref-d1
 source_id: fuiku-josei-e131c125
-source_updated: null
+source_updated: '2026-09-10'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 173344808df8fdbd9460df2d47172154b3de045fe09e910f9b517ec55050287a

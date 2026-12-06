@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/16220/zorinhjo.html
 source: oita-pref-d1
 source_id: zorinhjo-c4ba134b
-source_updated: null
+source_updated: '2026-07-27'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: eea02620c836cd15fb379a6ec83851c0bf75605d2caa1f32f0c4979b5cce8970

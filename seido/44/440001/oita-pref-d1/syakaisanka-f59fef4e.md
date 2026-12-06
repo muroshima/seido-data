@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/site/gantaisaku/syakaisanka.html
 source: oita-pref-d1
 source_id: syakaisanka-f59fef4e
-source_updated: null
+source_updated: '2025-05-13'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 242eec72d7e4946def51cc8791955c1d7d60ad811e3524dc6302fa1d6c84e525

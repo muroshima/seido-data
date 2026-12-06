@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/14040/teigaku-saimudeta.html
 source: oita-pref-d1
 source_id: teigaku-saimudeta-bf4311c9
-source_updated: null
+source_updated: '2021-03-05'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 111c613b3dc61079b8a0bd9ff9e18043fa7d3c806f7f21ae33ee79db39ac5a98

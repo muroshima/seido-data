@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/13090/shoumeikutyou-hojo.html
 source: oita-pref-d1
 source_id: shoumeikutyou-hojo-0acbf04b
-source_updated: null
+source_updated: '2026-10-19'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: f58cac823c592bb8ca80ce6fdc04c3ebdd39fba8869da44688c55f0dfae10064

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/12300/shisetsuseibiikoutyousa.html
 source: oita-pref-d1
 source_id: shisetsuseibiikoutyousa-cd948ee3
-source_updated: null
+source_updated: '2026-07-03'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 1785e8b999b5efdeec3f36d0c7507c47a881600e3fc0869e9707eecbeeb01689

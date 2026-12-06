@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/site/taishin/taishinkaritsu.html
 source: oita-pref-d1
 source_id: taishinkaritsu-a2481cd6
-source_updated: null
+source_updated: '2025-04-04'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: bd5e2cc3ed0f8de2cfbbebb5bbbd13d0e8a259e851e5087710058e8ed4113bd1

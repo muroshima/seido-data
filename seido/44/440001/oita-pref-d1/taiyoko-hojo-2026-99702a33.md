@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/13090/taiyoko-hojo-2026.html
 source: oita-pref-d1
 source_id: taiyoko-hojo-2026-99702a33
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 97c95fa999694bf9abd36700cf3a75c1d183b41ba8cb55eb85935eff5f604d95

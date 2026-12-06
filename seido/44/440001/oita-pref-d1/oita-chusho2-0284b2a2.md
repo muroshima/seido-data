@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/14000/oita-chusho2.html
 source: oita-pref-d1
 source_id: oita-chusho2-0284b2a2
-source_updated: null
+source_updated: '2022-03-17'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 8390f0f99e10bf842c790bd93ffcc56711449b45ce63a23ff17cd37f8a15a0a0

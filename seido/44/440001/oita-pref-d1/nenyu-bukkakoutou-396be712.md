@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/15000/nenyu-bukkakoutou.html
 source: oita-pref-d1
 source_id: nenyu-bukkakoutou-396be712
-source_updated: null
+source_updated: '2026-06-26'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 88d02103d87e596cb40d1de11385d498aba65af3e4d495ad6e2bec8c6ca68af0

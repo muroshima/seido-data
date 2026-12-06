@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/site/kaigangomi/moriumi.html
 source: oita-pref-d1
 source_id: moriumi-0fb1fc2b
-source_updated: null
+source_updated: '2026-10-08'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 8d39fd3c7cf4baeed386c0af1be36c13d67fc5930f7b175c3de1ca5cf811f48b

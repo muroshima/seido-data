@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/12370/otameshi.html
 source: oita-pref-d1
 source_id: otameshi-3788fd9c
-source_updated: null
+source_updated: '2026-04-17'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 84463362fda0fd04480ebe783e47639264d42886ec4d34388c3f6dcb9dc8faf2

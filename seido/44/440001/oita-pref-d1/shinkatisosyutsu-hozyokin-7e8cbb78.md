@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/14040/shinkatisosyutsu-hozyokin.html
 source: oita-pref-d1
 source_id: shinkatisosyutsu-hozyokin-7e8cbb78
-source_updated: null
+source_updated: '2026-06-08'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 103f5410fa4d689d146b46f5098f68fe121ae38dfca711dd0bd7e568bc552c91

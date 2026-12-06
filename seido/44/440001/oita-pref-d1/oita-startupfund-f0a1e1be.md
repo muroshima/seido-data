@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/14040/oita-startupfund.html
 source: oita-pref-d1
 source_id: oita-startupfund-f0a1e1be
-source_updated: null
+source_updated: '2026-07-21'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 024fbd856da9bc1e2fe0d83e3afd2cf0f5a7a5cdb94b843097638e35298c5705

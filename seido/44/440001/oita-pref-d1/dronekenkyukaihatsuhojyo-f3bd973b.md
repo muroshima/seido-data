@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/14270/dronekenkyukaihatsuhojyo.html
 source: oita-pref-d1
 source_id: dronekenkyukaihatsuhojyo-f3bd973b
-source_updated: null
+source_updated: '2026-07-03'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: e1d213941e5bd903d3ccf05d89c0849a436e2f1e7e476df69db5e1927f3edede

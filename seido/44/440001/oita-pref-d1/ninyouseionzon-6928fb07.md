@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/site/gantaisaku/ninyouseionzon.html
 source: oita-pref-d1
 source_id: ninyouseionzon-6928fb07
-source_updated: null
+source_updated: '2026-04-20'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 3734ff1248452491f2d0da5717290a6e9de4831c380c00a5923254e9990a14d4

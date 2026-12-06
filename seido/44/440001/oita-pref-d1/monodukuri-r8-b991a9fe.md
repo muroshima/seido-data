@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/14340/monodukuri-r8.html
 source: oita-pref-d1
 source_id: monodukuri-r8-b991a9fe
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: ef5fae69ae0150ce822b3e99c492a9168c2d773773d9dfa6dcaccac77b4a1210

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/site/gantaisaku/fukusayoucare.html
 source: oita-pref-d1
 source_id: fukusayoucare-6926bcfd
-source_updated: null
+source_updated: '2025-05-13'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 3613978435b5bac905c7ff07a42c8face7ff721ccab7f0a12b0f7f8d1c6de237

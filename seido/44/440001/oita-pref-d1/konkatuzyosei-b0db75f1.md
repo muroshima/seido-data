@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/site/deai-kekkon-ouen/konkatuzyosei.html
 source: oita-pref-d1
 source_id: konkatuzyosei-b0db75f1
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: f7479de68069bab4c2c264ec17ce69311eaa6dfd7208a40b133886fd9b1f9313

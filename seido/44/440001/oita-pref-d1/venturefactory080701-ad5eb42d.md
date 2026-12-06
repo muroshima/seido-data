@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/14040/venturefactory080701.html
 source: oita-pref-d1
 source_id: venturefactory080701-ad5eb42d
-source_updated: null
+source_updated: '2026-07-01'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 0f702c483a7258f0d4ab71ee0e8e918b4d922f2c898f74513ab71c1cf3132c9f

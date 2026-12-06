@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/site/funinpotal/ninkatsu.html
 source: oita-pref-d1
 source_id: ninkatsu-a050e241
-source_updated: null
+source_updated: '2026-08-20'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 491a54028fe6592f39083c962246b60a1c3443ff04029d1eb4ffe4aa629b05b7

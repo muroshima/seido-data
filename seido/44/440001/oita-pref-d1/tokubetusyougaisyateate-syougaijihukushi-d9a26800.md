@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/12500/tokubetusyougaisyateate-syougaijihukushiteate2.html
 source: oita-pref-d1
 source_id: tokubetusyougaisyateate-syougaijihukushi-d9a26800
-source_updated: null
+source_updated: '2023-10-20'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: ecab202787abaae52801d1fbe9118ea38d70345a2c49e6158e6664d7837f4fd1

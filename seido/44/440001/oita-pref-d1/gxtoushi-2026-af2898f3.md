@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/14340/gxtoushi-2026.html
 source: oita-pref-d1
 source_id: gxtoushi-2026-af2898f3
-source_updated: null
+source_updated: '2026-06-12'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 2fe3cd7de0763459111897502a2a2f766f2d92fbf7a8811320f7d4d3e797bba1

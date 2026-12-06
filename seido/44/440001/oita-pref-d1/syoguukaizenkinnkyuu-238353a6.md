@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/12500/syoguukaizenkinnkyuu.html
 source: oita-pref-d1
 source_id: syoguukaizenkinnkyuu-238353a6
-source_updated: null
+source_updated: '2026-06-22'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: a3587b0c55a6d7123c14b01deb8546a4045e69bab560ee6aab8e694817132e46

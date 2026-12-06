@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/12520/kosodatessshienn.html
 source: oita-pref-d1
 source_id: kosodatessshienn-6e0ca886
-source_updated: null
+source_updated: '2026-12-04'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 683c22f66938582204eda1752d31dac8a190bb9566b9991b571b6d4b45b6f03a

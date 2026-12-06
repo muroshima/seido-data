@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/site/funinpotal/tokuteihunin.html
 source: oita-pref-d1
 source_id: tokuteihunin-5337a5f7
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: c0d1d2c8cda4147d9ac7d5daf97bfcc46a6afeca9fc42c3a1719a2d78bc4e3f3

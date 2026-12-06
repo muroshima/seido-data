@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/13560/kakuhotaisakuzigyouhojokinn.html
 source: oita-pref-d1
 source_id: kakuhotaisakuzigyouhojokinn-02d99d33
-source_updated: null
+source_updated: '2023-07-04'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: fff890a4178efe4bbf0ee5d25a07f5cb82536bb0c8e3b25ae268ebaf66672c5e

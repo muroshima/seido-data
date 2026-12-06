@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/14270/tenjikaisyutten.html
 source: oita-pref-d1
 source_id: tenjikaisyutten-915087fd
-source_updated: null
+source_updated: '2026-06-25'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 514602da2deaee5b07b5ce0945b13197113dc01a50261de1b1d231aff6602990

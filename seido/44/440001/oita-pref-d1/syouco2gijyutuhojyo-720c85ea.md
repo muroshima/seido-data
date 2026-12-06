@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/13090/syouco2gijyutuhojyo.html
 source: oita-pref-d1
 source_id: syouco2gijyutuhojyo-720c85ea
-source_updated: null
+source_updated: '2026-07-24'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 18d0b5a5135cf82ec65791d200ea8f10770187a1eb25f8b881836470b064ab0c

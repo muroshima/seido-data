@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/site/nourinsuisan/taihuuhisai.html
 source: oita-pref-d1
 source_id: taihuuhisai-71a88dd7
-source_updated: null
+source_updated: '2024-09-02'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 3e803010426f83b4be276dc71fb3192245ab18f85b50fb0dcff5ef077408cb89

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/13090/oitagreen-syonetutaisaku.html
 source: oita-pref-d1
 source_id: oitagreen-syonetutaisaku-29e39178
-source_updated: null
+source_updated: '2026-07-24'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: e4c6925f1b3055d9af8ccd8baa137e5687bd28d33a7c4e24288205305f4d97af

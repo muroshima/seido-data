@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/18700/kensetsudx-r8hojo.html
 source: oita-pref-d1
 source_id: kensetsudx-r8hojo-14c51cf9
-source_updated: null
+source_updated: '2026-09-09'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 4973116c08ba3f6a62159f84b80e0f9f4ba6254783424bc9a658b079f4f78c5b

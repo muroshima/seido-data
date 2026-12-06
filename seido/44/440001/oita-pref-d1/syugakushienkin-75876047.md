@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/11830/syugakushienkin.html
 source: oita-pref-d1
 source_id: syugakushienkin-75876047
-source_updated: null
+source_updated: '2025-08-20'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: da02c0c884c9fcda90748d7d46348886a371ee6bb6f2087c11d02ac9855589e8

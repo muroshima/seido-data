@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/14270/dronehojo.html
 source: oita-pref-d1
 source_id: dronehojo-5fed926d
-source_updated: null
+source_updated: '2025-03-31'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 0aedb1faf21929dfc60d17dffbc0e011a22bcb025c1cdf1718b2e41a03fe220a

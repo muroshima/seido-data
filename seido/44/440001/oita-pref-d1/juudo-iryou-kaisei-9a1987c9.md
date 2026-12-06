@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/12500/juudo-iryou-kaisei.html
 source: oita-pref-d1
 source_id: juudo-iryou-kaisei-9a1987c9
-source_updated: null
+source_updated: '2022-09-22'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 74012cf4f114beeb01c1043ad30790962c9551673519b2a9e1b61bc19e5b6ff5

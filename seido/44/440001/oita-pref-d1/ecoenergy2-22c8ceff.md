@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/14340/ecoenergy2.html
 source: oita-pref-d1
 source_id: ecoenergy2-22c8ceff
-source_updated: null
+source_updated: '2026-10-06'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 5d010ab8ebcc4391f93ec2516f90a3859c5d9645f980d7a8f070429cab8be3b5

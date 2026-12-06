@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/13000/jisiijiengo2501.html
 source: oita-pref-d1
 source_id: jisiijiengo2501-bad8d1a3
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: b89032f76f9c900da5e1f102148a28ea3dc58beffc821205e7afccfc9fb576f9

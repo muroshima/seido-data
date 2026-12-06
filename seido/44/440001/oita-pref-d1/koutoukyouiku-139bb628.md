@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/11830/koutoukyouiku.html
 source: oita-pref-d1
 source_id: koutoukyouiku-139bb628
-source_updated: null
+source_updated: '2026-08-25'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: e433a433b63f5de36e7dfc7dcaa4e7deb1458c772c350dc7c911a5b424e063f1

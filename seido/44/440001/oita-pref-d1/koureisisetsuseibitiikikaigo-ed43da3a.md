@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.oita.jp/soshiki/12300/koureisisetsuseibitiikikaigo.html
 source: oita-pref-d1
 source_id: koureisisetsuseibitiikikaigo-ed43da3a
-source_updated: null
+source_updated: '2026-07-09'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
 content_sha256: 3057a319c9dee37e2b0c58563b83ec611b169cd84aa7370b7a48892f96d16e53

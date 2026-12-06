@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/iryo/shofuku/teate/teate/kiktk1.html
 source: niigata-15-d6
 source_id: kiktk1-4a05a06b
-source_updated: null
+source_updated: '2026-10-20'
 license: 不明
 attribution: 新潟市「新潟市 障がい者手当と年金」を加工して作成
 content_sha256: b341ca4b7a788af33f1ae9d4e5a8a800edaef92b22388ed43b9c1029764dd39c

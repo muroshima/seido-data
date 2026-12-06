@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/iryo/shofuku/teate/teate/jyuudo2.html
 source: niigata-15-d6
 source_id: jyuudo2-949df763
-source_updated: null
+source_updated: '2026-10-20'
 license: 不明
 attribution: 新潟市「新潟市 障がい者手当と年金」を加工して作成
 content_sha256: 30f846d902a5823b5f6b7566089d2ef59dc9452d800bba7547a5b33ad95386a2

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/iryo/shofuku/teate/teate/shinsin.html
 source: niigata-15-d6
 source_id: shinsin-3ba9f095
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 新潟市「新潟市 障がい者手当と年金」を加工して作成
 content_sha256: 7414da961cf3a929903fe4899554ab1bcba00d0731b088bd9f529e838447f9ff

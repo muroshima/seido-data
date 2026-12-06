@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/iryo/shofuku/teate/teate/tkj8.html
 source: niigata-15-d6
 source_id: tkj8-dcd9a746
-source_updated: null
+source_updated: '2026-10-20'
 license: 不明
 attribution: 新潟市「新潟市 障がい者手当と年金」を加工して作成
 content_sha256: b147703adb13e55e9099958a3c5d02533cd03bd4a1f95ddff0e32814b89d6102

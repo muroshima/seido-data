@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/iryo/shofuku/teate/teate/mimaikin5.html
 source: niigata-15-d6
 source_id: mimaikin5-b22c2e3f
-source_updated: null
+source_updated: '2026-10-20'
 license: 不明
 attribution: 新潟市「新潟市 障がい者手当と年金」を加工して作成
 content_sha256: 6948a05cb33c607e436c023d2d98e9941f65a255eeb1a17de823e6fd0fb166fb

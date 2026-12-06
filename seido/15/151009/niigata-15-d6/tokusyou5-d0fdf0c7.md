@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/iryo/shofuku/teate/teate/tokusyou5.html
 source: niigata-15-d6
 source_id: tokusyou5-d0fdf0c7
-source_updated: null
+source_updated: '2026-10-20'
 license: 不明
 attribution: 新潟市「新潟市 障がい者手当と年金」を加工して作成
 content_sha256: 114c86ffca5815abaa8b91e885e16a9587f13965657537279d164f2a26364c9b

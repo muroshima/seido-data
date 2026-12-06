@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kagoshima.lg.jp/boshihoken/shouman/shoumandb.html
 source: kagoshima-46-d3
 source_id: shoumandb-f49a4e47
-source_updated: null
+source_updated: '2023-11-04'
 license: 不明
 attribution: 鹿児島市「鹿児島市 小児慢性特定疾病医療費助成事業」を加工して作成
 content_sha256: 3b9561b8c6cfc055af2bdb00228d9ac1bb4f9e08615d5584b2425e9151d1fdae

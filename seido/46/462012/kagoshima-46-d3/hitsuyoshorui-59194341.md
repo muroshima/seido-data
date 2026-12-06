@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kagoshima.lg.jp/kosodate/boshihoken/kosodate/ninshin/teate/shoni/hitsuyoshorui.html
 source: kagoshima-46-d3
 source_id: hitsuyoshorui-59194341
-source_updated: null
+source_updated: '2026-07-01'
 license: 不明
 attribution: 鹿児島市「鹿児島市 小児慢性特定疾病医療費助成事業」を加工して作成
 content_sha256: 2a67f6fad8c487ceba2fcb3b9587068933674062b28f39d169bb762c7703b7f1

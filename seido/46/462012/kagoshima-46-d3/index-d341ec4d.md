@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kagoshima.lg.jp/kosodate/boshihoken/kosodate/ninshin/teate/shoni/kofu/index.html
 source: kagoshima-46-d3
 source_id: index-d341ec4d
-source_updated: null
+source_updated: '2023-10-06'
 license: 不明
 attribution: 鹿児島市「鹿児島市 小児慢性特定疾病医療費助成事業」を加工して作成
 content_sha256: 513e06f9aaec696eafed17ef92f1cecf01259a3b5dcc3323a8a274eab7cd6331

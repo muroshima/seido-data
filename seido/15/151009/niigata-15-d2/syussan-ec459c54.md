@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/kosodate/ninshin/shien/teate/syussan.html
 source: niigata-15-d2
 source_id: syussan-ec459c54
-source_updated: null
+source_updated: '2022-01-01'
 license: 不明
 attribution: 新潟市「新潟市 助成・手当」を加工して作成
 content_sha256: 32014617215c548f139aef9ad8a4518fd50601fde47db211ec813fff297cbf7b

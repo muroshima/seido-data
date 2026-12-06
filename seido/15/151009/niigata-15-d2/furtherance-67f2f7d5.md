@@ -6,7 +6,7 @@ support: null
 url: https://www.city.niigata.lg.jp/kurashi/gomi/gomi_recycl/seidoannai/furtherance.html
 source: niigata-15-d2
 source_id: furtherance-67f2f7d5
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 新潟市「新潟市 助成・手当」を加工して作成
 content_sha256: bc22782dce9c5e1f7df01adfbec552e6e6b573f75d3fafa7c8a05471350c2c37

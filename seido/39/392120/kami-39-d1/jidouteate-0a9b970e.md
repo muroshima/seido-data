@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/site/navi/jidouteate.html
 source: kami-39-d1
 source_id: jidouteate-0a9b970e
-source_updated: null
+source_updated: '2026-04-20'
 license: 不明
 attribution: 香美市「香美市 手当・助成」を加工して作成
 content_sha256: 4c0ee09dc4ab199d3a0487e281b45dd8f6e2f08d33ce5cb071433ac17b64a733

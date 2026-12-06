@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/47/tashihoiku.html
 source: kami-39-d1
 source_id: tashihoiku-fc08514e
-source_updated: null
+source_updated: '2025-03-16'
 license: 不明
 attribution: 香美市「香美市 手当・助成」を加工して作成
 content_sha256: 9c38258046f6e454e85d339958c9e47211b2906912fbce3c79a482b8c35452ab

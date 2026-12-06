@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/22/nyuuyouji02.html
 source: kami-39-d1
 source_id: nyuuyouji02-76c99026
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 香美市「香美市 手当・助成」を加工して作成
 content_sha256: 4574d1ad03391719cd00cc3111942a48541aa9e19a1eb6c434725efafdb5a058

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kami.lg.jp/soshiki/47/tashininkagai.html
 source: kami-39-d1
 source_id: tashininkagai-ee9ec9c8
-source_updated: null
+source_updated: '2025-03-16'
 license: 不明
 attribution: 香美市「香美市 手当・助成」を加工して作成
 content_sha256: 3f34fc41962358a2621c7f9eaec8a2ab4e6c239c4f9af48e3ac611140b57e30c

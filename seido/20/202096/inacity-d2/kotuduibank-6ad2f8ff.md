@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/iryo_kenko_fukushi/josei/kotuduibank.html
 source: inacity-d2
 source_id: kotuduibank-6ad2f8ff
-source_updated: null
+source_updated: '2019-12-25'
 license: 不明
 attribution: 伊那市「伊那市 助成」を加工して作成
 content_sha256: 74b92c7005b66756ae9d79d84bbef642f52b04c636ca0e3fde2070fd1211597c

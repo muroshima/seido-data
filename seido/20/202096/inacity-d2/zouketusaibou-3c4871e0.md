@@ -6,7 +6,7 @@ support: null
 url: https://www.inacity.jp/iryo_kenko_fukushi/josei/zouketusaibou.html
 source: inacity-d2
 source_id: zouketusaibou-3c4871e0
-source_updated: null
+source_updated: '2019-12-25'
 license: 不明
 attribution: 伊那市「伊那市 助成」を加工して作成
 content_sha256: 926ca37c6a205025a9c007089498b15549eb1d5c6ef0c4a38dde070f002f85b0

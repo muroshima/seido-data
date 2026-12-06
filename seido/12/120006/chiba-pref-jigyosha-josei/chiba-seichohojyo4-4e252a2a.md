@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.chiba.lg.jp/keisei/zaisei/chiba-seichohojyo4.html
 source: chiba-pref-jigyosha-josei
 source_id: chiba-seichohojyo4-4e252a2a
-source_updated: null
+source_updated: '2026-07-24'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉県「千葉県 中小企業者向け助成金」を加工して作成
 content_sha256: cef86e4b60881ceea6949568068e18e7168668ca612abe064d051c73aceed799

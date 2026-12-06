@@ -6,7 +6,7 @@ support: null
 url: https://www.city.adachi.tokyo.jp/s-engo/shougaishakoujo.html
 source: adachi-shinshin-genmen
 source_id: shougaishakoujo-940df357
-source_updated: null
+source_updated: '2025-08-27'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「税・公共料金の減免（障害）」を加工して作成
 content_sha256: da49d7b97eb7f5531b7425d592a47cd1a9788774cf0b4248915580f3b5553323

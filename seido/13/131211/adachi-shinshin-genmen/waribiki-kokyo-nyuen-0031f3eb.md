@@ -6,7 +6,7 @@ support: null
 url: https://www.city.adachi.tokyo.jp/shogai/fukushi-kenko/shinshin/waribiki-kokyo-nyuen.html
 source: adachi-shinshin-genmen
 source_id: waribiki-kokyo-nyuen-0031f3eb
-source_updated: null
+source_updated: '2020-03-05'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「税・公共料金の減免（障害）」を加工して作成
 content_sha256: 94b868151d99c8c359efa9437d318758a31ea277f72ae8534b337fbf5256c445

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.adachi.tokyo.jp/shogai/fukushi-kenko/shinshin/waribiki-kokyo-yubin.html
 source: adachi-shinshin-genmen
 source_id: waribiki-kokyo-yubin-677cb54b
-source_updated: null
+source_updated: '2021-12-13'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「税・公共料金の減免（障害）」を加工して作成
 content_sha256: 4af3cc6f966388045190051db54fcc28db20d4536f02e396bfbb9c6004f01199

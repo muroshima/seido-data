@@ -6,7 +6,7 @@ support: null
 url: https://www.city.adachi.tokyo.jp/s-engo/fukushi-kenko/shinshin/waribiki-kokyo-nhk.html
 source: adachi-shinshin-genmen
 source_id: waribiki-kokyo-nhk-23717b6c
-source_updated: null
+source_updated: '2025-07-15'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「税・公共料金の減免（障害）」を加工して作成
 content_sha256: a0759cb43e2f1ff3c6600fc5102a92c7b6743b9b399c3f871951463bed4402ba

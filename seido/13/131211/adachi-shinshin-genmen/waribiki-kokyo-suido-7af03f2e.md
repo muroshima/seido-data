@@ -6,7 +6,7 @@ support: null
 url: https://www.city.adachi.tokyo.jp/shogai/fukushi-kenko/shinshin/waribiki-kokyo-suido.html
 source: adachi-shinshin-genmen
 source_id: waribiki-kokyo-suido-7af03f2e
-source_updated: null
+source_updated: '2024-10-16'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「税・公共料金の減免（障害）」を加工して作成
 content_sha256: 02644d019170de76daaf7058261f4650e7085d32bea1b37cb895629e77789734

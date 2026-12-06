@@ -6,7 +6,7 @@ support: null
 url: https://www.city.adachi.tokyo.jp/shogai/fukushi-kenko/shinshin/waribiki-j-genmen.html
 source: adachi-shinshin-genmen
 source_id: waribiki-j-genmen-5c210148
-source_updated: null
+source_updated: '2020-03-05'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「税・公共料金の減免（障害）」を加工して作成
 content_sha256: a14e4c91d77597f1e269495ce6ecce4905f8fcde255a2413089219028abf8235

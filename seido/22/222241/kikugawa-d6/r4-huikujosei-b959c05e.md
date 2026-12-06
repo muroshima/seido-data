@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kikugawa.shizuoka.jp/kosodate/r4-huikujosei.html
 source: kikugawa-d6
 source_id: r4-huikujosei-b959c05e
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 菊川市「菊川市 不育症治療費助成事業」を加工して作成
 content_sha256: 25ef5044e59e8cd6f78e5f0ecafb0ce55bb4c5f6dbe6ae8cba9859d11a60990d

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miyako.lg.jp/hokennfukushika3/iryou/nyuyouji_iryou.html
 source: miyako-40-d6
 source_id: nyuyouji_iryou-96397b2b
-source_updated: null
+source_updated: '2025-11-21'
 license: 不明
 attribution: みやこ町「みやこ町 子ども医療費の助成」を加工して作成
 content_sha256: b734246c90baf6bf8b8910cf7f5eeef86b79c3fd6e94fdba3f72562736bbd5c8

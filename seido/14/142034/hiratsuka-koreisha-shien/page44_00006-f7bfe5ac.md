@@ -6,7 +6,7 @@ support: null
 url: https://www.city.hiratsuka.kanagawa.jp/fukushi/page44_00006.html
 source: hiratsuka-koreisha-shien
 source_id: page44_00006-f7bfe5ac
-source_updated: null
+source_updated: '2026-04-03'
 license: 不明
 attribution: 平塚市「平塚市 高齢者に対する支援」を加工して作成
 content_sha256: 468f46364c894cccbcd4a6436f7d5f5e1aba06c55f757453d0d034c630aa88be

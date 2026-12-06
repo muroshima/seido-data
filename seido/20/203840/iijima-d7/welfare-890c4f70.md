@@ -6,7 +6,7 @@ support: null
 url: https://www.town.iijima.lg.jp/welfare/?content=580
 source: iijima-d7
 source_id: welfare-890c4f70
-source_updated: null
+source_updated: '2026-05-26'
 license: 不明
 attribution: 飯島町「飯島町 飯島町風しん予防接種費用助成事業」を加工して作成
 content_sha256: 24f0e4cc976e62c5f5371c64fef7c7ec9f926e7eeb090538e144febd145b1359

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tatebayashi.gunma.jp/s028/kenko/110/090/010/teatewozyukyuusareteiruminasannhe.html
 source: tatebayashi-shogai-fukushi
 source_id: teatewozyukyuusareteiruminasannhe-fb5dbad4
-source_updated: null
+source_updated: '2025-04-01'
 license: 無断で複製・転用・販売を禁止
 attribution: 館林市「館林市 障がい者福祉」を加工して作成
 content_sha256: d7bf802bbe28664ca76ba07b89510766e7177ac2ebb98c56b87c4ea736f25ee3

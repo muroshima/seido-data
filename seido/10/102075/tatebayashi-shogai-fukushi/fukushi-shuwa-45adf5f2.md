@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tatebayashi.gunma.jp/s028/kanko/020/fukushi-shuwa.html
 source: tatebayashi-shogai-fukushi
 source_id: fukushi-shuwa-45adf5f2
-source_updated: null
+source_updated: '2026-09-14'
 license: 無断で複製・転用・販売を禁止
 attribution: 館林市「館林市 障がい者福祉」を加工して作成
 content_sha256: 339442d90caf2ed89e460a6fc5095ea07fefcf27cbd2a2d302acf5e6f9360e6e

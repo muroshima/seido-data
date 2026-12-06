@@ -6,7 +6,7 @@ support: null
 url: https://www.city.arakawa.tokyo.jp/a030/shougaisha/teate/fukushikyufu.html
 source: arakawa-shougaisha-teate
 source_id: fukushikyufu-178863c6
-source_updated: null
+source_updated: '2025-05-19'
 license: 無断使用・転載・引用禁止
 attribution: 荒川区「手当・年金（障がい者）」を加工して作成
 content_sha256: ffaf6d939e79e3fd3208f8897ffd370756114db482d91f891ec5974b6ed3aaa9

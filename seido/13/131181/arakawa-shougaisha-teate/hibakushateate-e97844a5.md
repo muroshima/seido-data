@@ -6,7 +6,7 @@ support: null
 url: https://www.city.arakawa.tokyo.jp/a030/shougaisha/teate/hibakushateate.html
 source: arakawa-shougaisha-teate
 source_id: hibakushateate-e97844a5
-source_updated: null
+source_updated: '2020-06-17'
 license: 無断使用・転載・引用禁止
 attribution: 荒川区「手当・年金（障がい者）」を加工して作成
 content_sha256: 169afa8c120f8c0b3aa5e51bb4c6036bec98c4878853c37dae2cf4baf1ae7446

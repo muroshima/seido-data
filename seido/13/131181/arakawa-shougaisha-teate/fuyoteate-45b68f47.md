@@ -6,7 +6,7 @@ support: null
 url: https://www.city.arakawa.tokyo.jp/a035/shougaisha/teate/fuyoteate.html
 source: arakawa-shougaisha-teate
 source_id: fuyoteate-45b68f47
-source_updated: null
+source_updated: '2026-07-15'
 license: 無断使用・転載・引用禁止
 attribution: 荒川区「手当・年金（障がい者）」を加工して作成
 content_sha256: 8865d802a1d48a4f5c1b863571e03c3803e7136211979c5708dbb8418672b416

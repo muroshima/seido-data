@@ -6,7 +6,7 @@ support: null
 url: https://www.city.arakawa.tokyo.jp/a035/kosodate/hitorioyakatei/ikuseiteate.html
 source: arakawa-shougaisha-teate
 source_id: ikuseiteate-ea45f0da
-source_updated: null
+source_updated: '2026-08-21'
 license: 無断使用・転載・引用禁止
 attribution: 荒川区「手当・年金（障がい者）」を加工して作成
 content_sha256: 0f4df1c19129c111a65d842b86c7c9f259e562cfa706c0f2926b64e992092c16

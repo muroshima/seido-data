@@ -6,7 +6,7 @@ support: null
 url: https://www.city.arakawa.tokyo.jp/a030/shougaisha/teate/iryoutekikeazisya.html
 source: arakawa-shougaisha-teate
 source_id: iryoutekikeazisya-b6fc4336
-source_updated: null
+source_updated: '2026-08-06'
 license: 無断使用・転載・引用禁止
 attribution: 荒川区「手当・年金（障がい者）」を加工して作成
 content_sha256: e5f896a872b0241c0f1ecf92156de94ff5ef0d19b6e77a022ce8d0d1180a300b

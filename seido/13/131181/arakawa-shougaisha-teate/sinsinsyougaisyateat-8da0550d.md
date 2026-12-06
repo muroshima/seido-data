@@ -6,7 +6,7 @@ support: null
 url: https://www.city.arakawa.tokyo.jp/a030/shougaisha/teate/sinsinsyougaisyateat.html
 source: arakawa-shougaisha-teate
 source_id: sinsinsyougaisyateat-8da0550d
-source_updated: null
+source_updated: '2026-08-05'
 license: 無断使用・転載・引用禁止
 attribution: 荒川区「手当・年金（障がい者）」を加工して作成
 content_sha256: 25c503bdd88485162ded4dd6708c8f9ef470572b905f563ed6f3ebbfc6bb6182

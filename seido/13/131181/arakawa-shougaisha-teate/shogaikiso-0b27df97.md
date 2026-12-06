@@ -6,7 +6,7 @@ support: null
 url: https://www.city.arakawa.tokyo.jp/a030/shougaisha/teate/shogaikiso.html
 source: arakawa-shougaisha-teate
 source_id: shogaikiso-0b27df97
-source_updated: null
+source_updated: '2020-06-17'
 license: 無断使用・転載・引用禁止
 attribution: 荒川区「手当・年金（障がい者）」を加工して作成
 content_sha256: b3e768398430c00729a49e7a037c0895e5e54830a38120238b066e179dc7584d

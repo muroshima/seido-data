@@ -6,7 +6,7 @@ support: null
 url: https://www.city.arakawa.tokyo.jp/a030/shougaisha/teate/juudoshinshinshougai.html
 source: arakawa-shougaisha-teate
 source_id: juudoshinshinshougai-a6be6878
-source_updated: null
+source_updated: '2026-08-24'
 license: 無断使用・転載・引用禁止
 attribution: 荒川区「手当・年金（障がい者）」を加工して作成
 content_sha256: f7e96875f165dffe70a2d14678c28818149dc7e48ef397383c70defe758f262e

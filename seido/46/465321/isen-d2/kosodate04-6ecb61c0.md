@@ -6,7 +6,7 @@ support: null
 url: https://www.town.isen.kagoshima.jp/kosodate/kosodate04.html
 source: isen-d2
 source_id: kosodate04-6ecb61c0
-source_updated: null
+source_updated: '2025-05-01'
 license: 不明
 attribution: 伊仙町「伊仙町 子ども医療費給付事業」を加工して作成
 content_sha256: 009a6d9e6be64575faef1193d590f678ba01e7f6db11e70358fee94e01652979

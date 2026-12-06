@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/kosodate/ninshin/ninshin_josei/huikushoutiryoujosei.html
 source: tokushima-36-d4
 source_id: huikushoutiryoujosei-9ca74373
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 徳島市「徳島市 母子の健診・相談・助成」を加工して作成
 content_sha256: 31648a53c0928ceb0154ca704f80fb7b8a7a9110fe63d0688017e01ba93c2786

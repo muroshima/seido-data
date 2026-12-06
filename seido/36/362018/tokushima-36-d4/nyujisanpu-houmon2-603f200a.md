@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/kosodate/ninshin/akatyan/nyujisanpu-houmon2.html
 source: tokushima-36-d4
 source_id: nyujisanpu-houmon2-603f200a
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 徳島市「徳島市 母子の健診・相談・助成」を加工して作成
 content_sha256: 2e8f4ca11ed6110605025725ceb75ee29da281c54d44479c9ca6ffc6bc412c23

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/kosodate/ninshin/ninshin_wa/hatarakujyoseinokenn.html
 source: tokushima-36-d4
 source_id: hatarakujyoseinokenn-da5a3456
-source_updated: null
+source_updated: '2024-10-15'
 license: 不明
 attribution: 徳島市「徳島市 母子の健診・相談・助成」を加工して作成
 content_sha256: c9de978a8091c479f28fdd71f8db1389d0fecca2d0bb8dfd6e611e97429c8877

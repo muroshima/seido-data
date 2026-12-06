@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/kosodate/ninshin/ninshin_josei/funinchiryou.html
 source: tokushima-36-d4
 source_id: funinchiryou-a9ea2c0f
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 徳島市「徳島市 母子の健診・相談・助成」を加工して作成
 content_sha256: 50611eb1d162871bfc462f5f1eff8c06f81839b0163c476e6e0dab8e836ed3bc

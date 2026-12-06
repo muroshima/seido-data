@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/toshokan/riyou_annai/top/book_start.html
 source: tokushima-36-d4
 source_id: book_start-503f3622
-source_updated: null
+source_updated: '2025-06-05'
 license: 不明
 attribution: 徳島市「徳島市 母子の健診・相談・助成」を加工して作成
 content_sha256: 03b6e60307a333e7bce7780c4a6030186bd64bd328364a1533143a62cddf65ee

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/toshokan/kodomo_tosho/event.html
 source: tokushima-36-d4
 source_id: event-a2e0fee9
-source_updated: null
+source_updated: '2026-11-30'
 license: 不明
 attribution: 徳島市「徳島市 母子の健診・相談・助成」を加工して作成
 content_sha256: d1dc45dd3e525c560d3688cc57a14e8c883eccff2c526b9d5dfa8f07104d946c

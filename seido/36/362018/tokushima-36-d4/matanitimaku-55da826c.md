@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/kosodate/ninshin/ninshin_wa/matanitimaku.html
 source: tokushima-36-d4
 source_id: matanitimaku-55da826c
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 徳島市「徳島市 母子の健診・相談・助成」を加工して作成
 content_sha256: 23888fb0c95e81bec41cbd00773549666c0ec7163e54e0316ea6dc8043812501

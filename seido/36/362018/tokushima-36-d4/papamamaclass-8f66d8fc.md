@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/kosodate/ninshin/ninshin_wa/papamamaclass.html
 source: tokushima-36-d4
 source_id: papamamaclass-8f66d8fc
-source_updated: null
+source_updated: '2026-12-04'
 license: 不明
 attribution: 徳島市「徳島市 母子の健診・相談・助成」を加工して作成
 content_sha256: fca9ae275dc99054624ce2357558f4b16e48d25ad06ec44c20427c6693de0fe4

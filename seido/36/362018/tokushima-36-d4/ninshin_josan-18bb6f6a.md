@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/kosodate/ninshin/ninshin_josei/ninshin_josan.html
 source: tokushima-36-d4
 source_id: ninshin_josan-18bb6f6a
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 徳島市「徳島市 母子の健診・相談・助成」を加工して作成
 content_sha256: cdeec2f6c55331997a0f5117ea68f0c3275bae3902d8a0d0e0973aa5309e007d

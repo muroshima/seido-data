@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/kosodate/ninshin/ninshin_wa/ninnshintodoke.html
 source: tokushima-36-d4
 source_id: ninnshintodoke-906dbe60
-source_updated: null
+source_updated: '2026-05-29'
 license: 不明
 attribution: 徳島市「徳島市 母子の健診・相談・助成」を加工して作成
 content_sha256: f9bd502a0ccb10fc9a675bd2c808d9dd017277e7f2f8c5c0e29723fe556685da

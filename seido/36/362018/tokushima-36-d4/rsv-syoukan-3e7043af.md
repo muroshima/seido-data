@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/kosodate/ninshin/ninshin_wa/rsv-syoukan.html
 source: tokushima-36-d4
 source_id: rsv-syoukan-3e7043af
-source_updated: null
+source_updated: '2026-03-01'
 license: 不明
 attribution: 徳島市「徳島市 母子の健診・相談・助成」を加工して作成
 content_sha256: 56d71e0283211df92f42b40c8fe047d6a3b08c5ea4d7c82ca097cf29a160cff9

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/kosodate/ninshin/akatyan/1kagetu_.html
 source: tokushima-36-d4
 source_id: 1kagetu_-27ff2c4e
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 徳島市「徳島市 母子の健診・相談・助成」を加工して作成
 content_sha256: 298e2c3786981e51592ae06590d6bd4df3c7d0d04e1ac9f54ee28663f37a5bd6

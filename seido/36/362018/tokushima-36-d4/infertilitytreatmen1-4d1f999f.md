@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/kosodate/ninshin/ninshin_josei/infertilitytreatmen1.html
 source: tokushima-36-d4
 source_id: infertilitytreatmen1-4d1f999f
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 徳島市「徳島市 母子の健診・相談・助成」を加工して作成
 content_sha256: a44c4a930cd2ca29a10eff917cba16099426e4078cbb530fba30f1c78612b6f8

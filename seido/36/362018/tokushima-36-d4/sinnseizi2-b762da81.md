@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/kosodate/ninshin/akatyan/sinnseizi2.html
 source: tokushima-36-d4
 source_id: sinnseizi2-b762da81
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 徳島市「徳島市 母子の健診・相談・助成」を加工して作成
 content_sha256: 23cadac374cb2652e03fd661793e14e0690e2c1c3e7c797cc0f2bfc7a7e82100

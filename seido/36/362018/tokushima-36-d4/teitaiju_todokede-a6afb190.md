@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/kosodate/ninshin/akatyan/teitaiju_todokede.html
 source: tokushima-36-d4
 source_id: teitaiju_todokede-a6afb190
-source_updated: null
+source_updated: '2021-04-01'
 license: 不明
 attribution: 徳島市「徳島市 母子の健診・相談・助成」を加工して作成
 content_sha256: b0d544305742a24bced2b2fa6f88c32d2335435aa9d87404a710b643f74c1ec6

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/kosodate/ninshin/ninshin_wa/puremama_eiyou.html
 source: tokushima-36-d4
 source_id: puremama_eiyou-b4aa7a7f
-source_updated: null
+source_updated: '2026-06-09'
 license: 不明
 attribution: 徳島市「徳島市 母子の健診・相談・助成」を加工して作成
 content_sha256: ebba623e5dcdcc060691a163fb9e890c5b259e3f6bce957f149b7e621f95d544

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokushima.tokushima.jp/kosodate/ninshin/ninshin_wa/kyuufukinn.html
 source: tokushima-36-d4
 source_id: kyuufukinn-006f8ab6
-source_updated: null
+source_updated: '2026-09-04'
 license: 不明
 attribution: 徳島市「徳島市 母子の健診・相談・助成」を加工して作成
 content_sha256: 0086286cc778593b1e5a30f3463ae462818b92603cb12409d6f16307dbafb60c

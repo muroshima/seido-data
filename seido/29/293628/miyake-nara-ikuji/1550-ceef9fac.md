@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miyake.lg.jp/soshiki/17/1550.html
 source: miyake-nara-ikuji
 source_id: 1550-ceef9fac
-source_updated: null
+source_updated: '2024-01-17'
 license: 出所を明示すれば著作権法上認められる範囲で引用・転載可
 attribution: 三宅町「三宅町 育児」を加工して作成
 content_sha256: a67f6a9d6923a9176c5ccf59aed6776434f9db9b4645ddd2e04cff92286e31d1

@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/kenko/fukushi/keizaitekifutan/shogaiszei.html
 source: nishinomiya-shogai-keizai
 source_id: shogaiszei-c5003e0f
-source_updated: null
+source_updated: '2026-04-17'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 障害のある人の経済的負担の軽減」を加工して作成
 content_sha256: 68d0a3d6ebd11b6b2cd179deaaaaf0656cf26ca28dab81d1ef1abe8dab5f3a15

@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/kenko/fukushi/keizaitekifutan/tsusyosisetsu.html
 source: nishinomiya-shogai-keizai
 source_id: tsusyosisetsu-d7e21dd5
-source_updated: null
+source_updated: '2025-11-11'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 障害のある人の経済的負担の軽減」を加工して作成
 content_sha256: 06625456c9bd718c85ee1e45b008505b1b3f9a05f7fdd3079171320d1e5e62c7

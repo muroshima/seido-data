@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/kurashi/nenkin/kyufu/gaikokushogaisha.html
 source: nishinomiya-shogai-keizai
 source_id: gaikokushogaisha-8484dfcc
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 障害のある人の経済的負担の軽減」を加工して作成
 content_sha256: d3fe482c3f11edf1b8b6e97bcfa21590bde4c1850c558f4920b9134400f82a3f

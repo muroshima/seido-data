@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/kenko/fukushi/keizaitekifutan/nhkhousoujusinryou.html
 source: nishinomiya-shogai-keizai
 source_id: nhkhousoujusinryou-601f3e0f
-source_updated: null
+source_updated: '2023-04-01'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 障害のある人の経済的負担の軽減」を加工して作成
 content_sha256: f40342ef1de3e0f6de53b2b1bc022743dd1856d7156bc06aaa50b83336b7e0bc

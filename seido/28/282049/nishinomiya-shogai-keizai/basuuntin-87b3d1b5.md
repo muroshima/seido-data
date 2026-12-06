@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/kenko/fukushi/keizaitekifutan/basuuntin.html
 source: nishinomiya-shogai-keizai
 source_id: basuuntin-87b3d1b5
-source_updated: null
+source_updated: '2021-04-01'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 障害のある人の経済的負担の軽減」を加工して作成
 content_sha256: 250396d988632297323e150c0af7615d44c7ad8073d9ce2795ae7f6e01f41916

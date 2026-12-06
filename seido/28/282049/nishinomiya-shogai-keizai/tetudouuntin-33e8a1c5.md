@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/kenko/fukushi/keizaitekifutan/tetudouuntin.html
 source: nishinomiya-shogai-keizai
 source_id: tetudouuntin-33e8a1c5
-source_updated: null
+source_updated: '2025-04-01'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 障害のある人の経済的負担の軽減」を加工して作成
 content_sha256: 8484c9d3868712de780382ff2d43a44426e3930081f8a87c45bd4270aa480334

@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/kenko/fukushi/keizaitekifutan/koukuuunntinn.html
 source: nishinomiya-shogai-keizai
 source_id: koukuuunntinn-f74de44e
-source_updated: null
+source_updated: '2021-01-07'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 障害のある人の経済的負担の軽減」を加工して作成
 content_sha256: 0c0f0e92246e03b441daa92a97ad67fdf2950648f5ff9123385a9e49e219fb0b

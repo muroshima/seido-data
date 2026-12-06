@@ -6,7 +6,7 @@ support: null
 url: https://www.nishi.or.jp/kenko/fukushi/keizaitekifutan/suidougesuidou.html
 source: nishinomiya-shogai-keizai
 source_id: suidougesuidou-7fa5fe6f
-source_updated: null
+source_updated: '2021-09-07'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 障害のある人の経済的負担の軽減」を加工して作成
 content_sha256: e06ce8b500b744dfab587c8dd5629b95cc9a4015b868620caeff88c1eb237fd7

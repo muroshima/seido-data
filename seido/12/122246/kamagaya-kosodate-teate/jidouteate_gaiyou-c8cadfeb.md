@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamagaya.chiba.jp/kosodate-kyouiku/kosodate/teate-josei/jidouteate_gaiyou.html
 source: kamagaya-kosodate-teate
 source_id: jidouteate_gaiyou-c8cadfeb
-source_updated: null
+source_updated: '2026-11-16'
 license: 営利目的の使用・無断転載を禁止
 attribution: 鎌ケ谷市「鎌ケ谷市 子どもの手当て・医療費助成」を加工して作成
 content_sha256: 9ceb6292ccb7c607f8d8d23ff1ec43715416ef5bd197d5402f879cdb5f2206a6

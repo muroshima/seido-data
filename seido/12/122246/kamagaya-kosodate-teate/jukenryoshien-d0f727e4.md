@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamagaya.chiba.jp/kosodate-kyouiku/kosodate/teate-josei/jukenryoshien.html
 source: kamagaya-kosodate-teate
 source_id: jukenryoshien-d0f727e4
-source_updated: null
+source_updated: '2026-12-02'
 license: 営利目的の使用・無断転載を禁止
 attribution: 鎌ケ谷市「鎌ケ谷市 子どもの手当て・医療費助成」を加工して作成
 content_sha256: 8e87bf73d4231f652f1474290da9daaa86df2e53810c4ad9bc4b38cfb14478ae

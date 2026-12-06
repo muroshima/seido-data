@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamagaya.chiba.jp/kosodate-kyouiku/kosodate/teate-josei/PublicMedicalHub.html
 source: kamagaya-kosodate-teate
 source_id: PublicMedicalHub-21062e3f
-source_updated: null
+source_updated: '2026-11-16'
 license: 営利目的の使用・無断転載を禁止
 attribution: 鎌ケ谷市「鎌ケ谷市 子どもの手当て・医療費助成」を加工して作成
 content_sha256: 050c2f1cb4d7ee3cd60c878fa0dbe168589da075dee47503528cc7250a89825a

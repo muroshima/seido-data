@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kamagaya.chiba.jp/kosodate-kyouiku/kosodate/teate-josei/kotsuziko.html
 source: kamagaya-kosodate-teate
 source_id: kotsuziko-393bfde5
-source_updated: null
+source_updated: '2018-06-25'
 license: 営利目的の使用・無断転載を禁止
 attribution: 鎌ケ谷市「鎌ケ谷市 子どもの手当て・医療費助成」を加工して作成
 content_sha256: 67aa010eee7aabd30a0c0fc1438706fa95b70c3782364ff8d31f6aa32c2cdd5d

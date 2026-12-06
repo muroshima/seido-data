@@ -6,7 +6,7 @@ support: null
 url: https://www.maoi-net.jp/kurashi/shigoto/yushi_hojo/seisanseikojo.html
 source: maoi-net-d5
 source_id: seisanseikojo-0d9e3062
-source_updated: null
+source_updated: '2023-03-30'
 license: 不明
 attribution: 長沼町「長沼町 融資・補助制度」を加工して作成
 content_sha256: 3968714a03fbe83e7ba80536fe8810e2a5b5786ed57b0d3154eea806ffbe78b4

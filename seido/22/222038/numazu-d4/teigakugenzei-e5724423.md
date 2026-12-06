@@ -6,7 +6,7 @@ support: null
 url: https://www.city.numazu.shizuoka.jp/kurashi/zei_hoken/shizei/topics/teigakugenzei.htm
 source: numazu-d4
 source_id: teigakugenzei-e5724423
-source_updated: null
+source_updated: '2024-05-31'
 license: 不明
 attribution: 沼津市「沼津市 低所得者支援及び定額減税補足給付金について」を加工して作成
 content_sha256: f0cb95658a95b94b83af5702732335e0da270e8d97a6f9f99620c66304e554a6

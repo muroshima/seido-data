@@ -6,7 +6,7 @@ support: null
 url: https://www.city.numazu.shizuoka.jp/kurashi/fukushi/rinjikyufu/kyufu_r06_2.htm
 source: numazu-d4
 source_id: kyufu_r06_2-28dd9b08
-source_updated: null
+source_updated: '2025-04-09'
 license: 不明
 attribution: 沼津市「沼津市 低所得者支援及び定額減税補足給付金について」を加工して作成
 content_sha256: ee4083a50f2547003d57dcb8b044dfdf9f1dd17b8154f06608bdc1f4b5313a1e

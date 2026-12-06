@@ -6,7 +6,7 @@ support: null
 url: https://www.city.numazu.shizuoka.jp/kurashi/fukushi/rinjikyufu/kyufu_chosei.htm
 source: numazu-d4
 source_id: kyufu_chosei-7c351524
-source_updated: null
+source_updated: '2024-11-01'
 license: 不明
 attribution: 沼津市「沼津市 低所得者支援及び定額減税補足給付金について」を加工して作成
 content_sha256: 7b04c1d16c9ce9770c93dd8737745ea333355cc3fb30467f53510e00f11350ea

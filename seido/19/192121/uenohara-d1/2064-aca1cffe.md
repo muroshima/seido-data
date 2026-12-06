@@ -6,7 +6,7 @@ support: null
 url: https://www.city.uenohara.yamanashi.jp/page/2064.html
 source: uenohara-d1
 source_id: 2064-aca1cffe
-source_updated: null
+source_updated: '2025-05-08'
 license: 不明
 attribution: 上野原市「上野原市 補助金・奨励金」を加工して作成
 content_sha256: 5c87fedc07f40dbf81ea2d8848f2e2c4038e8e69cd8a9768da89480715cf285e

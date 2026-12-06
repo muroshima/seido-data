@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kanoya.lg.jp/syoukoushinkou/sangyo/shokogyo/hojokin/shikinhoshoryo.html
 source: kanoya-d3
 source_id: shikinhoshoryo-ebd2e802
-source_updated: null
+source_updated: '2026-11-20'
 license: 不明
 attribution: 鹿屋市「鹿屋市 補助金制度」を加工して作成
 content_sha256: 75e7b3ff73040bbf056a01520a602614bf2ec98e4019b3f165bf3696902a0c34

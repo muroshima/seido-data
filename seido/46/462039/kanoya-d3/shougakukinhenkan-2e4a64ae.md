@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kanoya.lg.jp/koyou/hozyokin/shougakukinhenkan.html
 source: kanoya-d3
 source_id: shougakukinhenkan-2e4a64ae
-source_updated: null
+source_updated: '2026-07-06'
 license: 不明
 attribution: 鹿屋市「鹿屋市 補助金制度」を加工して作成
 content_sha256: 6ab3b8d6314546aa67014f9bdbc68200862cde9684b3806b1cc66bfcc19ed811

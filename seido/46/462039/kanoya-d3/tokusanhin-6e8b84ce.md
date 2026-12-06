@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kanoya.lg.jp/syoukou/tokusanhin.html
 source: kanoya-d3
 source_id: tokusanhin-6e8b84ce
-source_updated: null
+source_updated: '2025-08-19'
 license: 不明
 attribution: 鹿屋市「鹿屋市 補助金制度」を加工して作成
 content_sha256: 41d393302d1ff1237f668e9eec658e1043bfe7044a4d3433a538425291bdabbd

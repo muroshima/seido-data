@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kanoya.lg.jp/syoukoushinkou/kourituka.html
 source: kanoya-d3
 source_id: kourituka-804d3528
-source_updated: null
+source_updated: '2023-12-27'
 license: 不明
 attribution: 鹿屋市「鹿屋市 補助金制度」を加工して作成
 content_sha256: be27c2417bef120380ba69dcc339fe0dcc71daaf1da566017499bbdc45020b61

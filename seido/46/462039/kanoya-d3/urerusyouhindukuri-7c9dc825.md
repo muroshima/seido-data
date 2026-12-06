@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kanoya.lg.jp/syokunou/sangyo/shokogyo/6jisangyo/urerusyouhindukuri.html
 source: kanoya-d3
 source_id: urerusyouhindukuri-7c9dc825
-source_updated: null
+source_updated: '2026-11-09'
 license: 不明
 attribution: 鹿屋市「鹿屋市 補助金制度」を加工して作成
 content_sha256: 4eabcb339fa64a80dc43d132835da97318bfc535c56e82c04744358436099058

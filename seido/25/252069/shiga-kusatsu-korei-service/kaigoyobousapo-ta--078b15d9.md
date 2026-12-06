@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kusatsu.shiga.jp/fukushikenko/koreisha/service/kaigoyobousapo-ta-.html
 source: shiga-kusatsu-korei-service
 source_id: kaigoyobousapo-ta--078b15d9
-source_updated: null
+source_updated: '2023-12-14'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 高齢福祉 制度・サービス」を加工して作成
 content_sha256: dae2d2bea9d3c4e1f4030dc96c5b8deba4db73cff4c43cffa39a7b87a2404adb

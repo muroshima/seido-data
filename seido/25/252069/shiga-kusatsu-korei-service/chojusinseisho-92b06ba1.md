@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kusatsu.shiga.jp/fukushikenko/koreisha/service/chojusinseisho.html
 source: shiga-kusatsu-korei-service
 source_id: chojusinseisho-92b06ba1
-source_updated: null
+source_updated: '2026-06-24'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 高齢福祉 制度・サービス」を加工して作成
 content_sha256: 2e0acfa995490eb1838ded1de70ff9e90ef9877a2898917b168e06a79bbb46cf

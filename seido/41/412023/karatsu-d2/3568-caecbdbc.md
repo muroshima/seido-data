@@ -6,7 +6,7 @@ support: null
 url: https://www.city.karatsu.lg.jp/page/3568.html
 source: karatsu-d2
 source_id: 3568-caecbdbc
-source_updated: null
+source_updated: '2026-09-03'
 license: 不明
 attribution: 唐津市「唐津市 補助金助成金」を加工して作成
 content_sha256: d8099bb50cdfc928b458c1dea7f6738dea8378d87ee73ef4a1f5240d38561660

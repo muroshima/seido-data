@@ -6,7 +6,7 @@ support: null
 url: https://www.yoron.jp/list00167.html
 source: yoron-d1
 source_id: list00167-3cffdd7c
-source_updated: null
+source_updated: '2026-11-05'
 license: 不明
 attribution: 与論町「与論町 子育てに関する手当・支援・助成」を加工して作成
 content_sha256: a4491a95b969c98b9f89738d93f503ba6d29a5a6111f7c7c571bf86dd974e6b0

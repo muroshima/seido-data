@@ -6,7 +6,7 @@ support: null
 url: https://www.town.aizubange.fukushima.jp/life/2/16/49/index-2.html
 source: aizubange-d1
 source_id: index-2-e639af52
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 会津坂下町「会津坂下町 各種給付・助成制度」を加工して作成
 content_sha256: a2bd67e2006d7daacfd26336e89ee9536ad9c35d2c93e30ef3d0e257d5642957

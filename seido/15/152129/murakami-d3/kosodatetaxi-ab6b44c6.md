@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murakami.lg.jp/site/kodomo/kosodatetaxi.html
 source: murakami-d3
 source_id: kosodatetaxi-ab6b44c6
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 村上市「村上市 手当・助成」を加工して作成
 content_sha256: 28f910f3a56ff6122edb21ff9a82a40dd4379488e624c15520eedb818ac2a5a3

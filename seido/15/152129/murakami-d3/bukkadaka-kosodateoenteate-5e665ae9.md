@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murakami.lg.jp/soshiki/154/bukkadaka-kosodateoenteate.html
 source: murakami-d3
 source_id: bukkadaka-kosodateoenteate-5e665ae9
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 村上市「村上市 手当・助成」を加工して作成
 content_sha256: 86c572a080595818f577a311d503961cec4154a81be0a66c12ce72037db00a7d

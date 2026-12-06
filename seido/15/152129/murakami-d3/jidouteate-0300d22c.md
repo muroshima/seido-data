@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murakami.lg.jp/site/kodomo/jidouteate.html
 source: murakami-d3
 source_id: jidouteate-0300d22c
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 村上市「村上市 手当・助成」を加工して作成
 content_sha256: c4c2f55b90f2834166988636b974bd1a2762e7acc9dfa72745937d5e1ec1c4ff

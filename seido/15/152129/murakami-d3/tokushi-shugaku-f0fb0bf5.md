@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murakami.lg.jp/soshiki/75/tokushi-shugaku.html
 source: murakami-d3
 source_id: tokushi-shugaku-f0fb0bf5
-source_updated: null
+source_updated: '2026-09-14'
 license: 不明
 attribution: 村上市「村上市 手当・助成」を加工して作成
 content_sha256: 1ac8b07bd2542b6b6355d1299d12f76af0d18f1e60b162da6b2b0ec45c9c081b

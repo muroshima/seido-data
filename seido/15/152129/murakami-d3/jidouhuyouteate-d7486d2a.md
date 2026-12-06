@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murakami.lg.jp/site/kodomo/jidouhuyouteate.html
 source: murakami-d3
 source_id: jidouhuyouteate-d7486d2a
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 村上市「村上市 手当・助成」を加工して作成
 content_sha256: 8ed785e44cc1846f619e366e0bc448f2aa37effc63ab714405c075ca37926caf

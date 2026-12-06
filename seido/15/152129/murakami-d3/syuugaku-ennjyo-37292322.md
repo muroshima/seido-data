@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murakami.lg.jp/soshiki/75/syuugaku-ennjyo.html
 source: murakami-d3
 source_id: syuugaku-ennjyo-37292322
-source_updated: null
+source_updated: '2026-06-26'
 license: 不明
 attribution: 村上市「村上市 手当・助成」を加工して作成
 content_sha256: 6d3b6d2f8df6e05952f589c058fe9846d90b2911c6d48b812083e7727b9d42b9

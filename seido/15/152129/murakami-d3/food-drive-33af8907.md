@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murakami.lg.jp/soshiki/37/food-drive.html
 source: murakami-d3
 source_id: food-drive-33af8907
-source_updated: null
+source_updated: '2026-11-19'
 license: 不明
 attribution: 村上市「村上市 手当・助成」を加工して作成
 content_sha256: 364924ae1069a07117b074760a6d080e38ef50d49530b4b02c6db7f1000d66db

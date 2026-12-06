@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murakami.lg.jp/soshiki/154/zidoteatekaisei.html
 source: murakami-d3
 source_id: zidoteatekaisei-aecabff8
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 村上市「村上市 手当・助成」を加工して作成
 content_sha256: 42a6be93aa11984e7817d73b7ac2b9c97d19a3e90612d1a51dc57435f2710f4a

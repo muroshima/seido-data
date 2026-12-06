@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murakami.lg.jp/site/kodomo/kodomonoiryohi.html
 source: murakami-d3
 source_id: kodomonoiryohi-bb46c21c
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 村上市「村上市 手当・助成」を加工して作成
 content_sha256: e393f9b9c28b9760226ed2908cc88359dffccc13a36856a2d0e5e238ec0804dc

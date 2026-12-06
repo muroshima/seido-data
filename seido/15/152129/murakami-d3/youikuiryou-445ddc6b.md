@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murakami.lg.jp/site/kodomo/youikuiryou.html
 source: murakami-d3
 source_id: youikuiryou-445ddc6b
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 村上市「村上市 手当・助成」を加工して作成
 content_sha256: 06b88d234859201edd7c6eb08ab9aa13ac54d98cc20ad8289e78810dc542deec

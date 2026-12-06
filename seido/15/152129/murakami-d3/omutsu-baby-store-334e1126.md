@@ -6,7 +6,7 @@ support: null
 url: https://www.city.murakami.lg.jp/soshiki/32/omutsu-baby-store.html
 source: murakami-d3
 source_id: omutsu-baby-store-334e1126
-source_updated: null
+source_updated: '2024-08-22'
 license: 不明
 attribution: 村上市「村上市 手当・助成」を加工して作成
 content_sha256: 4901d0dabba031afbc0b4438c649f0865b79b35e76ab289eea5878dc49efd538

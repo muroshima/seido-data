@@ -6,7 +6,7 @@ support: null
 url: https://www.satsuma-net.jp/kosodate/mokuteki/teatejosei/teate/7891.html
 source: satsuma-net-d1
 source_id: 7891-ddaf8dda
-source_updated: null
+source_updated: '2024-10-01'
 license: 不明
 attribution: さつま町「さつま町 手当・助成」を加工して作成
 content_sha256: 42c75e177ca4779970eee9b17cb36b6d1f28d7e575ff844e47e3ff83e9dbe252

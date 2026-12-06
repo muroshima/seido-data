@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chino.lg.jp/site/kids/ibashodukuri.html
 source: chino-d1
 source_id: ibashodukuri-0b621df6
-source_updated: null
+source_updated: '2026-03-31'
 license: 不明
 attribution: 茅野市「茅野市 助成・手当・給付」を加工して作成
 content_sha256: 8a65bc4ebb6300d2510193f9b6fda94dbc11d8566183fd914f701d2f10376388

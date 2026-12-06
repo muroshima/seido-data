@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chino.lg.jp/site/kids/kosodateouenteate.html
 source: chino-d1
 source_id: kosodateouenteate-adfe1394
-source_updated: null
+source_updated: '2026-04-16'
 license: 不明
 attribution: 茅野市「茅野市 助成・手当・給付」を加工して作成
 content_sha256: f21ae94dd37af466662783771bc825a78dc28813ba11c466215b9da081e52ba4

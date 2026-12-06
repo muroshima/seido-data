@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chino.lg.jp/soshiki/shogaigakushu/dentou.html
 source: chino-d1
 source_id: dentou-17f277a1
-source_updated: null
+source_updated: '2024-10-18'
 license: 不明
 attribution: 茅野市「茅野市 助成・手当・給付」を加工して作成
 content_sha256: d4e3e1197594ebda0f394a779c125d6171fece710b94e86704beb3d8d587472e

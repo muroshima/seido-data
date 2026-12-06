@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chino.lg.jp/soshiki/koureisyahoken/shotokuyoken.html
 source: chino-d1
 source_id: shotokuyoken-c122920f
-source_updated: null
+source_updated: '2026-08-01'
 license: 不明
 attribution: 茅野市「茅野市 助成・手当・給付」を加工して作成
 content_sha256: 9d36a63fa3c158457910918048f5fac2ced2431dad462897e88c81e85171a751

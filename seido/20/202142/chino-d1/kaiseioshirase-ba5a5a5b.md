@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chino.lg.jp/soshiki/koureisyahoken/kaiseioshirase.html
 source: chino-d1
 source_id: kaiseioshirase-ba5a5a5b
-source_updated: null
+source_updated: '2026-08-01'
 license: 不明
 attribution: 茅野市「茅野市 助成・手当・給付」を加工して作成
 content_sha256: 4892520a4f1dad2858a1b170af5a3f9f5df5d022935ad37c672684bde8d681cb

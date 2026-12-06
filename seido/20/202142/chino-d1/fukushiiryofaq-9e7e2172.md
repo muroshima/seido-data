@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chino.lg.jp/site/kids/fukushiiryofaq.html
 source: chino-d1
 source_id: fukushiiryofaq-9e7e2172
-source_updated: null
+source_updated: '2026-08-01'
 license: 不明
 attribution: 茅野市「茅野市 助成・手当・給付」を加工して作成
 content_sha256: fc88bcc5e2385e1cb42aa72b3bf8629c3e0685365eae1911c047f65d5d643f9b

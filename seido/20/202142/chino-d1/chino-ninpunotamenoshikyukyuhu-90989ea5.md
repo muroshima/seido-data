@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chino.lg.jp/site/kids/chino-ninpunotamenoshikyukyuhu.html
 source: chino-d1
 source_id: chino-ninpunotamenoshikyukyuhu-90989ea5
-source_updated: null
+source_updated: '2026-06-25'
 license: 不明
 attribution: 茅野市「茅野市 助成・手当・給付」を加工して作成
 content_sha256: 9fbce0a615aa0771190768296d1712f82509bdb9675147a37138507f54c5ecb9

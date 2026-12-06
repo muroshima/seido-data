@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chino.lg.jp/soshiki/koureisyahoken/kaiseishosai.html
 source: chino-d1
 source_id: kaiseishosai-6d82c836
-source_updated: null
+source_updated: '2026-03-23'
 license: 不明
 attribution: 茅野市「茅野市 助成・手当・給付」を加工して作成
 content_sha256: db7b13dbe0a745eb1fa9f31ca2ebfec27f6d6b764ca1c1e8ff251321c81706af

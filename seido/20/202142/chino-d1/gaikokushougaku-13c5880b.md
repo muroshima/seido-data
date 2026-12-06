@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chino.lg.jp/site/kids/gaikokushougaku.html
 source: chino-d1
 source_id: gaikokushougaku-13c5880b
-source_updated: null
+source_updated: '2024-07-31'
 license: 不明
 attribution: 茅野市「茅野市 助成・手当・給付」を加工して作成
 content_sha256: c198eb2e6c287da6974927f9132cf29fa11781e51704db21a217880ff436191c

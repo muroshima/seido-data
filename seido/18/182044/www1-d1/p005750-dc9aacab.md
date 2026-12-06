@@ -10,7 +10,7 @@ source_updated: '2026-04-01'
 license: 不明
 attribution: 小浜市「小浜市 補助金・助成金」を加工して作成
 content_sha256: cc6c6b7b982a20a888e3e4dcbfa4e50b23e86a27e0f7d335ff6c2d99089e91a2
-facts_sha256: 8a092eae1507db4cfe736aa105ab436c4a1999aee1072ca884cb2069f81ee26c
+facts_sha256: cc6c6b7b982a20a888e3e4dcbfa4e50b23e86a27e0f7d335ff6c2d99089e91a2
 ---
 
 # 市内に定住して就業する人の奨学金返還を支援します

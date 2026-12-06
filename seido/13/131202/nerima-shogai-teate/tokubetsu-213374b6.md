@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nerima.tokyo.jp/hokenfukushi/shogai/teate/tokubetsu.html
 source: nerima-shogai-teate
 source_id: tokubetsu-213374b6
-source_updated: null
+source_updated: '2026-08-01'
 license: 法令で認められる場合等を除き無断転載・複製禁止
 attribution: 練馬区「手当・年金（障害者）」を加工して作成
 content_sha256: 6c9b56d87ad1deb0733f3fe581133a86af003baee1daebd0155aad742162cfb9

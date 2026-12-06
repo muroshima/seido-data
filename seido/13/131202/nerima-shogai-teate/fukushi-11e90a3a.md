@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nerima.tokyo.jp/hokenfukushi/shogai/teate/fukushi.html
 source: nerima-shogai-teate
 source_id: fukushi-11e90a3a
-source_updated: null
+source_updated: '2026-08-01'
 license: 法令で認められる場合等を除き無断転載・複製禁止
 attribution: 練馬区「手当・年金（障害者）」を加工して作成
 content_sha256: b6547d7a696e3337c89e364b9fef5b85be01352eff1a1c387fe4135392bd180f

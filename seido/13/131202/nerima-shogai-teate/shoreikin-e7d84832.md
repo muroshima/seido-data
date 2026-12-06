@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nerima.tokyo.jp/hokenfukushi/shogai/teate/shoreikin.html
 source: nerima-shogai-teate
 source_id: shoreikin-e7d84832
-source_updated: null
+source_updated: '2026-04-01'
 license: 法令で認められる場合等を除き無断転載・複製禁止
 attribution: 練馬区「手当・年金（障害者）」を加工して作成
 content_sha256: 4acb7db9fe71790ac47f256ec2d52ca77b13fe13c302c3dc2b88c015d451d16d

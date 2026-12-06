@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nerima.tokyo.jp/kurashi/nenkinhoken/kokuminnenkin/nenkin_jukyu/shogai.html
 source: nerima-shogai-teate
 source_id: shogai-f16d1594
-source_updated: null
+source_updated: '2026-04-01'
 license: 法令で認められる場合等を除き無断転載・複製禁止
 attribution: 練馬区「手当・年金（障害者）」を加工して作成
 content_sha256: 56aae4a27f04b42e8280683a4b05b6d3e6fe66c4c181d5dbb8eda6ccf67aff89

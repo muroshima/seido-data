@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nerima.tokyo.jp/kosodatekyoiku/kodomo/teateiryo/tokubetujidoufuyou.html
 source: nerima-shogai-teate
 source_id: tokubetujidoufuyou-7cb8e6af
-source_updated: null
+source_updated: '2026-08-01'
 license: 法令で認められる場合等を除き無断転載・複製禁止
 attribution: 練馬区「手当・年金（障害者）」を加工して作成
 content_sha256: e12dbb8e8451c9d96b151201874b473157d96ea565c42d567c88e40c200a17ff

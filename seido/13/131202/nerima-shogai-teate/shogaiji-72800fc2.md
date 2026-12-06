@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nerima.tokyo.jp/hokenfukushi/shogai/teate/shogaiji.html
 source: nerima-shogai-teate
 source_id: shogaiji-72800fc2
-source_updated: null
+source_updated: '2026-08-01'
 license: 法令で認められる場合等を除き無断転載・複製禁止
 attribution: 練馬区「手当・年金（障害者）」を加工して作成
 content_sha256: 3b3342bbab748768ae78b6a22469990ae7aab9c0cf433f2e560b70b0fc187e15

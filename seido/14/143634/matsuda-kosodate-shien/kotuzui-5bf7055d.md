@@ -6,7 +6,7 @@ support: null
 url: https://town.matsuda.kanagawa.jp/soshiki/8/kotuzui.html
 source: matsuda-kosodate-shien
 source_id: kotuzui-5bf7055d
-source_updated: null
+source_updated: '2018-04-02'
 license: 私的使用・引用を除き無断複製・転載不可
 attribution: 松田町「松田町 子育て支援」を加工して作成
 content_sha256: 6827cfecf5f3e3aea5c46d1104d78ba121596bc86174de37806e9873cbb399d7

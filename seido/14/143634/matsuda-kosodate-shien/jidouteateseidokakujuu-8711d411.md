@@ -6,7 +6,7 @@ support: null
 url: https://town.matsuda.kanagawa.jp/soshiki/8/jidouteateseidokakujuu.html
 source: matsuda-kosodate-shien
 source_id: jidouteateseidokakujuu-8711d411
-source_updated: null
+source_updated: '2024-09-18'
 license: 私的使用・引用を除き無断複製・転載不可
 attribution: 松田町「松田町 子育て支援」を加工して作成
 content_sha256: 30bf9cc5af699d136c207417a4d10cf4a7c99db610c283be954f293ecdc98a8c

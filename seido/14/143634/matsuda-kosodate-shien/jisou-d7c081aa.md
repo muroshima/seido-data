@@ -6,7 +6,7 @@ support: null
 url: https://town.matsuda.kanagawa.jp/soshiki/8/jisou.html
 source: matsuda-kosodate-shien
 source_id: jisou-d7c081aa
-source_updated: null
+source_updated: '2022-10-04'
 license: 私的使用・引用を除き無断複製・転載不可
 attribution: 松田町「松田町 子育て支援」を加工して作成
 content_sha256: 7092ca251854e1401f718ef2f3eeb31084fcece1de745aae51fbdde1ef087084

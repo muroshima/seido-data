@@ -6,7 +6,7 @@ support: null
 url: https://town.matsuda.kanagawa.jp/soshiki/7/hogoshi.html
 source: matsuda-kosodate-shien
 source_id: hogoshi-a205c001
-source_updated: null
+source_updated: '2023-04-01'
 license: 私的使用・引用を除き無断複製・転載不可
 attribution: 松田町「松田町 子育て支援」を加工して作成
 content_sha256: 1d80755b1bc4c4bd87d734dedc099917efb08253f6e498a1f7bdcd388d28655c

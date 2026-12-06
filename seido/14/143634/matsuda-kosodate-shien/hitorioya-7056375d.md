@@ -6,7 +6,7 @@ support: null
 url: https://town.matsuda.kanagawa.jp/soshiki/8/hitorioya.html
 source: matsuda-kosodate-shien
 source_id: hitorioya-7056375d
-source_updated: null
+source_updated: '2016-06-23'
 license: 私的使用・引用を除き無断複製・転載不可
 attribution: 松田町「松田町 子育て支援」を加工して作成
 content_sha256: b3813e32367f9eed9e4914c61d5aab124add9a888b1e949c0ac1880d2ece16d1

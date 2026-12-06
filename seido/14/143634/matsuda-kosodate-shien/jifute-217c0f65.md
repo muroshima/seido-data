@@ -6,7 +6,7 @@ support: null
 url: https://town.matsuda.kanagawa.jp/soshiki/8/jifute.html
 source: matsuda-kosodate-shien
 source_id: jifute-217c0f65
-source_updated: null
+source_updated: '2026-07-01'
 license: 私的使用・引用を除き無断複製・転載不可
 attribution: 松田町「松田町 子育て支援」を加工して作成
 content_sha256: d6193b67c32bef0d62893f7b261267be68724e41154393c0c0489884872d7288

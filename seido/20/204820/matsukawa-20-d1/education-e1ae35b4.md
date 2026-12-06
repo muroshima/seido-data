@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.matsukawa.nagano.jp/education/?content=196
 source: matsukawa-20-d1
 source_id: education-e1ae35b4
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 松川村「松川村 補助・給付」を加工して作成
 content_sha256: 1dda92d6f08aff4bd7020a217998878122a4341d4eb6f2c30ac712914f8c37a4

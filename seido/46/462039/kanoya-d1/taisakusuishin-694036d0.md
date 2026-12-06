@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kanoya.lg.jp/kenkan/kyoiku/kosodate/teate/taisakusuishin.html
 source: kanoya-d1
 source_id: taisakusuishin-694036d0
-source_updated: null
+source_updated: '2026-05-29'
 license: 不明
 attribution: 鹿屋市「鹿屋市 手当・助成・届出」を加工して作成
 content_sha256: cea4edf668c74e4884ff477012c83b7e721757c05860aa97d44b7a305ea6d9ba

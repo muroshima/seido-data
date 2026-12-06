@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kanoya.lg.jp/jidou/kyoiku/kosodate/teate/jidoteate.html
 source: kanoya-d1
 source_id: jidoteate-d165e732
-source_updated: null
+source_updated: '2026-07-09'
 license: 不明
 attribution: 鹿屋市「鹿屋市 手当・助成・届出」を加工して作成
 content_sha256: 37b60edff4f1582afa67566675c6167652c54305331e1e43b5c6a1987587a33a

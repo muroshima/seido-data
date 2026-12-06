@@ -6,7 +6,7 @@ support: null
 url: https://www.city.miyama.lg.jp/s034/kanko/030/080/2026energysavingeq.html
 source: miyama-d5
 source_id: 2026energysavingeq-817c0ad7
-source_updated: null
+source_updated: '2026-07-28'
 license: 不明
 attribution: みやま市「みやま市 補助金」を加工して作成
 content_sha256: 2973834d8a7b498ff5103e661b1884353cd2e735a81b4677618004f3e10856e2

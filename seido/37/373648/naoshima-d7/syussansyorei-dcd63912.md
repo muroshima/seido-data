@@ -6,7 +6,7 @@ support: null
 url: https://www.town.naoshima.lg.jp/tetsuduki/kosodate/syussansyorei.html
 source: naoshima-d7
 source_id: syussansyorei-dcd63912
-source_updated: null
+source_updated: '2024-01-04'
 license: 不明
 attribution: 直島町「直島町 直島町出産奨励金について」を加工して作成
 content_sha256: b88f7ebca416f2a49b136cdf889818fbf9b25840a7f14bd85540ca28e29a360b

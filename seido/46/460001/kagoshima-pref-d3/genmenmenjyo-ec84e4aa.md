@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kagoshima.jp/ab07/kurashi-kankyo/zei/info/genmenmenjyo.html
 source: kagoshima-pref-d3
 source_id: genmenmenjyo-ec84e4aa
-source_updated: null
+source_updated: '2026-11-02'
 license: 不明
 attribution: 鹿児島県「鹿児島県 県税の減免・免除」を加工して作成
 content_sha256: 2128e601984417947625859950fafae15f43749bc0d19363623911b195b09155

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kagoshima.jp/ab07/kurashi-kankyo/zei/info/h28kouzouhenkou.html
 source: kagoshima-pref-d3
 source_id: h28kouzouhenkou-831c55aa
-source_updated: null
+source_updated: '2026-07-10'
 license: 不明
 attribution: 鹿児島県「鹿児島県 県税の減免・免除」を加工して作成
 content_sha256: fda5fbab835c8e5f05f0cff0f9b681188d692d463f06fe6207515ccad93bf817

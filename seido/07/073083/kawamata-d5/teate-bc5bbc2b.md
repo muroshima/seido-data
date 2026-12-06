@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kawamata.lg.jp/site/kosodate-iryo/teate.html
 source: kawamata-d5
 source_id: teate-bc5bbc2b
-source_updated: null
+source_updated: '2020-04-01'
 license: 不明
 attribution: 川俣町「川俣町 児童扶養手当・特別児童扶養手当」を加工して作成
 content_sha256: bd2780b37a99f4166cf9b58feea256f17f962902658ace281298503f5f6d2514

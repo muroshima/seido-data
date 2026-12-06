@@ -6,7 +6,7 @@ support: null
 url: https://www.town.tohnosho.chiba.jp/hojokin_joseikin/zumai/8446.html
 source: tohnosho-hojokin
 source_id: 8446-ccda0cea
-source_updated: null
+source_updated: '2026-04-09'
 license: 不明
 attribution: 東庄町「東庄町 補助金・助成金」を加工して作成
 content_sha256: 119b6feb40e7bd658fa07209cd7918789fdbb298588bfb6a15c8ca09ec0769d8

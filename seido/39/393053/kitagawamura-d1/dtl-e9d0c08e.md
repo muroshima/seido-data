@@ -6,7 +6,7 @@ support: null
 url: https://www.kitagawamura.jp/life/dtl.php?hdnKey=548
 source: kitagawamura-d1
 source_id: dtl-e9d0c08e
-source_updated: null
+source_updated: '2023-09-28'
 license: 不明
 attribution: 北川村「北川村 児童医療費の助成」を加工して作成
 content_sha256: 50f715d1994b681c1e7adb778769dec52a215b688bd666da9de7272570382b00

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kofu.yamanashi.jp/jidoikuse/kenko/kosodate/nyuyoji/sukoyaka.html
 source: kofu-d2
 source_id: sukoyaka-b8d66002
-source_updated: null
+source_updated: '2026-05-19'
 license: 不明
 attribution: 甲府市「甲府市 手当や医療費助成など」を加工して作成
 content_sha256: 308c6a1078e25e475a81adf273f8ef7e6de9a5539ccd0fa3bb15be42752f28bb

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kofu.yamanashi.jp/jidoikuse/kenko/ninshin/shusan/josan.html
 source: kofu-d2
 source_id: josan-6ce017bf
-source_updated: null
+source_updated: '2025-03-19'
 license: 不明
 attribution: 甲府市「甲府市 手当や医療費助成など」を加工して作成
 content_sha256: 212cdc8153a762a6796e28fb39222a11f745668c433461c59069e9dc004a96a4

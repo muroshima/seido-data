@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kofu.yamanashi.jp/jidoikuse/kaisei2024.html
 source: kofu-d2
 source_id: kaisei2024-0ce5e40d
-source_updated: null
+source_updated: '2024-10-18'
 license: 不明
 attribution: 甲府市「甲府市 手当や医療費助成など」を加工して作成
 content_sha256: 12014b5ed70028053913b47bd5b74fde5cbba7ce70dcac664cda8b5aed61ca6e

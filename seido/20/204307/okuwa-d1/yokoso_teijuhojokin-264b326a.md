@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.okuwa.lg.jp/okuwa/iju-teiju/yokoso_teijuhojokin.html
 source: okuwa-d1
 source_id: yokoso_teijuhojokin-264b326a
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 大桑村「大桑村 ようこそ大桑村定住補助金」を加工して作成
 content_sha256: 8087370b65ce8902e0a19a2e1aec4f1be8fdd60e61700ba5b41b64d3bf088554

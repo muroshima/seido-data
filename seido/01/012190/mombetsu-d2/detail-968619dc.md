@@ -6,7 +6,7 @@ support: null
 url: https://mombetsu.jp/news/detail.html?content=687
 source: mombetsu-d2
 source_id: detail-968619dc
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 紋別市「紋別市 各種補助制度（除却・取得・改修・省エネ・再エネ導入）」を加工して作成
 content_sha256: 90f5bfbdd7859247649f8e5e9cdd7a1d3a0900e159a498739c790ec36eec5a46

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sabae.fukui.jp/kosodate_kyoiku/ninshin_shussan/jidoteate/jidoteate.html
 source: sabae-d5
 source_id: jidoteate-529af7c0
-source_updated: null
+source_updated: '2025-05-30'
 license: 不明
 attribution: 鯖江市「鯖江市 児童手当」を加工して作成
 content_sha256: b0df48953e03bddaf39c5eda2b08f7d2dca7737bb0d1503d7ec0dd84dbbf0a40

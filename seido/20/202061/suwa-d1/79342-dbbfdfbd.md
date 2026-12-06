@@ -6,7 +6,7 @@ support: null
 url: https://www.city.suwa.lg.jp/soshiki/13/79342.html
 source: suwa-d1
 source_id: 79342-dbbfdfbd
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 諏訪市「諏訪市 補助金」を加工して作成
 content_sha256: 8a5f2e43bd3c1f0403e36723e15b4b77a560edf6bf8bf8078eed0b880f9f88e0

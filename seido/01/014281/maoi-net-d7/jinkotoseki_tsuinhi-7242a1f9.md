@@ -6,7 +6,7 @@ support: null
 url: https://www.maoi-net.jp/kenko_fukushi/fukushishien/fukushi_josei/jinkotoseki_tsuinhi.html
 source: maoi-net-d7
 source_id: jinkotoseki_tsuinhi-7242a1f9
-source_updated: null
+source_updated: '2020-09-10'
 license: 不明
 attribution: 長沼町「長沼町 福祉に関する助成・制度」を加工して作成
 content_sha256: 5ef6e54c1d5ce07f4daa6d0aa4d1c75478344ea535b9fb6a8fe0b674047bfadf

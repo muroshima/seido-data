@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/site/kougyou/satellite.html
 source: iida-d3
 source_id: satellite-4b5c71d2
-source_updated: null
+source_updated: '2025-04-08'
 license: 不明
 attribution: 飯田市「飯田市 起業者・事業者向けの補助制度・助成制度・融資制度」を加工して作成
 content_sha256: a085844b071219668383a1c49d45f889757627e714ca4ccbe6335c04cce8bb87

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/soshiki/21/kinyuu12-covid19.html
 source: iida-d3
 source_id: kinyuu12-covid19-0f52925f
-source_updated: null
+source_updated: '2026-08-07'
 license: 不明
 attribution: 飯田市「飯田市 起業者・事業者向けの補助制度・助成制度・融資制度」を加工して作成
 content_sha256: b0bd1f1d54b9048f8b19dfef27bf9062cea66ba51a05bd8d0bedfe89f83c4a9f

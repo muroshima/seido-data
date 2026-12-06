@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/soshiki/25/akitenpokatuyou.html
 source: iida-d3
 source_id: akitenpokatuyou-8e43f6d2
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 飯田市「飯田市 起業者・事業者向けの補助制度・助成制度・融資制度」を加工して作成
 content_sha256: 260d4cf1424f08b8b79811096ceb2d73a0b4abd0ecebd7dfafd1761ebbd92a70

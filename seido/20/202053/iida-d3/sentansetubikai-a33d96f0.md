@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/site/kougyou/sentansetubikai.html
 source: iida-d3
 source_id: sentansetubikai-a33d96f0
-source_updated: null
+source_updated: '2026-11-02'
 license: 不明
 attribution: 飯田市「飯田市 起業者・事業者向けの補助制度・助成制度・融資制度」を加工して作成
 content_sha256: a917c18a54cf184efbbe4f234bbd2b0baa4d42d009179c4af6533f02f370ae99

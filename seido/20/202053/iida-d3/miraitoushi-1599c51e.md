@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/site/kougyou/miraitoushi.html
 source: iida-d3
 source_id: miraitoushi-1599c51e
-source_updated: null
+source_updated: '2019-03-13'
 license: 不明
 attribution: 飯田市「飯田市 起業者・事業者向けの補助制度・助成制度・融資制度」を加工して作成
 content_sha256: fdcc13266f7bdd3e89fb342d8d4a02c384fe0b42f2343fea694a89a152719e76

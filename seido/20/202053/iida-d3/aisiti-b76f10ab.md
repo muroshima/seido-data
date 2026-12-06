@@ -6,7 +6,7 @@ support: null
 url: https://www.city.iida.lg.jp/site/kougyou/aisiti.html
 source: iida-d3
 source_id: aisiti-b76f10ab
-source_updated: null
+source_updated: '2023-07-19'
 license: 不明
 attribution: 飯田市「飯田市 起業者・事業者向けの補助制度・助成制度・融資制度」を加工して作成
 content_sha256: 142b50579e95b799ec861fdf3fc1577357496df9e10d0981d9acfe4f24d25648

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kagoshima-osaki.lg.jp/sy_syoko/rishihokyuu.html
 source: kagoshima-osaki-d1
 source_id: rishihokyuu-472eb597
-source_updated: null
+source_updated: '2024-01-08'
 license: 不明
 attribution: 大崎町「大崎町 助成・手当」を加工して作成
 content_sha256: a49614b127aa90e53dae121a7e7943a21af16b965e63583c29b1b6e1edb2c070

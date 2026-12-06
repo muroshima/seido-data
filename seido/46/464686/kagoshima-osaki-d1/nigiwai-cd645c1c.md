@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kagoshima-osaki.lg.jp/ke_kyodo/nigiwai.html
 source: kagoshima-osaki-d1
 source_id: nigiwai-cd645c1c
-source_updated: null
+source_updated: '2026-10-15'
 license: 不明
 attribution: 大崎町「大崎町 助成・手当」を加工して作成
 content_sha256: 44cd9fcae10c3a2e60c78f31440286dfae86987b6efe54656df266a2c3b7e5c5

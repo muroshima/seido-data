@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kagoshima-osaki.lg.jp/kn_eisei/kurashi/sekatsukankyo/jokaso.html
 source: kagoshima-osaki-d1
 source_id: jokaso-ece55bda
-source_updated: null
+source_updated: '2024-03-27'
 license: 不明
 attribution: 大崎町「大崎町 助成・手当」を加工して作成
 content_sha256: e9892c0b290a9d0e68f6b34926977171049d6e0b23c84ddd0af61798abeb4b89

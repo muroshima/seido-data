@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kagoshima-osaki.lg.jp/sy_syoko/kigyoukatikoujou.html
 source: kagoshima-osaki-d1
 source_id: kigyoukatikoujou-4b483938
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 大崎町「大崎町 助成・手当」を加工して作成
 content_sha256: 447c6a500f90b4235830cd868393bc170a2f23007058ce46f46c4a5ed29a7196

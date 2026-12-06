@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kagoshima-osaki.lg.jp/hf_shakaifukushi/kenko/fukushi/boshifushikafu.html
 source: kagoshima-osaki-d1
 source_id: boshifushikafu-76ebbde0
-source_updated: null
+source_updated: '2026-05-07'
 license: 不明
 attribution: 大崎町「大崎町 助成・手当」を加工して作成
 content_sha256: 96cab1cdf556a42c939ab1a04e8d1e95368a79739e1934bfafdc9b3ecdb70116

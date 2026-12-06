@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kagoshima-osaki.lg.jp/kk_shomu/kyoiku-bunka/kyoiku/shugakuenjo/shogakukin/documents/syugakuenzyo2.html
 source: kagoshima-osaki-d1
 source_id: syugakuenzyo2-d23da460
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 大崎町「大崎町 助成・手当」を加工して作成
 content_sha256: 7b7b93d663c68796d2e4964f98b9dc8a9b4741c1888004c0632b175c5c4fbaa5

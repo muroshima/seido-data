@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kagoshima-osaki.lg.jp/sy_syoko/jinzaiikuseihojyokin.html
 source: kagoshima-osaki-d1
 source_id: jinzaiikuseihojyokin-e6790be7
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 大崎町「大崎町 助成・手当」を加工して作成
 content_sha256: ba921e41601b45b5f305ce25ec5dc136e733bd44f69901f0cda0837bc7128036

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kagoshima-osaki.lg.jp/hf_shougaifukushi/kenko/fukushi/shogaisha/sedo/teatenado.html
 source: kagoshima-osaki-d1
 source_id: teatenado-a70cde51
-source_updated: null
+source_updated: '2022-12-08'
 license: 不明
 attribution: 大崎町「大崎町 助成・手当」を加工して作成
 content_sha256: c1661f02eefd13f59ef87353485ca37ded93ed6527ef0ba305a9050178a75162

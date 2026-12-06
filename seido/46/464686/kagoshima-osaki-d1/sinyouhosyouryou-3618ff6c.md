@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kagoshima-osaki.lg.jp/sy_syoko/sinyouhosyouryou.html
 source: kagoshima-osaki-d1
 source_id: sinyouhosyouryou-3618ff6c
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 大崎町「大崎町 助成・手当」を加工して作成
 content_sha256: 08199aa8a42cd41a14663e4b52a481f4e2d4b95bc3406cfb4fc69a14808dd750

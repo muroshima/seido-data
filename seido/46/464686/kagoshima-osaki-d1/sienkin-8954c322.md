@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kagoshima-osaki.lg.jp/sy_syoko/documents/documents/sienkin.html
 source: kagoshima-osaki-d1
 source_id: sienkin-8954c322
-source_updated: null
+source_updated: '2024-01-08'
 license: 不明
 attribution: 大崎町「大崎町 助成・手当」を加工して作成
 content_sha256: 4ae8d2e6589daf080a61306c4910ea06ecf6954450191e63ebe4be19805ab509

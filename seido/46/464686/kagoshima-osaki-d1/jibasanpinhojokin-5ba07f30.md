@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kagoshima-osaki.lg.jp/sy_syoko/jibasanpinhojokin.html
 source: kagoshima-osaki-d1
 source_id: jibasanpinhojokin-5ba07f30
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 大崎町「大崎町 助成・手当」を加工して作成
 content_sha256: d60aa1556dba54cc5ba98411ffc9693c7194e6ed899d66cd0e5d3f7cbe931270

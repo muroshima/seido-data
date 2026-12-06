@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kagoshima-osaki.lg.jp/sy_syoko/hanrokakudai.html
 source: kagoshima-osaki-d1
 source_id: hanrokakudai-18ed9d82
-source_updated: null
+source_updated: '2024-04-03'
 license: 不明
 attribution: 大崎町「大崎町 助成・手当」を加工して作成
 content_sha256: b70cfce18abee548cac8b43741deb985fb94647ebb591aaa5c7289182e334dbe

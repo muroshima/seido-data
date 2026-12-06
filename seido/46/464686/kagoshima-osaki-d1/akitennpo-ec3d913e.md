@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kagoshima-osaki.lg.jp/sy_syoko/akitennpo.html
 source: kagoshima-osaki-d1
 source_id: akitennpo-ec3d913e
-source_updated: null
+source_updated: '2026-05-20'
 license: 不明
 attribution: 大崎町「大崎町 助成・手当」を加工して作成
 content_sha256: 544389d614c32813dec31ef0953238343fe8ca0af748f0548339a3d38c1439ba

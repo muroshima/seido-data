@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kagoshima-osaki.lg.jp/ks_kenchiku/mokuzoutaisinn.html
 source: kagoshima-osaki-d1
 source_id: mokuzoutaisinn-ddd52189
-source_updated: null
+source_updated: '2020-08-26'
 license: 不明
 attribution: 大崎町「大崎町 助成・手当」を加工して作成
 content_sha256: 55e66c2a9e8fbf1e24fdf1cf02612dd20adefb9ec075f8f370c32312bd7b2b8a

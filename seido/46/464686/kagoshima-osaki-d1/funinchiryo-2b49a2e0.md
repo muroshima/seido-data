@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kagoshima-osaki.lg.jp/hf_kenkouzoshin/kenko/kosodateshien/funinchiryo.html
 source: kagoshima-osaki-d1
 source_id: funinchiryo-2b49a2e0
-source_updated: null
+source_updated: '2024-01-30'
 license: 不明
 attribution: 大崎町「大崎町 助成・手当」を加工して作成
 content_sha256: a93210f3c5fbbe65e1e59024603b815d0a61a9ad8a301657baab2ae275011c1f

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kagoshima-osaki.lg.jp/sy_syoko/furusatocf.html
 source: kagoshima-osaki-d1
 source_id: furusatocf-f15e348f
-source_updated: null
+source_updated: '2026-06-26'
 license: 不明
 attribution: 大崎町「大崎町 助成・手当」を加工して作成
 content_sha256: 8a7fbfafd064e7975891b54fe1f810fdcb79d9a42e456f80a4820bda19082dba

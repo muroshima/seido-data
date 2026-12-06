@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kagoshima-osaki.lg.jp/sy_syoko/seisannseikoujyou.html
 source: kagoshima-osaki-d1
 source_id: seisannseikoujyou-93daf406
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 大崎町「大崎町 助成・手当」を加工して作成
 content_sha256: cd26b26d13515e3aca4a31ad4a6a4634ddeed2b9d9730ec6e69c2429114e0896

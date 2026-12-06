@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kagoshima-osaki.lg.jp/kk_gakkoukanri/syogakukin/recycle.html
 source: kagoshima-osaki-d1
 source_id: recycle-c9d79bf5
-source_updated: null
+source_updated: '2026-10-21'
 license: 不明
 attribution: 大崎町「大崎町 助成・手当」を加工して作成
 content_sha256: 9611926315c3b4a756268aad946277e4f6e45823c56c89528ba544e3339e1fd5

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/kurashi/shigotojyoho/syogyo/shoutenngaihojokin.html
 source: tokorozawa-hojo-kyufu
 source_id: shoutenngaihojokin-9dd4fd49
-source_updated: null
+source_updated: '2025-04-01'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 補助・給付・貸付（かんたんあれこれ検索）」を加工して作成
 content_sha256: cf648e114a5e8a4dab935a246719951fd31f4c5ffafa86ecee6d1ec2b995b6b0

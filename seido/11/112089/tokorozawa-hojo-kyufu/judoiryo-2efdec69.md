@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/kenko/syogaifukushi/syogai3/judoiryo.html
 source: tokorozawa-hojo-kyufu
 source_id: judoiryo-2efdec69
-source_updated: null
+source_updated: '2026-08-05'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 補助・給付・貸付（かんたんあれこれ検索）」を加工して作成
 content_sha256: 7f394e45a244bf87c7d7aa7aacefd0301b025d0f19b125473d979a082d3eff76

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/kenko/koureisyafukushi/zaitaku/teatejoseizei/kaigosya.html
 source: tokorozawa-hojo-kyufu
 source_id: kaigosya-688f6884
-source_updated: null
+source_updated: '2025-10-03'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 補助・給付・貸付（かんたんあれこれ検索）」を加工して作成
 content_sha256: 55d503b157ff922bbc41bd1f59cc1fbeb18c9ae8933253444260c7343382dab4

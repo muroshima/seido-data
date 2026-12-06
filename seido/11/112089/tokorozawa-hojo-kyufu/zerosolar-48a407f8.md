@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/kurashi/seikatukankyo/kankyo/ekojyosei/zerosolar.html
 source: tokorozawa-hojo-kyufu
 source_id: zerosolar-48a407f8
-source_updated: null
+source_updated: '2026-11-13'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 補助・給付・貸付（かんたんあれこれ検索）」を加工して作成
 content_sha256: 83ad149d366f3bf9ab974dd48a4f54220df79e77157a49590cddd18fc964f572

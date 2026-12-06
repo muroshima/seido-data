@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/kurashi/shigotojyoho/syuro/yushikashitsuke/kinrousya_jyutakuhosyu.html
 source: tokorozawa-hojo-kyufu
 source_id: kinrousya_jyutakuhosyu-ade5ac81
-source_updated: null
+source_updated: '2026-09-30'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 補助・給付・貸付（かんたんあれこれ検索）」を加工して作成
 content_sha256: 1f30deddc96c46db0cbc43cfdbfb38c2b5a470c1d6adac076ffcf84b0083e086

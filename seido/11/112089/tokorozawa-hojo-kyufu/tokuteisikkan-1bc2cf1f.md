@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/kenko/kenkoiryo/iryokyufu/tokuteisikkan.html
 source: tokorozawa-hojo-kyufu
 source_id: tokuteisikkan-1bc2cf1f
-source_updated: null
+source_updated: '2025-12-01'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 補助・給付・貸付（かんたんあれこれ検索）」を加工して作成
 content_sha256: 20b7c9f0a64a97cd6f3dda892824bf222cb638e9ab16ecc333ca5662fbb5b784

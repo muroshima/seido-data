@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/kenko/kenkoiryo/iryo/kotuzuidona-.html
 source: tokorozawa-hojo-kyufu
 source_id: kotuzuidona--f69d862d
-source_updated: null
+source_updated: '2022-10-07'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 補助・給付・貸付（かんたんあれこれ検索）」を加工して作成
 content_sha256: fdbaed232ff0d85445edd78c193ef7eb97186f1023227b0607dac97d26c53765

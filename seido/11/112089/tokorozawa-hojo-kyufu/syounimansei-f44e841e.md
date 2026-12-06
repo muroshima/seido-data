@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/kenko/karadakenkou/kodomonohoken/syounimansei.html
 source: tokorozawa-hojo-kyufu
 source_id: syounimansei-f44e841e
-source_updated: null
+source_updated: '2025-06-19'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 補助・給付・貸付（かんたんあれこれ検索）」を加工して作成
 content_sha256: bdb113a9f9ce2dbd7444da23460191e995ca8b35d5ce5eb7238f3f2a38242753

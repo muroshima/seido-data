@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/kosodatekyouiku/hitorioya/kyouikukunren.html
 source: tokorozawa-hojo-kyufu
 source_id: kyouikukunren-330fb283
-source_updated: null
+source_updated: '2024-01-25'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 補助・給付・貸付（かんたんあれこれ検索）」を加工して作成
 content_sha256: ded862b4c7c7c6a9b866dea2d61201e54b566988d07f6aca213854eed53d2a4d

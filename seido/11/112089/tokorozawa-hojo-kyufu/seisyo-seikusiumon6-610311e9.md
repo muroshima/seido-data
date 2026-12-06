@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/faq/kenfukukosofaq/houkagojidokurabu/seisyo-seikusiumon6.html
 source: tokorozawa-hojo-kyufu
 source_id: seisyo-seikusiumon6-610311e9
-source_updated: null
+source_updated: '2017-11-01'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 補助・給付・貸付（かんたんあれこれ検索）」を加工して作成
 content_sha256: ec533179d4b2d4a0a77d4a894606e38edf537b03d646a4afc81f708dfd407998

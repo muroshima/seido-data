@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/kenko/kaigohoken/kaigo4/kyuufu_kamiomutu.html
 source: tokorozawa-hojo-kyufu
 source_id: kyuufu_kamiomutu-90679d03
-source_updated: null
+source_updated: '2026-03-01'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 補助・給付・貸付（かんたんあれこれ検索）」を加工して作成
 content_sha256: 19ea5c67213088df239f9883f19300d40a9c681f5b7b6acd6eb84eeea81aa2cf

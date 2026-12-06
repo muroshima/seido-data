@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/kurashi/kenkouhoken/kokuho/hokenjigyo/ningendokku.html
 source: tokorozawa-hojo-kyufu
 source_id: ningendokku-ed2dd4a0
-source_updated: null
+source_updated: '2020-07-13'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 補助・給付・貸付（かんたんあれこれ検索）」を加工して作成
 content_sha256: 8ad92856274ec63033d328ef40364f89797841d9eb6f0fdc574029bb2010f9b8

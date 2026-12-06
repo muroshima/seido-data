@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/kurashi/kokuminnenkin/nenkinseido/tokubetusyogaikyufukin.html
 source: tokorozawa-hojo-kyufu
 source_id: tokubetusyogaikyufukin-f6b8c6f8
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 補助・給付・貸付（かんたんあれこれ検索）」を加工して作成
 content_sha256: 69a579adf2d5b82b2e8a44b39537c26fa2f19927b451829efe4659bb287cf34b

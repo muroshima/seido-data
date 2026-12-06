@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/kurashi/shigotojyoho/nogyo/syuno/seinensyunoukyuhukin.html
 source: tokorozawa-hojo-kyufu
 source_id: seinensyunoukyuhukin-a60e83e5
-source_updated: null
+source_updated: '2024-08-13'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 補助・給付・貸付（かんたんあれこれ検索）」を加工して作成
 content_sha256: 435ce37193c047e6d550d93cd2dfbb285390b10e28a48d3d25051d179c04184b

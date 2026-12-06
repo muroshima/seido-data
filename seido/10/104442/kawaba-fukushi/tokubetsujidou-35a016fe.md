@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.kawaba.gunma.jp/kurashi/fukushi/fukushi/tokubetsujidou.html
 source: kawaba-fukushi
 source_id: tokubetsujidou-35a016fe
-source_updated: null
+source_updated: '2026-06-08'
 license: 不明
 attribution: 川場村「川場村 福祉」を加工して作成
 content_sha256: ee2179b3332380b2550e9d3b142c98005372e78ef9bdbf9c00b2c195bb96e06d

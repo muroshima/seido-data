@@ -6,7 +6,7 @@ support: null
 url: https://www.vill.kawaba.gunma.jp/kurashi/fukushi/fukushi/post_24.html
 source: kawaba-fukushi
 source_id: post_24-bd478de7
-source_updated: null
+source_updated: '2026-06-04'
 license: 不明
 attribution: 川場村「川場村 福祉」を加工して作成
 content_sha256: a9656d9d4d811f32ed4505f83375739ac4e4b2546d5414e6a45e57faaf5f264d

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.fujimi.lg.jp/site/kodomo-kosodate/ko01kosodate-yuutai-pasu.html
 source: fujimi-20-d2
 source_id: ko01kosodate-yuutai-pasu-6cb98049
-source_updated: null
+source_updated: '2024-09-01'
 license: 不明
 attribution: 富士見町「富士見町 手当・助成」を加工して作成
 content_sha256: 862a72d89bffbf125e49498afd91c015b1abb17834f8abd484a23e3a73a7cdac

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.fujimi.lg.jp/site/kodomo-kosodate/kodomonoibasyo.html
 source: fujimi-20-d2
 source_id: kodomonoibasyo-ffd064aa
-source_updated: null
+source_updated: '2026-09-18'
 license: 不明
 attribution: 富士見町「富士見町 手当・助成」を加工して作成
 content_sha256: 89a9b8337cf938b0b7b420c1244c549def6c2e8032a3214223fb7eee87fc604c

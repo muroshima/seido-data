@@ -6,7 +6,7 @@ support: null
 url: https://www.town.fujimi.lg.jp/site/kodomo-kosodate/ko01tokuji.html
 source: fujimi-20-d2
 source_id: ko01tokuji-6e4b0f9b
-source_updated: null
+source_updated: '2025-07-04'
 license: 不明
 attribution: 富士見町「富士見町 手当・助成」を加工して作成
 content_sha256: 9cf60969410473ae74a16442093223a83b9a079833c9ce8859779db9a6301100

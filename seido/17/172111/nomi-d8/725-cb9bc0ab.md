@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nomi.ishikawa.jp/docs/725.html
 source: nomi-d8
 source_id: 725-cb9bc0ab
-source_updated: null
+source_updated: '2024-06-01'
 license: 不明
 attribution: 能美市「能美市 国民健康保険からの給付」を加工して作成
 content_sha256: be7ed022895a03a61a5221cfb8057f51d298c9b255d7cd3eab58a0573d8452fc

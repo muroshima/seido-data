@@ -6,7 +6,7 @@ support: null
 url: https://www.city.hiratsuka.kanagawa.jp/kigyo/page-c_01600.html
 source: hiratsuka-jigyosha-hojo
 source_id: page-c_01600-9b9daafa
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 平塚市「平塚市 事業者向け補助金制度のご案内」を加工して作成
 content_sha256: 743e056d94490f94239a7684f077d133f7356b9c0387ae2ff954db831391297f

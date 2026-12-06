@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/zoshin/kenko/kenko/yobo-sesshu/kodomo-infuru.html
 source: fukui-sakai-d1
 source_id: kodomo-infuru-02a05a44
-source_updated: null
+source_updated: '2026-11-05'
 license: 不明
 attribution: 坂井市「坂井市 補助・助成」を加工して作成
 content_sha256: 2d05684059e73c2c3e4d91ed2ba7e7e60df372826ab26535587c820be406d2e7

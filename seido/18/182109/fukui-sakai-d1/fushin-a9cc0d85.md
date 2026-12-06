@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/zoshin/kenko/kenko/yobo-sesshu/fushin.html
 source: fukui-sakai-d1
 source_id: fushin-a9cc0d85
-source_updated: null
+source_updated: '2026-04-21'
 license: 不明
 attribution: 坂井市「坂井市 補助・助成」を加工して作成
 content_sha256: f0d62c8a9e9305f08903c898053b80936932174dcde87dd58e87795f989b7237

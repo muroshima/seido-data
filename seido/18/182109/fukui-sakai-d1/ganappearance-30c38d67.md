@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/zoshin/kenko/kenko/hojo/ganappearance.html
 source: fukui-sakai-d1
 source_id: ganappearance-30c38d67
-source_updated: null
+source_updated: '2026-04-21'
 license: 不明
 attribution: 坂井市「坂井市 補助・助成」を加工して作成
 content_sha256: 6f5c14fd60dfc8b023b124d78e425fd733a3e643d3b7aa4e2a54deb7a2906ee9

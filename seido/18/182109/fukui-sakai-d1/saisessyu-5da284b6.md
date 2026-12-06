@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/zoshin/kenko/kenko/yobo-sesshu/saisessyu.html
 source: fukui-sakai-d1
 source_id: saisessyu-5da284b6
-source_updated: null
+source_updated: '2026-04-22'
 license: 不明
 attribution: 坂井市「坂井市 補助・助成」を加工して作成
 content_sha256: f30260ab723e3b94de40d45741e2928dfb25f5892d65ecd50bd07ef3e35cfd26

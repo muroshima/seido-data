@@ -6,7 +6,7 @@ support: null
 url: https://www.town.naganohara.gunma.jp/welfare/?content=108
 source: naganohara-koureisha
 source_id: welfare-56b1ebd0
-source_updated: null
+source_updated: '2026-03-24'
 license: 不明
 attribution: 長野原町「長野原町 高齢者福祉」を加工して作成
 content_sha256: 8e8d90ac87c1e71eca4bf71f5c3507c1e25fffb28a328e4fa03fc9b1d869b722

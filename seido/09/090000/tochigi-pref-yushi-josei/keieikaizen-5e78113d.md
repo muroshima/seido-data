@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/d07/keieikaizen.html
 source: tochigi-pref-yushi-josei
 source_id: keieikaizen-5e78113d
-source_updated: null
+source_updated: '2025-04-01'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: d87d9f940129486cd1b1ae712b79fb11eca74d486081582f18a179dfc89e5c5f

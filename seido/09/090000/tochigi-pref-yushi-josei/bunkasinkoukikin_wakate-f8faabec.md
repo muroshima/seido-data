@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/c10/education/bunka/geijyutsu/bunkasinkoukikin_wakate.html
 source: tochigi-pref-yushi-josei
 source_id: bunkasinkoukikin_wakate-f8faabec
-source_updated: null
+source_updated: '2026-05-15'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: 1f987a0d6405d70c9ec8c85f261f07e27f0ecc0c67bc1b4f9b609222beb56ae6

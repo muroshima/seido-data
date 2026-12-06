@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/e02/r7_sinryojoshokeikaigyo.html
 source: tochigi-pref-yushi-josei
 source_id: r7_sinryojoshokeikaigyo-192f78c1
-source_updated: null
+source_updated: '2025-08-07'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: 0ab832664cfcd96f7864e258e60522f0676284faa9cd8edc665722f3ad57e9ab

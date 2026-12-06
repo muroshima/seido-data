@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f06/joseikatsuyaku_adobaiza-hakenn.html
 source: tochigi-pref-yushi-josei
 source_id: joseikatsuyaku_adobaiza-hakenn-9d586ce2
-source_updated: null
+source_updated: '2026-06-11'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: 775f59d76cd7365e71616e625cdea799e74d00096c62cc39377095fc999c5649

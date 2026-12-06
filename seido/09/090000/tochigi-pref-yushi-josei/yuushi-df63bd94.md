@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/d03/advice/kankyou/hozen/yuushi.html
 source: tochigi-pref-yushi-josei
 source_id: yuushi-df63bd94
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: 32c2cb53ed09ed9053e057d1d8937c9f615237ddd176b738afae6c5c6b71093b

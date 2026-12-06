@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/d02/carbonneutral/support.html
 source: tochigi-pref-yushi-josei
 source_id: support-5aecdd67
-source_updated: null
+source_updated: '2026-04-27'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: 87f5abbccf07e95bae12e0ce22fe937be6bef4f9ac4f7e2d1958093887aa8f5d

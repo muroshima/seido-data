@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/c09/kanndou.html
 source: tochigi-pref-yushi-josei
 source_id: kanndou-1d8f300f
-source_updated: null
+source_updated: '2025-09-24'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: 34bad9a9e45944499554873a19daff5f263341fd92415c4ac1a332bdfb503c94

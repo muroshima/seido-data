@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/e03/service_keizoku.html
 source: tochigi-pref-yushi-josei
 source_id: service_keizoku-d6a32a5b
-source_updated: null
+source_updated: '2026-09-21'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: 835831b61aaae978a7fa863cdf5d6016d972cad7fb58763c1d213a6197e3fa57

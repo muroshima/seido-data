@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/e02/kinobunka_shien.html
 source: tochigi-pref-yushi-josei
 source_id: kinobunka_shien-5c99bc46
-source_updated: null
+source_updated: '2024-10-15'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: f3967bfc6acb52d58565dbad8d2dff062b5e4a4e736859455193b003de534a19

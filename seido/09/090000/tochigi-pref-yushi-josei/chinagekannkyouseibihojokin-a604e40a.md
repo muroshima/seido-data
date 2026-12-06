@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f06/chinagekannkyouseibihojokin.html
 source: tochigi-pref-yushi-josei
 source_id: chinagekannkyouseibihojokin-a604e40a
-source_updated: null
+source_updated: '2026-12-02'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: 268f07ef56a3bd5c9e25b212286fa4458f5f55d7a7f13cd8e6b436ccdb3f9c98

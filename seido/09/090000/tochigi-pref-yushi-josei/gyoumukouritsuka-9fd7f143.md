@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/e02/welfare/iryou/ippan/gyoumukouritsuka.html
 source: tochigi-pref-yushi-josei
 source_id: gyoumukouritsuka-9fd7f143
-source_updated: null
+source_updated: '2026-10-23'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: d0c378df836ccc19bff25d6c3dd06d3b9ea1d0bf17f1b0bbd4149c0eef76ff6c

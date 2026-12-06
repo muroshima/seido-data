@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/c10/education/bunka/geijyutsu/bunkasinkoukikin_chiikidentou.html
 source: tochigi-pref-yushi-josei
 source_id: bunkasinkoukikin_chiikidentou-12d92718
-source_updated: null
+source_updated: '2025-03-22'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: bb1bf359037fc2808711d98362a41fc23334bf180f908d755884ebfba1fa2dd4

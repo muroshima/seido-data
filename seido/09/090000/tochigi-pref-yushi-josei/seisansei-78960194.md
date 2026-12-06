@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/e02/welfare/iryou/ippan/seisansei.html
 source: tochigi-pref-yushi-josei
 source_id: seisansei-78960194
-source_updated: null
+source_updated: '2025-07-07'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: 4229ea3aa40839004e39e559f41a47f6a44fc1041231c94add9f598d2fffeebf

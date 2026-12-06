@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/e05/welfare/shougaisha/fukushi/shougai_enjo.html
 source: tochigi-pref-yushi-josei
 source_id: shougai_enjo-9f43ea9d
-source_updated: null
+source_updated: '2026-08-25'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: c7952957e8f99996ea889c6a0ab8afd1ef09fb4a240cd67323f9db39b0d459bd

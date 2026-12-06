@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f06/gorinabirinjoseikin.html
 source: tochigi-pref-yushi-josei
 source_id: gorinabirinjoseikin-57fcfa27
-source_updated: null
+source_updated: '2025-04-11'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: 513d4f4a9e2bb5686406dde1ab96a6706005fb46116304a622ed0c91ddd3b026

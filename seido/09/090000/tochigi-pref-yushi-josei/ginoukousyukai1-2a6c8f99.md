@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f06/ginoukousyukai1.html
 source: tochigi-pref-yushi-josei
 source_id: ginoukousyukai1-2a6c8f99
-source_updated: null
+source_updated: '2026-04-24'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: 37dd4c65bf7bcd5732624e14d670d5d494e37af1a2f4e2dae7c8e0802c662e34

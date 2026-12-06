@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/d07/work/ringyou/shinkou/ninteijigyoutai.html
 source: tochigi-pref-yushi-josei
 source_id: ninteijigyoutai-02b0983c
-source_updated: null
+source_updated: '2023-11-13'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: d4461fb2573bbafefad9463e805261a01b0a36a6d38e86dab7e20e99c2946aa0

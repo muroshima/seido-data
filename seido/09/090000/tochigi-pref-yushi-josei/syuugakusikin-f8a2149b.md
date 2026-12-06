@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/g06/syuugakusikin/syuugakusikin.html
 source: tochigi-pref-yushi-josei
 source_id: syuugakusikin-f8a2149b
-source_updated: null
+source_updated: '2026-08-21'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: 852e5d9bf06a06069ea0c3d76b553d0477941370f11ecbc1a7b3cebbcfe64bad

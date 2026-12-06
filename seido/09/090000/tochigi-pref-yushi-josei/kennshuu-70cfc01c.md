@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/e06/kennshuu.html
 source: tochigi-pref-yushi-josei
 source_id: kennshuu-70cfc01c
-source_updated: null
+source_updated: '2026-07-23'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: 7c0b00a2d0336758ff14a1ba1a47c984db807ddbfdd79e59565d1c6bb2287494

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/e02/welfare/iryou/ippan/iryokinmu.html
 source: tochigi-pref-yushi-josei
 source_id: iryokinmu-2ca43429
-source_updated: null
+source_updated: '2026-10-19'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: 39fd612a63b942e4360fc2a02abaa0ae1431a87b6eebdc1bb9f108ae6fc217c5

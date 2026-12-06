@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/b05/shigaku-syugakusien.html
 source: tochigi-pref-yushi-josei
 source_id: shigaku-syugakusien-572a59a1
-source_updated: null
+source_updated: '2026-09-14'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: 2e8ed5e54cac906fc04c8d47233d9260e81302cd5e74417db4e3d5a2a5b3fc3e

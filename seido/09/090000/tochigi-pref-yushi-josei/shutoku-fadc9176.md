@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/e06/sien/shutoku.html
 source: tochigi-pref-yushi-josei
 source_id: shutoku-fadc9176
-source_updated: null
+source_updated: '2026-09-11'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: c37f541b87d20e86e953597f9228382dc03a7762b29539bb56d28af50e4c883d

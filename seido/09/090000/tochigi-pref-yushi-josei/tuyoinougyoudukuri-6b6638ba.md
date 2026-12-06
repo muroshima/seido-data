@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/g05/tuyoinougyoudukuri.html
 source: tochigi-pref-yushi-josei
 source_id: tuyoinougyoudukuri-6b6638ba
-source_updated: null
+source_updated: '2019-07-30'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: 3501235cf30c068f38e8294fc6c6f6a7f388acee72398d9c20bce87a0d37115e

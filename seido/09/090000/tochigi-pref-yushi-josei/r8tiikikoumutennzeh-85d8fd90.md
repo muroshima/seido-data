@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/d02/kouhou/r8tiikikoumutennzeh.html
 source: tochigi-pref-yushi-josei
 source_id: r8tiikikoumutennzeh-85d8fd90
-source_updated: null
+source_updated: '2026-11-24'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: 6853d35dae263f79a4d08092a31e7c86891d0c44d44ef413305907878821cc15

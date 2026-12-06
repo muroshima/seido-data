@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/d02/kouhou/sme_science_based_target.html
 source: tochigi-pref-yushi-josei
 source_id: sme_science_based_target-6a6295c3
-source_updated: null
+source_updated: '2026-08-07'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: f48315ae090a9ffdc99229346f1dbb22fefbbc8451ab53601380bb86b3ccd1c1

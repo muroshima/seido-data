@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/e02/enkakuiryousetsubiseibi.html
 source: tochigi-pref-yushi-josei
 source_id: enkakuiryousetsubiseibi-2cb19369
-source_updated: null
+source_updated: '2026-10-19'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: df5b23271d29b917476551f6af0467ba544c10239ea797c7130fb1c7698485c5

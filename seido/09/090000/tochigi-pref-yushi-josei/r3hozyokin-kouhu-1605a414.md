@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/d02/r3hozyokin-kouhu.html
 source: tochigi-pref-yushi-josei
 source_id: r3hozyokin-kouhu-1605a414
-source_updated: null
+source_updated: '2021-10-21'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: 10dc6f309d821b59e67557631fb09a5001e791e606b9cd24c0e17d64902ac3de

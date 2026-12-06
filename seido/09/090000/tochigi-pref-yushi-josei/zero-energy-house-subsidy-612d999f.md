@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/d02/kouhou/zero-energy-house-subsidy.html
 source: tochigi-pref-yushi-josei
 source_id: zero-energy-house-subsidy-612d999f
-source_updated: null
+source_updated: '2026-05-15'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: a29faeb01b2de80729ecce04765e25020c4a75bfd4bd53934f56f1c8185be6ad

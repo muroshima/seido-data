@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/g04/kannkyou/hiryoujoseikin.html
 source: tochigi-pref-yushi-josei
 source_id: hiryoujoseikin-e7fb1c31
-source_updated: null
+source_updated: '2023-03-31'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: ab932a160d644936d97f56312148a43343026b7dddab28efc778774b7c1b129b

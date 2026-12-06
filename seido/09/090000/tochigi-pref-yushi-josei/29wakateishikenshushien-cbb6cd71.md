@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/e02/welfare/iryou/ishikakuho/29wakateishikenshushien.html
 source: tochigi-pref-yushi-josei
 source_id: 29wakateishikenshushien-cbb6cd71
-source_updated: null
+source_updated: '2023-05-02'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: 6c0d0d8d10b751fed1b5e731554dc211a80c06f4765cda7e02255b0833b207e9

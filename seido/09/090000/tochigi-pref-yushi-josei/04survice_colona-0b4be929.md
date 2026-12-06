@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/e03/welfare/koureisha/kaigohoken/04survice_colona.html
 source: tochigi-pref-yushi-josei
 source_id: 04survice_colona-0b4be929
-source_updated: null
+source_updated: '2026-08-18'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: 22b5e1f078c4987c578f4b63cd43072031d49ab24503b1f53c211b04bd8f1e73

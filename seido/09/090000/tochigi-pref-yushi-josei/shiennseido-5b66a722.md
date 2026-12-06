@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/e06/welfare/kodomo/kosodatesoudan/shiennseido.html
 source: tochigi-pref-yushi-josei
 source_id: shiennseido-5b66a722
-source_updated: null
+source_updated: '2025-04-01'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: 79e85fb738067bf86d68e00650349a95a660e8aa79d3c89125bf6714d2871d4b

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.oita.oita.jp/o089/shougaishairyouhijosei/syougaisyairyouhi2025.html
 source: oita-44-d2
 source_id: syougaisyairyouhi2025-7af3e4b0
-source_updated: null
+source_updated: '2026-07-01'
 license: 不明
 attribution: 大分市「大分市 医療費の助成(障がい者の方へ)」を加工して作成
 content_sha256: 41b0fe4fdd142ae826f2a9be67dd5be6f25f61c34503db3bfffdefe0efef01c3

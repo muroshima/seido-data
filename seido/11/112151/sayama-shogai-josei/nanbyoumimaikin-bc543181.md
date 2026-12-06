@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/fukushi/shogai/joseikyufu/shyougaishyateate/nanbyoumimaikin.html
 source: sayama-shogai-josei
 source_id: nanbyoumimaikin-bc543181
-source_updated: null
+source_updated: '2022-07-21'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 障害のある方への助成・給付制度」を加工して作成
 content_sha256: 67e5e5687c8b828d7e94c8d4920f26ffc6cdfc401ccc6fcae7a9ff98f5771c0e

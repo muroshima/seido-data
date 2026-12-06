@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/shisei/shinososhiki/kakuka/fukusi/shogaif.html
 source: sayama-shogai-josei
 source_id: shogaif-cdbc6897
-source_updated: null
+source_updated: '2022-04-01'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 障害のある方への助成・給付制度」を加工して作成
 content_sha256: a24eafa4211473a33c454d127b5a3581ccb26263999736e3651338ff64cc918b

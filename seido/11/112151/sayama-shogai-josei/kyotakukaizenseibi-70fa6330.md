@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/fukushi/shogai/joseikyufu/kyotakukaizenseibi.html
 source: sayama-shogai-josei
 source_id: kyotakukaizenseibi-70fa6330
-source_updated: null
+source_updated: '2022-04-01'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 障害のある方への助成・給付制度」を加工して作成
 content_sha256: 5d748f28f33ecf0dbeb7896bf3c8d6534ff200b3a55346aa6c9fcaf781b7a511

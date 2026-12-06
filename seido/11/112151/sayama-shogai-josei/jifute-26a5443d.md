@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/kosodate/homeciao/teate/jidoufuyou/jifute.html
 source: sayama-shogai-josei
 source_id: jifute-26a5443d
-source_updated: null
+source_updated: '2025-12-09'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 障害のある方への助成・給付制度」を加工して作成
 content_sha256: 05f92daef19b366637791d777fc746727b4c51fa657d9819c368d774dc4669da

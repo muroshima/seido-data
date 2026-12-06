@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/fukushi/shogai/joseikyufu/iryouhizyosei/2020siteinanbyou.html
 source: sayama-shogai-josei
 source_id: 2020siteinanbyou-04b27ff7
-source_updated: null
+source_updated: '2022-12-26'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 障害のある方への助成・給付制度」を加工して作成
 content_sha256: ee45dc7ee0564591eb4552c7ba9372a46aa5ca49000598856f91cc8aad40750e

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sayama.saitama.jp/shisei/shisetsu/chushajo/sieijyuutaku/siei_mousikomisikaku.html
 source: sayama-shogai-josei
 source_id: siei_mousikomisikaku-16c40493
-source_updated: null
+source_updated: '2026-09-24'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 障害のある方への助成・給付制度」を加工して作成
 content_sha256: 7323c496bb986a26a7b1781719fca4f95b8a37ff2a47bc30b85013e91e5c4ff5

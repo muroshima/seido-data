@@ -6,7 +6,7 @@ support: null
 url: https://www.town.tatsugo.lg.jp/hokenfukushi/kosodatekyuuhukin.html
 source: tatsugo-d5
 source_id: kosodatekyuuhukin-4510c6a0
-source_updated: null
+source_updated: '2026-03-09'
 license: 不明
 attribution: 龍郷町「龍郷町 妊婦のための支援給付」を加工して作成
 content_sha256: 73696f288a89f7519e21b6075c291c66db52885ae8f4c4ede1f63011ff140e15

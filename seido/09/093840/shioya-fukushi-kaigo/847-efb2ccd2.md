@@ -6,7 +6,7 @@ support: null
 url: https://www.town.shioya.tochigi.jp/info/847
 source: shioya-fukushi-kaigo
 source_id: 847-efb2ccd2
-source_updated: null
+source_updated: '2016-01-28'
 license: 著作権は原則として町に帰属（転載条件の明記なし）
 attribution: 塩谷町「塩谷町 福祉・介護」を加工して作成
 content_sha256: d6b6dd9c73e82c907485f537bf81a0062d6cb20adee5392cd3ce899a85d858cf

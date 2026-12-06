@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fujimi.saitama.jp/kenko_fukushi_iryo/04koureisya/service/hochokijosei.html
 source: fujimi-saitama-korei-service
 source_id: hochokijosei-04e0709c
-source_updated: null
+source_updated: '2026-07-06'
 license: 無断使用・複製・転載・改変を禁止（使用は許可申請）
 attribution: 富士見市「富士見市 高齢者のためのサービス」を加工して作成
 content_sha256: 841fa08349385728bdf1effa9090b48ce4f39250dd3e776ae36968581c07e3a3

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/rindou-shinkir08.html
 source: fukuoka-pref-d2
 source_id: rindou-shinkir08-f186daad
-source_updated: null
+source_updated: '2026-06-23'
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: 99bebb5527ee803952739527aa38a779d6fa283f8908fb2be3687e6d902f69af

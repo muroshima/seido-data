@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/sienkofukin.html
 source: fukuoka-pref-d2
 source_id: sienkofukin-cb9b0f96
-source_updated: null
+source_updated: '2026-05-29'
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: 99e60f2dbc6f40e6f440f0ab0771d485af418622e4d761a6a03b6249c7e7a32c

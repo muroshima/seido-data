@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/shinrintamenteki.html
 source: fukuoka-pref-d2
 source_id: shinrintamenteki-b994fe45
-source_updated: null
+source_updated: '2025-05-13'
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: 04bf8902d2087330bde3ded0199685d5ddadff6d56a3d0f89c03ae084b109cf8

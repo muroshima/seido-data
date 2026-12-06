@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/ringyou-kinyuu.html
 source: fukuoka-pref-d2
 source_id: ringyou-kinyuu-4b43e9b7
-source_updated: null
+source_updated: '2026-05-20'
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
 content_sha256: 3fc09731d5d943295a6a634668eb29cf2030ded564c026f9ad23e4dea076394f

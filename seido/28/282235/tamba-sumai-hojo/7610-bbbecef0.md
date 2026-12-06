@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tamba.lg.jp/kurashi/sumai/jutaku_hojo/7610.html
 source: tamba-sumai-hojo
 source_id: 7610-bbbecef0
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 丹波市「丹波市 住宅に関する補助・助成」を加工して作成
 content_sha256: d77ff5549908510c7e3ab8a14ba929cb8b85ff476528a5093c56b6be63bccabd

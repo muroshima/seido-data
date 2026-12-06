@@ -6,7 +6,7 @@ support: null
 url: http://www.town.oyamazaki.kyoto.jp/annai/kyoikuiinkai/sportshinkogakari/houkagozidoukurabu/zuiji.html
 source: oyamazaki-kosodate
 source_id: zuiji-c90f07f8
-source_updated: null
+source_updated: '2026-10-26'
 license: 別サイトへの転載は遠慮（正当な引用を除く）
 attribution: 大山崎町「大山崎町 子育て」を加工して作成
 content_sha256: a267ea5031ccd02066a4f58092d5d81ab8ab4ba37742519ee79520ff97c0ff44

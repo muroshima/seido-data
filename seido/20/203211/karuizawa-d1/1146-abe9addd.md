@@ -6,7 +6,7 @@ support: null
 url: https://www.town.karuizawa.lg.jp/page/1146.html
 source: karuizawa-d1
 source_id: 1146-abe9addd
-source_updated: null
+source_updated: '2025-01-20'
 license: 不明
 attribution: 軽井沢町「軽井沢町 支援・助成の一覧」を加工して作成
 content_sha256: 14ba958ea99fd922c8f0aefd6171c80b6ab998021feb016673a024f374fb40f6

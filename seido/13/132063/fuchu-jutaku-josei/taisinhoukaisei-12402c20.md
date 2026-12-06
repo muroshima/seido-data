@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fuchu.tokyo.jp/kurashi/machi/jutaku/taisinhoukaisei.html
 source: fuchu-jutaku-josei
 source_id: taisinhoukaisei-12402c20
-source_updated: null
+source_updated: '2021-06-22'
 license: 無断転載はご遠慮ください（オープンデータはCC BY 4.0）
 attribution: 府中市「府中市 住宅建築などへの助成」を加工して作成
 content_sha256: 94968a87a2d25ed0daa0d9e98dc0829231c97ade0a161d0cb7fd0869d45d3341

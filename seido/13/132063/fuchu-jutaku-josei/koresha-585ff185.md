@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fuchu.tokyo.jp/kurashi/machi/jutaku/koresha.html
 source: fuchu-jutaku-josei
 source_id: koresha-585ff185
-source_updated: null
+source_updated: '2026-03-01'
 license: 無断転載はご遠慮ください（オープンデータはCC BY 4.0）
 attribution: 府中市「府中市 住宅建築などへの助成」を加工して作成
 content_sha256: 2e82539754c04775be8d106dbb77b984ffdfa25df01e90e5667b2d909d69f1b9

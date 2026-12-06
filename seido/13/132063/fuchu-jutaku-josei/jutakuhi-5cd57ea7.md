@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fuchu.tokyo.jp/kurashi/machi/jutaku/jutakuhi.html
 source: fuchu-jutaku-josei
 source_id: jutakuhi-5cd57ea7
-source_updated: null
+source_updated: '2023-12-28'
 license: 無断転載はご遠慮ください（オープンデータはCC BY 4.0）
 attribution: 府中市「府中市 住宅建築などへの助成」を加工して作成
 content_sha256: 870565f8618f100d7f62c39a3aad90a172637d61eccc8845cb96b4a883da6791

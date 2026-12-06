@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fuchu.tokyo.jp/kurashi/machi/jutaku/bunjo-taishinjosei.html
 source: fuchu-jutaku-josei
 source_id: bunjo-taishinjosei-4340174f
-source_updated: null
+source_updated: '2026-08-20'
 license: 無断転載はご遠慮ください（オープンデータはCC BY 4.0）
 attribution: 府中市「府中市 住宅建築などへの助成」を加工して作成
 content_sha256: b6eb189dc1477697301be66937a9d453c1f531b9d79c08954cd3d02ae0a269bb

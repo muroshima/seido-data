@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fuchu.tokyo.jp/kurashi/machi/jutaku/sumai.html
 source: fuchu-jutaku-josei
 source_id: sumai-9a48a8aa
-source_updated: null
+source_updated: '2012-05-11'
 license: 無断転載はご遠慮ください（オープンデータはCC BY 4.0）
 attribution: 府中市「府中市 住宅建築などへの助成」を加工して作成
 content_sha256: 7fb02ace621892c6a289f916d193f58eec6a5f249bf0f0d0298da4306a838c3f

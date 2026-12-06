@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fuchu.tokyo.jp/kurashi/machi/jutaku/hukitukeasubesuto.html
 source: fuchu-jutaku-josei
 source_id: hukitukeasubesuto-aa2b7b22
-source_updated: null
+source_updated: '2022-07-29'
 license: 無断転載はご遠慮ください（オープンデータはCC BY 4.0）
 attribution: 府中市「府中市 住宅建築などへの助成」を加工して作成
 content_sha256: 212fbf75639ada4c67f7b20f714610ced4514a4f8ba84c03d05065c96fad70ad

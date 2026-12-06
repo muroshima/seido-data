@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fuchu.tokyo.jp/kurashi/machi/jutaku/ippannenndoujyoseikinn.html
 source: fuchu-jutaku-josei
 source_id: ippannenndoujyoseikinn-e81a0e3a
-source_updated: null
+source_updated: '2022-05-31'
 license: 無断転載はご遠慮ください（オープンデータはCC BY 4.0）
 attribution: 府中市「府中市 住宅建築などへの助成」を加工して作成
 content_sha256: 7d66c8bccce37d47a0a291550dfb5c445767ce795408b6f389a336a7553bf1a5

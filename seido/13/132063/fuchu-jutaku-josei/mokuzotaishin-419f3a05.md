@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fuchu.tokyo.jp/kurashi/machi/jutaku/mokuzotaishin.html
 source: fuchu-jutaku-josei
 source_id: mokuzotaishin-419f3a05
-source_updated: null
+source_updated: '2026-10-21'
 license: 無断転載はご遠慮ください（オープンデータはCC BY 4.0）
 attribution: 府中市「府中市 住宅建築などへの助成」を加工して作成
 content_sha256: e16c9784edece42c3cd0daff0605310aef5a9bd4f699d5a464beea2ef276d9da

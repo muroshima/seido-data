@@ -6,7 +6,7 @@ support: null
 url: https://www.city.daisen.lg.jp/archive/contents-596
 source: daisen-d4
 source_id: contents-596-1960cb0b
-source_updated: null
+source_updated: '2026-09-09'
 license: 不明
 attribution: 大仙市「大仙市 児童手当」を加工して作成
 content_sha256: 23abde2f2b280387735fd867fd866cd55833e24b1054c6b311620dcb0654c5f4

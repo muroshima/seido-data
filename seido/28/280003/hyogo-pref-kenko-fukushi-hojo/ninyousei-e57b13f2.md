@@ -6,7 +6,7 @@ support: null
 url: https://web.pref.hyogo.lg.jp/kf16/ninyousei.html
 source: hyogo-pref-kenko-fukushi-hojo
 source_id: ninyousei-e57b13f2
-source_updated: null
+source_updated: '2026-11-25'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 兵庫県「兵庫県 補助・融資（健康・福祉）」を加工して作成
 content_sha256: 1204f19d45c6fb4d7fd8e9ef0ba680168e7f52bc4a3fc5b6dc80da414c9234ff

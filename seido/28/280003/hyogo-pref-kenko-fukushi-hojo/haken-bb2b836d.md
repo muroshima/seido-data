@@ -6,7 +6,7 @@ support: null
 url: https://web.pref.hyogo.lg.jp/kf17/haken.html
 source: hyogo-pref-kenko-fukushi-hojo
 source_id: haken-bb2b836d
-source_updated: null
+source_updated: '2025-05-12'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 兵庫県「兵庫県 補助・融資（健康・福祉）」を加工して作成
 content_sha256: ab79b0fd08b480fc40c64c07aa2ebb3e771641d9c047c0a0df28148fcf206802

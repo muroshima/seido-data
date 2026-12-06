@@ -6,7 +6,7 @@ support: null
 url: https://web.pref.hyogo.lg.jp/kf08/kinkyushienhojo.html
 source: hyogo-pref-kenko-fukushi-hojo
 source_id: kinkyushienhojo-3e4f039e
-source_updated: null
+source_updated: '2026-11-02'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 兵庫県「兵庫県 補助・融資（健康・福祉）」を加工して作成
 content_sha256: 8fc5c927ac7a1767823c258a977deb9d0dad8717b42a22127d8623e583d1795d

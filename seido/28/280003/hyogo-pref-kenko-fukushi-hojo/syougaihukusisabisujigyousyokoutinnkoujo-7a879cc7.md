@@ -6,7 +6,7 @@ support: null
 url: https://web.pref.hyogo.lg.jp/kf10/syougaihukusisabisujigyousyokoutinnkoujoutokubetutaisakuhojojigyou.html
 source: hyogo-pref-kenko-fukushi-hojo
 source_id: syougaihukusisabisujigyousyokoutinnkoujo-7a879cc7
-source_updated: null
+source_updated: '2026-11-02'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 兵庫県「兵庫県 補助・融資（健康・福祉）」を加工して作成
 content_sha256: 6fc2e916cf96de9033b626360bf4f289516449e0dd9671e261f219bec5d4eb4a

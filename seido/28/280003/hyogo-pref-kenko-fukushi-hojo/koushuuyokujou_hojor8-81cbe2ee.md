@@ -6,7 +6,7 @@ support: null
 url: https://web.pref.hyogo.lg.jp/kf14/koushuuyokujou_hojor8.html
 source: hyogo-pref-kenko-fukushi-hojo
 source_id: koushuuyokujou_hojor8-81cbe2ee
-source_updated: null
+source_updated: '2026-06-25'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 兵庫県「兵庫県 補助・融資（健康・福祉）」を加工して作成
 content_sha256: becb628da71b82ffe6c268b94ec6127da39e9afb8b6ae6da5e4ea9c3c32938b2

@@ -6,7 +6,7 @@ support: null
 url: https://web.pref.hyogo.lg.jp/kf05/teikijunkai/teikijuknai-jigyoushasien.html
 source: hyogo-pref-kenko-fukushi-hojo
 source_id: teikijuknai-jigyoushasien-e20bec02
-source_updated: null
+source_updated: '2026-12-03'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 兵庫県「兵庫県 補助・融資（健康・福祉）」を加工して作成
 content_sha256: fa3728c4a0da25aad85f0f35fc6765ca3a9363931536482365aff5440b7a8544

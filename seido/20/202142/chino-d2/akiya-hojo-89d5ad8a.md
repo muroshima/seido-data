@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chino.lg.jp/site/akiya/akiya-hojo.html
 source: chino-d2
 source_id: akiya-hojo-89d5ad8a
-source_updated: null
+source_updated: '2026-03-19'
 license: 不明
 attribution: 茅野市「茅野市 補助金・助成金」を加工して作成
 content_sha256: 86472a47c9825b83ecc594f5ce9da1f207a4506c4bcb4dc4da0b50e399299539

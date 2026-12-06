@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chino.lg.jp/soshiki/nourin/perettohojokin.html
 source: chino-d2
 source_id: perettohojokin-62fecb44
-source_updated: null
+source_updated: '2026-09-16'
 license: 不明
 attribution: 茅野市「茅野市 補助金・助成金」を加工して作成
 content_sha256: 182202346f4ce97aad790c4167ff53066e67848910b46a409d8eec963efae99e

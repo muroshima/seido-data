@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chino.lg.jp/soshiki/syoukou/sougyou-shien.html
 source: chino-d2
 source_id: sougyou-shien-201c93ca
-source_updated: null
+source_updated: '2026-07-31'
 license: 不明
 attribution: 茅野市「茅野市 補助金・助成金」を加工して作成
 content_sha256: 603134594f0af4b57cf9176ade21858f3d4097aa62aa4b89e399898c9994fbb8

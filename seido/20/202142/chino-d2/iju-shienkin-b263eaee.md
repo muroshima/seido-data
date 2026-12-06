@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chino.lg.jp/site/chinomiryoku/iju-shienkin.html
 source: chino-d2
 source_id: iju-shienkin-b263eaee
-source_updated: null
+source_updated: '2026-05-29'
 license: 不明
 attribution: 茅野市「茅野市 補助金・助成金」を加工して作成
 content_sha256: d396599e4dc991475395ce73565ad436622112ed4fc0eaae68c9412f6dd7f576

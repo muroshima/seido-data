@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chino.lg.jp/soshiki/suidou/gesui-pump-subsidy.html
 source: chino-d2
 source_id: gesui-pump-subsidy-c9ff2da2
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 茅野市「茅野市 補助金・助成金」を加工して作成
 content_sha256: 6e6247e30a6b82ab457a87f654336a3c8f4e1cbdda1feee40d0f97d8e038ca9b

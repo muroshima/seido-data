@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chino.lg.jp/soshiki/chiikisenryaku/zibasanpinsousyutsu.html
 source: chino-d2
 source_id: zibasanpinsousyutsu-9b853a33
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 茅野市「茅野市 補助金・助成金」を加工して作成
 content_sha256: 490d3248019bf7aefde88e76e3ff87a056508189366eabcc26106d92b161acb2

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chino.lg.jp/life/5/30/index-2.html
 source: chino-d2
 source_id: index-2-6afb5238
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 茅野市「茅野市 補助金・助成金」を加工して作成
 content_sha256: a822257522eabe7d37cb062a5c6355c2ca87a1872679b3fde130896afbbc7fed

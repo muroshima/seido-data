@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chino.lg.jp/site/chinomiryoku/iju-gakuseishienkin0831.html
 source: chino-d2
 source_id: iju-gakuseishienkin0831-8311537b
-source_updated: null
+source_updated: '2026-08-31'
 license: 不明
 attribution: 茅野市「茅野市 補助金・助成金」を加工して作成
 content_sha256: fbc165f8dd379b5b832e9fa14044d3597c328a39ac5cc45d1e4d286e4080f15e

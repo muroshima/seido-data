@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chino.lg.jp/soshiki/syoukou/733.html
 source: chino-d2
 source_id: 733-ef25abfc
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 茅野市「茅野市 補助金・助成金」を加工して作成
 content_sha256: 14c9ebcdc0b99c1044c6a526fb8e1d1fd15b45f9e3b0f72e261e7a58b12657df

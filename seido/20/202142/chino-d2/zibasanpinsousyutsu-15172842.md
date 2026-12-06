@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chino.lg.jp/site/furusato/zibasanpinsousyutsu.html
 source: chino-d2
 source_id: zibasanpinsousyutsu-15172842
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 茅野市「茅野市 補助金・助成金」を加工して作成
 content_sha256: 593bb3071d333c7f868683dfee580216ea5689f5541d00b472b180d1e0283703

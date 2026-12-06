@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chino.lg.jp/soshiki/toshikeikaku/taishin2026.html
 source: chino-d2
 source_id: taishin2026-fa0c5cfa
-source_updated: null
+source_updated: '2026-03-27'
 license: 不明
 attribution: 茅野市「茅野市 補助金・助成金」を加工して作成
 content_sha256: 1509d5a25bc4d2e526f9099c62aa7f4c32f3caf2237703f5651e40d56233241a

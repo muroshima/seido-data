@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chino.lg.jp/soshiki/toshikeikaku/saigaikikenzyuutakuiten.html
 source: chino-d2
 source_id: saigaikikenzyuutakuiten-042bfaaf
-source_updated: null
+source_updated: '2024-03-08'
 license: 不明
 attribution: 茅野市「茅野市 補助金・助成金」を加工して作成
 content_sha256: 0834c266a80487ca49e5c4b7d8865d3b8e22c329d9c1cd53fab47c4fb4196e66

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chino.lg.jp/site/akiya/akiya-anshinryutsu.html
 source: chino-d2
 source_id: akiya-anshinryutsu-4a46fdf6
-source_updated: null
+source_updated: '2024-07-01'
 license: 不明
 attribution: 茅野市「茅野市 補助金・助成金」を加工して作成
 content_sha256: 6e4991e327799d3927c84ed0900a03bf6ddd9c9914f101685608389180ada263

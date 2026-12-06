@@ -6,7 +6,7 @@ support: null
 url: https://www.city-yanai.jp/soshiki/73/kodomo-yoboshssyu.html
 source: city-yanai-d1
 source_id: kodomo-yoboshssyu-63fe1776
-source_updated: null
+source_updated: '2025-08-01'
 license: 不明
 attribution: 柳井市「柳井市 手当・助成」を加工して作成
 content_sha256: 3f228dc4caf11ae8ecdcba89cdcd53efc140277754b32fddc678a85fb873741d

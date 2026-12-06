@@ -6,7 +6,7 @@ support: null
 url: https://www.city-yanai.jp/soshiki/73/kodomohogosyashika.html
 source: city-yanai-d1
 source_id: kodomohogosyashika-6431cdfe
-source_updated: null
+source_updated: '2026-05-08'
 license: 不明
 attribution: 柳井市「柳井市 手当・助成」を加工して作成
 content_sha256: 46f952532d962648c9fd58ef9e3ef8bf73af480ded70189ebb27101a85e1db47

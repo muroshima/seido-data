@@ -6,7 +6,7 @@ support: null
 url: https://www.city-yanai.jp/soshiki/73/bkensin.html
 source: city-yanai-d1
 source_id: bkensin-8f87365b
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 柳井市「柳井市 手当・助成」を加工して作成
 content_sha256: bf697485322bd0890c3ba25b88c292113c21c55ef14a404d9e77da3c31fcbfee

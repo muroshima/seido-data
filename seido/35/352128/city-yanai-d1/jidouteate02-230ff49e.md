@@ -6,7 +6,7 @@ support: null
 url: https://www.city-yanai.jp/soshiki/73/jidouteate02.html
 source: city-yanai-d1
 source_id: jidouteate02-230ff49e
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 柳井市「柳井市 手当・助成」を加工して作成
 content_sha256: d56a6429f4589d3540d02d771612d46ebed9ec0fb0910641150782f242fa8cf8

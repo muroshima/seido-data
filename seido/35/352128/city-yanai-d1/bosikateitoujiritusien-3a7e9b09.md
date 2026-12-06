@@ -6,7 +6,7 @@ support: null
 url: https://www.city-yanai.jp/soshiki/73/bosikateitoujiritusien.html
 source: city-yanai-d1
 source_id: bosikateitoujiritusien-3a7e9b09
-source_updated: null
+source_updated: '2022-04-01'
 license: 不明
 attribution: 柳井市「柳井市 手当・助成」を加工して作成
 content_sha256: 62b562e4fb9761473a773ff61024f4357d7a53d8783ff4f213445666aee4881f

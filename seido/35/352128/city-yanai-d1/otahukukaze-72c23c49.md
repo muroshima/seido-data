@@ -6,7 +6,7 @@ support: null
 url: https://www.city-yanai.jp/soshiki/73/otahukukaze.html
 source: city-yanai-d1
 source_id: otahukukaze-72c23c49
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 柳井市「柳井市 手当・助成」を加工して作成
 content_sha256: a7f8f7282665d3dd639a7769bad5a76ac9681336a2c369814e104253e70bf273

@@ -6,7 +6,7 @@ support: null
 url: https://www.city-yanai.jp/soshiki/73/teate-shikyu.html
 source: city-yanai-d1
 source_id: teate-shikyu-c13a6ff3
-source_updated: null
+source_updated: '2026-03-02'
 license: 不明
 attribution: 柳井市「柳井市 手当・助成」を加工して作成
 content_sha256: f6ab4c9c8d46ef5dd473a3a71c1f317c2fb218e7e56d9925faa2d9fff61c09e1

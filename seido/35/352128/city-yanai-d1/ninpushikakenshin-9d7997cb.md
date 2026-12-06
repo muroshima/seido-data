@@ -6,7 +6,7 @@ support: null
 url: https://www.city-yanai.jp/soshiki/73/ninpushikakenshin.html
 source: city-yanai-d1
 source_id: ninpushikakenshin-9d7997cb
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 柳井市「柳井市 手当・助成」を加工して作成
 content_sha256: 3a96d55b47545dd912ff330e582311eaf1668dba44cba0e4a849601c2d4696c1

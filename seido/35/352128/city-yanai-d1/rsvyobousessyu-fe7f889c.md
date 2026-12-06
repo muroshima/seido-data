@@ -6,7 +6,7 @@ support: null
 url: https://www.city-yanai.jp/soshiki/73/rsvyobousessyu.html
 source: city-yanai-d1
 source_id: rsvyobousessyu-fe7f889c
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 柳井市「柳井市 手当・助成」を加工して作成
 content_sha256: 51e9dbea85539e409f206e37488cbd1598783bf1acbcb95da681f75816c76a49

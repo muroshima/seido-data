@@ -6,7 +6,7 @@ support: null
 url: https://town.nakatane.kagoshima.jp/fukushi/kenko-fukushi/fukushi/shogaisha/judo.html
 source: nakatane-d1
 source_id: judo-efe0303e
-source_updated: null
+source_updated: '2025-12-04'
 license: 不明
 attribution: 中種子町「中種子町 重度心身障害者医療費の助成」を加工して作成
 content_sha256: 6895fa21115df41be37116e6e83bea020a63e6b5e8ac1852d02d7b07db0798ef

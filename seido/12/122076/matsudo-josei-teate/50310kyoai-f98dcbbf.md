@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kurashi/douro/jyouhou/douroaisankanri/50310kyoai.html
 source: matsudo-josei-teate
 source_id: 50310kyoai-f98dcbbf
-source_updated: null
+source_updated: '2023-06-14'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 くらしの目的別 助成・手当」を加工して作成
 content_sha256: 543981ee042f045145031357ea3be4ba6df15364f76a71d9ad3864572b6dc86c

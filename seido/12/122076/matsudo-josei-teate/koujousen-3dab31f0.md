@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/chuumoku/houshasen/taisaku_taiou/kenko/koujousen.html
 source: matsudo-josei-teate
 source_id: koujousen-3dab31f0
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 くらしの目的別 助成・手当」を加工して作成
 content_sha256: 6296216b2db45807f3ae97eae9b2f523ff59cbdf2adf5adf61e65a9316a79ce4

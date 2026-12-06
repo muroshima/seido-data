@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kurashi/anzen_anshin/oshirase/simincamera.html
 source: matsudo-josei-teate
 source_id: simincamera-c53aca2e
-source_updated: null
+source_updated: '2026-11-19'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 くらしの目的別 助成・手当」を加工して作成
 content_sha256: 64df51562e12c30d333f3db309c492b47be67071e4c3edec326a0d4378256dd8

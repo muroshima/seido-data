@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/shisei/keikaku-kousou/sdgs/daigakuhojyo.html
 source: matsudo-josei-teate
 source_id: daigakuhojyo-bb183dad
-source_updated: null
+source_updated: '2025-04-01'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 くらしの目的別 助成・手当」を加工して作成
 content_sha256: 43f7d96f33bfd5a524b27e5274633b1c7e05100fb89650bbb1dc40651542e1f7

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kenko_fukushi/seikatsushien/seikatsushien/seikatsukonkyuusha/seikatukonkyusha.html
 source: matsudo-josei-teate
 source_id: seikatukonkyusha-01c46e02
-source_updated: null
+source_updated: '2026-07-01'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 くらしの目的別 助成・手当」を加工して作成
 content_sha256: 38d54e7834c3571a8cc7fb1fbddf272668a487914d4aff5176c55fbb4ac3d872

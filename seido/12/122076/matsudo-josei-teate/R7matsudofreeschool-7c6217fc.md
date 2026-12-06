@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kyouiku/gakkoukyouiku/kankyou/R7matsudofreeschool.html
 source: matsudo-josei-teate
 source_id: R7matsudofreeschool-7c6217fc
-source_updated: null
+source_updated: '2026-11-09'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 くらしの目的別 助成・手当」を加工して作成
 content_sha256: 522718f9b322c91f0bfc278af369ca64e121a0e5368c178d6d6090b350001fea

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kyouiku/gakkoukyouiku/kenkokyoiku/gakkouanzen/zidougpssienzigyou.html
 source: matsudo-josei-teate
 source_id: zidougpssienzigyou-52914e79
-source_updated: null
+source_updated: '2026-06-24'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 くらしの目的別 助成・手当」を加工して作成
 content_sha256: 5c5cd9749fbae5911c11dddb53e2dc16ebec45f1524658db5660ec249dc27108

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kurashi/sumai/tatemono_jyosei/marriage_new_life.html
 source: matsudo-josei-teate
 source_id: marriage_new_life-20e9be55
-source_updated: null
+source_updated: '2026-12-01'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 くらしの目的別 助成・手当」を加工して作成
 content_sha256: 171c175cf2a2f044297d9f204afce70e92c6742c6c0a3a72c6c2efe4757f1a26

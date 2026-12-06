@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kurashi/jyougesuidou/gesuidou/hojyokin.html
 source: matsudo-josei-teate
 source_id: hojyokin-8aeacc45
-source_updated: null
+source_updated: '2023-04-01'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 くらしの目的別 助成・手当」を加工して作成
 content_sha256: 490bb555661bf7c8cbe17d3a8e5bcb23264cde9d04ddb1ce3269e7942144b153

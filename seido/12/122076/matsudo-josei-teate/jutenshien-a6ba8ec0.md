@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kenko_fukushi/oshirase/jutenshien.html
 source: matsudo-josei-teate
 source_id: jutenshien-a6ba8ec0
-source_updated: null
+source_updated: '2026-12-01'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 くらしの目的別 助成・手当」を加工して作成
 content_sha256: 46559c81b823d80b698d633861fd2c4a545d02de389ca7d2b9d6de2b565c671f

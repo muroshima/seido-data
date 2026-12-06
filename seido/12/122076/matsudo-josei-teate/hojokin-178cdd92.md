@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kurashi/anzen_anshin/bouhan/jisyubouhan/hojokin.html
 source: matsudo-josei-teate
 source_id: hojokin-178cdd92
-source_updated: null
+source_updated: '2017-03-09'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 くらしの目的別 助成・手当」を加工して作成
 content_sha256: c696e1b76d8c245fecf4722a746946b19f31e6ca87fec18f715f020fa2c95c2f

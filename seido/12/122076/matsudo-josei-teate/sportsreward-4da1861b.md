@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kurashi/kyouiku_sports/suports/sportsreward.html
 source: matsudo-josei-teate
 source_id: sportsreward-4da1861b
-source_updated: null
+source_updated: '2026-03-25'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 くらしの目的別 助成・手当」を加工して作成
 content_sha256: 5ac01bfd4b39afc79981ed8e0cc31e47357a08fdd2d9954ab725126cf618baf7

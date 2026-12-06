@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/matfd/bouka_kyoukai/kikitoritsukeshien.html
 source: matsudo-josei-teate
 source_id: kikitoritsukeshien-dca16568
-source_updated: null
+source_updated: '2024-01-11'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 くらしの目的別 助成・手当」を加工して作成
 content_sha256: 58713751c1fce1b1280c07ac81062df8e098f26f23bd95dcff5382d4b01e0ba1

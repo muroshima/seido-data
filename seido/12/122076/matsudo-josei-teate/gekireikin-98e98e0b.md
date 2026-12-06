@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kurashi/kyouiku_sports/suports/gekireikin.html
 source: matsudo-josei-teate
 source_id: gekireikin-98e98e0b
-source_updated: null
+source_updated: '2026-03-27'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 くらしの目的別 助成・手当」を加工して作成
 content_sha256: 59983d54b4cae94ded4a27d90a6df26109e9647c5b5938b951798a6f02b1a2e6

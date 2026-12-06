@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kurashi/douro/anzenjyouhou/helmet_hojo.html
 source: matsudo-josei-teate
 source_id: helmet_hojo-6cc34454
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 くらしの目的別 助成・手当」を加工して作成
 content_sha256: af94f4679ae43705b03f07b8606790f29df76cc7b77ba2ae8d24215044026459

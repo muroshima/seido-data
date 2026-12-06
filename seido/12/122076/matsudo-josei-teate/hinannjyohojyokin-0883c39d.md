@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kurashi/anzen_anshin/sonae/bousai_taisaku/hinannjyohojyokin.html
 source: matsudo-josei-teate
 source_id: hinannjyohojyokin-0883c39d
-source_updated: null
+source_updated: '2025-04-30'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 くらしの目的別 助成・手当」を加工して作成
 content_sha256: 8fc9b5a82014e0ff8ecb8ce9f088892a4de4af74e93852bf6984bd55138d7835

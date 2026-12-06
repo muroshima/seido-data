@@ -6,7 +6,7 @@ support: null
 url: https://www.city.hasuda.saitama.jp/choju/kenko/koresha/kaigo/service/kogakushikyu.html
 source: hasuda-koreisha-teate
 source_id: kogakushikyu-f8f5c175
-source_updated: null
+source_updated: '2026-08-01'
 license: 権利者の許可なく複製・転用・販売等の二次利用を禁止
 attribution: 蓮田市「蓮田市 手当・助成（シニア）」を加工して作成
 content_sha256: df6d76e82dabc591149b54ba9354cf30245ffde941913379cd6ea97f5942af8b

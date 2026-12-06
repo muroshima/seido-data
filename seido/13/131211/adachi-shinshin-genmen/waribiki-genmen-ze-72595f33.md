@@ -23,7 +23,7 @@ facts_sha256: f6bf2ad1bc8bd52fab9c78679085c93146ff9dbf3faa0dde50ccd6ebbc3a61cb
 
 ## 支援内容
 
-所得税の軽減
+所得税軽減（特別障害者40万円、同居特別障害者75万円）
 
 ## 利用方法
 

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kainan.lg.jp/kakubusho/kurashibu/kosodatesuishinka/kosodatesuishinkatorikumi/jidouteate-jidoufuyouteate/jidofuyoteate.html
 source: kainan-kosodate-shien
 source_id: jidofuyoteate-598dd6c0
-source_updated: null
+source_updated: '2026-03-01'
 license: 著作権は市に帰属（二次利用の許諾記載なし）
 attribution: 海南市「海南市 お金などのサポート（かいなん子育てナビ）」を加工して作成
 content_sha256: b023d3bc75519dfc2c0039e6088491621563e416f51a5517d9d4d102583265c5

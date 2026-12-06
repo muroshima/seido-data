@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kainan.lg.jp/kakubusho/kurashibu/shakaifukushika/syougaisya/teate/syougaijiteate/jidofuyo.html
 source: kainan-kosodate-shien
 source_id: jidofuyo-b860e963
-source_updated: null
+source_updated: '2026-04-01'
 license: 著作権は市に帰属（二次利用の許諾記載なし）
 attribution: 海南市「海南市 お金などのサポート（かいなん子育てナビ）」を加工して作成
 content_sha256: 5a18d384a4877cff12e73051b0eb5847ac19a3494967693df29b39e107c92996

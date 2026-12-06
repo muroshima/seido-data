@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kainan.lg.jp/kakubusho/kurashibu/shakaifukushika/syougaisya/teate/syougaijiteate/shogaijifukushi.html
 source: kainan-kosodate-shien
 source_id: shogaijifukushi-ebabe04c
-source_updated: null
+source_updated: '2026-04-01'
 license: 著作権は市に帰属（二次利用の許諾記載なし）
 attribution: 海南市「海南市 お金などのサポート（かいなん子育てナビ）」を加工して作成
 content_sha256: cb943331ee0427aa89f100e3bbc22def775d17bef5ae5c6ad5b8558d4d72183c

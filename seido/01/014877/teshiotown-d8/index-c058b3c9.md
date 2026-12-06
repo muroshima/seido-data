@@ -6,7 +6,7 @@ support: null
 url: https://www.teshiotown.hokkaido.jp/?page_id=9719
 source: teshiotown-d8
 source_id: index-c058b3c9
-source_updated: null
+source_updated: '2024-04-05'
 license: 不明
 attribution: 天塩町「天塩町 天塩町不妊治療費助成事業」を加工して作成
 content_sha256: 9b5e549c24fedebedb9f754255c7651127538f4688d3030eaefc060258fd2c3a

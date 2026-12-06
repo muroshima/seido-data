@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takahashi.lg.jp/soshiki/8/tyoujuhigaibousikeikaku.html
 source: takahashi-d3
 source_id: tyoujuhigaibousikeikaku-c051b06b
-source_updated: null
+source_updated: '2025-02-28'
 license: 不明
 attribution: 高梁市「高梁市 融資・助成・雇用・相談」を加工して作成
 content_sha256: a7c894a4c1dcd85d1f3580c0b0ef9263d37d5d4001e40caf4cb61d23eba893d0

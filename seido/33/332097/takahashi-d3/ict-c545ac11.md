@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takahashi.lg.jp/soshiki/8/ict.html
 source: takahashi-d3
 source_id: ict-c545ac11
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 高梁市「高梁市 融資・助成・雇用・相談」を加工して作成
 content_sha256: 636efcae1cb3fca95b88109299a5ef7a6bef7068f796f366bb22c18233e04971

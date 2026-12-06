@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takahashi.lg.jp/soshiki/8/tyoujuuhigaibousisougousiennjigyouoyobityoujuuhigaibousikinnkyuuhokakukatudousiennjigyounohyoukahoukoku.html
 source: takahashi-d3
 source_id: tyoujuuhigaibousisougousiennjigyouoyobit-79fea628
-source_updated: null
+source_updated: '2024-12-01'
 license: 不明
 attribution: 高梁市「高梁市 融資・助成・雇用・相談」を加工して作成
 content_sha256: 367602a408d09d5284fc48e9c553f20278c0d4dd48d53876138674705e8ec2fc

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takahashi.lg.jp/soshiki/8/hokakuorihozyo2.html
 source: takahashi-d3
 source_id: hokakuorihozyo2-09da1938
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 高梁市「高梁市 融資・助成・雇用・相談」を加工して作成
 content_sha256: 4c54ad6f4b8721c266b8c9d6554785e64058b106a9c59b368487d262c43f10af

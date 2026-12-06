@@ -6,7 +6,7 @@ support: null
 url: https://www.city.takahashi.lg.jp/soshiki/8/denkitomesasiki.html
 source: takahashi-d3
 source_id: denkitomesasiki-b559a43b
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 高梁市「高梁市 融資・助成・雇用・相談」を加工して作成
 content_sha256: d9ae479b0a56ff3aea108a8bb5afc81b2ab1785ff4f9084e5f4d4b021a87f5eb

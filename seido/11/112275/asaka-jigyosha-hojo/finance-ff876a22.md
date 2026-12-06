@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/13/finance.html
 source: asaka-jigyosha-hojo
 source_id: finance-ff876a22
-source_updated: null
+source_updated: '2026-04-02'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 融資・補助制度」を加工して作成
 content_sha256: fff04d125ea56f1e015a5269ff4163115c5c8cedfe0a61917c71d1184e0e90e6

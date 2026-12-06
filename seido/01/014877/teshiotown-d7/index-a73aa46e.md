@@ -6,7 +6,7 @@ support: null
 url: https://www.teshiotown.hokkaido.jp/?page_id=371
 source: teshiotown-d7
 source_id: index-a73aa46e
-source_updated: null
+source_updated: '2026-02-06'
 license: 不明
 attribution: 天塩町「天塩町 浄化槽設置による補助制度」を加工して作成
 content_sha256: cec30e951f26044f86502c3f4856db3ed6c2a3f3202846ab49f2de8ff6af7e2f

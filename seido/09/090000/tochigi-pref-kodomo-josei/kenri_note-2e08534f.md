@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.tochigi.lg.jp/e06/welfare/kodomo/kosodatesoudan/kenri_note.html
 source: tochigi-pref-kodomo-josei
 source_id: kenri_note-2e08534f
-source_updated: null
+source_updated: '2025-04-02'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > こども」を加工して作成
 content_sha256: ddbbd69a628ed6d84fefdb7514ed35e3b11bdb44d2d8ca8c8c90c72fa658eb10

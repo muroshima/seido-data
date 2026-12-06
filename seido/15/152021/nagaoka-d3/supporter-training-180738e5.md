@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/supporter-training.html
 source: nagaoka-d3
 source_id: supporter-training-180738e5
-source_updated: null
+source_updated: '2026-04-24'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 0a1806143b53b8ae7f8093a81af5f68e2bf13cad8333c5103edee135e6c634ea

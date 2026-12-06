@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/gakuryoku.html
 source: nagaoka-d3
 source_id: gakuryoku-db37e57b
-source_updated: null
+source_updated: '2026-06-11'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 4de46ff89170ff9bb003e7abdd5745c41cd4dcac655669a4fbfbbfe465c9113b

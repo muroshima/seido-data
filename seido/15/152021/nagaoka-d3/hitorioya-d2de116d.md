@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate01/hitorioya.html
 source: nagaoka-d3
 source_id: hitorioya-d2de116d
-source_updated: null
+source_updated: '2026-11-30'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: baf018b49286a46762fe68b35a6e6190d2c98facd4c4836b4c37220337e9b134

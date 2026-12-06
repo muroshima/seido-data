@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/jyouhou/kosodate-guide.html
 source: nagaoka-d3
 source_id: kosodate-guide-6d2edc9d
-source_updated: null
+source_updated: '2026-07-06'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 8839bd2aa6fa7aa4c0f5cf1ec879a3b04856b62327842893120d3835e0c08545

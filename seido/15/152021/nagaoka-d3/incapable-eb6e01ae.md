@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/incapable.html
 source: nagaoka-d3
 source_id: incapable-eb6e01ae
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 91b3dad9d4193123f572cdb7cafa5221669caa10e8363d401cda3757ece88928

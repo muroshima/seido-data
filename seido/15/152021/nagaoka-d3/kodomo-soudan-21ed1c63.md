@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/kodomo-soudan.html
 source: nagaoka-d3
 source_id: kodomo-soudan-21ed1c63
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 38d444af57c722be268fa096f586184908a06e36886bdb1fbdf52f95df43a9b1

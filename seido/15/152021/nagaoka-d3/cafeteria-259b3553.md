@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/cafeteria.html
 source: nagaoka-d3
 source_id: cafeteria-259b3553
-source_updated: null
+source_updated: '2026-10-29'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: f4eeb495dce158c8b8b7722381074e9e911866a7ab12d67facf058164e96d23b

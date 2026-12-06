@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/kouritsu/hoiku-sakutei.html
 source: nagaoka-d3
 source_id: hoiku-sakutei-1125cd5b
-source_updated: null
+source_updated: '2024-04-25'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: c4213e76bc087aba05b809c31980eee72cef1d33f26d2367f4012b60cd1e83e1

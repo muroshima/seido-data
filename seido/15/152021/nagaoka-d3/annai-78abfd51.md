@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/yobou/annai.html
 source: nagaoka-d3
 source_id: annai-78abfd51
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: d8ae377aa16b2c6b4514c28e47723da83de018f2eca7008bdcb1e04f50b91e0b

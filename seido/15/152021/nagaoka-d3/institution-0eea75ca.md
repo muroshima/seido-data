@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/institution.html
 source: nagaoka-d3
 source_id: institution-0eea75ca
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 80f18bae1c4a775eee238a4a5041a579f39d69a8a2e4c35f6bf639608e9b358d

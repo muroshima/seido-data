@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/chiikikosodate.html
 source: nagaoka-d3
 source_id: chiikikosodate-b548a0f9
-source_updated: null
+source_updated: '2026-07-02'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 20c3b966be8979e5e92351c32406d7ad6a76a14343bce3d318e3f007ba93dd32

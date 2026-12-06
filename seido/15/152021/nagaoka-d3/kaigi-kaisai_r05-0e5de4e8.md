@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/seido/kaigi-kaisai_r05.html
 source: nagaoka-d3
 source_id: kaigi-kaisai_r05-0e5de4e8
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: f4c7626e68aa59bac13e019fdd208b5defcb8de5843cba1471209d5026d551fd

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/conscious-survey.html
 source: nagaoka-d3
 source_id: conscious-survey-83909246
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: a3156de884ba473aed0d75260a1a3e74e227bdaed6109f4642a3bf34667016e8

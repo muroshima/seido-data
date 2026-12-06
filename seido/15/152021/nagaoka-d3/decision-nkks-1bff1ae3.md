@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/kouritsu/decision-nkks.html
 source: nagaoka-d3
 source_id: decision-nkks-1bff1ae3
-source_updated: null
+source_updated: '2021-09-13'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: b042ec78f00e9a3bafccbcc409b801b72c85814b73f7af496faaa46c3c146d3a

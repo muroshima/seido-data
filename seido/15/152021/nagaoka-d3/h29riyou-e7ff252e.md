@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/h29riyou.html
 source: nagaoka-d3
 source_id: h29riyou-e7ff252e
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 762c2cd3a1c050c3f2828b2eebae3cf23553ea878ae2b4e8392802e92941e8af

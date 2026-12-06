@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/babyfirst.html
 source: nagaoka-d3
 source_id: babyfirst-7335a0b3
-source_updated: null
+source_updated: '2025-07-02'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: e3ff40f46aadc30f69d6eef42e9dde5e16c9b9be32452f1b883998279298d777

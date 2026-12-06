@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate01/nyuyouji.html
 source: nagaoka-d3
 source_id: nyuyouji-420fccbe
-source_updated: null
+source_updated: '2026-12-01'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: f1bde8291e3f6e178f0a73643bfc9d20e24e419a82432b813c14c7a8035b3c52

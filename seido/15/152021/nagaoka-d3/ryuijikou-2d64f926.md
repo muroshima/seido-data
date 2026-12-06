@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/yobou/ryuijikou.html
 source: nagaoka-d3
 source_id: ryuijikou-2d64f926
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: c673f8a7b05d215f7b7a659f42158d26f03e38661563527d00e1cb8db1372c7d

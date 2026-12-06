@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/charge.html
 source: nagaoka-d3
 source_id: charge-b6acc18f
-source_updated: null
+source_updated: '2026-07-27'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: dc9b77720fb43248fe6593355a158ee4019ee41d9ff0588a6de9dcd1935972f5

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/kenkou/10-kenshin.html
 source: nagaoka-d3
 source_id: 10-kenshin-eab3a605
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 1f743308f6dbb44fc19ecce0a6955bac44725e01ae79f2ea581b892768ecefb1

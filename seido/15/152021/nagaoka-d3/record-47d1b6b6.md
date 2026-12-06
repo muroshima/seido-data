@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/yobou/record.html
 source: nagaoka-d3
 source_id: record-47d1b6b6
-source_updated: null
+source_updated: '2026-12-04'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 1f0ec5ff2191aca35402e5b10a1fbed8a1f8040937b37927af2dcca0f1239b8f

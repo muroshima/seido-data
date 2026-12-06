@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/kouritsu/higashikawaguchi.html
 source: nagaoka-d3
 source_id: higashikawaguchi-3d23b475
-source_updated: null
+source_updated: '2022-04-28'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 72c0686eea88347452c2af1d01446f6b703a2695abb0450f826ed2043a28b9bf

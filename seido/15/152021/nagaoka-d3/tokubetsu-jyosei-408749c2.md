@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/yobou/tokubetsu-jyosei.html
 source: nagaoka-d3
 source_id: tokubetsu-jyosei-408749c2
-source_updated: null
+source_updated: '2026-06-10'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: b06ff25e7f0fb9959d1fcd1674ee327e21fdcd6ecdcea39a5c270bf6067f77b0

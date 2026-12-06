@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/kenkou/fusso.html
 source: nagaoka-d3
 source_id: fusso-faa51d40
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 58cd7ff870cd10085c97e2af7f9e238479454e167198cbc3bbc01368013da015

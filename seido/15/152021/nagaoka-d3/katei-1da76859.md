@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/katei.html
 source: nagaoka-d3
 source_id: katei-1da76859
-source_updated: null
+source_updated: '2026-04-13'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: e68c72d7342c7fd3ed5e89fad17981d68990a72f8cfbce668a9349806bd43b22

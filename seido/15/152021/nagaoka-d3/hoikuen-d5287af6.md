@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/hoikuen.html
 source: nagaoka-d3
 source_id: hoikuen-d5287af6
-source_updated: null
+source_updated: '2026-04-02'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 423719c069b33635d2a69475f1f9bee5674b0966197686d9465edbe38e7585b0

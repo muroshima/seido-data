@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/parenting.html
 source: nagaoka-d3
 source_id: parenting-03b992c3
-source_updated: null
+source_updated: '2026-10-30'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 8b16e85c774b13726ab79323598c416b1270ca3d2b58c04b2d8db60ff612ff98

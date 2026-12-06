@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/jyouhou/hattatsu.html
 source: nagaoka-d3
 source_id: hattatsu-02882c7a
-source_updated: null
+source_updated: '2026-06-22'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: c1fc937ae85391f1ddab701340fdf0a91f8477078f25d5ac23802dfdf524490c

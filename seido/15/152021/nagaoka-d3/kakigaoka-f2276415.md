@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/kakigaoka.html
 source: nagaoka-d3
 source_id: kakigaoka-f2276415
-source_updated: null
+source_updated: '2026-03-31'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 4cabc41976678dea6812c3c56e49bd5fc538cd28ff0d05bc3d492191d9c8a12c

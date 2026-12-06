@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/childrens-rights.html
 source: nagaoka-d3
 source_id: childrens-rights-c334239b
-source_updated: null
+source_updated: '2026-01-20'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 5b7b80664d1c0d58e55dcb5b6b516a51e233040a46de5a898c0300f7092ef10b

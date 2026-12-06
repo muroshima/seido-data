@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate01/bosifukusikin.html
 source: nagaoka-d3
 source_id: bosifukusikin-b5c8c04b
-source_updated: null
+source_updated: '2024-02-21'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 3c87be9a04e7339316dbe6d7f8996100b0e41004e51af8fce8aa26239003bf5d

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/seido/member.html
 source: nagaoka-d3
 source_id: member-07c8e00a
-source_updated: null
+source_updated: '2026-04-20'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: f05aeb356f7a5dc099365b41b7cd374d1f9e7fa41f73fb7730111e68a4e63e9d

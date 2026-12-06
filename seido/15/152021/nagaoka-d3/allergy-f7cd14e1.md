@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/allergy.html
 source: nagaoka-d3
 source_id: allergy-f7cd14e1
-source_updated: null
+source_updated: '2020-10-26'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: dd7bbdf812c041e810c05a5187d0789cb8c950b6aadfcb8c262a279b70315dd3

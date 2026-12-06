@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/jyouhou/medical-care.html
 source: nagaoka-d3
 source_id: medical-care-34c87f68
-source_updated: null
+source_updated: '2026-09-10'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 576f47504f5c24928e0fbca6b2251e4498e0a021ab897e790b16e2ed5d1f04e2

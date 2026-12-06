@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/kouritsu/sounding.html
 source: nagaoka-d3
 source_id: sounding-7c71210f
-source_updated: null
+source_updated: '2023-10-31'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 20278828245aaeebc02a510a4dfdbd5d6404d81558ed8631a993204c1d1e9f91

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/byogojihoiku.html
 source: nagaoka-d3
 source_id: byogojihoiku-10e1cfdf
-source_updated: null
+source_updated: '2026-11-01'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: ed7c350fdbf6b601554e07d106776b400363147432d0ec7c8421de9389e6927a

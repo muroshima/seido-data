@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/auxiliary.html
 source: nagaoka-d3
 source_id: auxiliary-51398179
-source_updated: null
+source_updated: '2026-09-03'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 3b0333ae418e0785b1dab8d3cf0ae2aacde2894676d306fd74406cb4a9716e74

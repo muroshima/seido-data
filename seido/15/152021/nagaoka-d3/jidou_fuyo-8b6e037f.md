@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate01/jidou_fuyo.html
 source: nagaoka-d3
 source_id: jidou_fuyo-8b6e037f
-source_updated: null
+source_updated: '2026-11-05'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 34b888e1322da4ddc548b28201978f678b75f79221e307442bcce54cd53751f8

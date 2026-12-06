@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/sukoyaka.html
 source: nagaoka-d3
 source_id: sukoyaka-8cf6bb1c
-source_updated: null
+source_updated: '2026-02-20'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 8e1a164d057e5f5ef80bf96cb3fa9e390c066ccd038f2c0fbd6b1535ded32d89

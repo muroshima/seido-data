@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/yobou/ukekata.html
 source: nagaoka-d3
 source_id: ukekata-2f57efb6
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 8448e0e3ce0f7f12afa9148c4d937384718dca3a499652d23c15dd5bb32057c5

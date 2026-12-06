@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/kenkou/consultation.html
 source: nagaoka-d3
 source_id: consultation-f51b0c7e
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 3ea420bc69c352ef5dcc14357d41f4f864606957562eb2d61d5ea5ce0e058475

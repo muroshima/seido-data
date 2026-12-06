@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/childcare.html
 source: nagaoka-d3
 source_id: childcare-670fdf39
-source_updated: null
+source_updated: '2026-07-31'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: d8c5f3a2c93044139cd52612c2e4c973ae69011674b3903122165fd289b9e2f6

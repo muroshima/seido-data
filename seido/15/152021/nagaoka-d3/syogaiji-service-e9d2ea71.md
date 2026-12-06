@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/syogaiji-service.html
 source: nagaoka-d3
 source_id: syogaiji-service-e9d2ea71
-source_updated: null
+source_updated: '2026-12-02'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 21369b49cacaf9e4ff9c09f75bcb392663092e3a5775f8394a2a28c69e0a7219

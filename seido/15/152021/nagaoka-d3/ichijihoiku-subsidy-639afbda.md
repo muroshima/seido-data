@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/ichijihoiku-subsidy.html
 source: nagaoka-d3
 source_id: ichijihoiku-subsidy-639afbda
-source_updated: null
+source_updated: '2026-06-18'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: a1d656c3ae9548a53fa8f57815a9c5470673a10a059ccc19f46e1a7b061eb534

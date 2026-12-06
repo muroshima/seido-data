@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/boshi-sien.html
 source: nagaoka-d3
 source_id: boshi-sien-2b5ffc1b
-source_updated: null
+source_updated: '2026-07-03'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: ca1881537c67ba050b10c2f115f9b2d0ce9ced2d97b5a4b597a53ee6d2736154

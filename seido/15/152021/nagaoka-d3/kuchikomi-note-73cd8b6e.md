@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/jyouhou/kuchikomi-note.html
 source: nagaoka-d3
 source_id: kuchikomi-note-73cd8b6e
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: 147762411e92e6d26e4d5a6e720edac330bb523241eaf00ebffbe0e69699661a

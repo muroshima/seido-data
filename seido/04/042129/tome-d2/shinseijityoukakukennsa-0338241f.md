@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tome.miyagi.jp/kosodateshien/kurashi/ninshinshussan/teatejose/shinseijityoukakukennsa.html
 source: tome-d2
 source_id: shinseijityoukakukennsa-0338241f
-source_updated: null
+source_updated: '2025-05-07'
 license: 不明
 attribution: 登米市「登米市 手当・助成」を加工して作成
 content_sha256: 67c60220ff3ab9d22dc0ab20b779769926d487f8382315263697eb5ce5eef31a

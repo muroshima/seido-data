@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tome.miyagi.jp/kenkosuisin/kurashi/ninshinshussan/teatejose/youikuiryou.html
 source: tome-d2
 source_id: youikuiryou-b9ba6455
-source_updated: null
+source_updated: '2026-09-11'
 license: 不明
 attribution: 登米市「登米市 手当・助成」を加工して作成
 content_sha256: ffa0a683e839acce0bf1280a2631aa1907f441c2e5877c2263f295a8b6ed556b

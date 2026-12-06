@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tome.miyagi.jp/kosodateshien/kurashi/ninshinshussan/teatejose/teisyotokunoninpu-syokaisankajusinryousienjigyou.html
 source: tome-d2
 source_id: teisyotokunoninpu-syokaisankajusinryousi-7d865b42
-source_updated: null
+source_updated: '2026-12-02'
 license: 不明
 attribution: 登米市「登米市 手当・助成」を加工して作成
 content_sha256: a4ff8fff4f50677ac3a7c932cfe2dfaeb50c726e4118c4acd4b51bbcff03a370

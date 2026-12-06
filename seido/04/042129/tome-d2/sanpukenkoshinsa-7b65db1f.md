@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tome.miyagi.jp/kosodateshien/kurashi/ninshinshussan/teatejose/sanpukenkoshinsa.html
 source: tome-d2
 source_id: sanpukenkoshinsa-7b65db1f
-source_updated: null
+source_updated: '2024-04-25'
 license: 不明
 attribution: 登米市「登米市 手当・助成」を加工して作成
 content_sha256: b01cc8968f1a601f09b9cdc839ecef4b177f4ffa67e806df953870f9ef4a8f97

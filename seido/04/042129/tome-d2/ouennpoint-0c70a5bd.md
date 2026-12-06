@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tome.miyagi.jp/kosodateshien/kurashi/ninshinshussan/teatejose/ouennpoint.html
 source: tome-d2
 source_id: ouennpoint-0c70a5bd
-source_updated: null
+source_updated: '2025-12-23'
 license: 不明
 attribution: 登米市「登米市 手当・助成」を加工して作成
 content_sha256: 26623a0b85d7deba7e8e62912dbdc108efe1d0af100570f3f726a3f719875d7a

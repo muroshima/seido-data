@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tome.miyagi.jp/kosodateshien/kurashi/ninshinshussan/teatejose/tanjyoiwaikin.html
 source: tome-d2
 source_id: tanjyoiwaikin-80e8dd83
-source_updated: null
+source_updated: '2026-04-27'
 license: 不明
 attribution: 登米市「登米市 手当・助成」を加工して作成
 content_sha256: 1de9b52f12b42baac986b933636ebdfecf9303dac4caa1fc51ad5269279bb4fe

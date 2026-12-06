@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/soshiki/251/kodomokatei-zidoufuyoujr.html
 source: toda-kosodate-teate
 source_id: kodomokatei-zidoufuyoujr-c0c2ac9d
-source_updated: null
+source_updated: '2026-03-11'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 手当・助成（子育て・教育）」を加工して作成
 content_sha256: 7fed0c4f6c6758de2560247516049035165a6435f66084aa18e3339c5603a3f7

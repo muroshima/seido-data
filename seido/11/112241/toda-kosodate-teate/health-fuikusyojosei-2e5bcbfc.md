@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/site/dacco/health-fuikusyojosei.html
 source: toda-kosodate-teate
 source_id: health-fuikusyojosei-2e5bcbfc
-source_updated: null
+source_updated: '2024-09-30'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 手当・助成（子育て・教育）」を加工して作成
 content_sha256: d671f670b45b91c7db64fe3ffa7cbcbb51f3f3f2fd5283ca74a29629fbb648da

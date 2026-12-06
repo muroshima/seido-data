@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/site/dacco/kodomokatei-tokubetujidoufuyou.html
 source: toda-kosodate-teate
 source_id: kodomokatei-tokubetujidoufuyou-b1a7b771
-source_updated: null
+source_updated: '2026-05-19'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 手当・助成（子育て・教育）」を加工して作成
 content_sha256: 04a3e28ca0c239949e9b5707d798beca472ba6aa6afed77656732233912b4bef

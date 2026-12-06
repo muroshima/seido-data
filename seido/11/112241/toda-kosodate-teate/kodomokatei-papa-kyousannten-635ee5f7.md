@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/site/dacco/kodomokatei-papa-kyousannten.html
 source: toda-kosodate-teate
 source_id: kodomokatei-papa-kyousannten-635ee5f7
-source_updated: null
+source_updated: '2022-06-28'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 手当・助成（子育て・教育）」を加工して作成
 content_sha256: 102896eec478e42bc275169b343b5f9bed1827e6b0615d0f40d90ee7eb893b1c

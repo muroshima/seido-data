@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/site/dacco/kosodate-syouni.html
 source: toda-kosodate-teate
 source_id: kosodate-syouni-71752bc8
-source_updated: null
+source_updated: '2025-08-28'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 手当・助成（子育て・教育）」を加工して作成
 content_sha256: 492365e3b6cd696ed7b33db29c779d58d893707b8072463bf62392c14a7f9d05

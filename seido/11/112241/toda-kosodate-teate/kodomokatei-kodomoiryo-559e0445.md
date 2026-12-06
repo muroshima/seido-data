@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/site/dacco/kodomokatei-kodomoiryo.html
 source: toda-kosodate-teate
 source_id: kodomokatei-kodomoiryo-559e0445
-source_updated: null
+source_updated: '2026-11-17'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 手当・助成（子育て・教育）」を加工して作成
 content_sha256: 13f85bebf69827da71b8e511c5490722aa0d21cf074fafa34ed7d9eed39e522b

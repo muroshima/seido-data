@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/site/dacco/hokennenkin-ky-shussan.html
 source: toda-kosodate-teate
 source_id: hokennenkin-ky-shussan-649498f9
-source_updated: null
+source_updated: '2024-12-02'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 手当・助成（子育て・教育）」を加工して作成
 content_sha256: cd2af5f19dde54311d15a18836907cb8093f426f997474af02f3e7a770be7bb2

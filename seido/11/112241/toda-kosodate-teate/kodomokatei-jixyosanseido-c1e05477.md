@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/site/dacco/kodomokatei-jixyosanseido.html
 source: toda-kosodate-teate
 source_id: kodomokatei-jixyosanseido-c1e05477
-source_updated: null
+source_updated: '2024-04-04'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 手当・助成（子育て・教育）」を加工して作成
 content_sha256: e512212eeeb7c7f282cdab6ac6c9f4188e00f39d6356253570324977ec80634a

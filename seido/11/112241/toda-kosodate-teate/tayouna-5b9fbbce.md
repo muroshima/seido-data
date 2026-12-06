@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/site/dacco/tayouna.html
 source: toda-kosodate-teate
 source_id: tayouna-5b9fbbce
-source_updated: null
+source_updated: '2026-02-09'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 手当・助成（子育て・教育）」を加工して作成
 content_sha256: b180cd3e8172b4eb30cff57b76adba7ebcd086566c651324914732e2e09fe9c9

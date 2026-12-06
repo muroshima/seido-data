@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/site/dacco/health-funin-senshin-josei.html
 source: toda-kosodate-teate
 source_id: health-funin-senshin-josei-9168f4ba
-source_updated: null
+source_updated: '2025-10-28'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 手当・助成（子育て・教育）」を加工して作成
 content_sha256: 6d66993771df9e3d91aa1f5b1b8455eeba858c67c9e572aa3784bc602001fadf

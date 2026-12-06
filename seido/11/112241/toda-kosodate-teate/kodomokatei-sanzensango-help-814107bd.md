@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/site/dacco/kodomokatei-sanzensango-help.html
 source: toda-kosodate-teate
 source_id: kodomokatei-sanzensango-help-814107bd
-source_updated: null
+source_updated: '2026-05-28'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 手当・助成（子育て・教育）」を加工して作成
 content_sha256: 49cb7974751786d0f23a1f9e3cfac88984c3d35e27c5df9daaf354edb03d1943

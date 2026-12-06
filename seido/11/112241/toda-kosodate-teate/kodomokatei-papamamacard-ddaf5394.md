@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/soshiki/255/kodomokatei-papamamacard.html
 source: toda-kosodate-teate
 source_id: kodomokatei-papamamacard-ddaf5394
-source_updated: null
+source_updated: '2025-12-09'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 手当・助成（子育て・教育）」を加工して作成
 content_sha256: b00cfa5b958abeced9dce078f869851be07b640bcde0f795a2ba08513a109401

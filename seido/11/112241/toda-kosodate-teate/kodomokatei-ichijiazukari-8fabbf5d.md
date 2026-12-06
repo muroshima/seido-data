@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/site/dacco/kodomokatei-ichijiazukari.html
 source: toda-kosodate-teate
 source_id: kodomokatei-ichijiazukari-8fabbf5d
-source_updated: null
+source_updated: '2024-04-04'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 手当・助成（子育て・教育）」を加工して作成
 content_sha256: ff7968c1f2b5612970704adb6e92b7b94b07a5feffc36feb45f5abd7bad68a70

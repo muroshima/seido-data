@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/soshiki/250/health-kyuyuuseihogohou.html
 source: toda-kosodate-teate
 source_id: health-kyuyuuseihogohou-8ff32044
-source_updated: null
+source_updated: '2025-02-12'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 手当・助成（子育て・教育）」を加工して作成
 content_sha256: cf191cff867d32cae328c41d7584352d59486393dff51d8d70240f5a63895c2a

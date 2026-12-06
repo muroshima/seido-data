@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/soshiki/251/soshiki251kosodate-jidouteatesitsumonn-24.html
 source: toda-kosodate-teate
 source_id: soshiki251kosodate-jidouteatesitsumonn-2-07cd3982
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 手当・助成（子育て・教育）」を加工して作成
 content_sha256: 304ca18e4a96f8e9fd7b82c8ad997f49afac6c9b89c8ec8c6da147a5ee619dad

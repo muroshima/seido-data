@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/kentikukijyun/ninteitodokede/200nenjuutaku.html
 source: koshigaya-sumai
 source_id: 200nenjuutaku-5f47b0f5
-source_updated: null
+source_updated: '2026-03-23'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: 59a74d907d4cd0f3bd01d1a8f6f8953ddc7a8311c5b138177a9cba02f3915374

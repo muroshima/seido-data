@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/syakaihukusi/komaru/kodomogakusyuu.html
 source: koshigaya-sumai
 source_id: kodomogakusyuu-fd8a9121
-source_updated: null
+source_updated: '2020-04-22'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: 1b3d35cb7a936c89b8536f89b893e33b96dcaceadd6a193a6a123224f0dfdbeb

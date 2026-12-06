@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/sumaishieijutaku/koueijyutaku/tyoujyumyoukakeikaku.html
 source: koshigaya-sumai
 source_id: tyoujyumyoukakeikaku-3ed16aa8
-source_updated: null
+source_updated: '2026-09-15'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: f94948c9cab339ed1e4c470976e2e1fe73db8708c642eb7798efa1fe45d648ed

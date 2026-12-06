@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/sumaishieijutaku/apartment/kanrishihaken.html
 source: koshigaya-sumai
 source_id: kanrishihaken-f26eb146
-source_updated: null
+source_updated: '2021-12-22'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: 78decf2a3807eef7cf5c806e2ac8d5e8a988ec7f2a687e16f0efc7f53fe867d5

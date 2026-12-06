@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/zeikin/koteisisan_tosikeikaku/kotei_syoumei.html
 source: koshigaya-sumai
 source_id: kotei_syoumei-ff1378a3
-source_updated: null
+source_updated: '2026-10-26'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: 53bd45336947c6bb990b7a615b48e4e9077af13bb0a07f61ccbaf2cc6bb24407

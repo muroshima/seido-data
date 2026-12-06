@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/zeikin/koteisisan_tosikeikaku/tibanzu_opendate.html
 source: koshigaya-sumai
 source_id: tibanzu_opendate-4623d779
-source_updated: null
+source_updated: '2024-10-16'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: cda386f9518762e53e367ff1fb56946734b4e46e8b6fda21e8e3d88c389487e2

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/syakaihukusi/komaru/juukyokakuho.html
 source: koshigaya-sumai
 source_id: juukyokakuho-88d3a8b7
-source_updated: null
+source_updated: '2026-01-17'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: 374de8e333e279aaedefa30bbafe1c3d27a679bbaee4692c15941cdded0df4e1

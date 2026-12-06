@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/akiya/akiyamimamoriyubin.html
 source: koshigaya-sumai
 source_id: akiyamimamoriyubin-bd54920c
-source_updated: null
+source_updated: '2026-11-20'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: c2b27988ece854a3a58165e4968bbc2d7c0814a0d38076156e4e1f74dad50016

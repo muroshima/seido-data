@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/kaigohoken/ninteiari/jutakukaishu/jyuukai_shikyuu.html
 source: koshigaya-sumai
 source_id: jyuukai_shikyuu-09adedf3
-source_updated: null
+source_updated: '2022-02-08'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: dfe814ced13de12a239ee8869bde446e646e66a2ae800f4244008a848eb6ffcb

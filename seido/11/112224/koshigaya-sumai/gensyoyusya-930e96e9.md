@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/zeikin/koteisisan_tosikeikaku/gensyoyusya.html
 source: koshigaya-sumai
 source_id: gensyoyusya-930e96e9
-source_updated: null
+source_updated: '2026-04-01'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: 82b791ce4795f84e4702d17610cb9841fdca5c3eb461fa17db80d5f79e2c5c14

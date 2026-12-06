@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/sumaishieijutaku/koueijyutaku/saiseibikihonkeikaku.html
 source: koshigaya-sumai
 source_id: saiseibikihonkeikaku-66922767
-source_updated: null
+source_updated: '2026-09-15'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: 161046bc6bb2315017eb42bfdea9f8d67bf1357094c0b7e65b89725b856d2769

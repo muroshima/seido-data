@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/zeikin/koteisisan_tosikeikaku/jusyohenko.html
 source: koshigaya-sumai
 source_id: jusyohenko-4156857b
-source_updated: null
+source_updated: '2025-10-15'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: b2b397c3ff348294583567190b75b0ecdba9c77975b534ee6a0cbad1eca4a5e8

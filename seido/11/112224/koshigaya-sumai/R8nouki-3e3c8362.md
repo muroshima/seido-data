@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/zeikin/koteisisan_tosikeikaku/R8nouki.html
 source: koshigaya-sumai
 source_id: R8nouki-3e3c8362
-source_updated: null
+source_updated: '2025-04-01'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: 39fb22b142af1e85cc15e6ae5e5ca60676bdf71b3bdc52395a64bb3ffcb8de9d

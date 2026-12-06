@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/akiya/shukatunote.html
 source: koshigaya-sumai
 source_id: shukatunote-e490a1db
-source_updated: null
+source_updated: '2024-10-01'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: 693f6db307791c9be4f3a0d0d9050fc7307314485981523d5c48663575761718

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/kentikukijyun/ninteitodokede/koshigaya_contents_20170328.html
 source: koshigaya-sumai
 source_id: koshigaya_contents_20170328-6c9136a2
-source_updated: null
+source_updated: '2025-04-01'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: 99770edd4240cdc2c048bdf6729a82dfaea87f76d5767aebc209197120ef3f3e

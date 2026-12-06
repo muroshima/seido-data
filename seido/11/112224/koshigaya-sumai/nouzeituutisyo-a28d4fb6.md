@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/zeikin/oshirase/nouzeituutisyo.html
 source: koshigaya-sumai
 source_id: nouzeituutisyo-a28d4fb6
-source_updated: null
+source_updated: '2026-02-26'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: f31e1942faa388e193b32dfb816881e3b712a29991d0d3552343dfa2e5c28605

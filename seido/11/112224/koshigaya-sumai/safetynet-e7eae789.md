@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/sumaishieijutaku/safetynet.html
 source: koshigaya-sumai
 source_id: safetynet-e7eae789
-source_updated: null
+source_updated: '2021-03-30'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: f90ecfb8e5b482660836cb067ee4dd6815f8a1ba156ee3b00e6a4e1922dbed58

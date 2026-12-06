@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/zeikin/koteisisan_tosikeikaku/sinsaiinkai.html
 source: koshigaya-sumai
 source_id: sinsaiinkai-762a7b29
-source_updated: null
+source_updated: '2023-06-01'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: c41ec5aeb78ed26dd9bb7875e85d4af051d9be99d8fc980df6875fe978f60ecb

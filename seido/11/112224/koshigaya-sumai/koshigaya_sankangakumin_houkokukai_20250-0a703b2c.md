@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/akiya/koshigaya_sankangakumin_houkokukai_202501.html
 source: koshigaya-sumai
 source_id: koshigaya_sankangakumin_houkokukai_20250-0a703b2c
-source_updated: null
+source_updated: '2026-08-21'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: 7909bc1d221b4b66d185f35ac133448f1649a38695a2a9e8bc009cab7b79cdc0

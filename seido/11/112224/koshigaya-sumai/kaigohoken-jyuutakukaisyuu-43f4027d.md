@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/kaigohoken/ninteiari/jutakukaishu/kaigohoken-jyuutakukaisyuu.html
 source: koshigaya-sumai
 source_id: kaigohoken-jyuutakukaisyuu-43f4027d
-source_updated: null
+source_updated: '2022-02-08'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: 6f9beff68936cc17aebc228bf80062d3da06f9b47c258709bead859b7b770939

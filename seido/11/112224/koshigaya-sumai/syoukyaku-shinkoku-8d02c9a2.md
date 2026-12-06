@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/zeikin/koteisisan_tosikeikaku/syoukyaku-shinkoku.html
 source: koshigaya-sumai
 source_id: syoukyaku-shinkoku-8d02c9a2
-source_updated: null
+source_updated: '2026-09-24'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: 95c8f6568f981b3416168f9521b5cbe8fc12a1620fbd6c482b1198e0175c3638

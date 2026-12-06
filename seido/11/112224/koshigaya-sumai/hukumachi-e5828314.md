@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/kentikukijyun/ninteitodokede/hukumachi.html
 source: koshigaya-sumai
 source_id: hukumachi-e5828314
-source_updated: null
+source_updated: '2026-03-01'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: 8e014b39cecde65d3e6a42dbcff7a7523781fcfe0ee236475d57b3dc28e9e824

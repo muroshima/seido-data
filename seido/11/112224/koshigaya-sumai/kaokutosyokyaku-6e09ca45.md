@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/zeikin/koteisisan_tosikeikaku/kaokutosyokyaku.html
 source: koshigaya-sumai
 source_id: kaokutosyokyaku-6e09ca45
-source_updated: null
+source_updated: '2026-09-04'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: ada8cab55d90f162e13206553440172f647b2d92c6a9ee75f0f0c97f006987ac

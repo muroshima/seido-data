@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/akiya/souzokutouki.html
 source: koshigaya-sumai
 source_id: souzokutouki-fb35bc83
-source_updated: null
+source_updated: '2024-04-01'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: 3729777d6500396a32ba1c2a95e036bbda010db51fc3b7618c3d08ab5740bec0

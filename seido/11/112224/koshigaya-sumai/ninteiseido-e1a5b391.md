@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/sumaishieijutaku/apartment/ninteiseido.html
 source: koshigaya-sumai
 source_id: ninteiseido-e1a5b391
-source_updated: null
+source_updated: '2026-09-30'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: f7f6cc902747e235ca427197cfe68f1b44e945a6f69e3cd6e008e719663e67f5

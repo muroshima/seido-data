@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/sumaisodan/akiki.html
 source: koshigaya-sumai
 source_id: akiki-10f13c31
-source_updated: null
+source_updated: '2026-04-01'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: e33e79ce6689b8d4057eef1e1ec56c905a9d3ec3da130bc6fa4fada7bb01372e

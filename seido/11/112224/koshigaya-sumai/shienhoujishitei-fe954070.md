@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/akiya/shienhoujishitei.html
 source: koshigaya-sumai
 source_id: shienhoujishitei-fe954070
-source_updated: null
+source_updated: '2023-12-13'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: bbf64e9fbba07a3bbcdcff36a87714a4493b17df332372333ba6281689e44b2a

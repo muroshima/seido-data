@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/kaigohoken/ninteiari/jutakukaishu/jyuukai_jizen.html
 source: koshigaya-sumai
 source_id: jyuukai_jizen-4c9de46c
-source_updated: null
+source_updated: '2022-01-31'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: 70fd5a81503902ac4929ae54f0285ad744cdaf13c4a19500591e83ee808d1537

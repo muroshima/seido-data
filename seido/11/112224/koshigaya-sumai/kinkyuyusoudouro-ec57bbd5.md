@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/taisinsindasn/taishintorikumi_jose/kinkyuyusoudouro.html
 source: koshigaya-sumai
 source_id: kinkyuyusoudouro-ec57bbd5
-source_updated: null
+source_updated: '2024-04-08'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: ea28cb314f696641877526250c73c05f1383aa6ca2674c4928d1aa0f777bc288

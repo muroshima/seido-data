@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/sumaishieijutaku/sakoujyu-annai.html
 source: koshigaya-sumai
 source_id: sakoujyu-annai-86f9cf9b
-source_updated: null
+source_updated: '2025-03-12'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: c8b829dd708f171cb9c6b08fdb266937aef9cad95d70c6a4963c7635b92facbb

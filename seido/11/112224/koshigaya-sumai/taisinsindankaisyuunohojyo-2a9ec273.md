@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/taisinsindasn/taishintorikumi_jose/taisinsindankaisyuunohojyo.html
 source: koshigaya-sumai
 source_id: taisinsindankaisyuunohojyo-2a9ec273
-source_updated: null
+source_updated: '2026-04-06'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: 28327a4fb89d29c1b0680ec4bb05173703834763f10515c13086dcccbb3dcb67

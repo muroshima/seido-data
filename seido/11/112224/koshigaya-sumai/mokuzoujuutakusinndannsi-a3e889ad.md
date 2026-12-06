@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/taisinsindasn/mokuzoujuutakusinndannsi.html
 source: koshigaya-sumai
 source_id: mokuzoujuutakusinndannsi-a3e889ad
-source_updated: null
+source_updated: '2024-05-01'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: a16cab64338712ee66669813b27e781903f8a4f7e26c8df4724568074dce55f2

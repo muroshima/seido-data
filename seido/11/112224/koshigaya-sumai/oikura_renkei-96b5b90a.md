@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/akiya/oikura_renkei.html
 source: koshigaya-sumai
 source_id: oikura_renkei-96b5b90a
-source_updated: null
+source_updated: '2026-11-30'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: 567ff763c3fc17ee33bb0ae399d898269166abd42f18da09a73492260b04d82f

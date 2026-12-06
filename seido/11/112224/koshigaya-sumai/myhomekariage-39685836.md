@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/akiya/myhomekariage.html
 source: koshigaya-sumai
 source_id: myhomekariage-39685836
-source_updated: null
+source_updated: '2026-11-01'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: 764bcdb677d17845adcd755ddc11c53c5334e24bcf842514e05ac6882fd8a1f5

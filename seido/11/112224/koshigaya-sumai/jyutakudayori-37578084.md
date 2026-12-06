@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/sumaishieijutaku/jyutakudayori.html
 source: koshigaya-sumai
 source_id: jyutakudayori-37578084
-source_updated: null
+source_updated: '2026-09-11'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: 00b8513d777bb9b6d21dd7a480ea51315fdfa72d2cd9558047d3971fe203dbb1

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/syakaihukusi/komaru/syuuroujunnbi.html
 source: koshigaya-sumai
 source_id: syuuroujunnbi-a98739fc
-source_updated: null
+source_updated: '2025-09-12'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: 477f46d683407ab6febf8d2424b99df177d330eb72b4b17bf56facc0acd44e75

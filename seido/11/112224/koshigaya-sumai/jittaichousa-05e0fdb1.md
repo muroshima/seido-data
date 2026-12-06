@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/sumaishieijutaku/apartment/jittaichousa.html
 source: koshigaya-sumai
 source_id: jittaichousa-05e0fdb1
-source_updated: null
+source_updated: '2023-06-19'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: 056d1f9bf90ca65f6ef78eb882e75e586417ca04c4c865fff85573809b7b0ccd

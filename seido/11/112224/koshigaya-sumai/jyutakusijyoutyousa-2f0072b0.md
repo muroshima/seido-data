@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/sumaishieijutaku/jyutakusijyoutyousa.html
 source: koshigaya-sumai
 source_id: jyutakusijyoutyousa-2f0072b0
-source_updated: null
+source_updated: '2026-09-14'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: 6477738f819bbada3aebed65e53d0276013c880738ebe3ea700f74ebd206bcd4

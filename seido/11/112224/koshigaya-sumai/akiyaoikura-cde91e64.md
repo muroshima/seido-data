@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/akiya/akiyaoikura.html
 source: koshigaya-sumai
 source_id: akiyaoikura-cde91e64
-source_updated: null
+source_updated: '2026-11-30'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: e6f77af7d1bebd45bba3d2cc0f868adce7947045f5db1b81a48dd3ce1657b62a

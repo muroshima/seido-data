@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/zeikin/koteisisan_tosikeikaku/shisanzei.html
 source: koshigaya-sumai
 source_id: shisanzei-446be4c9
-source_updated: null
+source_updated: '2021-02-01'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: a56d6a0549f7b8b3b73c054a7e73fa1dbc797a4cba5f26a7e1a4373f115f159f

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/kentikukijyun/ninteitodokede/teitannso.html
 source: koshigaya-sumai
 source_id: teitannso-efd49049
-source_updated: null
+source_updated: '2026-03-23'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: eca47a6296c0e235693ed4ce39dde17936cc6fcde141ea5e402d2c00d75f0a30

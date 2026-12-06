@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/syakaihukusi/komaru/saiteigendo.html
 source: koshigaya-sumai
 source_id: saiteigendo-a7cdacc5
-source_updated: null
+source_updated: '2026-06-25'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: aec105dbd037db4e6cebd8389def1285952c15bb1a62b9a5145d1c1855e44758

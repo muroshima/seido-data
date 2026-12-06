@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/zeikin/koteisisan_tosikeikaku/jittitousanituite.html
 source: koshigaya-sumai
 source_id: jittitousanituite-c0af383f
-source_updated: null
+source_updated: '2026-07-23'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: 239b0c27c3681c4c5b8ce66ddfb9f83d07278341aab3de8b46707ede179ba27f

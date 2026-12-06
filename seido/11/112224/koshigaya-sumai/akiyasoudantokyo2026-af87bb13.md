@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/sumai/sumaisodan/akiyasoudantokyo2026.html
 source: koshigaya-sumai
 source_id: akiyasoudantokyo2026-af87bb13
-source_updated: null
+source_updated: '2026-08-21'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: 1716a58ed93a94a465c34d27e8c68107b50aa473ccf4243d924763a945d91bf1

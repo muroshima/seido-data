@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uchiko.ehime.jp/soshiki/6/kourei1.html
 source: uchiko-d1
 source_id: kourei1-19cb9284
-source_updated: null
+source_updated: '2020-10-09'
 license: 不明
 attribution: 内子町「内子町 医療費助成」を加工して作成
 content_sha256: 6edc38e76a22a3faf5a55cadbf5155ca8dff96abe43b996008e5c5abaf9d8c2c

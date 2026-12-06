@@ -6,7 +6,7 @@ support: null
 url: https://www.town.uchiko.ehime.jp/soshiki/6/zyakunenngannkannzyazaitakuryouyousiennzigyou.html
 source: uchiko-d1
 source_id: zyakunenngannkannzyazaitakuryouyousiennz-ad7b90be
-source_updated: null
+source_updated: '2021-04-01'
 license: 不明
 attribution: 内子町「内子町 医療費助成」を加工して作成
 content_sha256: 1f486c5d6e043ad17e633524fe773abe051c35e67f4324b294c049c9e26e179a

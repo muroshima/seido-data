@@ -6,7 +6,7 @@ support: null
 url: https://tanocho.jp/life/detail.php?hdnKey=185
 source: tanocho-d3
 source_id: detail-ab37557a
-source_updated: null
+source_updated: '2025-09-03'
 license: 不明
 attribution: 田野町「田野町 ひとり親家庭等福祉医療費助成制度」を加工して作成
 content_sha256: 7a60b13d24cfb4abe5a691164e68a3161b19321352ca7485fa54250906df08a2

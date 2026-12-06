@@ -6,7 +6,7 @@ support: null
 url: https://www.city.narashino.lg.jp/kenkofukushi/koreisha/seido/teatejosei/gaikokujin.html
 source: narashino-korei-teate
 source_id: gaikokujin-2d34c8d0
-source_updated: null
+source_updated: '2022-09-29'
 license: 無断転載を禁止（個人的な使用・引用を除く。引用・転載時は出所を明示）
 attribution: 習志野市「習志野市 高齢者 手当・助成」を加工して作成
 content_sha256: 916963253ca244829c1bfc8915bfe336b80143b519b01188cebeb6ff530c1d1a

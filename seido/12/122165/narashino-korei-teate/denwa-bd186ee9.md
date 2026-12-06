@@ -6,7 +6,7 @@ support: null
 url: https://www.city.narashino.lg.jp/kenkofukushi/koreisha/seido/teatejosei/denwa.html
 source: narashino-korei-teate
 source_id: denwa-bd186ee9
-source_updated: null
+source_updated: '2026-05-29'
 license: 無断転載を禁止（個人的な使用・引用を除く。引用・転載時は出所を明示）
 attribution: 習志野市「習志野市 高齢者 手当・助成」を加工して作成
 content_sha256: 3160c0620e3c68b1263237e7ed5f71baa787c021f8a52549b886630917dac2ba

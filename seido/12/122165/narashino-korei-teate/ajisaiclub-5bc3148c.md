@@ -6,7 +6,7 @@ support: null
 url: https://www.city.narashino.lg.jp/kenkofukushi/koreisha/seido/teatejosei/ajisaiclub.html
 source: narashino-korei-teate
 source_id: ajisaiclub-5bc3148c
-source_updated: null
+source_updated: '2022-09-29'
 license: 無断転載を禁止（個人的な使用・引用を除く。引用・転載時は出所を明示）
 attribution: 習志野市「習志野市 高齢者 手当・助成」を加工して作成
 content_sha256: 7841e3836d596eb950fc060c42ad96ee9af84d8ad3368bbaa45ec61f3bb3300f

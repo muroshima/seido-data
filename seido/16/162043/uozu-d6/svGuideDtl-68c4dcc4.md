@@ -6,7 +6,7 @@ support: null
 url: https://www.city.uozu.toyama.jp/guide/svGuideDtl.aspx?servno=24794&cdkb=ctg&cd=2704&topkb=H
 source: uozu-d6
 source_id: svGuideDtl-68c4dcc4
-source_updated: null
+source_updated: '2025-01-30'
 license: 不明
 attribution: 魚津市「魚津市 おむつに係る費用の医療費控除」を加工して作成
 content_sha256: 146178fc3487792c5cbbc320b02d8da10c91a8b6c0c9bccde2b53b35726dfb45

@@ -6,7 +6,7 @@ support: null
 url: https://www.tokunoshima-town.org/jyuminseikatsuka/kurashi/gomi/hojo.html
 source: tokunoshima-town-d1
 source_id: hojo-5c0a685f
-source_updated: null
+source_updated: '2012-09-27'
 license: 不明
 attribution: 徳之島町「徳之島町 補助・助成」を加工して作成
 content_sha256: a5c34c6ce1dfc83fe222071d9b29217c2fe28bdf1b5ec15d3111c3284da200c9

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/syogai-jidousha2021.html
 source: asaka-shogai
 source_id: syogai-jidousha2021-4b3fc985
-source_updated: null
+source_updated: '2021-04-27'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: 1979d653db77c93f978be704c28296adeb6062c610e80cbc37fbc6eb3727e88e

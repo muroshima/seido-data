@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/reku-hojo.html
 source: asaka-shogai
 source_id: reku-hojo-b8272efd
-source_updated: null
+source_updated: '2022-06-30'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: a1286d369cc4c05930b03f93bca1a469a64740a56a56a4803f31cf644b4b6306

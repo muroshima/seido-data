@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/syogai-tokubetufuyo2021.html
 source: asaka-shogai
 source_id: syogai-tokubetufuyo2021-d2595f73
-source_updated: null
+source_updated: '2021-04-27'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: 25259f3c5ddb832bd08fd8080c139dc4dbd4ca7b260c63dc6844b1fb698ac750

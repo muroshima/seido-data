@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/syogai-seikauyogu.html
 source: asaka-shogai
 source_id: syogai-seikauyogu-f24e41ad
-source_updated: null
+source_updated: '2023-09-07'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: 880370e5886ae475bab391f787171cd644cd627c654774bdfb281d63e9cfd58f

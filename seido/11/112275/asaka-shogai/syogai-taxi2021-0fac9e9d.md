@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/syogai-taxi2021.html
 source: asaka-shogai
 source_id: syogai-taxi2021-0fac9e9d
-source_updated: null
+source_updated: '2023-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: 3fbd76cf718ce71d15a4d6df4bbfb18db2216f3011b0e4c115b272ff659e2a4a

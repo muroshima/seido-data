@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/gyakutaituuhou.html
 source: asaka-shogai
 source_id: gyakutaituuhou-6ab9b63b
-source_updated: null
+source_updated: '2018-10-05'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: 72e257ea2472e4aaed1820f17f595e2908225fc2716018b2bb1873867538cc44

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/syogai-fukyuukeihatsu-hojokin.html
 source: asaka-shogai
 source_id: syogai-fukyuukeihatsu-hojokin-7416346d
-source_updated: null
+source_updated: '2023-06-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: a043bab1cbe77a4d34784abc1612498156a5f7864f2aacd5ad6b8e17ca7ead1a

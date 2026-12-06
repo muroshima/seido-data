@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/sintaichitekisoudanin.html
 source: asaka-shogai
 source_id: sintaichitekisoudanin-7b5f40ce
-source_updated: null
+source_updated: '2023-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: deab69610de616f1e168c0ee7c10d9e9e206e36736e9883f4c57d5b13180be6f

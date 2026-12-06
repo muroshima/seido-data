@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/yusenchoutatu.html
 source: asaka-shogai
 source_id: yusenchoutatu-aa076715
-source_updated: null
+source_updated: '2026-06-05'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: df5795dab5b9ba1be36eb3f975d953cd2276a1d192531335b66cbc547aea50ad

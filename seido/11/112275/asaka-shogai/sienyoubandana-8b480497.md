@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/sienyoubandana.html
 source: asaka-shogai
 source_id: sienyoubandana-8b480497
-source_updated: null
+source_updated: '2019-07-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: 3b1825dbf67fbceb1479f1a771fe55eeb4305c4dcac73bf5a38968d1a6798ed0

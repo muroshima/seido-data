@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/syougaiworiyuutosurusabetunokaisyounosuisinn2.html
 source: asaka-shogai
 source_id: syougaiworiyuutosurusabetunokaisyounosui-07a59481
-source_updated: null
+source_updated: '2023-12-03'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: 213b5004447d54cefd292bac53e92b5cd2a34c435e05250eb916eb5aaac678dd

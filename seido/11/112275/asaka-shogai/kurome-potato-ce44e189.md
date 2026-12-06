@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/kurome-potato.html
 source: asaka-shogai
 source_id: kurome-potato-ce44e189
-source_updated: null
+source_updated: '2023-06-22'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: be636687d27bbd3f8ac85f2693e6cafacf4c809446877d08b77de9579faaf84c

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/shougaishahaishoku.html
 source: asaka-shogai
 source_id: shougaishahaishoku-936e3be3
-source_updated: null
+source_updated: '2022-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: eefef272ff0463b3dbd76b7ac176d67f524fcd828f541aace6813de6c5e5e8e6

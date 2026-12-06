@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/syogai-fukusisetu.html
 source: asaka-shogai
 source_id: syogai-fukusisetu-d200d3f4
-source_updated: null
+source_updated: '2026-02-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: 6d14710c9cfcc8cf91bc8273038bcc88764f93e8983c2054f5a0c45dae3f2d53

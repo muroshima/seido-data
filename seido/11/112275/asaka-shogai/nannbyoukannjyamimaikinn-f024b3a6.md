@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/nannbyoukannjyamimaikinn.html
 source: asaka-shogai
 source_id: nannbyoukannjyamimaikinn-f024b3a6
-source_updated: null
+source_updated: '2024-07-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: 9af5a24ce3afdb4f13cb7ca053a72de1359389a3d5b3466b2cab3b158f34720f

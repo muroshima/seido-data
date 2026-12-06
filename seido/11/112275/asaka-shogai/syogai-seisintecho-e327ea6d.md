@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/syogai-seisintecho.html
 source: asaka-shogai
 source_id: syogai-seisintecho-e327ea6d
-source_updated: null
+source_updated: '2022-12-15'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: b18ee425a1395f3697468d49c9e33fa8f829e0a3b130befe2a2738d6dc5abcb0

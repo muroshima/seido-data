@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/jidousyakaizouhihojyo.html
 source: asaka-shogai
 source_id: jidousyakaizouhihojyo-9e3d1877
-source_updated: null
+source_updated: '2014-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: 3bbd1239e4e9662cd7f1c899dfb58f032d4b47eee4cb7cb87ca13f0a8cd3235f

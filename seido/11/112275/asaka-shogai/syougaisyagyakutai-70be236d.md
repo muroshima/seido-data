@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/syougaisyagyakutai.html
 source: asaka-shogai
 source_id: syougaisyagyakutai-70be236d
-source_updated: null
+source_updated: '2018-10-05'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: d04dc1bfa0d2b4b5c0842f293022708fca6eb553cfa30ff5310ac832df712d63

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/syogai-sienhou.html
 source: asaka-shogai
 source_id: syogai-sienhou-b5d3f7c1
-source_updated: null
+source_updated: '2016-02-24'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: d56b049778bfdafe13cd09929999ef5316e6a5babca94d88921e6467645ced70

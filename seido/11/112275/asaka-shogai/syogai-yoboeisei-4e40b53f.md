@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/syogai-yoboeisei.html
 source: asaka-shogai
 source_id: syogai-yoboeisei-4e40b53f
-source_updated: null
+source_updated: '2014-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: 54494c4986e69564d8a905310d75f75c6aa6da3cacf3328d9f612b0c9d8c668a

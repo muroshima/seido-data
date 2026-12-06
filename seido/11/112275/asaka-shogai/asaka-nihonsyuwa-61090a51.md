@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/asaka-nihonsyuwa.html
 source: asaka-shogai
 source_id: asaka-nihonsyuwa-61090a51
-source_updated: null
+source_updated: '2016-11-30'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: 8d7208bf7e384d90c3f9e4fad66f66fb46dd634ec1a0c8f96061952f39adaf91

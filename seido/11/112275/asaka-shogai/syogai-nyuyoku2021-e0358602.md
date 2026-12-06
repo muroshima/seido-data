@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/syogai-nyuyoku2021.html
 source: asaka-shogai
 source_id: syogai-nyuyoku2021-e0358602
-source_updated: null
+source_updated: '2021-04-27'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: d5268413322f8ba5429e825d3ce3a3bc55b703a709b7eae38b96e4754343ba37

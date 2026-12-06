@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/hanbaikai.html
 source: asaka-shogai
 source_id: hanbaikai-12c304c4
-source_updated: null
+source_updated: '2026-12-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: 614b20cd6765131d3074dfafc9e9423f179becebef789ac9634b3b3331ed8d22

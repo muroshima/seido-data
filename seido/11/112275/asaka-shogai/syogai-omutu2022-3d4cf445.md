@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/syogai-omutu2022.html
 source: asaka-shogai
 source_id: syogai-omutu2022-3d4cf445
-source_updated: null
+source_updated: '2022-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: 0851fca9fdf1d69e60e2857b5ad95a5110f5bb4dc22a99d83fa93cd51bae1370

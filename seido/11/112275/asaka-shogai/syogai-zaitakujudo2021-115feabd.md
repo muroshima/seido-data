@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/syogai-zaitakujudo2021.html
 source: asaka-shogai
 source_id: syogai-zaitakujudo2021-115feabd
-source_updated: null
+source_updated: '2022-09-26'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: 612952df8adb1c9188372b1824337855cf7f73ef6138eb51461e5e62019c65ce

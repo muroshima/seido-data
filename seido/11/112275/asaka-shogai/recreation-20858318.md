@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/recreation.html
 source: asaka-shogai
 source_id: recreation-20858318
-source_updated: null
+source_updated: '2025-10-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: c14e6ac77075b595b6b06135e08dc9f239574688e72ecebe45d726b6cd2a5b75

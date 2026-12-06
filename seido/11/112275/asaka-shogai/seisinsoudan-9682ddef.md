@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/seisinsoudan.html
 source: asaka-shogai
 source_id: seisinsoudan-9682ddef
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: c1bbe70b442566c1f4dfe0f59dc47e098505510fe122a5b7770b53d8b6b8479a

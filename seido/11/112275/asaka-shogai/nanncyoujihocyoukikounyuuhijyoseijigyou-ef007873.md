@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/nanncyoujihocyoukikounyuuhijyoseijigyou.html
 source: asaka-shogai
 source_id: nanncyoujihocyoukikounyuuhijyoseijigyou-ef007873
-source_updated: null
+source_updated: '2025-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: 58c82f4c9ab4323870385e58e8f0478ecb287800d788e99b0d12042b0351f604

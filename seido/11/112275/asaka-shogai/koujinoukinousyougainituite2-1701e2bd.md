@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/koujinoukinousyougainituite2.html
 source: asaka-shogai
 source_id: koujinoukinousyougainituite2-1701e2bd
-source_updated: null
+source_updated: '2014-11-19'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: 0357c782bfdae29977914ed093cccf547720ceb9ec8ac74a5f982708af47533a

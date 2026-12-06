@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/syogai-houhou2021.html
 source: asaka-shogai
 source_id: syogai-houhou2021-2dcc3e5b
-source_updated: null
+source_updated: '2025-03-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: 51e0e1c4873b47a963e5b74dd916d97b71e0602c052f46884db5845a9d406cab

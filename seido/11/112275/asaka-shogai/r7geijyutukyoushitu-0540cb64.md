@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/r7geijyutukyoushitu.html
 source: asaka-shogai
 source_id: r7geijyutukyoushitu-0540cb64
-source_updated: null
+source_updated: '2025-10-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: 6c396381aecb1d37a34e1e4de96e1ecf41f8ead65437e8b611a59f5bcf3c457b

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/nhkhousoujyusinnryounomennjyo.html
 source: asaka-shogai
 source_id: nhkhousoujyusinnryounomennjyo-40cdcc5e
-source_updated: null
+source_updated: '2015-12-17'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: bd8bf984dca412d42de11e243a9878e5d0ffae4edbbb017921aab9bf2d5039df

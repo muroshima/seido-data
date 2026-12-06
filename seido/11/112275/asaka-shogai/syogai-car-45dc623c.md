@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/syogai-car.html
 source: asaka-shogai
 source_id: syogai-car-45dc623c
-source_updated: null
+source_updated: '2022-04-20'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: 9a0c3466bb117d5a46ffe184986cead5b44620b56020f2144ef25c90572e3e4c

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/syogai-shinboru.html
 source: asaka-shogai
 source_id: syogai-shinboru-f737d013
-source_updated: null
+source_updated: '2016-02-25'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: abdb86f10b22feaa8dc369c5c3a7b59e6d77334852e6098ccec1004b92b3cd8d

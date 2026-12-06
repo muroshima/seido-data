@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/syounimanseitokuteisikkann2021.html
 source: asaka-shogai
 source_id: syounimanseitokuteisikkann2021-537f4b6d
-source_updated: null
+source_updated: '2021-04-27'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: e7e2af4dd561316b56d806d797e65bad7891bcff846933de2910334c8f71ee03

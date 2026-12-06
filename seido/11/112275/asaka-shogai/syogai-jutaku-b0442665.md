@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/syogai-jutaku.html
 source: asaka-shogai
 source_id: syogai-jutaku-b0442665
-source_updated: null
+source_updated: '2014-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: 7ab600160356ac25941fecb065b5437032daf08a285f4ebc01a93e4245c93193

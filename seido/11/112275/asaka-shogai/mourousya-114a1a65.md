@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/mourousya.html
 source: asaka-shogai
 source_id: mourousya-114a1a65
-source_updated: null
+source_updated: '2018-11-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: 4e2e8179dd2dbf884baf80d38bdec5e06e6cfac72a3636e9c6ab3a5a820cb265

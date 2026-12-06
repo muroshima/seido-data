@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/syogai-sikakukunren.html
 source: asaka-shogai
 source_id: syogai-sikakukunren-4f0254a4
-source_updated: null
+source_updated: '2014-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: 7c22d6e258653c871a13d273005747f0f73250b04c89d529fa429fc6e3a054a2

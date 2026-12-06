@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/syogai-shougaitecho.html
 source: asaka-shogai
 source_id: syogai-shougaitecho-9e97e719
-source_updated: null
+source_updated: '2022-12-15'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: e1b83fcd443aa68f1369e1c862444338efa856eee3c6e650c1fc28df94d44724

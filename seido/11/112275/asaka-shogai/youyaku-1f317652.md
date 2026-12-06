@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/youyaku.html
 source: asaka-shogai
 source_id: youyaku-1f317652
-source_updated: null
+source_updated: '2015-08-14'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 障害のある方」を加工して作成
 content_sha256: 1c15164a0ffd242a2919390a4877534e498748253fe74a246e8a4d48c7af0cba

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.ishikawa.lg.jp/kenkou/gan/ganappearance/jyosei.html
 source: ishikawa-pref-d2
 source_id: jyosei-c30dc659
-source_updated: null
+source_updated: '2026-09-08'
 license: 不明
 attribution: 石川県「石川県 支援・助成」を加工して作成
 content_sha256: d104614a36065cefb1a8c54557d6a08c84fef35e80fff80ff77955a7de7049c8

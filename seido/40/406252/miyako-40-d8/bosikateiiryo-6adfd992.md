@@ -6,7 +6,7 @@ support: null
 url: https://www.town.miyako.lg.jp/hokennfukushika3/iryou/bosikateiiryo.html
 source: miyako-40-d8
 source_id: bosikateiiryo-6adfd992
-source_updated: null
+source_updated: '2025-11-21'
 license: 不明
 attribution: みやこ町「みやこ町 ひとり親家庭等医療費の助成」を加工して作成
 content_sha256: a9501050f6d53fff72835c02c6b78eae134a9207a3abbe85ca998c2ddd9ec33e

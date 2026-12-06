@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kikugawa.shizuoka.jp/fukushi/jidoufuyouteate.html
 source: kikugawa-d4
 source_id: jidoufuyouteate-d941df3e
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 菊川市「菊川市 児童扶養手当」を加工して作成
 content_sha256: acd39de84e3a6284c58fb8c8013c286bff075b4fbd62d60867465174b24107cf

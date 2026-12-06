@@ -6,7 +6,7 @@ support: null
 url: https://www.town.hachijo.tokyo.jp/kosodate-kyouiku/ninshin-shussan-kosodate/josei-teate/jidoikusei/
 source: hachijo-kosodate-josei
 source_id: jidoikusei-56c189b8
-source_updated: null
+source_updated: '2026-10-29'
 license: 不明
 attribution: 八丈町「八丈町 助成・手当（妊娠・出産・子育て）」を加工して作成
 content_sha256: f9a94c9e689290b1a06f02ca07f024b7e0ef83944ba46c90cfcbeabd143e64e1

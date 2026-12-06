@@ -6,7 +6,7 @@ support: null
 url: https://www.town.hachijo.tokyo.jp/kosodate-kyouiku/ninshin-shussan-kosodate/josei-teate/shussaniwaikin/
 source: hachijo-kosodate-josei
 source_id: shussaniwaikin-55baf66a
-source_updated: null
+source_updated: '2026-07-24'
 license: 不明
 attribution: 八丈町「八丈町 助成・手当（妊娠・出産・子育て）」を加工して作成
 content_sha256: 00f47015462af54b2466c86f71d0260482cc19185a080ec7d7640afbec44a944

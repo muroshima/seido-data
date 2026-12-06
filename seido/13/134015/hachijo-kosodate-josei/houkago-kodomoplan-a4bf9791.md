@@ -6,7 +6,7 @@ support: null
 url: https://www.town.hachijo.tokyo.jp/kosodate-kyouiku/ninshin-shussan-kosodate/josei-teate/houkago-kodomoplan/
 source: hachijo-kosodate-josei
 source_id: houkago-kodomoplan-a4bf9791
-source_updated: null
+source_updated: '2026-04-16'
 license: 不明
 attribution: 八丈町「八丈町 助成・手当（妊娠・出産・子育て）」を加工して作成
 content_sha256: ae999aa35e2332f0286e129d35ab1d77257b263615acc1047f2a82caac4ea186

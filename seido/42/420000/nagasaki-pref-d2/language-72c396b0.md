@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.nagasaki.jp/pages/language.html
 source: nagasaki-pref-d2
 source_id: language-72c396b0
-source_updated: null
+source_updated: '2026-09-25'
 license: 不明
 attribution: 長崎県「長崎県 補助金制度」を加工して作成
 content_sha256: f48e25d31d5ba0807cef34d8b610e4d5dff75e1f9b174edf1971dcea463e3b06

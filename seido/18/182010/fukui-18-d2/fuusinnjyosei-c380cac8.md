@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/fukusi/iryou/yobo/fuusinnjyosei.html
 source: fukui-18-d2
 source_id: fuusinnjyosei-c380cac8
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: 7e60af9063198b1ca60a823d8fea3f28f7b56d1295aa4f654e22813fd838a7b0

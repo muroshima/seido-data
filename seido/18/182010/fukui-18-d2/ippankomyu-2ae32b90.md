@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/kurasi/mati/tiiki/ippankomyu.html
 source: fukui-18-d2
 source_id: ippankomyu-2ae32b90
-source_updated: null
+source_updated: '2026-08-21'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: d5bc4010eef178cfb5141942e5e632b71bc22c1f3d553211fa478a092af0cba0

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/sigoto/syoukou/ksien/syougakukin.html
 source: fukui-18-d2
 source_id: syougakukin-fcc281ac
-source_updated: null
+source_updated: '2026-10-01'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: 8ede20116bf60779b0e9e00b8adb41417be46a3092335cdf7542bf23d7c5b22d

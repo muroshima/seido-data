@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/fukusi/kosodate/hitorioya/yoikuhi-hojo.html
 source: fukui-18-d2
 source_id: yoikuhi-hojo-2eaddb0c
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: fe3dfa45619dcd5001f96b5a8800aeb6f8c902ca4c62a5cc72b510a6572c1086

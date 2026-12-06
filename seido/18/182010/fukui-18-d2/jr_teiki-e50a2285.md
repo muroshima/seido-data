@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/fukusi/kosodate/hitorioya/jr_teiki.html
 source: fukui-18-d2
 source_id: jr_teiki-e50a2285
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: 4f47bb3d5942cd8fbdcad7ea74ea1ae93f2da5c92f9d2348f16a415edf8da0d2

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/fukusi/kosodate/hitorioya/kotoshokugyo.html
 source: fukui-18-d2
 source_id: kotoshokugyo-413b5913
-source_updated: null
+source_updated: '2024-11-22'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: 823dd75efc99f90bcdc3464532217b762757dbfc8f0843a4b30b4506b033ce8a

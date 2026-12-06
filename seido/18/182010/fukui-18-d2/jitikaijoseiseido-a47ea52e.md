@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/sisei/hojyo/kurasi/jitikaijoseiseido.html
 source: fukui-18-d2
 source_id: jitikaijoseiseido-a47ea52e
-source_updated: null
+source_updated: '2022-12-27'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: 926f01cf3dd05181f757db27c808df87a1cf87fdde463d2a659409cc13e7b70d

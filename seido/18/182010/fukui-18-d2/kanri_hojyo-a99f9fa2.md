@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/kurasi/gesui/gsyori/kanri_hojyo.html
 source: fukui-18-d2
 source_id: kanri_hojyo-a99f9fa2
-source_updated: null
+source_updated: '2026-01-05'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: 039b0b4be0a88cc217a708c681f9c55b3d08b9bcf4c351dcdcb8fc4704dafafe

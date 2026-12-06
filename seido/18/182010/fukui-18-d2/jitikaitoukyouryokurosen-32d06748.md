@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/kurasi/koutu/snow/jitikaitoukyouryokurosen.html
 source: fukui-18-d2
 source_id: jitikaitoukyouryokurosen-32d06748
-source_updated: null
+source_updated: '2024-04-01'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: 8326790dccdf63fa7b7eb46cf13e6a828049a4b5053e0361d7a34360ec4595de

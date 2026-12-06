@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/sigoto/syoukou/kigyoyuti/koyou.html
 source: fukui-18-d2
 source_id: koyou-35bae3d6
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: 8eaebee4ec425c42bc2323f03f2b96494b4dca848f62d2378e372b96af6eee69

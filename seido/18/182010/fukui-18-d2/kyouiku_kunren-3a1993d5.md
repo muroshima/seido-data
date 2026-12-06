@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/fukusi/kosodate/hitorioya/kyouiku_kunren.html
 source: fukui-18-d2
 source_id: kyouiku_kunren-3a1993d5
-source_updated: null
+source_updated: '2024-04-11'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: a5873ac229883a8a689de753185bc75f19908e2fb5a7d600f5c2ded38da3a7f2

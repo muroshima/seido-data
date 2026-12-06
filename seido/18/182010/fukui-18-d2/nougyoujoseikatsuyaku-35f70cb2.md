@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/sigoto/nourin/nougyou/nougyoujoseikatsuyaku.html
 source: fukui-18-d2
 source_id: nougyoujoseikatsuyaku-35f70cb2
-source_updated: null
+source_updated: '2025-03-13'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: babe8e1d7996cf3396556607f6e715aaa8c3edfef99f962c29ff672d10676e86

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/fukusi/sfukusi/seido/koutsu.html
 source: fukui-18-d2
 source_id: koutsu-a550f08d
-source_updated: null
+source_updated: '2023-03-27'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: 8f3dbddfe9043685c06d37cf32caaadde2e302992e72fdef5784c40e16944132

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/sisei/hojyo/kurasi/akiya_shindan31.html
 source: fukui-18-d2
 source_id: akiya_shindan31-92f072f7
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: b1fa24207fa51901e994ec3ed6abbaa16e28238bb5d16e821e75ecf0dbe95b30

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/sigoto/nourin/nougyou/ui-turn.html
 source: fukui-18-d2
 source_id: ui-turn-cf03aeb1
-source_updated: null
+source_updated: '2023-12-27'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: d2d0b20b3b996ba3606bef3b2ec8f09812fd973e70b76e903b849afd25e70c59

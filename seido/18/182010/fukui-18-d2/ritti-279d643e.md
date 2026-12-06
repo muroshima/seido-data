@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/sigoto/syoukou/kigyoyuti/ritti.html
 source: fukui-18-d2
 source_id: ritti-279d643e
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: 64bcdf8c33fd70b71d53690c2778982b33860746ce7ce90ee5eb6a8c31071457

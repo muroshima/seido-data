@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/kurasi/koutu/snow/jyosetuopereta.html
 source: fukui-18-d2
 source_id: jyosetuopereta-cf39ab2c
-source_updated: null
+source_updated: '2026-06-01'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: ad2c112dd7c0576ef82235855c7fa00329bdcc4a73b62b1f79da8d77af514b1e

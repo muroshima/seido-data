@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/kurasi/koutu/snow/siminyukiokiba.html
 source: fukui-18-d2
 source_id: siminyukiokiba-5f203106
-source_updated: null
+source_updated: '2026-07-31'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: b889aa26fb42567f3ecff98924bee4b14e2a1d24efd3872bf9508dcfd46149b6

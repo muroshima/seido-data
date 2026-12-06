@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/sigoto/syoukou/ssinkou/jigyouannnai_20_9.html
 source: fukui-18-d2
 source_id: jigyouannnai_20_9-b72c9ff9
-source_updated: null
+source_updated: '2016-09-28'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: 2cd7269d85a301fc003fc5424221ed58c36c4240f0c0cfd4da8a7c92c39f2183

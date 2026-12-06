@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/sisei/hojyo/kurasi/kinkyo_reform08.html
 source: fukui-18-d2
 source_id: kinkyo_reform08-9caed3ae
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: 1842d6c6fcbe19028a859b8dc78b1c45dfcab991603a6c118e7a7923a11e9be4

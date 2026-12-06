@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/fukusi/kfukusi/ssien/aircon.html
 source: fukui-18-d2
 source_id: aircon-4e2ca544
-source_updated: null
+source_updated: '2026-10-26'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: 1e61b9668eb54619fd8af267ca485ef33e11a06cf720357d052dcc004b21450b

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/sisei/hojyo/kurasi/akiya_reform31.html
 source: fukui-18-d2
 source_id: akiya_reform31-740ca159
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: ff12ba6c56fd0532587ded946cac8a444c3bd6c95246e6ee6af947ad4d539907

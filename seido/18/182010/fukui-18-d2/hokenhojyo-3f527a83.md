@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/sisei/hojyo/kurasi/hokenhojyo.html
 source: fukui-18-d2
 source_id: hokenhojyo-3f527a83
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: 43656c1a91f726ee833d6bb1bb5cdc693ff8a74ba11bcaed770ff444571cedbe

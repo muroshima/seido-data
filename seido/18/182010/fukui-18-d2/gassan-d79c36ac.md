@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/fukusi/kaigo/service/gassan.html
 source: fukui-18-d2
 source_id: gassan-d79c36ac
-source_updated: null
+source_updated: '2016-03-02'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: fbea3290f15d5215b720e322776f26d5eb077d3b721d4e23c7b4baf4e16e98b0

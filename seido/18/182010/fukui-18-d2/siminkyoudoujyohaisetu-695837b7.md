@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/kurasi/koutu/snow/siminkyoudoujyohaisetu.html
 source: fukui-18-d2
 source_id: siminkyoudoujyohaisetu-695837b7
-source_updated: null
+source_updated: '2025-12-01'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: 0f9f033ba9d44866f1f404da583667914ed4d76f8471956a39fb415c6a08b3b5

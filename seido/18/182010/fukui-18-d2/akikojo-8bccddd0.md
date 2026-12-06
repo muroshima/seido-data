@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/sigoto/syoukou/kigyoyuti/akikojo.html
 source: fukui-18-d2
 source_id: akikojo-8bccddd0
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: 221378ac062e36d3854bab8154308bc86401c14422c67c70382f6ba7eb59df61

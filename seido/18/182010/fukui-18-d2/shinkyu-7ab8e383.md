@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/fukusi/kfukusi/ikigai/shinkyu.html
 source: fukui-18-d2
 source_id: shinkyu-7ab8e383
-source_updated: null
+source_updated: '2019-04-01'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: 7886227a5f8daa8e0d018955732f0b28879bde9832d1658d5a895ff73aa0f558

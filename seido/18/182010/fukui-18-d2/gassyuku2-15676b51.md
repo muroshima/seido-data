@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/sisei/hojyo/kankou/gassyuku2.html
 source: fukui-18-d2
 source_id: gassyuku2-15676b51
-source_updated: null
+source_updated: '2025-06-03'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: 7255192406197bb2422be39a36408cbee11d5066916c2762459851967d6ba456

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/fukusi/kosodate/ninsin/satogaeri-ninpu.html
 source: fukui-18-d2
 source_id: satogaeri-ninpu-ca3d515e
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: b63e9e00f3a5189b20224033dfc30c806af1966cba140632f81a8f15575a9af7

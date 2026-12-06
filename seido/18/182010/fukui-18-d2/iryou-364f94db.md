@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/fukusi/sfukusi/seido/iryou.html
 source: fukui-18-d2
 source_id: iryou-364f94db
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: 67484fa5623d24f73b9fb3e8e53952004be0931bdaef9a79675e3f44f54ca1cb

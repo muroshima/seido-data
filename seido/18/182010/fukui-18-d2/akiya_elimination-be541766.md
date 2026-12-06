@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/kurasi/jutaku/akiyataisaku/akiya_elimination.html
 source: fukui-18-d2
 source_id: akiya_elimination-be541766
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: fe995d0a47a540209414108f45009616b8151187ca87aeed1281d601ff06d4e5

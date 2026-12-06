@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/sisei/hojyo/kurasi/yachin.html
 source: fukui-18-d2
 source_id: yachin-c78d8f3a
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: 48be4ff708b05f037ca57370d4ffbe6aa596b3b218a17f55a36f235b7493b709

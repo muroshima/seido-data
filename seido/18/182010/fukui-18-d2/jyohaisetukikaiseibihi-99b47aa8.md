@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/kurasi/koutu/snow/jyohaisetukikaiseibihi.html
 source: fukui-18-d2
 source_id: jyohaisetukikaiseibihi-99b47aa8
-source_updated: null
+source_updated: '2026-03-18'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: ac8767ab99dddf311a9178dc99e24d913a99a8eb9fdd8a084421e94766685a76

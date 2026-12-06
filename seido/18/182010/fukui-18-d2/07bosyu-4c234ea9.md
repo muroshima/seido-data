@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/kurasi/mati/kikin/07bosyu.html
 source: fukui-18-d2
 source_id: 07bosyu-4c234ea9
-source_updated: null
+source_updated: '2026-01-14'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: 4ddcb026d7ccade24ea9df3ef1e636ca0a82f44d0c38620f1be37d4712da91d1

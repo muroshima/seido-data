@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fukui.lg.jp/kurasi/jutaku/akiyataisaku/akiya_ad.html
 source: fukui-18-d2
 source_id: akiya_ad-21b70baa
-source_updated: null
+source_updated: '2026-10-21'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: c36fd19f7291dd46356f853d2a24908fd09d7cd4df5952557fdfd4e6a380e115

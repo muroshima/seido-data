@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sasebo.lg.jp/kodomomirai/kodoshie/jidoteate.html
 source: sasebo-d1
 source_id: jidoteate-9af352bd
-source_updated: null
+source_updated: '2026-06-30'
 license: 不明
 attribution: 佐世保市「佐世保市 児童手当 児童手当」を加工して作成
 content_sha256: 4648749190f4f26f2a4c1c22f652512ff579bccb6594e0b9f325f908579ce063

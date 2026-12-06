@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/kenko/fukushi/iryohi-jyosei/kotuzuizyosei.html
 source: shinshiro-d1
 source_id: kotuzuizyosei-ff9f5f53
-source_updated: null
+source_updated: '2021-04-02'
 license: 不明
 attribution: 新城市「新城市 医療費助成」を加工して作成
 content_sha256: 53fe86ebfc79910b79fdd210d9ec64b666113b233301adc32c580a3bc166baa3

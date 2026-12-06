@@ -6,7 +6,7 @@ support: null
 url: https://www.city.shinshiro.lg.jp/kenko/fukushi/iryohi-jyosei/kodomoiryou.html
 source: shinshiro-d1
 source_id: kodomoiryou-b14bb183
-source_updated: null
+source_updated: '2025-02-21'
 license: 不明
 attribution: 新城市「新城市 医療費助成」を加工して作成
 content_sha256: f51de541213203a873c4be1773b6a171eadcb5087e96af568a9cb7e8d6f3755f

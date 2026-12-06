@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tainai.niigata.jp/kurashi/kenko/hitorioyakyuhukin.html
 source: tainai-d5
 source_id: hitorioyakyuhukin-fee5405d
-source_updated: null
+source_updated: '2025-07-01'
 license: 不明
 attribution: 胎内市「胎内市 ひとり親家庭等支援給付金」を加工して作成
 content_sha256: 910632f37dddde7fc6b0c37bd70b0ac231f986702da9749395fcbc86b1b52378

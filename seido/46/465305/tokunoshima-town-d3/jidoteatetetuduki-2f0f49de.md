@@ -6,7 +6,7 @@ support: null
 url: https://www.tokunoshima-town.org/kaigofukushika/jidoteatetetuduki.html
 source: tokunoshima-town-d3
 source_id: jidoteatetetuduki-2f0f49de
-source_updated: null
+source_updated: '2025-06-05'
 license: 不明
 attribution: 徳之島町「徳之島町 児童手当の手続きについて」を加工して作成
 content_sha256: e0eed6838fa012e08212a189f2035d850bce965634be5bc8446b9c7040a692fe

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.tochigi-haga.lg.jp/kurashi/kenkou/kaigohoken/riyouhouhou.html
 source: haga-koureisha-seikatsushien
 source_id: riyouhouhou-893c08de
-source_updated: null
+source_updated: '2026-03-24'
 license: 許可なく引用・転載・複写・販売等に使用しないこと
 attribution: 芳賀町「芳賀町 生活支援サービス（高齢者）」を加工して作成
 content_sha256: b291c1d548e6141700debe4b30b6cde8e33a596c91176ea3c570c0d0707fa081

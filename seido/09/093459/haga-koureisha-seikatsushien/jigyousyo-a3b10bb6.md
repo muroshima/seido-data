@@ -6,7 +6,7 @@ support: null
 url: https://www.town.tochigi-haga.lg.jp/kurashi/kenkou/kaigohoken/jigyousyo.html
 source: haga-koureisha-seikatsushien
 source_id: jigyousyo-a3b10bb6
-source_updated: null
+source_updated: '2026-07-23'
 license: 許可なく引用・転載・複写・販売等に使用しないこと
 attribution: 芳賀町「芳賀町 生活支援サービス（高齢者）」を加工して作成
 content_sha256: faa1f98d832fe984200c5fbf3937e88ea03fd2f848c0e255049ff37f294fdfaa

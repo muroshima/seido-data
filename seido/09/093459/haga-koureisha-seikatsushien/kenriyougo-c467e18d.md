@@ -6,7 +6,7 @@ support: null
 url: https://www.town.tochigi-haga.lg.jp/kurashi/kenkou/koureisha/seikatsushien/kenriyougo.html
 source: haga-koureisha-seikatsushien
 source_id: kenriyougo-c467e18d
-source_updated: null
+source_updated: '2026-06-09'
 license: 許可なく引用・転載・複写・販売等に使用しないこと
 attribution: 芳賀町「芳賀町 生活支援サービス（高齢者）」を加工して作成
 content_sha256: bd9b8916ac2ae9e56ee6b578779c56adc97aa4bb11ab5f5766c4068b88f314c5

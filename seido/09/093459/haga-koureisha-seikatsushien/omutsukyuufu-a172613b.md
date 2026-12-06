@@ -6,7 +6,7 @@ support: null
 url: https://www.town.tochigi-haga.lg.jp/kurashi/kenkou/koureisha/seikatsushien/omutsukyuufu.html
 source: haga-koureisha-seikatsushien
 source_id: omutsukyuufu-a172613b
-source_updated: null
+source_updated: '2017-04-21'
 license: 許可なく引用・転載・複写・販売等に使用しないこと
 attribution: 芳賀町「芳賀町 生活支援サービス（高齢者）」を加工して作成
 content_sha256: 61fc934a25f03aa87d407f3a7c955475d9f5ba2f47cda1c9216516d29b80fe36

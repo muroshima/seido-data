@@ -6,7 +6,7 @@ support: null
 url: https://www.town.tochigi-haga.lg.jp/kurashi/kenkou/houkatu.html
 source: haga-koureisha-seikatsushien
 source_id: houkatu-8675210e
-source_updated: null
+source_updated: '2025-04-04'
 license: 許可なく引用・転載・複写・販売等に使用しないこと
 attribution: 芳賀町「芳賀町 生活支援サービス（高齢者）」を加工して作成
 content_sha256: f22d1d4316af499caf6b83b9eae3e7bb5a548e51bfc9398ed6cc4fab37a66ec3

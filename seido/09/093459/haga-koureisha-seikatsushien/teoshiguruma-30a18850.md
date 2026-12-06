@@ -6,7 +6,7 @@ support: null
 url: https://www.town.tochigi-haga.lg.jp/kurashi/kenkou/koureisha/seikatsushien/teoshiguruma.html
 source: haga-koureisha-seikatsushien
 source_id: teoshiguruma-30a18850
-source_updated: null
+source_updated: '2017-04-21'
 license: 許可なく引用・転載・複写・販売等に使用しないこと
 attribution: 芳賀町「芳賀町 生活支援サービス（高齢者）」を加工して作成
 content_sha256: 1489cedeb500165eaebe7e47c660d31ffeac61d96808a6f6e014a5cb2690be88

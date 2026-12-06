@@ -6,7 +6,7 @@ support: null
 url: https://www.town.tochigi-haga.lg.jp/kurashi/kenkou/koureisha/seikatsushien/kinkyuutsuuhou.html
 source: haga-koureisha-seikatsushien
 source_id: kinkyuutsuuhou-44dd4fdb
-source_updated: null
+source_updated: '2026-03-24'
 license: 許可なく引用・転載・複写・販売等に使用しないこと
 attribution: 芳賀町「芳賀町 生活支援サービス（高齢者）」を加工して作成
 content_sha256: 6cf544ddd0976d715ee62cf785d607f7fc344e45e097ceda0127c79c386e77d1

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.tochigi-haga.lg.jp/kurashi/kenkou/koureisha/seikatsushien/haishoku.html
 source: haga-koureisha-seikatsushien
 source_id: haishoku-8dbc6a0c
-source_updated: null
+source_updated: '2026-06-09'
 license: 許可なく引用・転載・複写・販売等に使用しないこと
 attribution: 芳賀町「芳賀町 生活支援サービス（高齢者）」を加工して作成
 content_sha256: 906b5d3976f6b03e1802704c376339802c6df00aec39303e4d63b634ff419ed8

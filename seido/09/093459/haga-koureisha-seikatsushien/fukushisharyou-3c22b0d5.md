@@ -6,7 +6,7 @@ support: null
 url: https://www.town.tochigi-haga.lg.jp/kurashi/kenkou/koureisha/seikatsushien/fukushisharyou.html
 source: haga-koureisha-seikatsushien
 source_id: fukushisharyou-3c22b0d5
-source_updated: null
+source_updated: '2026-06-11'
 license: 許可なく引用・転載・複写・販売等に使用しないこと
 attribution: 芳賀町「芳賀町 生活支援サービス（高齢者）」を加工して作成
 content_sha256: 2acbb72338ecafe25df3d6550b89138b7aa0d7667aaab381888be30ccdd1796a

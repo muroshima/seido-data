@@ -6,7 +6,7 @@ support: null
 url: https://www.town.sakuho.nagano.jp/kenko_fukushi/fukushi_kaigo/shogaijisha/kenkofukushi_7715.html
 source: sakuho-d6
 source_id: kenkofukushi_7715-ed6f5c4d
-source_updated: null
+source_updated: '2026-08-01'
 license: 不明
 attribution: 佐久穂町「佐久穂町 特別障害者手当・障害児福祉手当」を加工して作成
 content_sha256: 3a4285a36650740474ff0c86974d089fafa36dfe4590ba49ab0cbfca32ecdfe9

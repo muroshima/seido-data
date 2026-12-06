@@ -6,7 +6,7 @@ support: null
 url: https://www.town.rokunohe.aomori.jp/docs/2022041100092/kenko_kosodate_teate_kodomoiryohi.html
 source: rokunohe-d2
 source_id: kenko_kosodate_teate_kodomoiryohi-6bff459e
-source_updated: null
+source_updated: '2025-03-31'
 license: 不明
 attribution: 六戸町「六戸町 乳幼児医療費給付制度」を加工して作成
 content_sha256: c4a5607b4ea37209275abe6590abe350b04ed4a031f7217267684ea0c75a7862

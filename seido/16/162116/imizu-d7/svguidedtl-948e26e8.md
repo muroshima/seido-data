@@ -6,7 +6,7 @@ support: null
 url: https://www.city.imizu.toyama.jp/chldcom/guide/svguidedtl.aspx?servno=6245
 source: imizu-d7
 source_id: svguidedtl-948e26e8
-source_updated: null
+source_updated: '2025-06-30'
 license: 不明
 attribution: 射水市「射水市 手当・助成金 子育て家庭の経済的な負担の軽減を図る様々な制度をご紹介します。」を加工して作成
 content_sha256: 54a97c4cdcbe28c56bfef70286e113f5907defa9ec70c0f5f52a615306d48d09

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sanyo-onoda.lg.jp/soshiki/20/jidouteate.html
 source: sanyo-onoda-d2
 source_id: jidouteate-fad4b623
-source_updated: null
+source_updated: '2025-06-20'
 license: 不明
 attribution: 山陽小野田市「山陽小野田市 各種子育て手当」を加工して作成
 content_sha256: e4673e57b2c7d1dfb75b811c4f2dfea3bd5c85aced96ed885e1b234cdb4c7ba8

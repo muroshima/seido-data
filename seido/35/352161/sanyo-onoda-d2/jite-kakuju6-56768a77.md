@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sanyo-onoda.lg.jp/soshiki/20/jite-kakuju6.html
 source: sanyo-onoda-d2
 source_id: jite-kakuju6-56768a77
-source_updated: null
+source_updated: '2025-02-03'
 license: 不明
 attribution: 山陽小野田市「山陽小野田市 各種子育て手当」を加工して作成
 content_sha256: 74d93376d4f51ba135ecacdc6ca1b394483f4ff37135f9dfc5329e89a9ab4f5f

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.sakuho.nagano.jp/kurashi_tetsuzuki/sumai_seikatsu/gomi_recycle/juminzeimu_7872.html
 source: sakuho-d8
 source_id: juminzeimu_7872-7a132ee0
-source_updated: null
+source_updated: '2023-05-29'
 license: 不明
 attribution: 佐久穂町「佐久穂町 生ごみ処理機等の購入を補助します」を加工して作成
 content_sha256: ddc1d8a24a3cf5214efa8c3b99d16460eff528a716b977233a262d325d4677b4

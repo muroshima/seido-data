@@ -6,7 +6,7 @@ support: null
 url: https://www.city.okawa.lg.jp/s033/030/010/yuusi/020/ginoushutoku.html
 source: okawa-40-d2
 source_id: ginoushutoku-479e5d4a
-source_updated: null
+source_updated: '2026-02-06'
 license: 不明
 attribution: 大川市「大川市 教育助成」を加工して作成
 content_sha256: 6678d9264b647c4e917fad749343c06d3ed4661c7c8b6be890c7191c32ba4640

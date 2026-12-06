@@ -6,7 +6,7 @@ support: null
 url: https://www.city.okawa.lg.jp/s063/020/010/010/nyuugakumae.html
 source: okawa-40-d2
 source_id: nyuugakumae-e2a7e137
-source_updated: null
+source_updated: '2026-01-09'
 license: 不明
 attribution: 大川市「大川市 教育助成」を加工して作成
 content_sha256: 2965aee4bfc4733a8c655b2499c1b8aa9de0968b54d340d538ec34ece1303458

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tateyama.chiba.jp/kenkou/page021213.html
 source: tateyama-hojokin
 source_id: page021213-fffbeffd
-source_updated: null
+source_updated: '2025-04-01'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 館山市「館山市 市民や企業が利用できる各種補助金」を加工して作成
 content_sha256: d42c1923e68caaeaf216cfa631d14dc20b6d94c9a365b40f732367a44e6840e7

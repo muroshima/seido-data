@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate01/child-allowance/procedure.html
 source: nagaoka-d5
 source_id: procedure-02402f20
-source_updated: null
+source_updated: '2025-12-01'
 license: 不明
 attribution: 長岡市「長岡市 児童手当」を加工して作成
 content_sha256: 281344bd7f5db0e7bec76cca996672fb33aa437d46661382f87c9e1dfbf944d3

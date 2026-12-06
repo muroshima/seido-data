@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate01/child-allowance/amendment-r06.html
 source: nagaoka-d5
 source_id: amendment-r06-ddded378
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 長岡市「長岡市 児童手当」を加工して作成
 content_sha256: da3f37633254778e9d3550f1550ec41d108a826d976254e607cee1ce51058dc9

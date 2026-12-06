@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tome.miyagi.jp/kokuhonenkin/kurashi/kenko/jose/bosifusiiryo.html
 source: tome-d1
 source_id: bosifusiiryo-876a2725
-source_updated: null
+source_updated: '2026-03-02'
 license: 不明
 attribution: 登米市「登米市 医療費助成」を加工して作成
 content_sha256: fa81699134449a9d0fbe212922ed7e5135ef99eb1913085ccd084b3f3854fc65

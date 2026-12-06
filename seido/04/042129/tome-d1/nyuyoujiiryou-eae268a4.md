@@ -6,7 +6,7 @@ support: null
 url: https://www.city.tome.miyagi.jp/kokuhonenkin/kurashi/kenko/jose/nyuyoujiiryou.html
 source: tome-d1
 source_id: nyuyoujiiryou-eae268a4
-source_updated: null
+source_updated: '2026-03-02'
 license: 不明
 attribution: 登米市「登米市 医療費助成」を加工して作成
 content_sha256: 29c926aef727505417aa545fd61da7fc23fdcadd04fc72813bf30d642790a9e2

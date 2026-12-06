@@ -6,7 +6,7 @@ support: null
 url: https://www.town.ama.shimane.jp/kurashi-tetsuduki/kurashi/machidukuri/76s3bydfzk
 source: ama-d4
 source_id: 76s3bydfzk-c734fd09
-source_updated: null
+source_updated: '2025-06-13'
 license: 不明
 attribution: 海士町「海士町 お手続きしゃばらんかい補助金まちづくり」を加工して作成
 content_sha256: 7bb5121dc2c3e67df3640554429c965367428774172fa1d451d4352fc79fa98a

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/kenko/kaigo_hukushi/koureisya_shien/zaitakukixyuusixyoku.html
 source: toyonaka-koreisha-shien
 source_id: zaitakukixyuusixyoku-303e1acb
-source_updated: null
+source_updated: '2023-04-05'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 高齢者の生活を支援するサービス」を加工して作成
 content_sha256: 5c149c158ae752c697e50fd52e4214facab09d080164f9d59d35fb512d8c1c05

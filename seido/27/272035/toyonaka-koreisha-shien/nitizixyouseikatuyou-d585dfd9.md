@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/kenko/kaigo_hukushi/koureisya_shien/nitizixyouseikatuyou.html
 source: toyonaka-koreisha-shien
 source_id: nitizixyouseikatuyou-d585dfd9
-source_updated: null
+source_updated: '2026-03-10'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 高齢者の生活を支援するサービス」を加工して作成
 content_sha256: e81c16cee26cca8f735875a91e722682887377f81e96fff5bb27ae0d632564d3

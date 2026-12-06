@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/kenko/kaigo_hukushi/koureisya_shien/touroku.html
 source: toyonaka-koreisha-shien
 source_id: touroku-ec052238
-source_updated: null
+source_updated: '2024-08-30'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 高齢者の生活を支援するサービス」を加工して作成
 content_sha256: 5262263b08423a0e9284ab622ef9b3e60a6d85f7cd521667f442123a64168771

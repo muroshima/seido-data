@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/kenko/kaigo_hukushi/koureisya_shien/ICTmimamori.html
 source: toyonaka-koreisha-shien
 source_id: ICTmimamori-6e4aef1a
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 高齢者の生活を支援するサービス」を加工して作成
 content_sha256: ead45807493754a947cc9f9a3b64ed0fe5445bcf620c3bb4082818d05e78c584

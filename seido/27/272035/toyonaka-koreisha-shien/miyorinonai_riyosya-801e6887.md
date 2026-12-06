@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/kenko/kaigo_hukushi/koureisya_shien/miyorinonai_riyosya.html
 source: toyonaka-koreisha-shien
 source_id: miyorinonai_riyosya-801e6887
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 高齢者の生活を支援するサービス」を加工して作成
 content_sha256: 471d301c37c2b0626ecf188f08c4b0f8f93dd3520a89c8617c3f09c6a91ec378

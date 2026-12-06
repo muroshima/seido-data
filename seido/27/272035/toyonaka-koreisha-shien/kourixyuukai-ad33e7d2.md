@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/kenko/kaigo_hukushi/koureisya_shien/kourixyuukai.html
 source: toyonaka-koreisha-shien
 source_id: kourixyuukai-ad33e7d2
-source_updated: null
+source_updated: '2024-04-01'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 高齢者の生活を支援するサービス」を加工して作成
 content_sha256: 6a31b5e7723cbd68aa138236cabc00050c052441c6299d8ed33a08126af51215

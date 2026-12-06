@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/kenko/kaigo_hukushi/koureisya_shien/keidoseikatu.html
 source: toyonaka-koreisha-shien
 source_id: keidoseikatu-0d995570
-source_updated: null
+source_updated: '2021-12-15'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 高齢者の生活を支援するサービス」を加工して作成
 content_sha256: 3abace017074b67c52606b90c84494e646505e16d374796edd4bc9b39aeebe09

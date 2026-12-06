@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/kenko/kaigo_hukushi/koureisya_shien/kizuna.html
 source: toyonaka-koreisha-shien
 source_id: kizuna-a7bf2a2b
-source_updated: null
+source_updated: '2026-08-06'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 高齢者の生活を支援するサービス」を加工して作成
 content_sha256: 3418c41a0191cc77a8a54acb58cecc46569acf1d039d35fb7bf7d2bb4fbffdf8

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/syogaisien/joseigenmen/zidousha.html
 source: koshigaya-shogai-josei
 source_id: zidousha-9fac6cca
-source_updated: null
+source_updated: '2016-01-04'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 障がい者支援 助成・減免」を加工して作成
 content_sha256: 0931fbc4b5687dd357f3b1517a63cddac3c1d0b3411a949f3ef661127942aaf4

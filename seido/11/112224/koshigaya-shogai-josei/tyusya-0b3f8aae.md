@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/syogaisien/joseigenmen/tyusya.html
 source: koshigaya-shogai-josei
 source_id: tyusya-0b3f8aae
-source_updated: null
+source_updated: '2010-08-04'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 障がい者支援 助成・減免」を加工して作成
 content_sha256: 899fab3001480b3c7ee395380a8bf41fc147c85983ec1e0b098013bd5007f813

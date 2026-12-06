@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/syogaisien/joseigenmen/sankairyo.html
 source: koshigaya-shogai-josei
 source_id: sankairyo-dc1d5958
-source_updated: null
+source_updated: '2017-08-21'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 障がい者支援 助成・減免」を加工して作成
 content_sha256: 27bf1080136560c1e9db738531fdf8088e3dfd0f4b7bc972968e7d2c3107413d

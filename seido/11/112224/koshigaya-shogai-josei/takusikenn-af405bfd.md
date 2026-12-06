@@ -6,7 +6,7 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/fukushi/syogaisien/joseigenmen/takusikenn.html
 source: koshigaya-shogai-josei
 source_id: takusikenn-af405bfd
-source_updated: null
+source_updated: '2026-04-01'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 障がい者支援 助成・減免」を加工して作成
 content_sha256: 5b664b753419ae32e17df673025d46dfe7a2d4dab1326ddd8dcc44212345d8a0

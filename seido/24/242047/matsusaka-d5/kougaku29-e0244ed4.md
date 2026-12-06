@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/soshiki/23/kougaku29.html
 source: matsusaka-d5
 source_id: kougaku29-e0244ed4
-source_updated: null
+source_updated: '2026-08-01'
 license: 不明
 attribution: 松阪市「松阪市 給付（高額療養費・出産費・葬祭費など）」を加工して作成
 content_sha256: a9f25260b0e377b5aab1d7ca316ba8569f0e04b2b60d2f622e1a2611036c3dd6

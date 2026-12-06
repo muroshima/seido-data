@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/soshiki/23/syussan.html
 source: matsusaka-d5
 source_id: syussan-b145733d
-source_updated: null
+source_updated: '2024-12-02'
 license: 不明
 attribution: 松阪市「松阪市 給付（高額療養費・出産費・葬祭費など）」を加工して作成
 content_sha256: ad369dab5d7e96c4b746665841c294888eebb488c544a75a72d85f4b647314a4

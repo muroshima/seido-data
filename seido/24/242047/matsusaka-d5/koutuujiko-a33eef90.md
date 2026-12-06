@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/soshiki/23/koutuujiko.html
 source: matsusaka-d5
 source_id: koutuujiko-a33eef90
-source_updated: null
+source_updated: '2016-01-07'
 license: 不明
 attribution: 松阪市「松阪市 給付（高額療養費・出産費・葬祭費など）」を加工して作成
 content_sha256: 9f7c08b08aa7ea5ff5b4fbb8455695055ebb9c03e28f08846cd63ef80dc962f0

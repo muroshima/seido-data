@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/soshiki/23/kaigogassan.html
 source: matsusaka-d5
 source_id: kaigogassan-1895afd0
-source_updated: null
+source_updated: '2014-04-18'
 license: 不明
 attribution: 松阪市「松阪市 給付（高額療養費・出産費・葬祭費など）」を加工して作成
 content_sha256: 787e59378d4304f2df959575de05421af850771991ffc2424132c59f6b8bda6c

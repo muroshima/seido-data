@@ -6,7 +6,7 @@ support: null
 url: https://www.city.matsusaka.mie.jp/site/hojyoshien/ryouyouhi.html
 source: matsusaka-d5
 source_id: ryouyouhi-bd7b5cb5
-source_updated: null
+source_updated: '2023-12-08'
 license: 不明
 attribution: 松阪市「松阪市 給付（高額療養費・出産費・葬祭費など）」を加工して作成
 content_sha256: b9b72c303fc7f4b1be861df1d9eb306e7dd1db39e64cfa24f4cca863316662c2

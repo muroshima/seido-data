@@ -6,7 +6,7 @@ support: null
 url: https://official.shinkamigoto.net/goto_kurashi_full.php?eid=06514&wcid=i00004x6
 source: official-d3
 source_id: goto_kurashi_full-7cf6063d
-source_updated: null
+source_updated: '2026-09-25'
 license: 不明
 attribution: 新上五島町「新上五島町 こどもの医療費助成制度」を加工して作成
 content_sha256: 533374d43e44eb90d66a74cb5689d1a5063a7fadb3efbd80232ae7abe09ff1ce

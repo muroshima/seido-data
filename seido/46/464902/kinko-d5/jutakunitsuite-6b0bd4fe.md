@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kinko.lg.jp/seisaku-h/kurashi/tochi/shisaku/jutakunitsuite.html
 source: kinko-d5
 source_id: jutakunitsuite-6b0bd4fe
-source_updated: null
+source_updated: '2026-04-01'
 license: 不明
 attribution: 錦江町「錦江町 住宅リフォーム促進事業補助金について」を加工して作成
 content_sha256: 5460c9dc414a69ab6f206196b56a00eeeaebb7e62581a0828828883b627484ef

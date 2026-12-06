@@ -6,7 +6,7 @@ support: null
 url: https://www.city.numata.gunma.jp/jigyosha/chusho/yushi/hanrokaitaku.html
 source: numata-jigyosha-yushi
 source_id: hanrokaitaku-bd19892a
-source_updated: null
+source_updated: '2026-09-28'
 license: 無断転載を禁止
 attribution: 沼田市「沼田市 融資・補助金（中小企業振興）」を加工して作成
 content_sha256: b91122f340856a3515194e1bbb3fbe1ae7b7427fa6520d9f8745899d3367c21a

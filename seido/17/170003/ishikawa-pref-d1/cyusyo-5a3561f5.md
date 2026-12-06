@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.ishikawa.lg.jp/kinyuu/kinyuu/cyusyo.html
 source: ishikawa-pref-d1
 source_id: cyusyo-5a3561f5
-source_updated: null
+source_updated: '2023-03-30'
 license: 不明
 attribution: 石川県「石川県 助成制度」を加工して作成
 content_sha256: 12543c5c53fc2883161d83b150de8445896166e6cff71dcfa62a7c3c1aadc011

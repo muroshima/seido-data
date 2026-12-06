@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yashio.lg.jp/jigyosha/jigyosha/joseiseido/tennjikai.html
 source: yashio-jigyosha-josei
 source_id: tennjikai-63e276f6
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断使用・複製・転載・改変を禁止
 attribution: 八潮市「八潮市 助成制度（事業者）」を加工して作成
 content_sha256: 7a835e06388a1635319d58bf30cac9bb78699def758208cb3c94e12080736d98

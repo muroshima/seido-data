@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yashio.lg.jp/kenko/shogaishafukushi/syougaifukusisa-bisu/iryoutekikeajisya.html
 source: yashio-jigyosha-josei
 source_id: iryoutekikeajisya-6fcf2c7b
-source_updated: null
+source_updated: '2025-02-04'
 license: 無断使用・複製・転載・改変を禁止
 attribution: 八潮市「八潮市 助成制度（事業者）」を加工して作成
 content_sha256: ca3c5e3c93f859eb03d8e014d4cf32fb2f6e5bbeb75fe153787ab3ac0aa44792

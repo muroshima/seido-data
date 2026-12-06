@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yashio.lg.jp/jigyosha/hatarakuhito/yusisien/koyoujyoseikin.html
 source: yashio-jigyosha-josei
 source_id: koyoujyoseikin-b19108aa
-source_updated: null
+source_updated: '2025-02-13'
 license: 無断使用・複製・転載・改変を禁止
 attribution: 八潮市「八潮市 助成制度（事業者）」を加工して作成
 content_sha256: d3a6be225149c4e69df985b19baf70fc72df32946120e47efbb1644ea306a351

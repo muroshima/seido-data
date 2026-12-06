@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yashio.lg.jp/jigyosha/jigyosha/joseiseido/seizogyo.html
 source: yashio-jigyosha-josei
 source_id: seizogyo-82294a24
-source_updated: null
+source_updated: '2018-11-13'
 license: 無断使用・複製・転載・改変を禁止
 attribution: 八潮市「八潮市 助成制度（事業者）」を加工して作成
 content_sha256: 028486625e09072f79c4e5d4e56873e5d0a8d4ed09e8a231ef399fdfdc2d79d6

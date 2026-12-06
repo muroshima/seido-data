@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yashio.lg.jp/jigyosha/jigyosha/joseiseido/kougyousinkoukikin.html
 source: yashio-jigyosha-josei
 source_id: kougyousinkoukikin-52337653
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断使用・複製・転載・改変を禁止
 attribution: 八潮市「八潮市 助成制度（事業者）」を加工して作成
 content_sha256: de7bf6e160f0fc2be7bcf9ae97f0b579d6840bfd9234e28d93d2c740197d3067

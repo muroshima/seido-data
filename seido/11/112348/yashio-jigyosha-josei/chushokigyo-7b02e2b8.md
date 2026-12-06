@@ -6,7 +6,7 @@ support: null
 url: https://www.city.yashio.lg.jp/jigyosha/jigyosha/joseiseido/chushokigyo.html
 source: yashio-jigyosha-josei
 source_id: chushokigyo-7b02e2b8
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断使用・複製・転載・改変を禁止
 attribution: 八潮市「八潮市 助成制度（事業者）」を加工して作成
 content_sha256: 3e94018a9c5a4808e62afbd3a4dcc0a5ee73c614e53c992d1ea5b20125d1d310

@@ -6,7 +6,7 @@ support: null
 url: https://www.chatan.jp/kenko_fukushi/koureishafukushi/oshirase/iryohikojo.html
 source: chatan-d4
 source_id: iryohikojo-f7b77b25
-source_updated: null
+source_updated: '2026-11-25'
 license: 不明
 attribution: 北谷町「北谷町 高齢者のおむつ代の医療費控除にかかる確認書の交付について」を加工して作成
 content_sha256: 5d8e10252a30aafd8843d6795bf164767728334a59cd5ab2a369b6ded8cfafa7

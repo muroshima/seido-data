@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/teikiwaribiki2021.html
 source: asaka-kosodate-shien
 source_id: teikiwaribiki2021-9ef0a18d
-source_updated: null
+source_updated: '2021-04-27'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: fc23efd5c367f88fe1261064c2db5d9384ae615d9c9c724332d32c6bae12a091

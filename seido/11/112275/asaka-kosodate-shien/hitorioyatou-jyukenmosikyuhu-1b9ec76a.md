@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/hitorioyatou-jyukenmosikyuhu.html
 source: asaka-kosodate-shien
 source_id: hitorioyatou-jyukenmosikyuhu-1b9ec76a
-source_updated: null
+source_updated: '2026-08-07'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 12713a8ec014c22dd4a8d378f52deaece5a4d53af69fe5598b1b5f43a1825112

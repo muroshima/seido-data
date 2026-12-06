@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/61/ninpu-kyuuhukin.html
 source: asaka-kosodate-shien
 source_id: ninpu-kyuuhukin-ede49bb8
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 6334aaf71dfbe5ce707cefbc585a8f8c14bc6fc1a9def94c07d1fe1d4af56877

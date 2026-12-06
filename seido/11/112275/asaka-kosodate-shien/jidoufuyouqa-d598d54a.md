@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/22/jidoufuyouqa.html
 source: asaka-kosodate-shien
 source_id: jidoufuyouqa-d598d54a
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 2b0d00bd1cb4c7ae8b07807dfb39c8f53cd4efb904abc52fee4e76cfef53a429

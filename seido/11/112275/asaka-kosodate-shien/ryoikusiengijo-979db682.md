@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/50/ryoikusiengijo.html
 source: asaka-kosodate-shien
 source_id: ryoikusiengijo-979db682
-source_updated: null
+source_updated: '2024-01-24'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 3f1c8f8b52810aba47abd97c460f841544bf970eebba468cf3ebdbaf2359bb5e

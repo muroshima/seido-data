@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/22/hitorioyaqa.html
 source: asaka-kosodate-shien
 source_id: hitorioyaqa-eda0998e
-source_updated: null
+source_updated: '2026-03-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 22d49160ea55a958f8bcf2f0d9d3b48ef11f0cd3fe2369bcf35ca19c05203143

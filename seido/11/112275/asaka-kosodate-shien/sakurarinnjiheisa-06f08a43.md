@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/22/sakurarinnjiheisa.html
 source: asaka-kosodate-shien
 source_id: sakurarinnjiheisa-06f08a43
-source_updated: null
+source_updated: '2026-06-26'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 1e83ed6700e31d092e212d0afbb58e18e53068707fa08238e0bf3d2e92d8fc64

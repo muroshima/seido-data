@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/61/jidougyakutai-h31.html
 source: asaka-kosodate-shien
 source_id: jidougyakutai-h31-93fbd0a1
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 5695bc4d95320f9755f27cb8e1c1b94d772399ea594d59bd950b051ebdac7fa8

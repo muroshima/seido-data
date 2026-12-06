@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/kosodatekankeikatsudodantaiannai.html
 source: asaka-kosodate-shien
 source_id: kosodatekankeikatsudodantaiannai-937ab3e7
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: fb23cfae1ea64d22c292e66624772f75ebf9d5ff6e833770a9ff5ebdeb5d5fde

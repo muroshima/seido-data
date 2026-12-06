@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/22/kodomoiryouqa.html
 source: asaka-kosodate-shien
 source_id: kodomoiryouqa-a3305726
-source_updated: null
+source_updated: '2024-12-02'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 20cf19c4ec8f81c010b389830f55cf9be99d0a28d3eb15b574aa450b48360fcd

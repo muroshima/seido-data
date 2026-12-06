@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/nenneno-jikan.html
 source: asaka-kosodate-shien
 source_id: nenneno-jikan-1a5e4c0a
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: b02e9e6e3c24b8ef2029bae012e74d3e66522326d270976d3b6440c722328cd8

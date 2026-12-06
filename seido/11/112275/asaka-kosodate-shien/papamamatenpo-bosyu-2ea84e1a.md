@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/13/papamamatenpo-bosyu.html
 source: asaka-kosodate-shien
 source_id: papamamatenpo-bosyu-2ea84e1a
-source_updated: null
+source_updated: '2021-03-05'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 6769bc0b51b6f2ee5c6b461406e2831227b363bd073bf110918b9221f3c7ddfc

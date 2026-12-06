@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/4/kodomojinkensoudanmadoguti.html
 source: asaka-kosodate-shien
 source_id: kodomojinkensoudanmadoguti-fbf79142
-source_updated: null
+source_updated: '2026-06-05'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 2332fbe1b4967821b0408136c30e36c8e1d4dc6994374224f16cb3ef4b045abe

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/22/jidoukan-mizonuma.html
 source: asaka-kosodate-shien
 source_id: jidoukan-mizonuma-978b2671
-source_updated: null
+source_updated: '2024-06-12'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: c8dab1653e45c7033caa4fe86193827655831d0b14429ddeede7d1abde71d173

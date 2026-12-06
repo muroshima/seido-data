@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/musyouka-receipt.html
 source: asaka-kosodate-shien
 source_id: musyouka-receipt-4e0dc5a0
-source_updated: null
+source_updated: '2024-02-26'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: dad83fe1c4a8408b5521d55f1c74012ef12eb203aa93fcd3ae7520badec0f507

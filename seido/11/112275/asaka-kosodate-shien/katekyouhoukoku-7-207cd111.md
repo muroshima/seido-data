@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kyoiku/katekyouhoukoku-7.html
 source: asaka-kosodate-shien
 source_id: katekyouhoukoku-7-207cd111
-source_updated: null
+source_updated: '2026-03-26'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 82a4602ea7d0a7448aec4fddc199c720c7eea45579cb798c1fd009d17a7b373a

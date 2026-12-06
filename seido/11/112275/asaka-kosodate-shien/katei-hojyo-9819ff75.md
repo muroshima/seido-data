@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/katei-hojyo.html
 source: asaka-kosodate-shien
 source_id: katei-hojyo-9819ff75
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 9f812ad2ac7482792b6784834f88ea7ac2d30a898edeb924af76b43ec23ec451

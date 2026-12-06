@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/22/honchoujidoukan.html
 source: asaka-kosodate-shien
 source_id: honchoujidoukan-bf10f513
-source_updated: null
+source_updated: '2019-12-05'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 9337d6fa67e15ec3872de786b717537a37c32ae7f55ebcae130a2047e646fec9

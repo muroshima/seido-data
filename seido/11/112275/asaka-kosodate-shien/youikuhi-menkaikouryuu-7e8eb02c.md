@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/youikuhi-menkaikouryuu.html
 source: asaka-kosodate-shien
 source_id: youikuhi-menkaikouryuu-7e8eb02c
-source_updated: null
+source_updated: '2024-11-25'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: f51d26f66eeb6f6792e6ea6594179ca48d003d3730efc1a6688f7701c2ce2745

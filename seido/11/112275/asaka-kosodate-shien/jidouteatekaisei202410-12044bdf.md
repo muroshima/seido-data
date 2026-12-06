@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/jidouteatekaisei202410.html
 source: asaka-kosodate-shien
 source_id: jidouteatekaisei202410-12044bdf
-source_updated: null
+source_updated: '2024-10-08'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 479ea92a3fcdc3f71dc6fb422a82bc814aee8d55edf787964669215b731cfbfe

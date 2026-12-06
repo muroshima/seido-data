@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/itenn.html
 source: asaka-kosodate-shien
 source_id: itenn-0d23cd76
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: a0f0ef6cabe40714c6668e4db5b3f39ed6ce62fcde408481f68e404ca8180334

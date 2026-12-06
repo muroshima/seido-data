@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/daredemotsu-en.html
 source: asaka-kosodate-shien
 source_id: daredemotsu-en-87f2b40b
-source_updated: null
+source_updated: '2026-07-23'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 30fb089a31e041d61dc98393dd301eef52667cf6c5e0da77a4585623602a0948

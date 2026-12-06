@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/61/matanitykyositu2021.html
 source: asaka-kosodate-shien
 source_id: matanitykyositu2021-11253c3e
-source_updated: null
+source_updated: '2026-07-13'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 3d9e5fa293de9407540dc4ebb3e9473085c42c75c7ad1b31f9c72693aac8c393

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/ichijiazukari-jissyoujikkenn-kekka.html
 source: asaka-kosodate-shien
 source_id: ichijiazukari-jissyoujikkenn-kekka-1c7445c5
-source_updated: null
+source_updated: '2024-09-11'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: f86b49f718ba442b0732bdf92fcdad1776c00a7d3581b89ca32862561779ee04

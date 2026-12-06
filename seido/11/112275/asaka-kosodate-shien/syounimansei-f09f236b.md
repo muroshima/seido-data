@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/syounimansei.html
 source: asaka-kosodate-shien
 source_id: syounimansei-f09f236b
-source_updated: null
+source_updated: '2023-08-21'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 8074116e5122669e3af409a75d24629a3020b5f86eb17ae1159bba0a4c22f178

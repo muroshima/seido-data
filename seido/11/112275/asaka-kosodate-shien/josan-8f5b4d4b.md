@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/61/josan.html
 source: asaka-kosodate-shien
 source_id: josan-8f5b4d4b
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 18d73ed1789107c1bb57c15a05f9adacaa7ecc6b205c302ef731badf6c51ff8b

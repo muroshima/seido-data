@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/bosikafusikin2021.html
 source: asaka-kosodate-shien
 source_id: bosikafusikin2021-b886ae69
-source_updated: null
+source_updated: '2021-04-27'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 3ff090344b97651a9a3207e6222c82cd5b16838495e9844e24970e76e9115879

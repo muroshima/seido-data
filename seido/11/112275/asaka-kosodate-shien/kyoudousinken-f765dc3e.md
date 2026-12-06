@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/kyoudousinken.html
 source: asaka-kosodate-shien
 source_id: kyoudousinken-f765dc3e
-source_updated: null
+source_updated: '2026-02-02'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 40fa529c774938a14cada173ff40e9692077a4f79947b83001b8c0fbec4ec83a

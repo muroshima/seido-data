@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/22/dainiki-asakashi-kodomokosodatesienjigyokeikaku.html
 source: asaka-kosodate-shien
 source_id: dainiki-asakashi-kodomokosodatesienjigyo-5c1c3121
-source_updated: null
+source_updated: '2026-04-02'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 123ed31b3ecd7114f6186aa4df4d34f0a54db913b1c68d05124a09270bb7bb34

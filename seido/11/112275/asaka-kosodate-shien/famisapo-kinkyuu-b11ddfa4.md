@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/famisapo-kinkyuu.html
 source: asaka-kosodate-shien
 source_id: famisapo-kinkyuu-b11ddfa4
-source_updated: null
+source_updated: '2026-05-15'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: f9f0df5889eb6f7ba4cb9b4e9fca9ba17bfce31184e0316dd9f15651ea071a27

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/61/tennrakujiko.html
 source: asaka-kosodate-shien
 source_id: tennrakujiko-faa98006
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 0291874899a03d2f55241b07f718fa77a641f9614cd23ed85c2608e793a8ecb3

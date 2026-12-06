@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/musyouka-kakuninsinsei.html
 source: asaka-kosodate-shien
 source_id: musyouka-kakuninsinsei-6b1dd824
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 63e077102f701cfeb2f0c431b68dccf99e9e24c70c37b85d58ed0c8c3d8bd7cd

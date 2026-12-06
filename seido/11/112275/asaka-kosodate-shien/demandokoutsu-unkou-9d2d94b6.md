@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/26/demandokoutsu-unkou.html
 source: asaka-kosodate-shien
 source_id: demandokoutsu-unkou-9d2d94b6
-source_updated: null
+source_updated: '2026-11-30'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: bcd667fadd0b90318723aff4ae217c4d96c15e1299142d6a72cef5460d406ceb

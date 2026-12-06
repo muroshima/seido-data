@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/hitorioyashugaku-annai2025.html
 source: asaka-kosodate-shien
 source_id: hitorioyashugaku-annai2025-b28dd550
-source_updated: null
+source_updated: '2026-09-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 536dd58b076419048487bb0d2eb9f049f3574acd3d250039dbe3a80f7129fb59

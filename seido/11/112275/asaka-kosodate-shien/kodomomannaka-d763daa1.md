@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/22/kodomomannaka.html
 source: asaka-kosodate-shien
 source_id: kodomomannaka-d763daa1
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 3d22fff016a926e65f53bdc01696a85d810a20cdaf61998e4f00f19baee5b9fe

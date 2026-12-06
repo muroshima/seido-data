@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/katei.html
 source: asaka-kosodate-shien
 source_id: katei-6251ec6d
-source_updated: null
+source_updated: '2026-06-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: baa5564455d9b55bf92e2dee4de979844139845cca688fc15e5bfc3eda569cca

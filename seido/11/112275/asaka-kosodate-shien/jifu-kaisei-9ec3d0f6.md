@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/jifu-kaisei.html
 source: asaka-kosodate-shien
 source_id: jifu-kaisei-9ec3d0f6
-source_updated: null
+source_updated: '2021-08-31'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 252932e0322a3aea93e6a93808eaef0efae01dbfd758d01a9f3c417a96ffddeb

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/22/hikou-boushi.html
 source: asaka-kosodate-shien
 source_id: hikou-boushi-07b54169
-source_updated: null
+source_updated: '2020-07-30'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: bda66360d85a148523cf8ae3d3ab7da591e3a6bc4a2383142614257eab895d3a

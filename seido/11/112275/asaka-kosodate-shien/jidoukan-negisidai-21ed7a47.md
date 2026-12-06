@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/22/jidoukan-negisidai.html
 source: asaka-kosodate-shien
 source_id: jidoukan-negisidai-21ed7a47
-source_updated: null
+source_updated: '2024-06-12'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 1c9bf54cc719bcebfaa062926eb88ed8c075199fd60682a54cc83c1dbb3b24a5

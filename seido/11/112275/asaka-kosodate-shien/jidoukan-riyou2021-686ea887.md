@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/jidoukan-riyou2021.html
 source: asaka-kosodate-shien
 source_id: jidoukan-riyou2021-686ea887
-source_updated: null
+source_updated: '2026-06-04'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: a397d4066d67df5183d96660b81ea37b0417dfb15c633ab33ed43ad95731450e

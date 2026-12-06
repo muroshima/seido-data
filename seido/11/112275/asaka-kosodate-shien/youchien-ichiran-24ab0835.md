@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/youchien-ichiran.html
 source: asaka-kosodate-shien
 source_id: youchien-ichiran-24ab0835
-source_updated: null
+source_updated: '2024-10-15'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: fbdc1161da511d66ed6072fff04db45d32d713abf950db50789ccfeca3112578

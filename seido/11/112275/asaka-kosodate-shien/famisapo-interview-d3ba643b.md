@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/famisapo-interview.html
 source: asaka-kosodate-shien
 source_id: famisapo-interview-d3ba643b
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: ebda138acb8b420636e4c0d508159286369ab216532aea18bd9d7dd6b9d48024

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/4/kodomojinkensoudan.html
 source: asaka-kosodate-shien
 source_id: kodomojinkensoudan-eca58d89
-source_updated: null
+source_updated: '2026-06-05'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: bf16d37c2719a418e2dbca2b004e2b3a2ba350bbf25948192e6156e10460af8e

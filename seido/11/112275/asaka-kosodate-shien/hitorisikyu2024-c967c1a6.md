@@ -6,7 +6,7 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/hitorisikyu2024.html
 source: asaka-kosodate-shien
 source_id: hitorisikyu2024-c967c1a6
-source_updated: null
+source_updated: '2026-08-08'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: d455003fdd73d51a7bb25404a7543667a70cf8d2f2194aff53dba386d607c3bb

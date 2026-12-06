@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toon.ehime.jp/adv/ba.php?id=34&ef1=3
 source: toon-d5
 source_id: ba-09ddcb68
-source_updated: null
+source_updated: '2019-12-01'
 license: 不明
 attribution: 東温市「東温市 応急手当Web講習」を加工して作成
 content_sha256: 1e27185bdc4f721fde38f95a78d1b5dc32f9910569e90553d52cc8a0ef7af111

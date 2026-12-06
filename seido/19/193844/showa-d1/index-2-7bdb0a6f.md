@@ -6,7 +6,7 @@ support: null
 url: https://www.town.showa.yamanashi.jp/life/1/39/index-2.html
 source: showa-d1
 source_id: index-2-7bdb0a6f
-source_updated: null
+source_updated: '2026-07-28'
 license: 不明
 attribution: 昭和町「昭和町 各種補助金・助成金」を加工して作成
 content_sha256: cd9f37dfa43c230e295644f003e3450078884a4c2164c5c0ad329ca37a011b70

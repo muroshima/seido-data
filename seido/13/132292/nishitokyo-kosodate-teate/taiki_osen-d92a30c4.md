@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nishitokyo.lg.jp/kosodate/teate_zyosei/taiki_osen.html
 source: nishitokyo-kosodate-teate
 source_id: taiki_osen-d92a30c4
-source_updated: null
+source_updated: '2026-10-05'
 license: 法律で認められた場合を除き無断転用・引用を禁止
 attribution: 西東京市「西東京市 手当・助成（子育て）」を加工して作成
 content_sha256: 5feb7cf0d57e4bfaefe88c354f3e2188a81b49740c96ea00a0f56b6256900df1

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nishitokyo.lg.jp/kosodate/teate_zyosei/youikuiryou.html
 source: nishitokyo-kosodate-teate
 source_id: youikuiryou-46422479
-source_updated: null
+source_updated: '2025-11-04'
 license: 法律で認められた場合を除き無断転用・引用を禁止
 attribution: 西東京市「西東京市 手当・助成（子育て）」を加工して作成
 content_sha256: ff795777582fa74ed35abc2d14abaa16a1ae0eafba95bc8fabe3795063b1ce0c

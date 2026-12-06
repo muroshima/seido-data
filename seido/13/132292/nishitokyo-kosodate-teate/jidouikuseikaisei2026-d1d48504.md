@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nishitokyo.lg.jp/kosodate/teate_zyosei/jidouikuseikaisei2026.html
 source: nishitokyo-kosodate-teate
 source_id: jidouikuseikaisei2026-d1d48504
-source_updated: null
+source_updated: '2026-10-01'
 license: 法律で認められた場合を除き無断転用・引用を禁止
 attribution: 西東京市「西東京市 手当・助成（子育て）」を加工して作成
 content_sha256: 5e626a2e0e206777a34f36473ffe41f9df5df94850fe2f08148b700ac238f05a

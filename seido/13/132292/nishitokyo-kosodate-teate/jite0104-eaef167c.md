@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nishitokyo.lg.jp/kosodate/teate_zyosei/jite0104.html
 source: nishitokyo-kosodate-teate
 source_id: jite0104-eaef167c
-source_updated: null
+source_updated: '2025-07-07'
 license: 法律で認められた場合を除き無断転用・引用を禁止
 attribution: 西東京市「西東京市 手当・助成（子育て）」を加工して作成
 content_sha256: 8682bcd0738eeeae23a07238101095ffda45bb0b45b1b0cc9e981c0c7ef00d47

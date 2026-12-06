@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nishitokyo.lg.jp/kosodate/teate_zyosei/kodomonoiryouhi.html
 source: nishitokyo-kosodate-teate
 source_id: kodomonoiryouhi-1e430c35
-source_updated: null
+source_updated: '2026-09-16'
 license: 法律で認められた場合を除き無断転用・引用を禁止
 attribution: 西東京市「西東京市 手当・助成（子育て）」を加工して作成
 content_sha256: eba94b806dd36c7231385b750a94a901ac9a8534714c4eaa3e2fde5e84e56d62

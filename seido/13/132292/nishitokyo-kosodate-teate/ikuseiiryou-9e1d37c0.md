@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nishitokyo.lg.jp/kosodate/teate_zyosei/ikuseiiryou.html
 source: nishitokyo-kosodate-teate
 source_id: ikuseiiryou-9e1d37c0
-source_updated: null
+source_updated: '2025-11-04'
 license: 法律で認められた場合を除き無断転用・引用を禁止
 attribution: 西東京市「西東京市 手当・助成（子育て）」を加工して作成
 content_sha256: 4f8783426039bddc3163829ce79f5b0ad2b813a43422a39ca55e724d8a4e1665

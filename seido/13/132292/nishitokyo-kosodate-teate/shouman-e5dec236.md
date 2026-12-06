@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nishitokyo.lg.jp/kosodate/teate_zyosei/shouman.html
 source: nishitokyo-kosodate-teate
 source_id: shouman-e5dec236
-source_updated: null
+source_updated: '2025-11-04'
 license: 法律で認められた場合を除き無断転用・引用を禁止
 attribution: 西東京市「西東京市 手当・助成（子育て）」を加工して作成
 content_sha256: c6a42a7a6c079471822571c476e46b848ba442dab7a10ec420f0566c9cd926cf

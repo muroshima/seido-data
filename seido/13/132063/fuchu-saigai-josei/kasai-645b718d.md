@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fuchu.tokyo.jp/bosaibohan/jose/kasai.html
 source: fuchu-saigai-josei
 source_id: kasai-645b718d
-source_updated: null
+source_updated: '2026-07-09'
 license: 無断転載はご遠慮ください（オープンデータはCC BY 4.0）
 attribution: 府中市「府中市 災害の助成・貸付」を加工して作成
 content_sha256: 0855f9c33d7184d234870456bc059953937b975e8fd966d335d67a324f86e743

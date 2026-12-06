@@ -6,7 +6,7 @@ support: null
 url: https://www.city.fuchu.tokyo.jp/bosaibohan/jose/kashituke.html
 source: fuchu-saigai-josei
 source_id: kashituke-77bd89a4
-source_updated: null
+source_updated: '2019-07-05'
 license: 無断転載はご遠慮ください（オープンデータはCC BY 4.0）
 attribution: 府中市「府中市 災害の助成・貸付」を加工して作成
 content_sha256: aa892b2ddab60830d310da46d59cf9f6257551a42120804271c26b4ba36aadaf

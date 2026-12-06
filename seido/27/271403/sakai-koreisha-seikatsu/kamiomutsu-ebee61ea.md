@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sakai.lg.jp/kenko/fukushikaigo/koreishafukushi/life_support/kamiomutsu.html
 source: sakai-koreisha-seikatsu
 source_id: kamiomutsu-ebee61ea
-source_updated: null
+source_updated: '2026-08-20'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 高齢者生活支援」を加工して作成
-content_sha256: 7659fada2b7eaf7ee967b627965a482691396a28bd706415e5f0ac6870a6cac7
+content_sha256: 96f4405d96fb2aeb937a124e9a46cc143a31f3e2840bb4a4b9c91a92c2525afa
 facts_sha256: 7659fada2b7eaf7ee967b627965a482691396a28bd706415e5f0ac6870a6cac7
 ---
 

@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sakai.lg.jp/kenko/fukushikaigo/koreishafukushi/life_support/kurumaisubank.html
 source: sakai-koreisha-seikatsu
 source_id: kurumaisubank-99094025
-source_updated: null
+source_updated: '2025-06-10'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 高齢者生活支援」を加工して作成
-content_sha256: 08a6fedee5a46ebe2ccc21851ded09999cd00cb812912386a3d34300dcc97d1b
+content_sha256: 6e08d543f503433ce907ecca4592363932c42bbfcc66a318d246923c1894b2bc
 facts_sha256: 08a6fedee5a46ebe2ccc21851ded09999cd00cb812912386a3d34300dcc97d1b
 ---
 

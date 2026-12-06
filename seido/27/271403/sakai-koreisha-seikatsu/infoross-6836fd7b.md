@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sakai.lg.jp/aboutweb/userguide/infoross.html
 source: sakai-koreisha-seikatsu
 source_id: infoross-6836fd7b
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 高齢者生活支援」を加工して作成
-content_sha256: 575091a2dd1e5484385fbd8ef11e37f3e5ddaa5e7a3630ea10e54bc0c15fd6cf
+content_sha256: 91080109747509a39b10f2782330ed0c2baeca1fe331e7ef7e4742d5f91acc85
 facts_sha256: 575091a2dd1e5484385fbd8ef11e37f3e5ddaa5e7a3630ea10e54bc0c15fd6cf
 ---
 

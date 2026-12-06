@@ -6,7 +6,7 @@ support: null
 url: https://www.town.isen.kagoshima.jp/kosodate/hitorioyairyouhi.html
 source: isen-d3
 source_id: hitorioyairyouhi-b9bd2467
-source_updated: null
+source_updated: '2025-06-02'
 license: 不明
 attribution: 伊仙町「伊仙町 ひとり親等家庭医療費助成」を加工して作成
 content_sha256: cfe87da5a3738411f7396a327df59a00caa31997849054c4aeaa001081b7a46e

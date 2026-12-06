@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kenko_fukushi/koureisya_kaigohoken/netakiri_nintisyou/omutu.html
 source: sumida-koureisya-netakiri
 source_id: omutu-ef4a74f6
-source_updated: null
+source_updated: '2026-10-05'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「ねたきり・認知症の方へのサービス（高齢者）」を加工して作成
 content_sha256: dbb931855142fee826f96a0ab82a42d9a5319e9fd512ed9a238c62a8ac2ad159

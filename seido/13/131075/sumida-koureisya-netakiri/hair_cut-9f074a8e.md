@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kenko_fukushi/koureisya_kaigohoken/netakiri_nintisyou/hair_cut.html
 source: sumida-koureisya-netakiri
 source_id: hair_cut-9f074a8e
-source_updated: null
+source_updated: '2026-09-01'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「ねたきり・認知症の方へのサービス（高齢者）」を加工して作成
 content_sha256: 38016c4f6f1f0b0601369860a2d5dfa632f72b18007d9e8fc16f473ef648fd09

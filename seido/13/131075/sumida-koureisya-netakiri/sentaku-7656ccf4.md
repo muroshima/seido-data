@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kenko_fukushi/koureisya_kaigohoken/netakiri_nintisyou/sentaku.html
 source: sumida-koureisya-netakiri
 source_id: sentaku-7656ccf4
-source_updated: null
+source_updated: '2026-03-26'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「ねたきり・認知症の方へのサービス（高齢者）」を加工して作成
 content_sha256: f582706eb30709d79e5c79587cc4bdaedccaaaf7b0dd93cea0ce750772e49396

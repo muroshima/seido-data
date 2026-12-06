@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kenko_fukushi/koureisya_kaigohoken/netakiri_nintisyou/taxi.html
 source: sumida-koureisya-netakiri
 source_id: taxi-354bc0a8
-source_updated: null
+source_updated: '2025-03-01'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「ねたきり・認知症の方へのサービス（高齢者）」を加工して作成
 content_sha256: 4298fe7dec1709d63dbc80f3c46ea5a6a61718488e78efda7deef388807a4971

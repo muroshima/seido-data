@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kenko_fukushi/koureisya_kaigohoken/netakiri_nintisyou/irou_zyosei.html
 source: sumida-koureisya-netakiri
 source_id: irou_zyosei-864bc9b5
-source_updated: null
+source_updated: '2025-04-02'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「ねたきり・認知症の方へのサービス（高齢者）」を加工して作成
 content_sha256: c7327686193d039f377de98b4d7399cd2cf2c62c33902d0b8510d8fd773c5667

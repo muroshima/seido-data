@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kenko_fukushi/koureisya_kaigohoken/netakiri_nintisyou/iroukin.html
 source: sumida-koureisya-netakiri
 source_id: iroukin-f2d89f2e
-source_updated: null
+source_updated: '2026-10-23'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「ねたきり・認知症の方へのサービス（高齢者）」を加工して作成
 content_sha256: 648ac43323787dfe9e2f10cd2342e988ea2d5c39c1ecb332ebcfcace4db73076

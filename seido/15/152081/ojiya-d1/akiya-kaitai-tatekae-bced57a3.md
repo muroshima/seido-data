@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ojiya.niigata.jp/site/iju/akiya-kaitai-tatekae.html
 source: ojiya-d1
 source_id: akiya-kaitai-tatekae-bced57a3
-source_updated: null
+source_updated: '2026-09-25'
 license: 不明
 attribution: 小千谷市「小千谷市 移住建替支援事業補助金」を加工して作成
 content_sha256: 89ae657d72765ca0d54f446567a9e431aa68a4e77b0c65678fafd80ad53ec593

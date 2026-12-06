@@ -6,7 +6,7 @@ support: null
 url: https://www.city.itoigawa.lg.jp/site/kosodate/1781.html
 source: itoigawa-d1
 source_id: 1781-5cadbbcf
-source_updated: null
+source_updated: '2025-03-17'
 license: 不明
 attribution: 糸魚川市「糸魚川市 支援制度」を加工して作成
 content_sha256: f948df644a9e9884d980d71fea54d752446bdb957c7abc4fbbf94d2e2e258c9f

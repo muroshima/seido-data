@@ -6,7 +6,7 @@ support: null
 url: https://www.town.chikujo.fukuoka.jp/s018/010/040/020/060/020/jiritsushienikusei.html
 source: chikujo-d2
 source_id: jiritsushienikusei-ef40f01e
-source_updated: null
+source_updated: '2022-02-08'
 license: 不明
 attribution: 築上町「築上町 手当・助成」を加工して作成
 content_sha256: a7a7ac053d97d0a94fc775f3b5ab8d559ddc42dd4b873f3b5b09672fa3e945d4

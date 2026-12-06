@@ -6,7 +6,7 @@ support: null
 url: https://www.town.chikujo.fukuoka.jp/s012/020/010/020/020/hitorioyairyohijosei.html
 source: chikujo-d2
 source_id: hitorioyairyohijosei-fe4be892
-source_updated: null
+source_updated: '2025-08-01'
 license: 不明
 attribution: 築上町「築上町 手当・助成」を加工して作成
 content_sha256: 8dfe02313176cf608e32215eabcde6e0e4ae8fef103520ac01992a2b2b3908ad

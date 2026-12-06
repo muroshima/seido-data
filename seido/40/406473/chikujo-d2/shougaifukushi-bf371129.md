@@ -6,7 +6,7 @@ support: null
 url: https://www.town.chikujo.fukuoka.jp/s018/010/020/030/020/shougaifukushi.html
 source: chikujo-d2
 source_id: shougaifukushi-bf371129
-source_updated: null
+source_updated: '2025-04-01'
 license: 不明
 attribution: 築上町「築上町 手当・助成」を加工して作成
 content_sha256: 2ddddb461660abb956ccebd4de8e81d7dab194adebab1b6ad2879ec2ba6e0e4f

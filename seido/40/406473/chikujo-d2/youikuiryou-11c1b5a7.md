@@ -6,7 +6,7 @@ support: null
 url: https://www.town.chikujo.fukuoka.jp/s012/020/010/020/050/youikuiryou.html
 source: chikujo-d2
 source_id: youikuiryou-11c1b5a7
-source_updated: null
+source_updated: '2020-03-24'
 license: 不明
 attribution: 築上町「築上町 手当・助成」を加工して作成
 content_sha256: b35587fea4ce475707de55b7954fde349b1ad065286089c5f7349cef4b2b6ef5

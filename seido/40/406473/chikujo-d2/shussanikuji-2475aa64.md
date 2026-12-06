@@ -6,7 +6,7 @@ support: null
 url: https://www.town.chikujo.fukuoka.jp/s012/020/010/010/010/shussanikuji.html
 source: chikujo-d2
 source_id: shussanikuji-2475aa64
-source_updated: null
+source_updated: '2026-08-01'
 license: 不明
 attribution: 築上町「築上町 手当・助成」を加工して作成
 content_sha256: ca7d4c72840db1d9161d91b817ee3317126274c6cc7cbc6f64ba34fca1fbf0be

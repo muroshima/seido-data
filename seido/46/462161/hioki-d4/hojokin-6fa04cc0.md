@@ -6,7 +6,7 @@ support: null
 url: https://www.city.hioki.kagoshima.jp/shoko/sangyo-business/sangyo/shokogyo/hojokin.html
 source: hioki-d4
 source_id: hojokin-6fa04cc0
-source_updated: null
+source_updated: '2026-10-09'
 license: 不明
 attribution: 日置市「日置市 商工業関係市補助金について」を加工して作成
 content_sha256: cc973f9cfadc8fbab1c031a2930f51afc3d31681932b71551491ac5daa40490e

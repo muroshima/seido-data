@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/kosodate/teate_josei/kekkonnshinnseikatsu.html
 source: katori-kosodate-teate
 source_id: kekkonnshinnseikatsu-a4c674ed
-source_updated: null
+source_updated: '2026-06-05'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 育児の手当・助成・給付金など」を加工して作成
 content_sha256: 37ff78342c3718562a1bcc41050a9f2f01649861f9f4fdaa77c27a8776585f05

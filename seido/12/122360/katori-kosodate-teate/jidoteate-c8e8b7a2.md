@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/kosodate/teate_josei/jidoteate.html
 source: katori-kosodate-teate
 source_id: jidoteate-c8e8b7a2
-source_updated: null
+source_updated: '2025-04-01'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 育児の手当・助成・給付金など」を加工して作成
 content_sha256: b1368782a62a3beee2492de0404ba1bbb9e6ad977a2820907e9d274484b9ff9a

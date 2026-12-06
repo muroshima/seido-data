@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/kosodate/teate_josei/chipass.html
 source: katori-kosodate-teate
 source_id: chipass-848cd64c
-source_updated: null
+source_updated: '2024-09-10'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 育児の手当・助成・給付金など」を加工して作成
 content_sha256: 81dad142e29437f348df3f265fe374b71b9a807c6ee39e95ca9127618e203a58

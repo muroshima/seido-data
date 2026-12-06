@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/kosodate/teate_josei/hitorioya_iryohi.html
 source: katori-kosodate-teate
 source_id: hitorioya_iryohi-934bfdea
-source_updated: null
+source_updated: '2023-08-01'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 育児の手当・助成・給付金など」を加工して作成
 content_sha256: 5352fed39c755febed9dbce1a30733b3e49b8dd8c94caa6281913673c623331c

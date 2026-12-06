@@ -6,7 +6,7 @@ support: null
 url: https://www.city.katori.lg.jp/kosodate/teate_josei/jiritsushien.html
 source: katori-kosodate-teate
 source_id: jiritsushien-002b6eda
-source_updated: null
+source_updated: '2026-12-03'
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 香取市「香取市 育児の手当・助成・給付金など」を加工して作成
 content_sha256: 467594f5af1e2024c837b4038c35ed53ac44834015a15811c1a75418bc992fba

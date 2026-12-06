@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiyoda.lg.jp/koho/kenko/shogaisha/techo/iryohi/nanbyo-02.html
 source: chiyoda-teate-josei
 source_id: nanbyo-02-2235f5df
-source_updated: null
+source_updated: '2025-01-17'
 license: 千代田区ホームページ利用規約（出典記載で複製・翻案・商用利用可。写真・動画・イラスト等は対象外）
 attribution: 千代田区「手当・助成（ライフイベント）」を加工して作成
 content_sha256: 6ca0ab7191cdbd3f0da2f5047debdd25a63b831baa7ab9a4ea69d7fe3f3996bb

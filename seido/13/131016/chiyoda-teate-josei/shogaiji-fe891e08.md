@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiyoda.lg.jp/koho/kenko/shogaisha/techo/child-service/shogaiji.html
 source: chiyoda-teate-josei
 source_id: shogaiji-fe891e08
-source_updated: null
+source_updated: '2026-08-03'
 license: 千代田区ホームページ利用規約（出典記載で複製・翻案・商用利用可。写真・動画・イラスト等は対象外）
 attribution: 千代田区「手当・助成（ライフイベント）」を加工して作成
 content_sha256: 8cc8223840307e280e8ed7b3ec35a7c90eea76cc3dede804f3523004c3889cbc

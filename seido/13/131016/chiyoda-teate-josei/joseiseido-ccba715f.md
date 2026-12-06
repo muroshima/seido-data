@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiyoda.lg.jp/koho/kenko/shogaisha/techo/iryohi/joseiseido.html
 source: chiyoda-teate-josei
 source_id: joseiseido-ccba715f
-source_updated: null
+source_updated: '2026-09-07'
 license: 千代田区ホームページ利用規約（出典記載で複製・翻案・商用利用可。写真・動画・イラスト等は対象外）
 attribution: 千代田区「手当・助成（ライフイベント）」を加工して作成
 content_sha256: c8d8b4141d9a341d3522cff6db9f79debe64430bc45e6ca21977bd6cc577aef9

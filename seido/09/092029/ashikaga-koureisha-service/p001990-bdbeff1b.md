@@ -6,7 +6,7 @@ support: null
 url: https://www.city.ashikaga.tochigi.jp/health/000053/000274/p001990.html
 source: ashikaga-koureisha-service
 source_id: p001990-bdbeff1b
-source_updated: null
+source_updated: '2023-04-03'
 license: 許可なく使用・複製・転載・改変等を禁止
 attribution: 足利市「足利市 高齢者福祉の福祉サービス」を加工して作成
 content_sha256: 40daf6674c8c8f5d623e8205568b2c4450cc9bca097bdc54f37d1843968fb72a

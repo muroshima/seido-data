@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kawanishi.hyogo.jp/kurashi/nenkin_hoken/nenkin/syutyousoudan.html
 source: kawanishi-koreisha-life
 source_id: syutyousoudan-30c7b7db
-source_updated: null
+source_updated: '2025-06-27'
 license: 許可なく複製・転用・販売・改変などの二次利用を禁止
 attribution: 川西市「川西市 高齢・介護（ライフシーン）」を加工して作成
 content_sha256: f592afc14f452df4553a702ed877cfae31aaa5371e3249fc4b00290e50732cf3

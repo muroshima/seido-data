@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kawanishi.hyogo.jp/kurashi/fukushi_kaigo/fukushi/fukushiseinen.html
 source: kawanishi-koreisha-life
 source_id: fukushiseinen-a1b15c94
-source_updated: null
+source_updated: '2025-05-29'
 license: 許可なく複製・転用・販売・改変などの二次利用を禁止
 attribution: 川西市「川西市 高齢・介護（ライフシーン）」を加工して作成
 content_sha256: 3c607ec592fb54256f22b8d8ba8f27d773de50f7365aee1d4e1d91ed73279d94

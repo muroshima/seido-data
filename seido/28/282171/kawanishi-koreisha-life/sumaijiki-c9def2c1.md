@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kawanishi.hyogo.jp/kurashi/1017490/sumai/sumaijiki.html
 source: kawanishi-koreisha-life
 source_id: sumaijiki-c9def2c1
-source_updated: null
+source_updated: '2024-04-30'
 license: 許可なく複製・転用・販売・改変などの二次利用を禁止
 attribution: 川西市「川西市 高齢・介護（ライフシーン）」を加工して作成
 content_sha256: 0415e17f54c97e6bad2ea1d035873062e7f25a598de68cd514c7faec46732a62

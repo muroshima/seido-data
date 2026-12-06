@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kawanishi.hyogo.jp/kurashi/nenkin_hoken/nenkin/nenkinkaisetsu3.html
 source: kawanishi-koreisha-life
 source_id: nenkinkaisetsu3-ee1ab3f1
-source_updated: null
+source_updated: '2013-05-14'
 license: 許可なく複製・転用・販売・改変などの二次利用を禁止
 attribution: 川西市「川西市 高齢・介護（ライフシーン）」を加工して作成
 content_sha256: 8471cb71fa44776c7206ed464a9dcf4a807f6bf3fc0b2ab09084cb6b930dbad2

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.nagano.lg.jp/mono/sangyo/shokogyo/joseikin/zisedai.html
 source: nagano-pref-d2
 source_id: zisedai-e05698c4
-source_updated: null
+source_updated: '2026-09-04'
 license: 不明
 attribution: 長野県「長野県 助成金・優遇制度」を加工して作成
 content_sha256: 6fed900a40c17027eb8e1ee4be79745e91307286a20c5a38d7efce23ec3af15e

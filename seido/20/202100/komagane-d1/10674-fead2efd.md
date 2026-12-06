@@ -6,7 +6,7 @@ support: null
 url: https://www.city.komagane.nagano.jp/gyosei/joho_seaech/lifescen/teate_josei/kurashi_tetsuzuki/10674.html
 source: komagane-d1
 source_id: 10674-fead2efd
-source_updated: null
+source_updated: '2026-02-10'
 license: 不明
 attribution: 駒ヶ根市「駒ヶ根市 手当・助成」を加工して作成
 content_sha256: af5acf2a7958068647a50523e8480c953007a4ba1c85659328c47eb65e0c308f

@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.gifu.lg.jp/life/sub/10/index-2.html
 source: gifu-pref-d1
 source_id: index-2-8ee14ee8
-source_updated: null
+source_updated: '2026-11-02'
 license: 不明
 attribution: 岐阜県「岐阜県 補助金・優遇制度情報」を加工して作成
 content_sha256: 8e8f439c179fe72b970e2c4466104c901b5a299d967e4f56d14f4a6ddae33092

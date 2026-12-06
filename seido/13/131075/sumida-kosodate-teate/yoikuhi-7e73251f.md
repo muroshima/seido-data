@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/teate_jyosei_shien/hitori_oya/yoikuhi.html
 source: sumida-kosodate-teate
 source_id: yoikuhi-7e73251f
-source_updated: null
+source_updated: '2026-12-04'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・助成・支援（子育て応援サイト）」を加工して作成
 content_sha256: f217e04c9850d76fbc8cd4b4f9b2c4778fc9e2281d4bb17af3599ad3272c994a

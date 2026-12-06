@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/teate_jyosei_shien/teate_zyosei/situmon/yokuarushitumon.html
 source: sumida-kosodate-teate
 source_id: yokuarushitumon-32bcf66e
-source_updated: null
+source_updated: '2024-07-30'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・助成・支援（子育て応援サイト）」を加工して作成
 content_sha256: 5a0f228c3a8c7a7b27eda9eaed16ccd68115477467017adfe5c58d192a5a5f84

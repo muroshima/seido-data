@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/teate_jyosei_shien/teate_zyosei/jyosei/nyuuyouji_iryouhi.html
 source: sumida-kosodate-teate
 source_id: nyuuyouji_iryouhi-0829a5f5
-source_updated: null
+source_updated: '2026-04-21'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・助成・支援（子育て応援サイト）」を加工して作成
 content_sha256: 1e1891bb1886b0b60996cfa2206b35e7c0bd4237cd1b4e9fa6e7a4fed4cb1e16

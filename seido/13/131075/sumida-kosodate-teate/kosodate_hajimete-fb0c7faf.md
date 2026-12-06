@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/teate_jyosei_shien/teate_zyosei/hajimete_sinsei/kosodate_hajimete.html
 source: sumida-kosodate-teate
 source_id: kosodate_hajimete-fb0c7faf
-source_updated: null
+source_updated: '2025-04-17'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・助成・支援（子育て応援サイト）」を加工して作成
 content_sha256: a85fee8c168a3a37fde61f4de7a8aea08b854e66de65837bdb1b59882724f2f3

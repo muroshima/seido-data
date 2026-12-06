@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/teate_jyosei_shien/hoikumusyouka/musyouka-ichiran.html
 source: sumida-kosodate-teate
 source_id: musyouka-ichiran-55673eee
-source_updated: null
+source_updated: '2026-06-11'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・助成・支援（子育て応援サイト）」を加工して作成
 content_sha256: d94fc6728d24e6b16ffe9c8ec917ee346dc5360e3d91e885122dfdac26f54403

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/teate_jyosei_shien/tataijikatei.html
 source: sumida-kosodate-teate
 source_id: tataijikatei-d1b35fb9
-source_updated: null
+source_updated: '2025-08-04'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・助成・支援（子育て応援サイト）」を加工して作成
 content_sha256: 7ec5fcc271088a61b475a663e64996e4456e3f6142fbd03840772871893ee24b

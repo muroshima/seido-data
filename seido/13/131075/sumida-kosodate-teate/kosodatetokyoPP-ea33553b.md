@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/teate_jyosei_shien/kosodatetokyoPP.html
 source: sumida-kosodate-teate
 source_id: kosodatetokyoPP-ea33553b
-source_updated: null
+source_updated: '2023-08-22'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・助成・支援（子育て応援サイト）」を加工して作成
 content_sha256: 1e3b141f9eed91da78defbc0543ddb7d31372ff90d7666948f1d869f2267696e

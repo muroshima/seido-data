@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/teate_jyosei_shien/famiate.html
 source: sumida-kosodate-teate
 source_id: famiate-3b65f26f
-source_updated: null
+source_updated: '2026-03-01'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・助成・支援（子育て応援サイト）」を加工して作成
 content_sha256: 22b0208e1bf055eb6577023a990513fa1da8a830f5651e3459d8b585fe9143c7

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/sisetu_info/hukusisisetu/syakaihukusikaikan/oshirase/R8sannkasyabosyuu.html
 source: sumida-kosodate-teate
 source_id: R8sannkasyabosyuu-d91abb5c
-source_updated: null
+source_updated: '2026-03-19'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・助成・支援（子育て応援サイト）」を加工して作成
 content_sha256: e9e8888b552e7b6e0f7da67e1fcd161896af4efcbbb033225865014563e925e0

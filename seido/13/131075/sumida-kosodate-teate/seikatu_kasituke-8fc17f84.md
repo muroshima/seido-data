@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kenko_fukushi/seikatuhukusi/seikatu_kasituke.html
 source: sumida-kosodate-teate
 source_id: seikatu_kasituke-8fc17f84
-source_updated: null
+source_updated: '2026-04-01'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・助成・支援（子育て応援サイト）」を加工して作成
 content_sha256: 6c3f4f47c26f5628d3e60b7f1b26a929b17af2a534f7e80403574ae39c5c6e8c

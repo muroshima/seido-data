@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/online_service/sinsei/fukusi/musyouka/kakuninshinseisyorui.html
 source: sumida-kosodate-teate
 source_id: kakuninshinseisyorui-a9a65948
-source_updated: null
+source_updated: '2026-09-15'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・助成・支援（子育て応援サイト）」を加工して作成
 content_sha256: 028f0e986c3ba1d51422234fa8bd86577551d42001e7d412655fbd070e574d64

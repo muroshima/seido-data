@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/teate_jyosei_shien/hitori_oya/jyutaku_shien.html
 source: sumida-kosodate-teate
 source_id: jyutaku_shien-36af9e6f
-source_updated: null
+source_updated: '2022-04-01'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・助成・支援（子育て応援サイト）」を加工して作成
 content_sha256: 96ebade218e92a905e43a522d9eab182d52511fa35a4065c35e58faa79e7e23d

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/teate_jyosei_shien/teate_zyosei/teate/tokubetujidohuyo.html
 source: sumida-kosodate-teate
 source_id: tokubetujidohuyo-b58c002a
-source_updated: null
+source_updated: '2026-09-28'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・助成・支援（子育て応援サイト）」を加工して作成
 content_sha256: b5450594eda25cf02463d3af6947a07d27f76a182803f9ef5e3f6db352b5a666

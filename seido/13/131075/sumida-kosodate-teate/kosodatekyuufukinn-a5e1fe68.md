@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/teate_jyosei_shien/kteate/kosodatekyuufukinn.html
 source: sumida-kosodate-teate
 source_id: kosodatekyuufukinn-a5e1fe68
-source_updated: null
+source_updated: '2026-08-24'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・助成・支援（子育て応援サイト）」を加工して作成
 content_sha256: 822aa9009a9e4e7ca693d66f4da8bc93e3db12271370e406f18867ae2fa39bf9

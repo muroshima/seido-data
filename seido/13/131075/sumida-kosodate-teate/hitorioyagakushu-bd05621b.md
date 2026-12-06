@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/teate_jyosei_shien/hitori_oya/hitorioyagakushu.html
 source: sumida-kosodate-teate
 source_id: hitorioyagakushu-bd05621b
-source_updated: null
+source_updated: '2026-04-01'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・助成・支援（子育て応援サイト）」を加工して作成
 content_sha256: 48b62ba4647b43623127744647b0863791afd2d9d9382e3354167165b9a35398

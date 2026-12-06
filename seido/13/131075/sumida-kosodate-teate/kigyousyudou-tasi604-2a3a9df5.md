@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/teate_jyosei_shien/hoikumusyouka/kigyousyudou-tasi604.html
 source: sumida-kosodate-teate
 source_id: kigyousyudou-tasi604-2a3a9df5
-source_updated: null
+source_updated: '2026-11-26'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・助成・支援（子育て応援サイト）」を加工して作成
 content_sha256: 4096f1e043d0cee14be3c0d2713650b079fa5811566ffabc0c70eeee4d293653

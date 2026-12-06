@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/teate_jyosei_shien/teate_zyosei/tetuduki/husokusyorui.html
 source: sumida-kosodate-teate
 source_id: husokusyorui-17bbc28e
-source_updated: null
+source_updated: '2025-07-16'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・助成・支援（子育て応援サイト）」を加工して作成
 content_sha256: c0372e5465f2b0fdf2914ce3b021990b998a59990c622d821e6f557093cd02a0

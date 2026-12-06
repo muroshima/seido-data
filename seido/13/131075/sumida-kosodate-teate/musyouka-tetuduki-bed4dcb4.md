@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/teate_jyosei_shien/hoikumusyouka/musyouka-tetuduki.html
 source: sumida-kosodate-teate
 source_id: musyouka-tetuduki-bed4dcb4
-source_updated: null
+source_updated: '2025-04-01'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・助成・支援（子育て応援サイト）」を加工して作成
 content_sha256: e876ec6d937978234a0e8b20a5fa8fffabbdb4bcbf8ad6e44c453abebeebc600

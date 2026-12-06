@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/teate_jyosei_shien/teate_zyosei/teate/jidouhuyouteate.html
 source: sumida-kosodate-teate
 source_id: jidouhuyouteate-76e68c14
-source_updated: null
+source_updated: '2026-07-08'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・助成・支援（子育て応援サイト）」を加工して作成
 content_sha256: 98597b76f2a32aa027f55d9d31bf79f7e99b8d47f904b49cb450f1f15bcdc2b4

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/teate_jyosei_shien/teate_zyosei/teate/kodomo-teate.html
 source: sumida-kosodate-teate
 source_id: kodomo-teate-35c16146
-source_updated: null
+source_updated: '2026-03-12'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・助成・支援（子育て応援サイト）」を加工して作成
 content_sha256: 1a1d1ae9c4141107975355a1c4c5b0f6e0d376f0eac926c5e09ea5daf86eaef6

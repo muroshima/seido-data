@@ -6,7 +6,7 @@ support: null
 url: https://www.town.koori.fukushima.jp/soshiki/4/1317.html
 source: koori-d2
 source_id: 1317-abded0af
-source_updated: null
+source_updated: '2026-01-05'
 license: 不明
 attribution: 桑折町「桑折町 助成・補助の一覧」を加工して作成
 content_sha256: 02b6669b3b02d5a859f8867708bc6e43d67db2475d4d56a907cdbc7daf2e1b3f

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/soshiki/214/syogakukin-hensai.html
 source: toda-sumai-hojo
 source_id: syogakukin-hensai-d87d65c7
-source_updated: null
+source_updated: '2026-11-28'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 住まい」を加工して作成
 content_sha256: 6d80e27a62c9ad2e41ab20bbc1a185162b1fd265f4455383772a02189a7aeb6d

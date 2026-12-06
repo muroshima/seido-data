@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/soshiki/274/matikukaku-syakaishihonplan28.html
 source: toda-sumai-hojo
 source_id: matikukaku-syakaishihonplan28-48612cc0
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 住まい」を加工して作成
 content_sha256: 78efa9072f56d2ec59b8892d144b3dbfd322b91d4bf156b29bb9fd86539b4420

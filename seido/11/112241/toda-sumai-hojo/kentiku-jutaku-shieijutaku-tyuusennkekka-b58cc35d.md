@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/soshiki/272/kentiku-jutaku-shieijutaku-tyuusennkekka11.html
 source: toda-sumai-hojo
 source_id: kentiku-jutaku-shieijutaku-tyuusennkekka-b58cc35d
-source_updated: null
+source_updated: '2026-12-04'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 住まい」を加工して作成
 content_sha256: 73845bbae933f266831dfc3141d7850cc805d1aa35806679720f7ebaa3581a8d

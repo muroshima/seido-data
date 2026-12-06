@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/soshiki/271/tosikei-k-three-kyoutei.html
 source: toda-sumai-hojo
 source_id: tosikei-k-three-kyoutei-b3139801
-source_updated: null
+source_updated: '2026-06-26'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 住まい」を加工して作成
 content_sha256: 78d8cdb7c009c285a1f9388606e6050530967d283a68ff3262c0a9763527b073

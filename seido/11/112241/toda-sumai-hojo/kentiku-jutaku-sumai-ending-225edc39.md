@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/soshiki/272/kentiku-jutaku-sumai-ending.html
 source: toda-sumai-hojo
 source_id: kentiku-jutaku-sumai-ending-225edc39
-source_updated: null
+source_updated: '2024-10-02'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 住まい」を加工して作成
 content_sha256: 79764aec16171d5a5b36879cb876f1d3149b0ae2433f457f03ec85a6cf45b67d

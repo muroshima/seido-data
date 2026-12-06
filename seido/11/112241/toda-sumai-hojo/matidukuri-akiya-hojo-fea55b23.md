@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/soshiki/272/matidukuri-akiya-hojo.html
 source: toda-sumai-hojo
 source_id: matidukuri-akiya-hojo-fea55b23
-source_updated: null
+source_updated: '2023-06-27'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 住まい」を加工して作成
 content_sha256: acc1cea537717053da0a4e7d509443a9efb3587d2991666aa6b28fc55c092d42

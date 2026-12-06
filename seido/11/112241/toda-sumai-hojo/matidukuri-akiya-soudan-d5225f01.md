@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/soshiki/272/matidukuri-akiya-soudan.html
 source: toda-sumai-hojo
 source_id: matidukuri-akiya-soudan-d5225f01
-source_updated: null
+source_updated: '2019-04-02'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 住まい」を加工して作成
 content_sha256: 2f5ce224f2e5e27e33daf5e3380876dbc99aa542a4aa1b1fc5474d2f434cb16d

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/soshiki/272/matidukuri-akiyabank.html
 source: toda-sumai-hojo
 source_id: matidukuri-akiyabank-8aa44354
-source_updated: null
+source_updated: '2025-03-24'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 住まい」を加工して作成
 content_sha256: ca855df99f1bb615f9294900b82a1e6eac0069673797568e89f8bbb1a392b570

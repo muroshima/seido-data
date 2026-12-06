@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/soshiki/272/matidukuri-mansyonkanrinet2704.html
 source: toda-sumai-hojo
 source_id: matidukuri-mansyonkanrinet2704-51bf2379
-source_updated: null
+source_updated: '2023-04-01'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 住まい」を加工して作成
 content_sha256: 771ea26c6b4beee2ff8dd6f50e6b0dc817de5c3f2fedcf77afcc9a13eb915797

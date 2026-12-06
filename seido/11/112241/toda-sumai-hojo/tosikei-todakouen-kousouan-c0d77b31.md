@@ -6,7 +6,7 @@ support: null
 url: https://www.city.toda.saitama.jp/soshiki/271/tosikei-todakouen-kousouan.html
 source: toda-sumai-hojo
 source_id: tosikei-todakouen-kousouan-c0d77b31
-source_updated: null
+source_updated: '2023-04-01'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 住まい」を加工して作成
 content_sha256: 60c795a6901cc9b0cd65898d769dea29ccc5f18b048b96c8332579616b6b2c25

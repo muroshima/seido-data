@@ -10,7 +10,7 @@ source_updated: '2026-11-27'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 7adab77137369b1e1c61aab2dc8473247b44a9c88b6deaba6da736925eb53ec8
-facts_sha256: 1b942b29ec4b127cf9ca5a1398bedd7a8302dedcf4655d6ce93c193eb8401276
+facts_sha256: 7adab77137369b1e1c61aab2dc8473247b44a9c88b6deaba6da736925eb53ec8
 ---
 
 # 児童クラブの保護者負担金の助成を行っています
@@ -23,7 +23,7 @@ facts_sha256: 1b942b29ec4b127cf9ca5a1398bedd7a8302dedcf4655d6ce93c193eb8401276
 
 ## 支援内容
 
-児童クラブの保育料を全額または半額助成
+保護者負担金を全額または半額助成（民間児童クラブには月々9,000円以内、8月は14,000円以内、4月から3月まで）
 
 ## 期間
 
@@ -31,7 +31,7 @@ facts_sha256: 1b942b29ec4b127cf9ca5a1398bedd7a8302dedcf4655d6ce93c193eb8401276
 
 ## 利用方法
 
-申請書と証明書を提出し、こどもえがお課に請求
+申請書に領収書を添えて直接または郵送で提出
 
 ## 問い合わせ
 

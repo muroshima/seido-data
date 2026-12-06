@@ -10,7 +10,7 @@ source_updated: '2026-10-28'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 50e0de97ed95b448ecd0078ce1fed01719301c8ccaff6b82e7b2da114cfa01b5
-facts_sha256: b51141dbd2461b39f87c95af9563450e191e7d696d39a27b995c75901609f015
+facts_sha256: 50e0de97ed95b448ecd0078ce1fed01719301c8ccaff6b82e7b2da114cfa01b5
 ---
 
 # 離島妊婦に対する宿泊費支援助成金
@@ -23,7 +23,7 @@ facts_sha256: b51141dbd2461b39f87c95af9563450e191e7d696d39a27b995c75901609f015
 
 ## 支援内容
 
-分娩施設近くの宿泊費用を一部助成
+分娩施設近隣の宿泊費用を最大14泊分一部助成
 
 ## 期間
 

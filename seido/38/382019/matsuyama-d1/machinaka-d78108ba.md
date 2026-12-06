@@ -10,7 +10,7 @@ source_updated: '2026-09-16'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 85195fa3871da0d630c99e17baf0cbce9df55d9609cc54513ae7419e79ad9bc6
-facts_sha256: 69cf5f712f529f0f3cfff3ead3558e676a0a645ba68eb1dbfec65296a001459b
+facts_sha256: 85195fa3871da0d630c99e17baf0cbce9df55d9609cc54513ae7419e79ad9bc6
 ---
 
 # まつやまライブ！まちなかパフォーマンス事業＜まちなか文化活動補助金＞
@@ -19,15 +19,11 @@ facts_sha256: 69cf5f712f529f0f3cfff3ead3558e676a0a645ba68eb1dbfec65296a001459b
 
 ## 対象者
 
-市民・観光客
+市内での文化芸術活動
 
 ## 支援内容
 
-まちなかでの演奏等の文化芸術活動
-
-## 期間
-
-令和8年（2026年）度
+演奏等のパフォーマンスを支援
 
 ## 利用方法
 

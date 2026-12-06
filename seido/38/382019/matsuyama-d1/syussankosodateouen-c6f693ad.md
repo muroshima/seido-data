@@ -10,7 +10,7 @@ source_updated: '2026-09-11'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: bebe7560e8a3361f3efc9812f2239b064688a4c72552724f6118658acb5577b5
-facts_sha256: 60c65feb1a3d243eaef54ec3fab447dbabc2ff85b3c3fff7c23d4a72a44e30af
+facts_sha256: bebe7560e8a3361f3efc9812f2239b064688a4c72552724f6118658acb5577b5
 ---
 
 # 妊婦支援給付金（旧：松山市出産・子育て応援金）について
@@ -19,7 +19,7 @@ facts_sha256: 60c65feb1a3d243eaef54ec3fab447dbabc2ff85b3c3fff7c23d4a72a44e30af
 
 ## 対象者
 
-妊婦給付認定者（妊婦）・産婦
+妊婦給付認定者（妊婦・産婦）
 
 ## 支援内容
 
@@ -27,11 +27,11 @@ facts_sha256: 60c65feb1a3d243eaef54ec3fab447dbabc2ff85b3c3fff7c23d4a72a44e30af
 
 ## 期間
 
-妊娠届出時・妊娠8か月・出産後
+妊娠期から出産・子育て期
 
 ## 利用方法
 
-妊娠届出時面談・こんにちは赤ちゃん訪問で申請案内
+妊娠届出時やこんにちは赤ちゃん訪問で申請案内
 
 ## 問い合わせ
 

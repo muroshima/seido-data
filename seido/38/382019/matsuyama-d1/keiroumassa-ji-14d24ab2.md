@@ -10,7 +10,7 @@ source_updated: '2026-11-13'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: ec4afd4758e287f89715804e5c2c4c78cd6c7f5abfdf5b66c188afe40540e481
-facts_sha256: dac768fff9406dfd05db52126d5641cb785c499aec4a72e9d49c2160f403502f
+facts_sha256: ec4afd4758e287f89715804e5c2c4c78cd6c7f5abfdf5b66c188afe40540e481
 ---
 
 # 敬老マッサージ補助事業
@@ -23,7 +23,7 @@ facts_sha256: dac768fff9406dfd05db52126d5641cb785c499aec4a72e9d49c2160f403502f
 
 ## 支援内容
 
-施術1回につき1,000円割引の補助券を1人1年度1回発行
+施術1回につき1,000円割引の補助券を1人1年度に1回発行
 
 ## 期間
 

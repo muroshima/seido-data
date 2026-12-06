@@ -10,7 +10,7 @@ source_updated: '2026-09-17'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 6f8543eed57cfbaa34bac4ee009710cabf27234f81273dbddc6e701dd298487e
-facts_sha256: fdaccdc2f40ce0fe82ab8fb5ce08d38e26185f47930cf7166a19ad34d8a76e02
+facts_sha256: 6f8543eed57cfbaa34bac4ee009710cabf27234f81273dbddc6e701dd298487e
 ---
 
 # 農地中間管理事業で農地の貸し借りができます
@@ -19,7 +19,7 @@ facts_sha256: fdaccdc2f40ce0fe82ab8fb5ce08d38e26185f47930cf7166a19ad34d8a76e02
 
 ## 支援内容
 
-農地の貸し借りを公的機関が仲介
+農地貸し借りが可能。固定資産税減税（10年以上貸付で2分の1減税）。集約化促進事業で支援金支給（区分1:1.0万円/10a、区分2:3.0万円/10a）。
 
 ## 期間
 

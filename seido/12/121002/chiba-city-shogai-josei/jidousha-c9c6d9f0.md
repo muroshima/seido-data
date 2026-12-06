@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/hokenfukushi/koreishogai/jiritsu/jidousha.html
 source: chiba-city-shogai-josei
 source_id: jidousha-c9c6d9f0
-source_updated: null
+source_updated: '2022-04-01'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 障害者への助成・支援制度」を加工して作成
 content_sha256: 7f26b7a4df6bf23865de788197c5cff160a9fcd00d0a76987a27ee3af846f9c2

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/hokenfukushi/koreishogai/jiritsu/fukusi_no_annai.html
 source: chiba-city-shogai-josei
 source_id: fukusi_no_annai-46aca467
-source_updated: null
+source_updated: '2026-07-29'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 障害者への助成・支援制度」を加工して作成
 content_sha256: 28e4498a3426d3c15a8db159c2fa91533c6c6f3e325b2ee874540c73f6d16136

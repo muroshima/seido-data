@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/hokenfukushi/koreishogai/jiritsu/nantyoujihotyouki.html
 source: chiba-city-shogai-josei
 source_id: nantyoujihotyouki-a729dbdc
-source_updated: null
+source_updated: '2026-04-10'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 障害者への助成・支援制度」を加工して作成
 content_sha256: 78339d1c903219fd0a90ab78f3bfa4dcd315d634c1149609a1a59e47f9ca245f

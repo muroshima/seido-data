@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/hokenfukushi/koreishogai/jiritsu/kagutentouboushi.html
 source: chiba-city-shogai-josei
 source_id: kagutentouboushi-cf4930da
-source_updated: null
+source_updated: '2026-04-08'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 障害者への助成・支援制度」を加工して作成
 content_sha256: 71f03e22e55326b5f7ebc05f648600246c61a0c204d4f206878f421b685fdc33

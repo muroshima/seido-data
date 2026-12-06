@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/hokenfukushi/koreishogai/jiritsu/daihitsudaidoku.html
 source: chiba-city-shogai-josei
 source_id: daihitsudaidoku-5181552d
-source_updated: null
+source_updated: '2025-10-06'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 障害者への助成・支援制度」を加工して作成
 content_sha256: 545155e2209d329a9a8ea5a014160d5a31ec9b0e0ad5159bbc059e82445e0bb0

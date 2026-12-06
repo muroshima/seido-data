@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/hokenfukushi/koreishogai/jiritsu/teate_h30henkou.html
 source: chiba-city-shogai-josei
 source_id: teate_h30henkou-77815995
-source_updated: null
+source_updated: '2026-06-10'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 障害者への助成・支援制度」を加工して作成
 content_sha256: e7ad130d2df307a47e707472085449daf170b22a7a4c172e353f763c59d05a93

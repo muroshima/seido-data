@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/hokenfukushi/koreishogai/jiritsu/seinenkoukensienseidojisshiyoukou.html
 source: chiba-city-shogai-josei
 source_id: seinenkoukensienseidojisshiyoukou-004e5f9b
-source_updated: null
+source_updated: '2026-11-04'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 障害者への助成・支援制度」を加工して作成
 content_sha256: 4d419f4b474b487af72a6d870222ee8e1da004d510daca3288e046e436719bd2

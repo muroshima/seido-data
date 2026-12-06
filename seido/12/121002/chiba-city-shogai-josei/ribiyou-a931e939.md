@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/hokenfukushi/koreishogai/jiritsu/ribiyou.html
 source: chiba-city-shogai-josei
 source_id: ribiyou-a931e939
-source_updated: null
+source_updated: '2025-03-28'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 障害者への助成・支援制度」を加工して作成
 content_sha256: dec9aa14cedf65e3f36eb635e40f970081b39ebcdfa2c1fda7d232d2251ff8df

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/hokenfukushi/koreishogai/jiritsu/yakankyujitu.html
 source: chiba-city-shogai-josei
 source_id: yakankyujitu-f7bdf51c
-source_updated: null
+source_updated: '2025-03-24'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 障害者への助成・支援制度」を加工して作成
 content_sha256: ad25d8aedd797a6f9742f2ca1efd01232ae78ed757313c66f2f5ba6330175a9f

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/hokenfukushi/koreishogai/jiritsu/shingukansou.html
 source: chiba-city-shogai-josei
 source_id: shingukansou-1b5dc512
-source_updated: null
+source_updated: '2026-03-04'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 障害者への助成・支援制度」を加工して作成
 content_sha256: e3136ea32bf96456dcc2f505816102bb191d80c45566fe37f6a5de04467946ac

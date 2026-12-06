@@ -6,7 +6,7 @@ support: null
 url: https://www.city.chiba.jp/hokenfukushi/koreishogai/jiritsu/220319_shogaishajutakukaizo.html
 source: chiba-city-shogai-josei
 source_id: 220319_shogaishajutakukaizo-2cbe4654
-source_updated: null
+source_updated: '2025-12-24'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 障害者への助成・支援制度」を加工して作成
 content_sha256: adfbe2645e092735c15b11b35ef8f7d104e27f9c4983a26151aca48db000cdb1

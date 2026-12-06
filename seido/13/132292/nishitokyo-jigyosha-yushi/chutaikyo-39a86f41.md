@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nishitokyo.lg.jp/kurasi/sangyou/yushi_houkaisei/chutaikyo.html
 source: nishitokyo-jigyosha-yushi
 source_id: chutaikyo-39a86f41
-source_updated: null
+source_updated: '2026-10-19'
 license: 法律で認められた場合を除き無断転用・引用を禁止
 attribution: 西東京市「西東京市 融資制度・補助金・法改正・その他制度」を加工して作成
 content_sha256: 9387a1f00d60e740be9db618880409cd8cc5c3fedadf0359c9834b7b83fabc26

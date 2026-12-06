@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nishitokyo.lg.jp/kurasi/sangyou/yushi_houkaisei/assen/sougyouyushiassen.html
 source: nishitokyo-jigyosha-yushi
 source_id: sougyouyushiassen-6b0f42b9
-source_updated: null
+source_updated: '2026-04-01'
 license: 法律で認められた場合を除き無断転用・引用を禁止
 attribution: 西東京市「西東京市 融資制度・補助金・法改正・その他制度」を加工して作成
 content_sha256: c923b045054996549b74f395539ceb8c6738f1529be2c71a32e5cc8a61a6705f

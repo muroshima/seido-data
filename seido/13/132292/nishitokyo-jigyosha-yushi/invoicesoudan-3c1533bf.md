@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nishitokyo.lg.jp/kurasi/sangyou/yushi_houkaisei/invoicesoudan.html
 source: nishitokyo-jigyosha-yushi
 source_id: invoicesoudan-3c1533bf
-source_updated: null
+source_updated: '2024-08-30'
 license: 法律で認められた場合を除き無断転用・引用を禁止
 attribution: 西東京市「西東京市 融資制度・補助金・法改正・その他制度」を加工して作成
 content_sha256: d1683771e03c3b82ec8ae2bde075bb493c1073a75423ae0a7ac8a2488b55a635

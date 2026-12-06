@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nishitokyo.lg.jp/kurasi/sangyou/yushi_houkaisei/mirasapo.html
 source: nishitokyo-jigyosha-yushi
 source_id: mirasapo-6e4dd8af
-source_updated: null
+source_updated: '2025-05-30'
 license: 法律で認められた場合を除き無断転用・引用を禁止
 attribution: 西東京市「西東京市 融資制度・補助金・法改正・その他制度」を加工して作成
 content_sha256: 4be48ab3ac38275c8279de3007fca7bcc5babb8c84d9f966d6c143ff0e66a83b

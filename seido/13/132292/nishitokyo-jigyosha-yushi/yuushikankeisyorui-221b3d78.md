@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nishitokyo.lg.jp/kurasi/sangyou/yushi_houkaisei/assen/yuushikankeisyorui.html
 source: nishitokyo-jigyosha-yushi
 source_id: yuushikankeisyorui-221b3d78
-source_updated: null
+source_updated: '2026-07-24'
 license: 法律で認められた場合を除き無断転用・引用を禁止
 attribution: 西東京市「西東京市 融資制度・補助金・法改正・その他制度」を加工して作成
 content_sha256: 8ef40df4f016b4c21f04e044ddb43b1622aefb6dc85a6a2c52a5e01ff254254b

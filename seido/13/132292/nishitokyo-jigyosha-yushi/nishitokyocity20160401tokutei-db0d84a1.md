@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nishitokyo.lg.jp/kurasi/sangyou/yushi_houkaisei/assen/nishitokyocity20160401tokutei.html
 source: nishitokyo-jigyosha-yushi
 source_id: nishitokyocity20160401tokutei-db0d84a1
-source_updated: null
+source_updated: '2026-04-01'
 license: 法律で認められた場合を除き無断転用・引用を禁止
 attribution: 西東京市「西東京市 融資制度・補助金・法改正・その他制度」を加工して作成
 content_sha256: 5bf59d4294086ca605a87cf68e929ea18e2060b7c902be0ba5b617d1fb5c5420

@@ -6,7 +6,7 @@ support: null
 url: https://www.city.nishitokyo.lg.jp/kurasi/sangyou/yushi_houkaisei/sinnkoukousya.html
 source: nishitokyo-jigyosha-yushi
 source_id: sinnkoukousya-463a2231
-source_updated: null
+source_updated: '2026-05-20'
 license: 法律で認められた場合を除き無断転用・引用を禁止
 attribution: 西東京市「西東京市 融資制度・補助金・法改正・その他制度」を加工して作成
 content_sha256: 753c2467c44e54230095f3c5d154d3b8caf3589e6573deeec097ef08fd474b93

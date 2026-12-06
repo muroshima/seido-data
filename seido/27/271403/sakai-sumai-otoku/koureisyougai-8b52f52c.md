@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sakai.lg.jp/kurashi/jutaku/jutaku/otoku/koureisyougai.html
 source: sakai-sumai-otoku
 source_id: koureisyougai-8b52f52c
-source_updated: null
+source_updated: '2022-06-15'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 住まいのお得情報」を加工して作成
-content_sha256: edaa4ac1dbb758ac82adf74b74c2cd7bd3b7f33d0af47cfc6532760fa79caa59
+content_sha256: 52c00eda8b73141277f714c4736fcb15f381626b15d53aa2db84d72b030918f3
 facts_sha256: edaa4ac1dbb758ac82adf74b74c2cd7bd3b7f33d0af47cfc6532760fa79caa59
 ---
 

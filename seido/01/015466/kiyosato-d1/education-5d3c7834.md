@@ -6,7 +6,7 @@ support: null
 url: https://www.town.kiyosato.hokkaido.jp/education/?content=878
 source: kiyosato-d1
 source_id: education-5d3c7834
-source_updated: null
+source_updated: '2024-03-28'
 license: 不明
 attribution: 清里町「清里町 補助・助成」を加工して作成
 content_sha256: 31c1dbc7921d2e01748155b7284f9f14f8d3fd7389a536a274b7f0201793d39c

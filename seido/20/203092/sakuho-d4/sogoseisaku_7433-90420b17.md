@@ -6,7 +6,7 @@ support: null
 url: https://www.town.sakuho.nagano.jp/kurashi_tetsuzuki/sumai_seikatsu/akiya_akichi/sogoseisaku_7433.html
 source: sakuho-d4
 source_id: sogoseisaku_7433-90420b17
-source_updated: null
+source_updated: '2026-11-13'
 license: 不明
 attribution: 佐久穂町「佐久穂町 佐久穂町空き家対策事業補助金」を加工して作成
 content_sha256: a73f1eb74d19589d7acb16865788a4aa687676d491fc452233ec11c912b0b3b2

@@ -10,7 +10,7 @@ source_updated: '2026-08-01'
 license: 不明
 attribution: 松阪市「松阪市 給付（高額療養費・出産費・葬祭費など）」を加工して作成
 content_sha256: 0bd22ede8840f225571aa28f7f54c7054f95d8dcae22c8ecd2bb1e651ce6da4f
-facts_sha256: a9f25260b0e377b5aab1d7ca316ba8569f0e04b2b60d2f622e1a2611036c3dd6
+facts_sha256: 0bd22ede8840f225571aa28f7f54c7054f95d8dcae22c8ecd2bb1e651ce6da4f
 ---
 
 # （高額な医療費を支払ったとき）高額療養費の支給について
@@ -19,7 +19,7 @@ facts_sha256: a9f25260b0e377b5aab1d7ca316ba8569f0e04b2b60d2f622e1a2611036c3dd6
 
 ## 対象者
 
-医療費自己負担額が高額になった人
+70歳未満：所得区分に基づく自己負担限度額を超えた場合。70歳以上75歳未満：外来・入院区分に基づく自己負担限度額を超えた場合。
 
 ## 支援内容
 

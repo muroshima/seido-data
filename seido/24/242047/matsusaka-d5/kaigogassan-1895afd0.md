@@ -10,7 +10,7 @@ source_updated: '2014-04-18'
 license: 不明
 attribution: 松阪市「松阪市 給付（高額療養費・出産費・葬祭費など）」を加工して作成
 content_sha256: cbe3c838afd90295559dd30d587f2ab4f7c032bf3410044cc516f6b9acaf8fe2
-facts_sha256: 787e59378d4304f2df959575de05421af850771991ffc2424132c59f6b8bda6c
+facts_sha256: cbe3c838afd90295559dd30d587f2ab4f7c032bf3410044cc516f6b9acaf8fe2
 ---
 
 # 高額医療・高額介護合算
@@ -19,7 +19,7 @@ facts_sha256: 787e59378d4304f2df959575de05421af850771991ffc2424132c59f6b8bda6c
 
 ## 支援内容
 
-国保・介護保険の自己負担額を合算
+国保・介護保険の自己負担額を合算し、年間8月～翌年7月までの自己負担限度額を適用
 
 ## 期間
 

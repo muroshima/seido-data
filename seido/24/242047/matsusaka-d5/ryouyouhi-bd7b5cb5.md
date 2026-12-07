@@ -10,7 +10,7 @@ source_updated: '2023-12-08'
 license: 不明
 attribution: 松阪市「松阪市 給付（高額療養費・出産費・葬祭費など）」を加工して作成
 content_sha256: 64fa292cad4ff2602961fbb1df72ea881d81186b0cf9e88c0f8a070b3ccd48a0
-facts_sha256: b9b72c303fc7f4b1be861df1d9eb306e7dd1db39e64cfa24f4cca863316662c2
+facts_sha256: 64fa292cad4ff2602961fbb1df72ea881d81186b0cf9e88c0f8a070b3ccd48a0
 ---
 
 # （コルセットなどの治療用装具を購入したとき）療養費の支給について

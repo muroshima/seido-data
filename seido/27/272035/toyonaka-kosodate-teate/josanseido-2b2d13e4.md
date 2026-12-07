@@ -6,10 +6,10 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/kosodate/teate_josei/ninshin/josanseido.html
 source: toyonaka-kosodate-teate
 source_id: josanseido-2b2d13e4
-source_updated: '2026-09-03'
+source_updated: '2026-12-07'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当て・助成・支援（子育て）」を加工して作成
-content_sha256: dbef0b7be2c38313529599c79e96da6d590f784b1ff0d323977879ac3e699cc8
+content_sha256: 50da02756335a0d477f63974887c6e89e1f098c301c1ede1e0f47cbfc7c06b35
 facts_sha256: dbef0b7be2c38313529599c79e96da6d590f784b1ff0d323977879ac3e699cc8
 ---
 

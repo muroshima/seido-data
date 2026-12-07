@@ -9,7 +9,7 @@ source_id: index-2-a04a92d6
 source_updated: '2022-10-31'
 license: 転載は担当課の承認が必要（無断複製・転用不可）
 attribution: 群馬県「群馬県 補助金等の情報」を加工して作成
-content_sha256: 54e6245f7744a037b9c6fa40cdc3f086dea52a4b64ca5522f55befe95e96c667
+content_sha256: 1a7db0623da21964539c4d9d8ceb7e410ea9af3e87a6fc76057801f6398ca47f
 facts_sha256: 54e6245f7744a037b9c6fa40cdc3f086dea52a4b64ca5522f55befe95e96c667
 ---
 

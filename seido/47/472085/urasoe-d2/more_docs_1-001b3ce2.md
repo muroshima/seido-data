@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 浦添市「浦添市 障がい者助成」を加工して作成
 content_sha256: 9b44900cb58ea6e2398d11abfd255ae892b4288e7b2d68e087bf3f308a644c92
-facts_sha256: 892ea0523d0d114c87c4c8abced7a63323d57ae19d17453b9cae21b1af7f9a88
+facts_sha256: 9b44900cb58ea6e2398d11abfd255ae892b4288e7b2d68e087bf3f308a644c92
 ---
 
 # 障がい者助成

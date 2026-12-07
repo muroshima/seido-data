@@ -10,7 +10,7 @@ source_updated: '2026-12-07'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: f78505717b3d2b9584d8fa2e4d0683a723507a2caa5f7425b48112eacf2a72c2
-facts_sha256: e863f0e4d210f65f94e812743ee10bf8e6eb94edb85266fa081e34528e12f9f1
+facts_sha256: f78505717b3d2b9584d8fa2e4d0683a723507a2caa5f7425b48112eacf2a72c2
 ---
 
 # 令和６年能登半島地震に係る事業者支援施策について
@@ -27,7 +27,7 @@ facts_sha256: e863f0e4d210f65f94e812743ee10bf8e6eb94edb85266fa081e34528e12f9f1
 
 ## 期間
 
-令和８年１０月３０日まで
+募集終了
 
 ## 利用方法
 

@@ -10,7 +10,7 @@ source_updated: '2026-09-01'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: 1a1bde02e36b9d48cfb55ffe222c9d3c52b193af3ef059e2f7e924ff8170e731
-facts_sha256: 804229c957038eba006ee9fe72afa13e1e0b2e47cd427302cf986d23d961d0ff
+facts_sha256: 1a1bde02e36b9d48cfb55ffe222c9d3c52b193af3ef059e2f7e924ff8170e731
 ---
 
 # ひとり親家庭等日常生活支援事業

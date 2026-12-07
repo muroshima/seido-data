@@ -10,7 +10,7 @@ source_updated: '2018-10-26'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: 94bd1d1b2efa5be030ca438d0188e180fd094a788951954203b48f446f9bc873
-facts_sha256: a21cd1a971cadd007d9a7bbe7a3bae8ef383be3e9942ad51c65653aa20d4d737
+facts_sha256: 94bd1d1b2efa5be030ca438d0188e180fd094a788951954203b48f446f9bc873
 ---
 
 # 区役所（子育て支援課）
@@ -23,7 +23,7 @@ facts_sha256: a21cd1a971cadd007d9a7bbe7a3bae8ef383be3e9942ad51c65653aa20d4d737
 
 ## 支援内容
 
-離婚、DV、生活悩みなどへの相談
+離婚・DV・生活悩みの相談
 
 ## 期間
 
@@ -31,8 +31,8 @@ facts_sha256: a21cd1a971cadd007d9a7bbe7a3bae8ef383be3e9942ad51c65653aa20d4d737
 
 ## 利用方法
 
-電話または来所
+電話・来所
 
 ## 問い合わせ
 
-072-228-7331
+072-280-2526

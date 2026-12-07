@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 湧別町「湧別町 補助･助成･支援」を加工して作成
 content_sha256: 51d8c1d514f89032a2330e1bb8b11f3f54b252d5a02653339e4745aec433fd56
-facts_sha256: 67c1ea393ba788a73ee81524b0b12a7e7573cee592ea5c3afafaf92a565c234b
+facts_sha256: 51d8c1d514f89032a2330e1bb8b11f3f54b252d5a02653339e4745aec433fd56
 ---
 
 # 義務教育学校（入学・転校）
@@ -31,7 +31,7 @@ facts_sha256: 67c1ea393ba788a73ee81524b0b12a7e7573cee592ea5c3afafaf92a565c234b
 
 ## 利用方法
 
-営業バスで通学している児童生徒の保護者
+営業バスで通学していること
 
 ## 問い合わせ
 

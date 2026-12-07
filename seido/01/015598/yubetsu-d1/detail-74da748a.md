@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 湧別町「湧別町 補助･助成･支援」を加工して作成
 content_sha256: f6aab84bb70ff2c2fe4fc9529259732a915b0a3f5ff77fc940d8063e5446d55a
-facts_sha256: 1c8a1d6668a702897126488c430bbd5acd99ed92c52b7540f8db1dd51dd4d096
+facts_sha256: f6aab84bb70ff2c2fe4fc9529259732a915b0a3f5ff77fc940d8063e5446d55a
 ---
 
 # 就学・通学に関する補助制度
@@ -23,11 +23,11 @@ facts_sha256: 1c8a1d6668a702897126488c430bbd5acd99ed92c52b7540f8db1dd51dd4d096
 
 ## 支援内容
 
-通学費の補助
+通学費を補助。補助金額は交通機関の定期券料金またはICカード購入分の全額。ICカードは1カ月単位で、利用区間の定期券料金相当額が上限。
 
 ## 利用方法
 
-定期券料金またはICカード購入分の補助
+定期券料金またはICカード購入分の全額
 
 ## 問い合わせ
 

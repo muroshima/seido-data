@@ -6,10 +6,10 @@ support: null
 url: https://www.pref.tochigi.lg.jp/h11/town/jyuutaku/jyuutaku/05_sien11nasusiobara.html
 source: tochigi-pref-jutaku-shien
 source_id: 05_sien11nasusiobara-08fbd14a
-source_updated: '2026-05-19'
+source_updated: '2026-12-07'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 個人住宅向け支援制度（補助金等）について」を加工して作成
-content_sha256: 1fa1c45c43230b7880c5c258657db90c62326b44dfa54a95566db7f5f6579403
+content_sha256: de9e8f94d4e921e46b2eaa89e9e11bbabee40d81eac5a156c331cd45c981333a
 facts_sha256: 1fa1c45c43230b7880c5c258657db90c62326b44dfa54a95566db7f5f6579403
 ---
 

@@ -9,7 +9,7 @@ source_id: index-da39a3ee
 source_updated: null
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 商工業・企業情報」を加工して作成
-content_sha256: 5ff502d91be9a0cbd09b36dac1a5da17bc67ab4dc68954dc0bc091585f225784
+content_sha256: a60b817bdda0be13206daf17394299838823f24f13afdb7d27ee8cb08dbfe853
 facts_sha256: 5ff502d91be9a0cbd09b36dac1a5da17bc67ab4dc68954dc0bc091585f225784
 ---
 

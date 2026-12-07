@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 船橋市「船橋市 子育てに関する手当・助成」を加工して作成
 content_sha256: a688989c5b76303a98210267067fc0d3a021351db1dd59ae0e2dcfb5995eeb4f
-facts_sha256: e3f0a2487ef4f783a3cc180a101044b33f42d1451df1d43f4f47c2fb8a293786
+facts_sha256: a688989c5b76303a98210267067fc0d3a021351db1dd59ae0e2dcfb5995eeb4f
 ---
 
 # ひとり親家庭等への支援

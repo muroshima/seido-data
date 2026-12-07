@@ -10,7 +10,7 @@ source_updated: null
 license: 無断転載・複製・翻訳を禁止（私的使用・引用を除く）
 attribution: 河内町「河内町 児童福祉」を加工して作成
 content_sha256: 581def84e84203e26eb97b3637a7d3340fdca6aac5c9c704f10f4746b10c38b9
-facts_sha256: 0ba9449bcfb408f0f9c9a836055198328db9e6e1ebbf1f8844c7972dd034fe68
+facts_sha256: 581def84e84203e26eb97b3637a7d3340fdca6aac5c9c704f10f4746b10c38b9
 ---
 
 # 教育委員会事務局
@@ -24,3 +24,7 @@ facts_sha256: 0ba9449bcfb408f0f9c9a836055198328db9e6e1ebbf1f8844c7972dd034fe68
 ## 支援内容
 
 教育委員会の事務処理
+
+## 問い合わせ
+
+教育委員会事務局

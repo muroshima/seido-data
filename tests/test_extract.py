@@ -310,3 +310,11 @@ def test_answer_alone_is_used_when_joined_value_fails_the_check(monkeypatch):
     monkeypatch.setattr(extract, "usable", lambda v, t: "。3歳" not in v and real(v, t))
     facts = extract.extract(FakeLLM(vague, amounts), "児童手当", PAGE)
     assert facts.sections["支援内容"] == amounts["支援内容"]
+
+
+def test_compound_term_split_by_the_answer_counts_as_kept():
+    """「医療費助成」が「医療費の一部を助成」になっても、説明は残っているとみる。"""
+    new = "医療費の一部または全部を助成（上限額：100万円／年）"
+    assert extract.keep_gist("医療費助成", new) == new
+    joined = extract.keep_gist("児童手当を支給", "月額10,000円を支給")
+    assert joined == "児童手当を支給。月額10,000円を支給"

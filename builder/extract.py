@@ -156,6 +156,14 @@ def ask_numbers(llm, title: str, text: str, before: dict) -> dict[str, str]:
     return found
 
 
+def term_kept(term: str, new: str) -> bool:
+    """語が new に残っているか。4 字以上の語は頭と尻の 2 字ずつが残っていればよい。
+
+    「医療費助成」が「医療費の一部を助成」と言い換えられたのを、消えたと数えない。
+    """
+    return term in new or (len(term) >= 4 and term[:2] in new and term[-2:] in new)
+
+
 def keep_gist(old: str, new: str) -> str:
     """new に old の語が 1 つでも欠けていれば、old のあとに new をつなぐ。
 
@@ -164,7 +172,7 @@ def keep_gist(old: str, new: str) -> str:
     つなぐと長さの上限を超えるなら、切れた数字を出さないよう答えのままにする。
     """
     terms = set(GIST_TERM.findall(old))
-    if all(t in new for t in terms):
+    if all(term_kept(t, new) for t in terms):
         return new
     joined = f"{old.rstrip('。')}。{new}"
     return joined if len(joined) <= FACT_MAX_CHARS else new

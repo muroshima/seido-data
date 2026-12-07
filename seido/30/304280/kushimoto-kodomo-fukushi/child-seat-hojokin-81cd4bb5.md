@@ -9,7 +9,7 @@ source_id: child-seat-hojokin-81cd4bb5
 source_updated: null
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 串本町「串本町 子どもの福祉・制度」を加工して作成
-content_sha256: 43ffd0fd7409825db8c106f4d349f645603639d7373becf491b90732a8d45590
+content_sha256: 0ed4186e01289233159768013c6668858e5244f86abaf74ad7d76865daf2f5b7
 facts_sha256: 43ffd0fd7409825db8c106f4d349f645603639d7373becf491b90732a8d45590
 ---
 

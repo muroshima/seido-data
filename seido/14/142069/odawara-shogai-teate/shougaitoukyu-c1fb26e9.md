@@ -10,7 +10,7 @@ source_updated: '2024-04-04'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 手当・年金（障がい）」を加工して作成
 content_sha256: e32bced71129214193fc8117f2aa19d5f28544e33a043640b2494a74b6dd0427
-facts_sha256: 6fb6eb02045423dd061375f1007152839e18181a8181fb686fe661ce02825d1a
+facts_sha256: e32bced71129214193fc8117f2aa19d5f28544e33a043640b2494a74b6dd0427
 ---
 
 # 障害基礎年金・特別障害給付金の障害等級

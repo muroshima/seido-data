@@ -10,7 +10,7 @@ source_updated: '2026-03-16'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 手当・年金（障がい）」を加工して作成
 content_sha256: cf8f786c67049a09a9a5e0416052529b311f506536303014dc37af85efa7b55a
-facts_sha256: e9a0ff94f4fd8211606cfefbd4c627c32c6f153ba8ac307b1c508f2411b60f2f
+facts_sha256: cf8f786c67049a09a9a5e0416052529b311f506536303014dc37af85efa7b55a
 ---
 
 # 障害児福祉手当について
@@ -19,7 +19,7 @@ facts_sha256: e9a0ff94f4fd8211606cfefbd4c627c32c6f153ba8ac307b1c508f2411b60f2f
 
 ## 対象者
 
-20歳未満で、常時介護が必要な在宅の重度障がい児
+在宅の重度障がい児（20歳未満）で、常時介護が必要な方
 
 ## 支援内容
 

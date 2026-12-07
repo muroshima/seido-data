@@ -10,7 +10,7 @@ source_updated: '2017-03-02'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 手当・年金（障がい）」を加工して作成
 content_sha256: 8dfe27e4bebb3d5dc60cfd6a41cfa5b8683d01a1066637b7b8a1d2169bb6cb5e
-facts_sha256: a3376eed4dc9269b32b8bd255be9177df43d82f2401409e8cd048f318db98f37
+facts_sha256: 8dfe27e4bebb3d5dc60cfd6a41cfa5b8683d01a1066637b7b8a1d2169bb6cb5e
 ---
 
 # 神奈川県在宅重度障害者等手当

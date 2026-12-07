@@ -10,7 +10,7 @@ source_updated: '2026-10-26'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 2d0ae83ed46f5e517da8e3af2bcc05c35684357f468da1e8b8fd8b8a044fc7c5
-facts_sha256: 9ad4838a94f49f1ebec5f616352a78d51247d5c5001d57278c4396d2c64b876b
+facts_sha256: 2d0ae83ed46f5e517da8e3af2bcc05c35684357f468da1e8b8fd8b8a044fc7c5
 ---
 
 # 骨髄等移植ドナー支援事業助成金
@@ -35,4 +35,4 @@ facts_sha256: 9ad4838a94f49f1ebec5f616352a78d51247d5c5001d57278c4396d2c64b876b
 
 ## 問い合わせ
 
-健康づくり推進課 健康支援担当
+健康づくり推進課（電話089-911-1810）

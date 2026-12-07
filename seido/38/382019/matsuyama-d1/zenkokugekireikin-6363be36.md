@@ -10,7 +10,7 @@ source_updated: '2026-12-02'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 5798366552a25c76d166a50a46ea86a068414fb772768ab93dc71df89b26cbde
-facts_sha256: 4553fbe8e0ea27c0a6e1597d585de615b2b5dc93d2990bb420937170446ce889
+facts_sha256: 5798366552a25c76d166a50a46ea86a068414fb772768ab93dc71df89b26cbde
 ---
 
 # 松山市体育大会出場激励金

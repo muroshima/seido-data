@@ -10,7 +10,7 @@ source_updated: '2026-11-28'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 90fa5afa2227526e2cebf2b2a8d24ffeaff661bc5b900385b66870ed1eb11e71
-facts_sha256: 93fcc57c194ae11daca619456f70788e5a6b6e6de97e09db6f3e8b165f9475f8
+facts_sha256: 90fa5afa2227526e2cebf2b2a8d24ffeaff661bc5b900385b66870ed1eb11e71
 ---
 
 # ブロック塀等安全対策補助事業
@@ -23,7 +23,7 @@ facts_sha256: 93fcc57c194ae11daca619456f70788e5a6b6e6de97e09db6f3e8b165f9475f8
 
 ## 支援内容
 
-避難路・通学路に面した危険ブロック塀の撤去または新設費用の一部を補助
+除却または建替え費用の3分の2を補助（1mあたり10万円まで、上限30万円）
 
 ## 期間
 

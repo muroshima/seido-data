@@ -10,7 +10,7 @@ source_updated: '2026-09-18'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: cc419254c958acbb9c5c2a22919341ba6e4608b0f653b491277edd8725d73574
-facts_sha256: ede0b15c8055cdf724286b56831ccab677baddb634078edd584f4b43a1434e4f
+facts_sha256: cc419254c958acbb9c5c2a22919341ba6e4608b0f653b491277edd8725d73574
 ---
 
 # 不妊治療費等助成事業（愛媛県との連携事業）
@@ -31,7 +31,7 @@ facts_sha256: ede0b15c8055cdf724286b56831ccab677baddb634078edd584f4b43a1434e4f
 
 ## 利用方法
 
-医療機関で治療後、必要書類を添付して申請
+医療機関で治療後、必要書類を提出して申請
 
 ## 問い合わせ
 

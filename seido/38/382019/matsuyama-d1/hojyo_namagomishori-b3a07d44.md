@@ -10,7 +10,7 @@ source_updated: '2026-09-29'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: ecff3f3760ffd49ee8a3ffb02fdf01bbb14d900a58fcb73de7f1273b6b1ddd77
-facts_sha256: 23ee6d578f6e771ef24a43df1b23f0849253b3d90014b4cdbd80e177c33d3413
+facts_sha256: ecff3f3760ffd49ee8a3ffb02fdf01bbb14d900a58fcb73de7f1273b6b1ddd77
 ---
 
 # 電気式生ごみ処理機購入費の補助
@@ -23,7 +23,7 @@ facts_sha256: 23ee6d578f6e771ef24a43df1b23f0849253b3d90014b4cdbd80e177c33d3413
 
 ## 支援内容
 
-電気式生ごみ処理機購入費の半分を補助
+電気式生ごみ処理機購入費の半分を補助（上限10,000円／世帯／年度）
 
 ## 期間
 

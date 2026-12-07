@@ -9,7 +9,7 @@ source_id: sinnkihitorioya-e4d14cfa
 source_updated: '2026-04-01'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: ac95e304449ceff747d58f55b7f0b1acb273a186cdaa01d3774b84261853b033
+content_sha256: 3b0e5a26b21d83481030a82813f3f5e686cd7274b68bff0fee36d539d1598a8b
 facts_sha256: ac95e304449ceff747d58f55b7f0b1acb273a186cdaa01d3774b84261853b033
 ---
 

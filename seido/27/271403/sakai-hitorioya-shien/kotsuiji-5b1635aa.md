@@ -9,7 +9,7 @@ source_id: kotsuiji-5b1635aa
 source_updated: '2022-07-29'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: dece5600d9bfdab091b2bb5a546de05c6a4ab5d80272daffb77a2241be8edacd
+content_sha256: c0e895193a4227ba622ae7a21a32524bd47001b0d616de25da7060549194e809
 facts_sha256: dece5600d9bfdab091b2bb5a546de05c6a4ab5d80272daffb77a2241be8edacd
 ---
 

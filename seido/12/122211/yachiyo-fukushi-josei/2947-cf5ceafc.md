@@ -6,10 +6,10 @@ support: null
 url: https://www.city.yachiyo.lg.jp/soshiki/26/2947.html
 source: yachiyo-fukushi-josei
 source_id: 2947-cf5ceafc
-source_updated: '2026-11-26'
+source_updated: '2026-12-07'
 license: 無断複製・転用を禁止（私的使用・引用を除く。使用は許可申請制）
 attribution: 八千代市「八千代市 助成・手当て・支援 > 福祉」を加工して作成
-content_sha256: 14ee58b25a50aec402917ec2701ddb870b774710d59955bc147de06022d0c023
+content_sha256: dd15ff6299ffb7e9aae592b6c2fd22fa54f0f523ea9c8a53138115fb5ada3a3a
 facts_sha256: 14ee58b25a50aec402917ec2701ddb870b774710d59955bc147de06022d0c023
 ---
 

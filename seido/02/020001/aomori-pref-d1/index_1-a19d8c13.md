@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 青森県「青森県 補助金・助成金」を加工して作成
 content_sha256: b88b8c7a108cc3cbb4a670679f7e91f59e43ccf402a6d21f348780139345078b
-facts_sha256: 5e1f34cd21f56ba819c3602bce1ddd037206823d33cf2afbe56b84fde8041f15
+facts_sha256: b88b8c7a108cc3cbb4a670679f7e91f59e43ccf402a6d21f348780139345078b
 ---
 
 # 補助金・助成金
@@ -19,20 +19,12 @@ facts_sha256: 5e1f34cd21f56ba819c3602bce1ddd037206823d33cf2afbe56b84fde8041f15
 
 ## 対象者
 
-青森県の介護事業者
+介護支援専門員
 
 ## 支援内容
 
-介護人材獲得・研修支援
+研修受講支援
 
 ## 期間
 
 2026年12月
-
-## 利用方法
-
-申請が必要
-
-## 問い合わせ
-
-高齢福祉保険課

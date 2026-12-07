@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 青森県「青森県 補助金・助成金」を加工して作成
 content_sha256: 38369279964885b37955a4506a1fd73f5fc42a5b7998721fcacf4e568cdae3b6
-facts_sha256: b88b8c7a108cc3cbb4a670679f7e91f59e43ccf402a6d21f348780139345078b
+facts_sha256: 38369279964885b37955a4506a1fd73f5fc42a5b7998721fcacf4e568cdae3b6
 ---
 
 # 補助金・助成金
@@ -28,3 +28,11 @@ facts_sha256: b88b8c7a108cc3cbb4a670679f7e91f59e43ccf402a6d21f348780139345078b
 ## 期間
 
 2026年12月
+
+## 利用方法
+
+申請が必要
+
+## 問い合わせ
+
+高齢福祉保険課

@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 御嵩町「御嵩町 相談・助成」を加工して作成
 content_sha256: 351c8eea2f62985e567fcf575eab26074d668f557b593e95adda72b2156bf811
-facts_sha256: 7aaa6e9cd4a786f71ff6cef97795cf9413fee66df163f5a03c2f611c63492fa6
+facts_sha256: 351c8eea2f62985e567fcf575eab26074d668f557b593e95adda72b2156bf811
 ---
 
 # 助成
@@ -20,7 +20,3 @@ facts_sha256: 7aaa6e9cd4a786f71ff6cef97795cf9413fee66df163f5a03c2f611c63492fa6
 ## 対象者
 
 子育て・教育支援
-
-## 支援内容
-
-福祉医療費の助成

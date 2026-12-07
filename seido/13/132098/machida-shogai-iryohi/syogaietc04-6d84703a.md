@@ -10,7 +10,7 @@ source_updated: '2026-12-03'
 license: 無断転載を禁止
 attribution: 町田市「障がい者の医療費助成」を加工して作成
 content_sha256: 9b0d1f96ebb2a5ff098b2bf003d2274683d6a2dc87a7826ebd6ff32e4884aa34
-facts_sha256: 9357aa58bea56eb73d9175160cdf4ade78187410f02e261c00ae109edfe51fee
+facts_sha256: 9b0d1f96ebb2a5ff098b2bf003d2274683d6a2dc87a7826ebd6ff32e4884aa34
 ---
 
 # 難病医療費助成
@@ -27,7 +27,7 @@ facts_sha256: 9357aa58bea56eb73d9175160cdf4ade78187410f02e261c00ae109edfe51fee
 
 ## 期間
 
-認定後1年ごとの更新が必要
+1年ごとの更新手続きが必要
 
 ## 利用方法
 

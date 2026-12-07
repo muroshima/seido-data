@@ -6,7 +6,7 @@ support: null
 url: https://www.town.harima.lg.jp/fukushi/kenko/fukushi/shogaisha/shogaishashien/seshinshogaisha/tetsuzuki.html
 source: harima-shogai-fukushi
 source_id: tetsuzuki-fc6bcd87
-source_updated: null
+source_updated: '2026-10-19'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 障がい者福祉」を加工して作成
 content_sha256: c108a7dd6cee7fa440441246fc748c03aed9712b87a91b23e91b2f2a3d64fd10

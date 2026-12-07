@@ -6,7 +6,7 @@ support: null
 url: https://www.town.harima.lg.jp/fukushi/kenko/fukushi/shogaisha/shogaishashien/seshinshogaisha/saikofu.html
 source: harima-shogai-fukushi
 source_id: saikofu-01be9a89
-source_updated: null
+source_updated: '2024-02-01'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 障がい者福祉」を加工して作成
 content_sha256: 89af9253e3f37ad208cf085f9b820cd3e41a39d38a1f4d424c97355d1d853177

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.harima.lg.jp/fukushi/service/sinseisyo.html
 source: harima-shogai-fukushi
 source_id: sinseisyo-b5968e32
-source_updated: null
+source_updated: '2026-08-06'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 障がい者福祉」を加工して作成
 content_sha256: d5f1c59f43d5d90b25b76f10f9f91a08e6c22db05391169e23e6bbe29ed80733

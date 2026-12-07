@@ -6,7 +6,7 @@ support: null
 url: https://www.town.harima.lg.jp/fukushi/tiikiseikatusienjigyo.html
 source: harima-shogai-fukushi
 source_id: tiikiseikatusienjigyo-8264eae0
-source_updated: null
+source_updated: '2026-02-28'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 障がい者福祉」を加工して作成
 content_sha256: c9b2346f3183c429350221285186a4ce87b202bfc129dc5d569a357bd9e52684

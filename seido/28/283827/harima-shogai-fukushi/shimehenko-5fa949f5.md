@@ -6,7 +6,7 @@ support: null
 url: https://www.town.harima.lg.jp/fukushi/kenko/fukushi/shogaisha/shogaishashien/seshinshogaisha/shimehenko.html
 source: harima-shogai-fukushi
 source_id: shimehenko-5fa949f5
-source_updated: null
+source_updated: '2024-02-01'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 障がい者福祉」を加工して作成
 content_sha256: 9cc931d3bfc04fb272b80ea3e3eb150bdee9839d097ec54477be960fc9ae07af

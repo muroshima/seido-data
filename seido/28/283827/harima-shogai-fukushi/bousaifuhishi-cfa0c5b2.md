@@ -6,7 +6,7 @@ support: null
 url: https://www.town.harima.lg.jp/bosai/bosai/bousaifuhishi.html
 source: harima-shogai-fukushi
 source_id: bousaifuhishi-cfa0c5b2
-source_updated: null
+source_updated: '2026-03-11'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 障がい者福祉」を加工して作成
 content_sha256: dc34d17e2cbfc28410d947db4ae06c61c935a6bc05b50fb057a5fc3a735cbdbf

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.harima.lg.jp/fukushi/sinnsinnsyougaisyahuyoukyousai.html
 source: harima-shogai-fukushi
 source_id: sinnsinnsyougaisyahuyoukyousai-ff680123
-source_updated: null
+source_updated: '2026-03-03'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 障がい者福祉」を加工して作成
 content_sha256: ce8a6fc1fef53f4db7efada941917962c593e67859fe0cb4f0bbe90173c6662f

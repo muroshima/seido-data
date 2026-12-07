@@ -6,7 +6,7 @@ support: null
 url: https://www.town.harima.lg.jp/fukushi/kenko/fukushi/shogaisha/shogaishashien/seshinshogaisha/tennyu.html
 source: harima-shogai-fukushi
 source_id: tennyu-50a53afd
-source_updated: null
+source_updated: '2024-02-01'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 障がい者福祉」を加工して作成
 content_sha256: d702e92d90bd635f129f61b611091dbed65700891352c65a393a541e5fe7d95b

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.harima.lg.jp/fukushi/kenko/fukushi/shogaisha/sodanmadoguchi.html
 source: harima-shogai-fukushi
 source_id: sodanmadoguchi-27a17cfe
-source_updated: null
+source_updated: '2026-09-03'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 障がい者福祉」を加工して作成
 content_sha256: f8f7626d4a68794144c27074abe9af749a58c106500cb4b65846c64dbaaec3b1

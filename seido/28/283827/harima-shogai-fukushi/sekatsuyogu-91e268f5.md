@@ -6,7 +6,7 @@ support: null
 url: https://www.town.harima.lg.jp/fukushi/kenko/fukushi/shogaisha/shogaishashien/zaitakuservice/sekatsuyogu.html
 source: harima-shogai-fukushi
 source_id: sekatsuyogu-91e268f5
-source_updated: null
+source_updated: '2026-04-06'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 障がい者福祉」を加工して作成
 content_sha256: 1a9e3f06f7ad8336f764d8b560a3fdb37271d339987d72773fcf4c7562e08ba5

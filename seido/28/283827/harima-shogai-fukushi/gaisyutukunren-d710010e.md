@@ -6,7 +6,7 @@ support: null
 url: https://www.town.harima.lg.jp/fukushi/gaisyutukunren.html
 source: harima-shogai-fukushi
 source_id: gaisyutukunren-d710010e
-source_updated: null
+source_updated: '2023-04-04'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 障がい者福祉」を加工して作成
 content_sha256: 2deb738b097598b6387d06a10beb2a9e0d517d4e9fd3118553f8e28606de0a56

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.harima.lg.jp/fukushi/denwarire-sa-bisu.html
 source: harima-shogai-fukushi
 source_id: denwarire-sa-bisu-16b0bfd7
-source_updated: null
+source_updated: '2025-06-27'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 障がい者福祉」を加工して作成
 content_sha256: dd695520707ba2a79ebe805b133a13a3f266a283d64f78001a4c8775614a136d

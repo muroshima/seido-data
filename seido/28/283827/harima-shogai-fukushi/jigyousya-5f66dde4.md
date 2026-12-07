@@ -6,7 +6,7 @@ support: null
 url: https://www.town.harima.lg.jp/fukushi/service/jigyousya.html
 source: harima-shogai-fukushi
 source_id: jigyousya-5f66dde4
-source_updated: null
+source_updated: '2026-02-25'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 障がい者福祉」を加工して作成
 content_sha256: fd2c0b21713727bbfab5d17e7a3fa86672c47c754cad50681ac7339d3461febd

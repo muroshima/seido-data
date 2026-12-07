@@ -6,7 +6,7 @@ support: null
 url: https://www.town.harima.lg.jp/fukushi/kenko/fukushi/shogaisha/menjo/nhk-genmen.html
 source: harima-shogai-fukushi
 source_id: nhk-genmen-b151f1e9
-source_updated: null
+source_updated: '2026-01-08'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 障がい者福祉」を加工して作成
 content_sha256: ac66ea7f93981ea2c812ef12c8e07fcf73ab366b8e1bd14e9076fbbec5bc0ac5

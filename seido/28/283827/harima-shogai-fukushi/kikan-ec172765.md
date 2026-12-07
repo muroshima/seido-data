@@ -6,7 +6,7 @@ support: null
 url: https://www.town.harima.lg.jp/fukushi/kenko/fukushi/shogaisha/kikan.html
 source: harima-shogai-fukushi
 source_id: kikan-ec172765
-source_updated: null
+source_updated: '2025-07-03'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 障がい者福祉」を加工して作成
 content_sha256: b995cb53f128c8c19eb044f10f0d98ad1c8ffe19b58180ac119fdf113b4f613b

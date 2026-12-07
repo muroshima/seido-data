@@ -6,7 +6,7 @@ support: null
 url: https://www.town.harima.lg.jp/fukushi/kurashi/machizukuri/fukushi/yuzuriai.html
 source: harima-shogai-fukushi
 source_id: yuzuriai-03c139c7
-source_updated: null
+source_updated: '2026-05-29'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 障がい者福祉」を加工して作成
 content_sha256: 4cde2550337c373b37fc89731fcad1a2c275bb0f4a8ac83d56d2f93d0f6d44a4

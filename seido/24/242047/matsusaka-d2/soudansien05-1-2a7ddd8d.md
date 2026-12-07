@@ -10,7 +10,7 @@ source_updated: '2026-09-01'
 license: 不明
 attribution: 松阪市「松阪市 手当・助成」を加工して作成
 content_sha256: bdd8dceba14134a06f6ded0f0a54cc9309f870537f3c89dba032b115ed8f8a56
-facts_sha256: 40693e791a88af686476341ef0760763fe0dbcf73c6f6fa842b5e530b3336636
+facts_sha256: bdd8dceba14134a06f6ded0f0a54cc9309f870537f3c89dba032b115ed8f8a56
 ---
 
 # 子育て世帯訪問支援事業（子育て支援型）事業者について

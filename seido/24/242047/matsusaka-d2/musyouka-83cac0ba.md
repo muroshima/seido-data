@@ -10,7 +10,7 @@ source_updated: '2026-09-28'
 license: 不明
 attribution: 松阪市「松阪市 手当・助成」を加工して作成
 content_sha256: eea8924c86bb116192fc686eb02c324fe5797105768a62dafbac5c7d6794a3cb
-facts_sha256: 6af0040a7fe80a76a1acb8b31b8cff0073c9e2104a77114c82a2979a02bf3be6
+facts_sha256: eea8924c86bb116192fc686eb02c324fe5797105768a62dafbac5c7d6794a3cb
 ---
 
 # 幼児教育・保育の無償化について
@@ -20,6 +20,10 @@ facts_sha256: 6af0040a7fe80a76a1acb8b31b8cff0073c9e2104a77114c82a2979a02bf3be6
 ## 対象者
 
 3歳〜5歳児、市税非課税世帯の0〜2歳児
+
+## 支援内容
+
+保育料無償化。副食費免除（年収360万円未満・第3子以降）
 
 ## 利用方法
 

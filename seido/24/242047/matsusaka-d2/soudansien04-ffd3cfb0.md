@@ -10,7 +10,7 @@ source_updated: '2023-03-14'
 license: 不明
 attribution: 松阪市「松阪市 手当・助成」を加工して作成
 content_sha256: 9bc6f313c73acf04a3cbe14c2f79c52d61fc888c7c357ecb744a29716b525cc8
-facts_sha256: df0fe1e0938dec23e9c54f6148f6b6ad0eafcf6089acd1fd94c9ec536bade1f6
+facts_sha256: 9bc6f313c73acf04a3cbe14c2f79c52d61fc888c7c357ecb744a29716b525cc8
 ---
 
 # 子育て支援ショートステイ（短期利用）事業
@@ -31,7 +31,7 @@ facts_sha256: df0fe1e0938dec23e9c54f6148f6b6ad0eafcf6089acd1fd94c9ec536bade1f6
 
 ## 利用方法
 
-事業委託先に依頼
+事業委託先に依頼する
 
 ## 問い合わせ
 

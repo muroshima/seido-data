@@ -10,7 +10,7 @@ source_updated: '2025-05-15'
 license: 不明
 attribution: 松阪市「松阪市 手当・助成」を加工して作成
 content_sha256: 13c7343dc9572c472ba01cbeb49e653caf23efeaeefac1cae8c6d62b2a9c2795
-facts_sha256: dbec038b7c0de159fdcc332a92918124159d5cd5de81e711bcef4320079693a3
+facts_sha256: 13c7343dc9572c472ba01cbeb49e653caf23efeaeefac1cae8c6d62b2a9c2795
 ---
 
 # こども医療費助成制度について
@@ -20,6 +20,10 @@ facts_sha256: dbec038b7c0de159fdcc332a92918124159d5cd5de81e711bcef4320079693a3
 ## 対象者
 
 市内在住で健康保険に加入し、18歳未満の児童で生活保護受給者でない者
+
+## 支援内容
+
+医療費の自己負担部分を後払いする制度
 
 ## 期間
 

@@ -10,7 +10,7 @@ source_updated: '2026-05-25'
 license: 不明
 attribution: 松阪市「松阪市 手当・助成」を加工して作成
 content_sha256: bac34dab58a1b8bb9985869e2a9f62ce6a4b582c57e4739c4de3fb1001e36bda
-facts_sha256: c0eef95b9d8fd6cdcee8aff570c98c5a8b61ae1e7936ec94e0b07526b1b04d80
+facts_sha256: bac34dab58a1b8bb9985869e2a9f62ce6a4b582c57e4739c4de3fb1001e36bda
 ---
 
 # 子育て世帯訪問支援事業（子育て支援型）がはじまりました！
@@ -23,7 +23,7 @@ facts_sha256: c0eef95b9d8fd6cdcee8aff570c98c5a8b61ae1e7936ec94e0b07526b1b04d80
 
 ## 支援内容
 
-家事支援・育児支援・買い物サポート・送迎・情報提供
+家事支援、買い物サポート、育児サポート、送迎、育児環境整備
 
 ## 期間
 

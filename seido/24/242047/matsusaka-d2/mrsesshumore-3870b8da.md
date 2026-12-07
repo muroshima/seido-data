@@ -10,7 +10,7 @@ source_updated: '2026-04-01'
 license: 不明
 attribution: 松阪市「松阪市 手当・助成」を加工して作成
 content_sha256: bcca0bbd6b52416103e351d2acc4b119ba26487a75aced8b00d9e500a4809da7
-facts_sha256: c8aa7b982ce3d65cd594c371419107ca1c1b232fd21180e0b52796205703ccd3
+facts_sha256: bcca0bbd6b52416103e351d2acc4b119ba26487a75aced8b00d9e500a4809da7
 ---
 
 # 麻しん・風しん（ＭR）ワクチンの定期接種を逃した方へ（MRワクチン助成）
@@ -19,7 +19,7 @@ facts_sha256: c8aa7b982ce3d65cd594c371419107ca1c1b232fd21180e0b52796205703ccd3
 
 ## 対象者
 
-松阪市住民で、MR第1期または第2期を定期接種で受けられなかった方
+松阪市住民で、MR第1期または第2期を定期接種として受けていない方
 
 ## 支援内容
 

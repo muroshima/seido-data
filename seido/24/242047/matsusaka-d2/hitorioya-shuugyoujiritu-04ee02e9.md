@@ -10,7 +10,7 @@ source_updated: '2024-10-25'
 license: 不明
 attribution: 松阪市「松阪市 手当・助成」を加工して作成
 content_sha256: f9e7788174fddfe344352d14662d6278d4869b85c0d29cfd3d4513275748d841
-facts_sha256: 680e0f3aa2cc2ddce5b98550cd7acb5a7c40ed1ef2375820e6e0771a89ccfa9e
+facts_sha256: f9e7788174fddfe344352d14662d6278d4869b85c0d29cfd3d4513275748d841
 ---
 
 # ひとり親家庭の就業・自立を支援します（旧ページ）

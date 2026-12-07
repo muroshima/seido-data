@@ -10,7 +10,7 @@ source_updated: '2026-10-01'
 license: 不明
 attribution: 松阪市「松阪市 手当・助成」を加工して作成
 content_sha256: 5a553e689394c742f079ba658424f28edfd9ddf9f8e7a70658540b8ba32f221e
-facts_sha256: 6592a9d3c1940ab9c6fbb5b50fc8d1bf01c18ead303187882a6fb4c20be19af1
+facts_sha256: 5a553e689394c742f079ba658424f28edfd9ddf9f8e7a70658540b8ba32f221e
 ---
 
 # 幼児教育・保育の無償化の対象となる認可外保育施設等について
@@ -24,10 +24,6 @@ facts_sha256: 6592a9d3c1940ab9c6fbb5b50fc8d1bf01c18ead303187882a6fb4c20be19af1
 ## 支援内容
 
 利用料無償化
-
-## 利用方法
-
-市町村確認が必要
 
 ## 問い合わせ
 

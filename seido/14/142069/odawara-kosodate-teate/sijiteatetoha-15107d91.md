@@ -10,7 +10,7 @@ source_updated: '2024-10-23'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 届出・手当・給付金」を加工して作成
 content_sha256: 17bdbac4516aa2a390054bf350a643e3a729fe9e2904f1ad4bcb22198b24d63b
-facts_sha256: b25016564500127a035ee09bad7e915803d3dca2e8eb53cafb46205646d9c0ff
+facts_sha256: 17bdbac4516aa2a390054bf350a643e3a729fe9e2904f1ad4bcb22198b24d63b
 ---
 
 # 小田原市心身障害児福祉手当について
@@ -28,10 +28,6 @@ facts_sha256: b25016564500127a035ee09bad7e915803d3dca2e8eb53cafb46205646d9c0ff
 ## 期間
 
 年4回（5月、8月、11月、2月）
-
-## 利用方法
-
-申請書類を提出し、審査を経て支給
 
 ## 問い合わせ
 

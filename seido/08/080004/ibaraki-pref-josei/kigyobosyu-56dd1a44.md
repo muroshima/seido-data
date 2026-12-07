@@ -10,7 +10,7 @@ source_updated: null
 license: 著作権法上の例外を除き無断転用不可
 attribution: 茨城県「茨城県 助成・支援金」を加工して作成
 content_sha256: e9c9d408cdf8418fef1648ad973a0fb37004fd4c58c022682b42abc6fd3c52bf
-facts_sha256: 9315bd61b8ce8848283a42c4aae3ca9ab01cfec2352c539ba4096e9bf65c55b3
+facts_sha256: e9c9d408cdf8418fef1648ad973a0fb37004fd4c58c022682b42abc6fd3c52bf
 ---
 
 # 奨学金返還支援制度を導入している県内企業・団体等の情報を発信します（企業情報の募集）
@@ -19,8 +19,8 @@ facts_sha256: 9315bd61b8ce8848283a42c4aae3ca9ab01cfec2352c539ba4096e9bf65c55b3
 
 ## 対象者
 
-県内企業・団体（本社・主たる事務所あり）
+県内企業・団体等
 
 ## 問い合わせ
 
-茨城県産業戦略部労働政策課
+産業戦略部労働政策課

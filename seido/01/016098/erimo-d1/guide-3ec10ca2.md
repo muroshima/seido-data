@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: えりも町「えりも町 補助・助成」を加工して作成
 content_sha256: 779339b4d08c78b0ae00dd6eb719444e326e90ea266c33cc9bf3d589bf6dc5a3
-facts_sha256: 75fb7c28480e04992c2c91df0c4325af2212d3c9ccad57cc91159dd24d83a42b
+facts_sha256: 779339b4d08c78b0ae00dd6eb719444e326e90ea266c33cc9bf3d589bf6dc5a3
 ---
 
 # えりも町 補助・助成
@@ -28,7 +28,3 @@ facts_sha256: 75fb7c28480e04992c2c91df0c4325af2212d3c9ccad57cc91159dd24d83a42b
 ## 期間
 
 令和9年度
-
-## 利用方法
-
-申請

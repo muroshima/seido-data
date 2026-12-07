@@ -6,10 +6,10 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/koyo_link/kouseisaiyou.html
 source: niigata-15-d1
 source_id: kouseisaiyou-1cedb6a5
-source_updated: '2026-01-06'
+source_updated: '2026-12-04'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
-content_sha256: 8f8fc03f7d869b8860ffb5ac1bc9810d399772b33d9a8019c14e53dda7168bce
+content_sha256: 794358d05cb652c5d951413891ca0c863aac1139fbb798d1abb73c763e1703ea
 facts_sha256: 8f8fc03f7d869b8860ffb5ac1bc9810d399772b33d9a8019c14e53dda7168bce
 ---
 

@@ -9,6 +9,7 @@
 - 取りに行く先（リダイレクト先を含む）は、インターネット上の http/https に限る。改ざんされた
   サイトや取り直されたドメインから、巡回する機械の LAN やローカルのサービスへ向けられないように
 - 応答は MAX_BYTES までしか読まない
+- Imperva（Incapsula）の関門に当たったら、ブラウザで開いて Cookie をもらい、取り直す（browser.py）
 """
 
 import http.client
@@ -18,10 +19,13 @@ import socket
 import ssl
 import threading
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from functools import cache
 from pathlib import Path
+
+from builder import browser
 
 USER_AGENT = "seido-builder/0.1 (+https://github.com/muroshima/seido-data)"
 MIN_INTERVAL = 1.0
@@ -31,6 +35,10 @@ MAX_BYTES = 64 * 1024 * 1024
 
 _last_request: dict[str, float] = {}
 _host_locks: dict[str, threading.Lock] = {}
+# 関門を通ったホストの Cookie。次の関門に当たるまで使い回す。https のときだけ送る
+_cookies: dict[str, str] = {}
+# ブラウザでもらった Cookie でも関門だったホスト。この実行ではブラウザを開き直さない
+_gate_failed: set[str] = set()
 _guard = threading.Lock()
 # 時間切れで取り込みを打ち切るときに立てる。立っていたら次のリクエストを送らない
 STOP = threading.Event()
@@ -71,7 +79,14 @@ def check_destination(url: str) -> None:
 class _Redirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         check_destination(newurl)
-        return super().redirect_request(req, fp, code, msg, headers, newurl)
+        new = super().redirect_request(req, fp, code, msg, headers, newurl)
+        # 関門の Cookie は、もらったホストへ https で送るときだけ付ける
+        old_parts, new_parts = urllib.parse.urlsplit(req.full_url), urllib.parse.urlsplit(newurl)
+        if new is not None and (
+            new_parts.netloc != old_parts.netloc or new_parts.scheme != "https"
+        ):
+            new.remove_header("Cookie")
+        return new
 
 
 @cache
@@ -98,16 +113,38 @@ def get(url: str, params: dict[str, str] | None = None, retries: int = 3) -> byt
         url = f"{url}?{urllib.parse.urlencode(params)}"
     url = urllib.parse.quote(url, safe=URL_SAFE)
     host = urllib.parse.urlsplit(url).netloc
+    cleared = False  # 1 回の取得でブラウザを開くのは 1 度まで。開いた分は試行に数えない
+    attempt = -1
     with _lock(host):
-        for attempt in range(retries):
+        while attempt < retries - 1:
+            attempt += 1
             if STOP.is_set():
                 raise TimeoutError("時間切れで取り込みを打ち切った")
             wait = _last_request.get(host, 0) + MIN_INTERVAL - time.monotonic()
             if wait > 0:
                 time.sleep(wait)
-            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+            headers = {"User-Agent": USER_AGENT}
+            if host in _cookies and url.startswith("https://"):
+                headers["Cookie"] = _cookies[host]
+            req = urllib.request.Request(url, headers=headers)
             try:
                 return _open(req)
+            except urllib.error.HTTPError as e:
+                if browser.challenged(e):
+                    if cleared:
+                        _gate_failed.add(host)
+                        raise
+                    if browser.enabled() and host not in _gate_failed:
+                        cookie = browser.cookies(url, USER_AGENT, STOP)
+                        if cookie:
+                            cleared = True
+                            _cookies[host] = cookie
+                            attempt -= 1
+                            continue
+                        _gate_failed.add(host)  # ブラウザが失敗した。開き直さない
+                if attempt == retries - 1:
+                    raise
+                time.sleep(5 * (attempt + 1))
             except (OSError, http.client.HTTPException):
                 # HTTPException: chunked の応答が途中で切れた（IncompleteRead）など
                 if attempt == retries - 1:

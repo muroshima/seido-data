@@ -46,6 +46,11 @@ macOS の launchd で起動する例です（`gh` が認証済みであること
 
 端末が眠っていた時刻の起動は、launchd が目覚めたときに行います。
 
+## 巡回の runner に要るもの
+
+- 画面: Imperva（Incapsula）の関門は画面ありの Chromium でないと通らない（#238）。`update.yml` は `DISPLAY=:0`（自宅 PC の WSL の WSLg の画面）を使う。ウィンドウは画面の外に開き、Cookie をもらったら閉じる
+- Chromium: `update.yml` が `uv run playwright install chromium` で入れる（約 700MB、`~/.cache/ms-playwright`）
+
 ## Mac の取り出しを止めている
 
 2026-12-07 から、Mac の launchd から `kick.sh fill-mac` を外しています。Ollama と Docker を同時に動かすと Mac のメモリが足りず、スワップが続いて Mac を普段使いできなかったためです。取り出しは自宅 PC の fill だけで回します。PC の GPU は Kaggle を優先するので、取り出しはそのぶん遅れます。

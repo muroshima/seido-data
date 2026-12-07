@@ -90,7 +90,9 @@ jobs:
           sys.exit("データ以外のファイルが、直近にマージした PR のどれとも違う（PR を通らない変更が main にある）")
           PY
       - uses: astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86 # v5.4.2
-      - run: uv sync --frozen
+      - run: uv sync --frozen --group browser
+      # Imperva（Incapsula）の関門を通るブラウザ（builder/browser.py・#238）。入っていれば何もしない
+      - run: uv run playwright install chromium
       - name: git の作者
         run: |
           git config user.name "github-actions[bot]"
@@ -106,6 +108,9 @@ jobs:
           # 始めてから 210 分で、残りの取得元は（取れていても）次の実行に回す
           SEIDO_RUN_BUDGET: "12600"
           SEIDO_FAILED_FILE: ${{ runner.temp }}/failed.tsv
+          # 関門は画面ありのブラウザでないと通らない。自宅 PC（WSL）の WSLg の画面を使う
+          SEIDO_BROWSER: "1"
+          DISPLAY: ":0"
         run: |
           allow=()
           for sid in $ALLOW_DROP; do allow+=(--allow-drop "$sid"); done

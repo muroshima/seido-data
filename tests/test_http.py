@@ -2,10 +2,12 @@
 
 import threading
 import time
+import urllib.error
+import urllib.request
 
 import pytest
 
-from builder import http
+from builder import browser, http
 
 
 def test_same_host_is_serialized_and_other_hosts_run_in_parallel(monkeypatch):
@@ -116,3 +118,132 @@ def test_truncated_chunked_response_is_retried(monkeypatch):
     monkeypatch.setattr(http, "_open", fake_open)
     assert http.get("https://example.jp/a.html") == b"ok"
     assert len(calls) == 2
+
+
+def _gate(url: str, code: int = 403, incapsula: bool = True):
+    from email.message import Message
+
+    headers = Message()
+    if incapsula:
+        headers["X-Iinfo"] = "1-2-3 0NNN"
+    return urllib.error.HTTPError(url, code, "Forbidden", headers, None)
+
+
+def _serve(monkeypatch, gate_until_cookie: str | None):
+    """Cookie が gate_until_cookie でない間は関門の 403 を返す。送った Cookie を記録する。"""
+    monkeypatch.setattr(http, "MIN_INTERVAL", 0)
+    monkeypatch.setattr(http, "_cookies", {})
+    monkeypatch.setattr(http, "_gate_failed", set())
+    monkeypatch.setattr(http.time, "sleep", lambda _: None)
+    sent = []
+
+    def fake_open(req):
+        sent.append(req.get_header("Cookie"))
+        if req.get_header("Cookie") != gate_until_cookie:
+            raise _gate(req.full_url)
+        return b"ok"
+
+    monkeypatch.setattr(http, "_open", fake_open)
+    return sent
+
+
+@pytest.mark.parametrize("retries", [1, 3])
+def test_incapsula_gate_is_passed_with_browser_cookie(monkeypatch, retries):
+    """愛知県: 関門の 403 ならブラウザで Cookie をもらって取り直す。
+
+    最後の試行で当たっても取り直す。
+    """
+    sent = _serve(monkeypatch, "incap_ses=1")
+    monkeypatch.setenv("SEIDO_BROWSER", "1")
+    opened = []
+    monkeypatch.setattr(
+        http.browser, "cookies", lambda url, ua, stop: opened.append((url, ua)) or "incap_ses=1"
+    )
+    assert http.get("https://www.pref.example.jp/a.html", retries=retries) == b"ok"
+    assert opened == [("https://www.pref.example.jp/a.html", http.USER_AGENT)]
+    # 2 本目からは同じホストの Cookie を使い回し、ブラウザを開かない
+    assert http.get("https://www.pref.example.jp/b.html") == b"ok"
+    assert len(opened) == 1
+    assert sent == [None, "incap_ses=1", "incap_ses=1"]
+
+
+def test_browser_is_opened_once_per_fetch(monkeypatch):
+    """もらった Cookie でも通らなければ、ブラウザを開き直さずに 403 を返す。"""
+    _serve(monkeypatch, "never")
+    monkeypatch.setenv("SEIDO_BROWSER", "1")
+    opened = []
+    monkeypatch.setattr(http.browser, "cookies", lambda url, ua, stop: opened.append(url) or "x=1")
+    with pytest.raises(urllib.error.HTTPError):
+        http.get("https://www.pref.example.jp/a.html")
+    assert len(opened) == 1
+    # 通れなかったホストは、この実行ではブラウザを開き直さない
+    with pytest.raises(urllib.error.HTTPError):
+        http.get("https://www.pref.example.jp/b.html")
+    assert len(opened) == 1
+
+
+def test_cookie_stays_with_its_host_and_https(monkeypatch):
+    sent = _serve(monkeypatch, "never")
+    monkeypatch.setattr(http, "_cookies", {"a.example.jp": "incap_ses=1"})
+    for url in ("https://b.example.jp/", "http://a.example.jp/"):
+        with pytest.raises(urllib.error.HTTPError):
+            http.get(url, retries=1)
+    assert sent == [None, None]
+
+
+def test_failed_browser_falls_back_to_normal_retries(monkeypatch):
+    """ブラウザが使えなければ（None）、いつもどおりの回数だけ取り直して 403 を返す。"""
+    sent = _serve(monkeypatch, "never")
+    monkeypatch.setenv("SEIDO_BROWSER", "1")
+    opened = []
+    monkeypatch.setattr(http.browser, "cookies", lambda url, ua, stop: opened.append(url))
+    with pytest.raises(urllib.error.HTTPError):
+        http.get("https://www.pref.example.jp/a.html", retries=3)
+    assert sent == [None, None, None]
+    assert len(opened) == 1
+
+
+def test_cookie_is_dropped_on_redirect_to_another_host():
+    req = urllib.request.Request("https://a.example.jp/x", headers={"Cookie": "incap_ses=1"})
+    handler = http._Redirect()
+    same = handler.redirect_request(req, None, 302, "", {}, "https://a.example.jp/y")
+    assert same.get_header("Cookie") == "incap_ses=1"
+    for target in ("https://www.example.com/y", "http://a.example.jp/y"):
+        moved = handler.redirect_request(req, None, 302, "", {}, target)
+        assert moved.get_header("Cookie") is None
+
+
+def test_browser_failure_returns_none(monkeypatch, capsys):
+    """画面が無い・時間切れなど、ブラウザの例外はこの取得の失敗にとどめる。"""
+    monkeypatch.setenv("SEIDO_BROWSER", "1")
+
+    def broken(*args):
+        raise RuntimeError("Missing X server")
+
+    monkeypatch.setattr(browser, "_open", broken)
+    assert browser.cookies("https://www.pref.example.jp/a.pdf", http.USER_AGENT) is None
+    assert "https://www.pref.example.jp/" in capsys.readouterr().err
+
+
+def test_browser_is_not_opened_after_stop(monkeypatch):
+    monkeypatch.setenv("SEIDO_BROWSER", "1")
+    monkeypatch.setattr(browser, "_open", lambda *a: pytest.fail("開いてはいけない"))
+    stop = threading.Event()
+    stop.set()
+    assert browser.cookies("https://www.pref.example.jp/", http.USER_AGENT, stop) is None
+
+
+def test_gate_is_left_as_is_without_browser(monkeypatch):
+    """SEIDO_BROWSER が無ければ、関門の 403 はそのまま返す。"""
+    _serve(monkeypatch, "never")
+    monkeypatch.delenv("SEIDO_BROWSER", raising=False)
+    with pytest.raises(urllib.error.HTTPError):
+        http.get("https://www.pref.example.jp/a.html")
+
+
+def test_only_incapsula_403_is_a_gate():
+    assert browser.challenged(_gate("https://x.example/"))
+    assert not browser.challenged(_gate("https://x.example/", incapsula=False))
+    assert not browser.challenged(_gate("https://x.example/", code=404))
+    # 関門が 302 で戻し続け、urllib がリダイレクトの循環で止めたとき
+    assert browser.challenged(_gate("https://x.example/", code=302))

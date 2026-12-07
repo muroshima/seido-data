@@ -10,7 +10,7 @@ source_updated: null
 license: 無断使用・複製・転載を禁止
 attribution: 羽生市「羽生市 補助金（事業者）」を加工して作成
 content_sha256: 97e2b8e0496a12ec5eb635f38d933c953566c1e09b209bf0dd873b4fc2d7a893
-facts_sha256: bb444e809952eb65b105eb2b881cdce65fe120804e0ce535ffab8527f30f870b
+facts_sha256: 97e2b8e0496a12ec5eb635f38d933c953566c1e09b209bf0dd873b4fc2d7a893
 ---
 
 # 補助金

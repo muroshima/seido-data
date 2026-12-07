@@ -10,7 +10,7 @@ source_updated: '2026-04-20'
 license: 不明
 attribution: 高浜町「高浜町 助成・手当」を加工して作成
 content_sha256: 6d61b49522038afa236a85c2b72a9a6817852110c8fe979103aeec832a8c1fb0
-facts_sha256: 41e77d9124b46f89c3fb82e3d9da8fd7bd7171bd22effa2b4effd7effabc1c7f
+facts_sha256: 6d61b49522038afa236a85c2b72a9a6817852110c8fe979103aeec832a8c1fb0
 ---
 
 # 生活に困窮したときの支援

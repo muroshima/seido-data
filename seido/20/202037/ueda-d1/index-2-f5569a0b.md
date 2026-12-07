@@ -10,7 +10,7 @@ source_updated: '2026-12-01'
 license: 不明
 attribution: 上田市「上田市 手当・助成・補助金のアイコン手当・助成・補助金」を加工して作成
 content_sha256: 47f82971d58ed2b47acd9aeb1f3062c32c63e3b9bb393ccd46b3abf30ccb3d4c
-facts_sha256: 84e92b976ef44117b1f6d26611546a86d1acf1803d98331385a65e3832a55ad2
+facts_sha256: 47f82971d58ed2b47acd9aeb1f3062c32c63e3b9bb393ccd46b3abf30ccb3d4c
 ---
 
 # 産業・雇用
@@ -19,8 +19,8 @@ facts_sha256: 84e92b976ef44117b1f6d26611546a86d1acf1803d98331385a65e3832a55ad2
 
 ## 支援内容
 
-補助金・交付金の支給
+退職金共済掛金補助
 
 ## 期間
 
-2026年4月～2026年12月
+令和8年度

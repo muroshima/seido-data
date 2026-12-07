@@ -10,7 +10,7 @@ source_updated: '2026-04-01'
 license: 不明
 attribution: 松阪市「松阪市 医療費助成・制度」を加工して作成
 content_sha256: c0f338223fc604cbfef5fdfec576c4e932ab004746ec695a45d849652bddc2b7
-facts_sha256: bf490681aa3ef419ce5d1afb1e547e362c6f332903a370a025fe182bf030258f
+facts_sha256: c0f338223fc604cbfef5fdfec576c4e932ab004746ec695a45d849652bddc2b7
 ---
 
 # 未熟児養育医療給付について
@@ -31,7 +31,7 @@ facts_sha256: bf490681aa3ef419ce5d1afb1e547e362c6f332903a370a025fe182bf030258f
 
 ## 利用方法
 
-医療機関で「養育医療意見書」を取得し、こども家庭センターに申請
+医療機関で養育医療意見書を取得し、こども家庭センターに申請。審査後、養育医療券を交付
 
 ## 問い合わせ
 

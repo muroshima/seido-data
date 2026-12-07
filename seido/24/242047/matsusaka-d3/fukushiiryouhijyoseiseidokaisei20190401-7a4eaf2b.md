@@ -10,7 +10,7 @@ source_updated: '2025-05-15'
 license: 不明
 attribution: 松阪市「松阪市 医療費助成・制度」を加工して作成
 content_sha256: d11242bfe2bdcd0b55970bc9ead407e1333df9af601fc438c17095768e279dd7
-facts_sha256: e8d304c3a44b4d183fca5995ddf8eaeb96cb89d86feb6959906cd70e8e0db8f4
+facts_sha256: d11242bfe2bdcd0b55970bc9ead407e1333df9af601fc438c17095768e279dd7
 ---
 
 # 未就学児の現物給付・一部現物給付について
@@ -20,6 +20,10 @@ facts_sha256: e8d304c3a44b4d183fca5995ddf8eaeb96cb89d86feb6959906cd70e8e0db8f4
 ## 対象者
 
 未就学児（小学校入学前）
+
+## 支援内容
+
+保護者所得により、窓口負担なしまたは1受診あたり1,000円まで負担
 
 ## 利用方法
 

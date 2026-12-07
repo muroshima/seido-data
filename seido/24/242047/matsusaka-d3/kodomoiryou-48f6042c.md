@@ -10,7 +10,7 @@ source_updated: '2025-05-15'
 license: 不明
 attribution: 松阪市「松阪市 医療費助成・制度」を加工して作成
 content_sha256: 13c7343dc9572c472ba01cbeb49e653caf23efeaeefac1cae8c6d62b2a9c2795
-facts_sha256: dbec038b7c0de159fdcc332a92918124159d5cd5de81e711bcef4320079693a3
+facts_sha256: 13c7343dc9572c472ba01cbeb49e653caf23efeaeefac1cae8c6d62b2a9c2795
 ---
 
 # こども医療費助成制度について

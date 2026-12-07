@@ -6,7 +6,7 @@ support: null
 url: https://www.town.harima.lg.jp/sangyo/business/shokogyo/sangyousienjosei.html
 source: harima-jigyosha-shokogyo
 source_id: sangyousienjosei-c67ad53b
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 商工業」を加工して作成
 content_sha256: ed513674f41ac09df404e8768a4d25555e014584c00bb67563035429ee55b277

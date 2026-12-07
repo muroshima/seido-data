@@ -6,7 +6,7 @@ support: null
 url: https://www.town.harima.lg.jp/sangyo/business/shokogyo/akitenpokatuyousien.html
 source: harima-jigyosha-shokogyo
 source_id: akitenpokatuyousien-f7b48056
-source_updated: null
+source_updated: '2026-04-01'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 商工業」を加工して作成
 content_sha256: 08375e4b5285f3089675793aa0901571db09af6545d050befed9844d16e8ee72

@@ -6,7 +6,7 @@ support: null
 url: https://www.town.harima.lg.jp/sangyo/business/shushoku/puremiamusyouhinken.html
 source: harima-jigyosha-shokogyo
 source_id: puremiamusyouhinken-179c0634
-source_updated: null
+source_updated: '2026-01-14'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 商工業」を加工して作成
 content_sha256: 2dc4e814684f96c980fdb419a2d8a59a252ea08917f77c3d538ff2fe40414f59

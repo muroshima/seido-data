@@ -6,7 +6,7 @@ support: null
 url: https://www.town.harima.lg.jp/sangyo/business/shokogyo/keiryou/syouhinryoumoku.html
 source: harima-jigyosha-shokogyo
 source_id: syouhinryoumoku-4f70cb50
-source_updated: null
+source_updated: '2026-08-17'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 商工業」を加工して作成
 content_sha256: 5d118d4ae9ac11dbebecbc12e090a15882e2bb7b3c282a02a39db58604b19d56

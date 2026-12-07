@@ -6,7 +6,7 @@ support: null
 url: https://www.town.harima.lg.jp/sangyo/business/shokogyo/aiwa-kukakogawa.html
 source: harima-jigyosha-shokogyo
 source_id: aiwa-kukakogawa-fb22d6f4
-source_updated: null
+source_updated: '2019-03-29'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 商工業」を加工して作成
 content_sha256: ba649fc19e901f8a35c272fa11b9f0f319513344fa9b0bae279dfee15fab9286

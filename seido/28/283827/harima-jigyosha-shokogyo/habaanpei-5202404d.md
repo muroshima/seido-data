@@ -6,7 +6,7 @@ support: null
 url: https://www.town.harima.lg.jp/sangyo/business/shokogyo/habaanpei.html
 source: harima-jigyosha-shokogyo
 source_id: habaanpei-5202404d
-source_updated: null
+source_updated: '2026-11-12'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 商工業」を加工して作成
 content_sha256: 1ddb9c32190ea60a8bdbdaa838f91f3def8e603a6647dffd8e4e96e856c1be12

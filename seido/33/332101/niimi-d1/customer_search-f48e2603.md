@@ -10,7 +10,7 @@ source_updated: '2024-09-02'
 license: 不明
 attribution: 新見市「新見市 移住への支援制度」を加工して作成
 content_sha256: 47a9b1935d08902aec381e509c22ed646595410c1b10be4d385d7d56052bb580
-facts_sha256: 85a51a6435157e826ef434ae15e40fbaf6aae94f3ba4f3d9d2cd9e7aaea89bd2
+facts_sha256: 47a9b1935d08902aec381e509c22ed646595410c1b10be4d385d7d56052bb580
 ---
 
 # 新見市空き家情報バンク

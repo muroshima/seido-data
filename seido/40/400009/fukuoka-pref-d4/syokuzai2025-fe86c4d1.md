@@ -9,7 +9,7 @@ source_id: syokuzai2025-fe86c4d1
 source_updated: '2026-09-28'
 license: 不明
 attribution: 福岡県「福岡県 各種届出・申請（事業者指定・加算・補助金等）【事業者の皆さま向け】」を加工して作成
-content_sha256: f774453bd17b3c24da71e6058ee422ee167fd9b0a56d222bdfcf900100545de6
+content_sha256: 6ab6a8ae42c0eadce964d345e1c01493702831db96bd7bbc69528455dcfbbb00
 facts_sha256: f774453bd17b3c24da71e6058ee422ee167fd9b0a56d222bdfcf900100545de6
 ---
 

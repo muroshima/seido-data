@@ -10,7 +10,7 @@ source_updated: '2026-12-07'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: d773caa2f339d284f59c2af6d66fae7aa4dbf3ac480347cb8dd6735cfa212022
-facts_sha256: 1466ac2a0fff7cd83082b9f33ccd88cf72b1ad4098ca5c4f7cde0fe36463298d
+facts_sha256: d773caa2f339d284f59c2af6d66fae7aa4dbf3ac480347cb8dd6735cfa212022
 ---
 
 # 伊那市集会施設整備補助金
@@ -20,6 +20,10 @@ facts_sha256: 1466ac2a0fff7cd83082b9f33ccd88cf72b1ad4098ca5c4f7cde0fe36463298d
 ## 対象者
 
 区・町内会・常会・組等が管理する集会施設
+
+## 支援内容
+
+LED化事業に補助率2分の1、上限200万円。予算上限1,100万円。
 
 ## 期間
 

@@ -9,7 +9,7 @@ source_id: fukushiiryouhijyoseiseidokaisei-iryoukik-94e446af
 source_updated: '2025-06-01'
 license: 不明
 attribution: 松阪市「松阪市 医療費助成・制度」を加工して作成
-content_sha256: 1163410cbdc1e83dc288e862dd8c7935564b9bca923e411df37305473adea44d
+content_sha256: 3f621ee61109200c72fbe9f02edbf5ffc87af27471b8def2038a4a38b17f8c1f
 facts_sha256: 1163410cbdc1e83dc288e862dd8c7935564b9bca923e411df37305473adea44d
 ---
 

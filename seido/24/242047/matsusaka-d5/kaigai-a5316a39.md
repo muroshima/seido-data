@@ -9,7 +9,7 @@ source_id: kaigai-a5316a39
 source_updated: '2024-12-02'
 license: 不明
 attribution: 松阪市「松阪市 給付（高額療養費・出産費・葬祭費など）」を加工して作成
-content_sha256: 7af22c4dca318b8f0cfe6f223f061a2dedfbf65bf79b8b1fbb3a83bd25920a21
+content_sha256: 671923ca733c683f2ea22ffd0ed87d63f70ffef67d7a0755d27077934de6dd76
 facts_sha256: 7af22c4dca318b8f0cfe6f223f061a2dedfbf65bf79b8b1fbb3a83bd25920a21
 ---
 

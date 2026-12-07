@@ -10,7 +10,7 @@ source_updated: '2026-12-03'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 高齢者福祉・介護保険」を加工して作成
 content_sha256: f3dd110282bce0072df6c53f5c325ed7deaad16b7a4d09e51d55c5a304739af2
-facts_sha256: 44377959a399b88d67ccc539a10d160a7e1d769af3a6999f0cdfc53203a74740
+facts_sha256: f3dd110282bce0072df6c53f5c325ed7deaad16b7a4d09e51d55c5a304739af2
 ---
 
 # 介護保険サービス等
@@ -21,10 +21,10 @@ facts_sha256: 44377959a399b88d67ccc539a10d160a7e1d769af3a6999f0cdfc53203a74740
 
 要支援者・要介護者
 
+## 支援内容
+
+個人15,000円
+
 ## 利用方法
 
-介護保険サービス利用時
-
-## 問い合わせ
-
-介護保険課
+申請が必要

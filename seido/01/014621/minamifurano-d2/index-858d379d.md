@@ -9,7 +9,7 @@ source_id: index-858d379d
 source_updated: null
 license: 不明
 attribution: 南富良野町「南富良野町 補装具給付」を加工して作成
-content_sha256: 409850d4f9cd58e4507d8bef6a5d4bd2fd77266dd293a235fee19e0ae8461fad
+content_sha256: f75f6c76623248faeeea900d8b244b993d9e7ea77135ee3989c1b82df7f373a1
 facts_sha256: 409850d4f9cd58e4507d8bef6a5d4bd2fd77266dd293a235fee19e0ae8461fad
 ---
 

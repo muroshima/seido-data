@@ -10,7 +10,7 @@ source_updated: '2026-06-02'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 各種助成・給付制度（障がい）」を加工して作成
 content_sha256: a5690023c89c16eafeb0ecb35777676992f4af891b511b47fe8ce7bb48359b15
-facts_sha256: ef9e1dfac14fb9c186b61c98a37fa1123a540fff035da6375269743ddf34c388
+facts_sha256: a5690023c89c16eafeb0ecb35777676992f4af891b511b47fe8ce7bb48359b15
 ---
 
 # グループホーム等利用者助成金の支給
@@ -23,7 +23,7 @@ facts_sha256: ef9e1dfac14fb9c186b61c98a37fa1123a540fff035da6375269743ddf34c388
 
 ## 支援内容
 
-グループホームの家賃の一部を助成
+家賃月額の1/2（上限3万円）を助成。入居日の翌月から3年間。
 
 ## 期間
 

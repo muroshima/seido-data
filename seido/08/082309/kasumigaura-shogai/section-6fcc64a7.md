@@ -9,7 +9,7 @@ source_id: section-6fcc64a7
 source_updated: null
 license: 無断転載を禁止
 attribution: かすみがうら市「かすみがうら市 障害者福祉」を加工して作成
-content_sha256: 5a8dbeb66024cb0d3305b757bbb3d2f6cf421156e529ee947718e1455344d5dd
+content_sha256: 3a5bbaef6d5ae83470a37b2180d96c8a9918d13c35ae024f9b8d66e072e41b0c
 facts_sha256: 5a8dbeb66024cb0d3305b757bbb3d2f6cf421156e529ee947718e1455344d5dd
 ---
 

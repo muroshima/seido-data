@@ -6,7 +6,7 @@ support: null
 url: https://www.town.harima.lg.jp/kodomo/kosodate/hikazeisetaikyuuhukinnkodomokasann.html
 source: harima-kosodate-teate
 source_id: hikazeisetaikyuuhukinnkodomokasann-cc2eeaab
-source_updated: null
+source_updated: '2025-03-24'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 手当・助成（子育て支援）」を加工して作成
 content_sha256: de4fcbb8308768c7b52071837121b6f500337315b7f2077577b7b267e30500bf

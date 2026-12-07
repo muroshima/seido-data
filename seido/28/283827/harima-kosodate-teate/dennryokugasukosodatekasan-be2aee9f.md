@@ -6,7 +6,7 @@ support: null
 url: https://www.town.harima.lg.jp/kodomo/dennryokugasukosodatekasan.html
 source: harima-kosodate-teate
 source_id: dennryokugasukosodatekasan-be2aee9f
-source_updated: null
+source_updated: '2024-03-06'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 手当・助成（子育て支援）」を加工して作成
 content_sha256: 2fae6e5abba115cfdc1ae4e88cbe3bf0dcacf1bc7d1e230bfdec54dc248f4832

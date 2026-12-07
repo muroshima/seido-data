@@ -6,7 +6,7 @@ support: null
 url: https://www.town.harima.lg.jp/kodomo/kosodate/kosodatesienin/kosodateouenteate.html
 source: harima-kosodate-teate
 source_id: kosodateouenteate-922c052e
-source_updated: null
+source_updated: '2026-02-12'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 手当・助成（子育て支援）」を加工して作成
 content_sha256: 82c3ab64586b235345b56315da38aa61ab68aee624c6a11e4d039d48d2e5f8ed

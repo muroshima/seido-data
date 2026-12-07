@@ -6,7 +6,7 @@ support: null
 url: https://www.town.harima.lg.jp/kodomo/kosodate/tyuukouseisedaiouen.html
 source: harima-kosodate-teate
 source_id: tyuukouseisedaiouen-be7c9c24
-source_updated: null
+source_updated: '2026-10-30'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 手当・助成（子育て支援）」を加工して作成
 content_sha256: fff4fcd91bda8171dbc6dfa3d85466c0dae98de57b76e6f98369e48b1677652c

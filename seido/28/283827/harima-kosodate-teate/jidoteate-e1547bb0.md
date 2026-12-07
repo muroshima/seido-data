@@ -6,7 +6,7 @@ support: null
 url: https://www.town.harima.lg.jp/kodomo/kyoiku/kosodate/kosodateshien/teate-jose/jidoteate.html
 source: harima-kosodate-teate
 source_id: jidoteate-e1547bb0
-source_updated: null
+source_updated: '2025-11-25'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 手当・助成（子育て支援）」を加工して作成
 content_sha256: de88fdc5ed53adf280451d0b65431f1c718e3a1994efd5095782696247a7bd35

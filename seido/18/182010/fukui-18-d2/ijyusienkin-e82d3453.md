@@ -10,7 +10,7 @@ source_updated: '2026-04-01'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
 content_sha256: 54c4618c54e0c4d492ec40b121a581ee9f9a46ed98fe23dbf912d4dcab8f1b29
-facts_sha256: 09292adb937cb902da5816e324f7971a91a64b358cda9f3b96bdfe231ed47e90
+facts_sha256: 54c4618c54e0c4d492ec40b121a581ee9f9a46ed98fe23dbf912d4dcab8f1b29
 ---
 
 # 東京圏からの移住・就職を応援します！【東京圏型】移住支援金のお知らせ！

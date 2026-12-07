@@ -9,7 +9,7 @@ source_id: siminkatudousupport-7717d7c7
 source_updated: '2026-05-27'
 license: 不明
 attribution: 坂井市「坂井市 助成事業」を加工して作成
-content_sha256: 6927b0c1a27302d106ce2a512de2175079e63fcffd4e1131e129915b53ee8441
+content_sha256: c8a14fe9d35893f055696947d281a8aa3985db800edeb9c478fed4c3f4223771
 facts_sha256: 6927b0c1a27302d106ce2a512de2175079e63fcffd4e1131e129915b53ee8441
 ---
 

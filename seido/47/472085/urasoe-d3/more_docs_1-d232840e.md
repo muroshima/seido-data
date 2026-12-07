@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 浦添市「浦添市 子育て各種助成」を加工して作成
 content_sha256: 3565e94dc8eb022376944ea75516799ec6e33941c8c2c33261d57fe1119177f5
-facts_sha256: f98683c361d776e75df9fdd1b93702ca93eb474b24889be60cf071d2005b2ea2
+facts_sha256: 3565e94dc8eb022376944ea75516799ec6e33941c8c2c33261d57fe1119177f5
 ---
 
 # 児童手当

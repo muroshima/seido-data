@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 浦添市「浦添市 子育て各種助成」を加工して作成
 content_sha256: 33a856988f610868b0437b2ccfb38d18342979861433ee1d1c808dd4166c3da4
-facts_sha256: c2dcbe8c5ad67261a28d8baad6f6c02078788838ab99cff5e5c8a63d8c18108e
+facts_sha256: 33a856988f610868b0437b2ccfb38d18342979861433ee1d1c808dd4166c3da4
 ---
 
 # 子育て各種助成
@@ -19,4 +19,8 @@ facts_sha256: c2dcbe8c5ad67261a28d8baad6f6c02078788838ab99cff5e5c8a63d8c18108e
 
 ## 支援内容
 
-児童手当の支給月
+児童手当の支給
+
+## 利用方法
+
+申請が必要

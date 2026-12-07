@@ -10,7 +10,7 @@ source_updated: '2026-04-01'
 license: 不明
 attribution: 松阪市「松阪市 助成・手当ての一覧」を加工して作成
 content_sha256: 60c1b4f1dfb5d7d69d53dea8c593cd0212c38b6455c5604bdd35fbcfd145d5c7
-facts_sha256: 00e77c81389739fbe3086d1c13e5026f95d884f315e97599247d133b2f58389d
+facts_sha256: 60c1b4f1dfb5d7d69d53dea8c593cd0212c38b6455c5604bdd35fbcfd145d5c7
 ---
 
 # 1か月児健康診査を受けましょう
@@ -23,7 +23,7 @@ facts_sha256: 00e77c81389739fbe3086d1c13e5026f95d884f315e97599247d133b2f58389d
 
 ## 支援内容
 
-松阪市委託医療機関で受診時は無料
+松阪市委託医療機関で受診時は無料。その他の医療機関で受診時は上限6,000円助成
 
 ## 期間
 

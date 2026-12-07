@@ -10,7 +10,7 @@ source_updated: '2026-01-09'
 license: 不明
 attribution: 松阪市「松阪市 助成・手当ての一覧」を加工して作成
 content_sha256: 802f1c24c81fefc7b5b90c03926edb2facf89b01d0f978bd9b3680956d53bd3c
-facts_sha256: 16537037aa78d8282e0f3c9f0cb8c1c3c92f96bbb6db43048cdf9ee7c3a76bf0
+facts_sha256: 802f1c24c81fefc7b5b90c03926edb2facf89b01d0f978bd9b3680956d53bd3c
 ---
 
 # 令和8年度 第3子以降学校給食費無償化事業

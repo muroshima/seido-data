@@ -10,7 +10,7 @@ source_updated: '2024-04-01'
 license: 不明
 attribution: 松阪市「松阪市 助成・手当ての一覧」を加工して作成
 content_sha256: a8d659b432b8ee51a3c506d33dc759cd89707bf7480cf3211c2bc0ff8a794915
-facts_sha256: 1bbdcc03a49eb2eb46c7bbcbb3b9d541b998782a8322de88cbbd3f3b0eaeefc2
+facts_sha256: a8d659b432b8ee51a3c506d33dc759cd89707bf7480cf3211c2bc0ff8a794915
 ---
 
 # 三重県母子父子寡婦福祉資金制度の相談窓口

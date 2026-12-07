@@ -10,7 +10,7 @@ source_updated: '2026-04-01'
 license: 不明
 attribution: 松阪市「松阪市 助成・手当ての一覧」を加工して作成
 content_sha256: 79ead7833b00a8d13318a67c6cd4c0932abc92e62dfcef6140fe47085ee8daa1
-facts_sha256: 0cda5657202e4ebd3d56ca5f441e503f2e835442c981f09ac80ee961293c4854
+facts_sha256: 79ead7833b00a8d13318a67c6cd4c0932abc92e62dfcef6140fe47085ee8daa1
 ---
 
 # 特別の理由による任意予防接種の助成

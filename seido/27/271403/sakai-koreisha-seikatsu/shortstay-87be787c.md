@@ -10,7 +10,7 @@ source_updated: '2025-09-10'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 高齢者生活支援」を加工して作成
 content_sha256: 807c4da5394a56c78981e321a825176a5514bc7e2aa4b0e060ea4d8ff8ac6e02
-facts_sha256: fea143d0e5a62726bfc357e904f9476814d27ba96aa7bc9f2d46f4d5f6c1a530
+facts_sha256: 807c4da5394a56c78981e321a825176a5514bc7e2aa4b0e060ea4d8ff8ac6e02
 ---
 
 # 高齢者生活管理指導短期入所（ショートステイ）事業

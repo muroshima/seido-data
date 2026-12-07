@@ -10,7 +10,7 @@ source_updated: '2026-08-20'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 高齢者生活支援」を加工して作成
 content_sha256: 96f4405d96fb2aeb937a124e9a46cc143a31f3e2840bb4a4b9c91a92c2525afa
-facts_sha256: 7659fada2b7eaf7ee967b627965a482691396a28bd706415e5f0ac6870a6cac7
+facts_sha256: 96f4405d96fb2aeb937a124e9a46cc143a31f3e2840bb4a4b9c91a92c2525afa
 ---
 
 # 高齢者紙おむつ給付事業
@@ -31,4 +31,8 @@ facts_sha256: 7659fada2b7eaf7ee967b627965a482691396a28bd706415e5f0ac6870a6cac7
 
 ## 利用方法
 
-市認定事業者に注文し、給付券と交換で紙おむつを受取る
+市認定事業者に注文し、給付券と交換で紙おむつを入手
+
+## 問い合わせ
+
+各区役所地域福祉課または堺市電子申請システム

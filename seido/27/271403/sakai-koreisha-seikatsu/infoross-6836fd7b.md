@@ -10,7 +10,7 @@ source_updated: '2026-04-01'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 高齢者生活支援」を加工して作成
 content_sha256: 91080109747509a39b10f2782330ed0c2baeca1fe331e7ef7e4742d5f91acc85
-facts_sha256: 575091a2dd1e5484385fbd8ef11e37f3e5ddaa5e7a3630ea10e54bc0c15fd6cf
+facts_sha256: 91080109747509a39b10f2782330ed0c2baeca1fe331e7ef7e4742d5f91acc85
 ---
 
 # 情報がみつからないときは
@@ -27,4 +27,4 @@ facts_sha256: 575091a2dd1e5484385fbd8ef11e37f3e5ddaa5e7a3630ea10e54bc0c15fd6cf
 
 ## 問い合わせ
 
-政策局広報戦略部広報課（電話：072-228-7402）
+政策局 広報戦略部 広報課 電話：072-228-7402

@@ -10,7 +10,7 @@ source_updated: '2026-08-20'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 高齢者生活支援」を加工して作成
 content_sha256: 798e38784d647d598afb0f69c184ad086e9fb839a047b8b2927bc6993d9f00bf
-facts_sha256: 784ad2f1d4135429448ba40ce7e00235afe6d09061fc9c3ea85e999d990bf12f
+facts_sha256: 798e38784d647d598afb0f69c184ad086e9fb839a047b8b2927bc6993d9f00bf
 ---
 
 # 高齢者緊急通報システム事業

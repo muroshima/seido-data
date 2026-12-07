@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 平戸市「平戸市 手当・給付金・助成」を加工して作成
 content_sha256: a6bce5abadda2517f62666eb78ed71d8f6386c762e65a4c575309a8e82d10c30
-facts_sha256: null
+facts_sha256: a6bce5abadda2517f62666eb78ed71d8f6386c762e65a4c575309a8e82d10c30
 ---
 
 # 総合トップ

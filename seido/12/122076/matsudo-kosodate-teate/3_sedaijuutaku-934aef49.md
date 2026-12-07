@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kurashi/sumai/tatemono_jyosei/3_sedaijuutaku.html
 source: matsudo-kosodate-teate
 source_id: 3_sedaijuutaku-934aef49
-source_updated: '2026-11-20'
+source_updated: '2026-12-07'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 まつどDE子育て 各種給付・助成」を加工して作成
-content_sha256: 60591ff891d7cd48db4ae22c69358e67475eb2faaeb5c3f354669a04ae3b7eb3
+content_sha256: 880a6ea8b55e059402f39e5d08e2b520a7a4bbfa79eb70e6d0ecacc4a9d9c6d5
 facts_sha256: 60591ff891d7cd48db4ae22c69358e67475eb2faaeb5c3f354669a04ae3b7eb3
 ---
 

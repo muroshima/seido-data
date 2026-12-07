@@ -10,7 +10,7 @@ source_updated: '2026-12-07'
 license: 不明
 attribution: 糸魚川市「糸魚川市 支援制度」を加工して作成
 content_sha256: 01cad4e37c10e925435c3027dfaa6b22629b44e6604e359ff1adeacd825ac90d
-facts_sha256: b530a7f5e6c1ce649ec2da933f9f4d5e42d0b3593dc7542098b96f8b0ddd2e6d
+facts_sha256: 01cad4e37c10e925435c3027dfaa6b22629b44e6604e359ff1adeacd825ac90d
 ---
 
 # 予防接種・感染症

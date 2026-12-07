@@ -10,7 +10,7 @@ source_updated: '2026-05-27'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 4f18c6bbcbb51157afafe5a7338ed09e3a35ae1ab806126a03c03e60516829a3
-facts_sha256: d6ce293b3e5618a38b1116b584303e9ade9311df3920c8fed3695ef5ff596130
+facts_sha256: 4f18c6bbcbb51157afafe5a7338ed09e3a35ae1ab806126a03c03e60516829a3
 ---
 
 # 松山市地域の宝みがきサポート事業補助金
@@ -23,7 +23,7 @@ facts_sha256: d6ce293b3e5618a38b1116b584303e9ade9311df3920c8fed3695ef5ff596130
 
 ## 支援内容
 
-周知啓発・施設整備事業を対象。補助金額は1事業あたり30万円まで（1年度1回限り）。複数地区共同時は30万円×対象者数が上限。
+地域資源の保存・活用事業
 
 ## 期間
 

@@ -10,7 +10,7 @@ source_updated: '2026-10-21'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: b1f20dba20adca29fbdff2fcf3058ec5a7e38aa1e9523260a23a1191ac765156
-facts_sha256: 6ae24af205fd75944920e0849fdecbc3351e91dfef12a183f35fddbf40ccca5d
+facts_sha256: b1f20dba20adca29fbdff2fcf3058ec5a7e38aa1e9523260a23a1191ac765156
 ---
 
 # がん検診
@@ -27,7 +27,7 @@ facts_sha256: 6ae24af205fd75944920e0849fdecbc3351e91dfef12a183f35fddbf40ccca5d
 
 ## 期間
 
-2026年6月25日～2027年3月20日
+令和8年（2026年）4月20日～令和9年（2027年）3月20日
 
 ## 利用方法
 
@@ -35,4 +35,4 @@ facts_sha256: 6ae24af205fd75944920e0849fdecbc3351e91dfef12a183f35fddbf40ccca5d
 
 ## 問い合わせ
 
-健康づくり推進課 健診担当（電話089-911-1819）
+健康づくり推進課 健診担当（電話：089-911-1819）

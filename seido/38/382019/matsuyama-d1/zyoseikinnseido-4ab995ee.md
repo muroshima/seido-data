@@ -10,7 +10,7 @@ source_updated: '2026-10-06'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 58b40bee1f2345f78c78c286a29bd19bb9f70eeec7f3eac14feb0a5f40846c4b
-facts_sha256: 5fdf1bdc7a6519d08571d4c102a0315726440379ebdee3ef8aad1fba741f63a3
+facts_sha256: 58b40bee1f2345f78c78c286a29bd19bb9f70eeec7f3eac14feb0a5f40846c4b
 ---
 
 # スポーツ大会・合宿等開催助成金制度
@@ -23,11 +23,11 @@ facts_sha256: 5fdf1bdc7a6519d08571d4c102a0315726440379ebdee3ef8aad1fba741f63a3
 
 ## 支援内容
 
-スポーツ大会：県外参加者100人以上で最大100万円。合宿：延べ宿泊者50人以上で最大50万円。助成金額は対象経費の20％または人数に応じた限度額の低い方。
+会場費・機材費・広告費等の経費を助成
 
 ## 期間
 
-大会・合宿前日までに申請
+大会・合宿終了後
 
 ## 問い合わせ
 

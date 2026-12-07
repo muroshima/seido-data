@@ -10,7 +10,7 @@ source_updated: '2026-11-27'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 6b5da717b5fba0b05607fde13d78200bf8498f2840bc64f61e6fb80147ed9be1
-facts_sha256: 7adab77137369b1e1c61aab2dc8473247b44a9c88b6deaba6da736925eb53ec8
+facts_sha256: 6b5da717b5fba0b05607fde13d78200bf8498f2840bc64f61e6fb80147ed9be1
 ---
 
 # 児童クラブの保護者負担金の助成を行っています
@@ -23,7 +23,7 @@ facts_sha256: 7adab77137369b1e1c61aab2dc8473247b44a9c88b6deaba6da736925eb53ec8
 
 ## 支援内容
 
-保護者負担金を全額または半額助成（民間児童クラブには月々9,000円以内、8月は14,000円以内、4月から3月まで）
+児童クラブの保護者負担金を全額または半額助成
 
 ## 期間
 
@@ -35,4 +35,4 @@ facts_sha256: 7adab77137369b1e1c61aab2dc8473247b44a9c88b6deaba6da736925eb53ec8
 
 ## 問い合わせ
 
-こどもえがお課 089-948-6411
+こどもえがお課 こども居場所づくり担当

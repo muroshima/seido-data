@@ -10,7 +10,7 @@ source_updated: '2026-11-25'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 93958c93c8d8a30542b71db8a3e8a37b10335e51409aa72c682e807fa51bb488
-facts_sha256: d1acc65b5ddac80a2b5dae8c0beb226a202bbf8812c35e0c2386d1f163de347f
+facts_sha256: 93958c93c8d8a30542b71db8a3e8a37b10335e51409aa72c682e807fa51bb488
 ---
 
 # 葬祭費

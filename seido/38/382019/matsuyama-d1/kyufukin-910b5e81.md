@@ -10,7 +10,7 @@ source_updated: '2026-07-01'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 585721e7fe48a56f42a8a787b533dff053f44cf188aed1e273a7eab101fd44bc
-facts_sha256: 28660453b6a3be1f34fadb5e56b5ac1e51dbd664e035583c71aec84614d7d159
+facts_sha256: 585721e7fe48a56f42a8a787b533dff053f44cf188aed1e273a7eab101fd44bc
 ---
 
 # 新規就農者育成総合対策（経営開始資金）について【旧農業次世代人材投資事業（経営開始型）】

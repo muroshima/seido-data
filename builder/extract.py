@@ -108,7 +108,7 @@ def extract(llm, title: str, text: str) -> Facts:
         answer.update({k: retry.get(k, "") for k in copied})
     asked = lacks_numbers(text, answer.get("支援内容"))
     if asked:
-        answer.update(ask_numbers(llm, title, text))
+        answer.update(ask_numbers(llm, title, text, answer))
     sections = {}
     for key in FACT_SECTIONS:
         value = clean(answer.get(key))
@@ -124,18 +124,50 @@ def lacks_numbers(text: str, support) -> bool:
     return bool(MONEY.search(text)) and not DIGIT.search(str(support or ""))
 
 
-def ask_numbers(llm, title: str, text: str) -> dict[str, str]:
+def ask_numbers(llm, title: str, text: str, before: dict) -> dict[str, str]:
     """数字を名指しで聞き直す。数字が入って検査を通った項目だけを返す。
 
-    小さなモデルは短くまとめるときに数字を落とす（#223）。
+    小さなモデルは短くまとめるときに数字を落とす（#223）。before は前の答え。元から数字の
+    ある項目は書き換えず、支援内容は前の説明を残す（#230）。
     """
-    retry = llm.ask(title, text, note=ASK_NUMBERS)
+    old = {}
+    for key in NUMERIC_FIELDS:
+        value = clean(before.get(key))
+        old[key] = value if value and usable(value, text) else ""
+    note = ASK_NUMBERS
+    if old["支援内容"]:
+        note += f"支援内容は、前の回答「{old['支援内容']}」が説明している中身を残してください。"
+    retry = llm.ask(title, text, note=note)
     found = {}
     for key in NUMERIC_FIELDS:
+        if DIGIT.search(old[key]):
+            continue
         value = clean(retry.get(key))
-        if DIGIT.search(value) and usable(value, text):
-            found[key] = value
+        if not DIGIT.search(value):
+            continue
+        candidates = [value]
+        if key == "支援内容":
+            # つないだ値が検査で落ちたら、答えだけを使う（数字まで捨てない）
+            candidates.insert(0, keep_gist(old[key], value))
+        for candidate in candidates:
+            if usable(candidate, text):
+                found[key] = candidate
+                break
     return found
+
+
+def keep_gist(old: str, new: str) -> str:
+    """new に old の語が 1 つでも欠けていれば、old のあとに new をつなぐ。
+
+    金額だけを聞くと、何を支援する制度かの説明（「児童手当を支給」）が落ちる（#230）。
+    「支給」のような語だけ残って「児童手当」が消える答えもあるので、全部の語が残るかを見る。
+    つなぐと長さの上限を超えるなら、切れた数字を出さないよう答えのままにする。
+    """
+    terms = set(GIST_TERM.findall(old))
+    if all(t in new for t in terms):
+        return new
+    joined = f"{old.rstrip('。')}。{new}"
+    return joined if len(joined) <= FACT_MAX_CHARS else new
 
 
 def clean(value) -> str:
@@ -159,6 +191,8 @@ ASK_NUMBERS = (
 )
 
 TERM = re.compile(r"[一-龥々ァ-ヶー]{2,}|[0-9０-９][0-9０-９,，.]*")
+# 説明が残っているかを見る語。数字は聞き直しで変わるので数えない
+GIST_TERM = re.compile(r"[一-龥々ァ-ヶー]{2,}")
 
 
 def grounded(value: str, text: str) -> bool:

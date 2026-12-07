@@ -203,7 +203,7 @@ def ask_numbers_source(
             record.source_text = text
             assert record.seido is not None
             try:
-                found = extract.ask_numbers(llm, record.raw["title"], text)
+                found = extract.ask_numbers(llm, record.raw["title"], text, record.seido.sections)
             except Exception as e:  # noqa: BLE001 1 ページの失敗で、同じ取得元の残りを止めない
                 failures += 1
                 print(f"{info.name}: {path.name} の聞き直し失敗（{e}）", file=sys.stderr)

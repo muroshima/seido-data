@@ -319,9 +319,10 @@ def test_asks_numbers_again_for_filled_page(filled_vague, monkeypatch):
     before = read_front(repo / MD)
     fake = use_llm(monkeypatch, NUMBERS)
     assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
-    assert fake.calls == [extract.ASK_NUMBERS]
+    assert heads(fake.calls) == [extract.ASK_NUMBERS]
+    assert "「児童手当を支給」" in fake.calls[0]  # 前の説明を残すよう頼む（#230）
     text = (repo / MD).read_text()
-    assert "月額10,000円から15,000円" in text
+    assert "児童手当を支給。月額10,000円から15,000円" in text
     assert text.index("## 対象者") < text.index("## 支援内容") < text.index("## 利用方法")
     assert read_front(repo / MD)["facts_sha256"] == before["facts_sha256"]
     assert not (repo / f"raw/{SID}/{backlog.ASKED}").exists()
@@ -337,7 +338,7 @@ def test_records_page_even_when_answer_has_no_numbers(filled_vague, monkeypatch)
     repo = filled_vague
     fake = use_llm(monkeypatch, VAGUE)
     assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
-    assert fake.calls == [extract.ASK_NUMBERS]
+    assert heads(fake.calls) == [extract.ASK_NUMBERS]
     assert "児童手当を支給" in (repo / MD).read_text()
     assert (repo / f"raw/{SID}/{backlog.ASKED}").exists()
     assert git(repo, "status", "--porcelain") == ""
@@ -385,7 +386,7 @@ def test_asks_again_when_crawl_dropped_the_numbers(filled_vague, monkeypatch):
     git(repo, "commit", "-qam", "巡回の版が残った")
     fake = use_llm(monkeypatch, NUMBERS)
     assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
-    assert fake.calls == [extract.ASK_NUMBERS]
+    assert heads(fake.calls) == [extract.ASK_NUMBERS]
 
 
 def test_unpublishable_answer_is_not_asked_again(filled_vague, monkeypatch):
@@ -398,7 +399,7 @@ def test_unpublishable_answer_is_not_asked_again(filled_vague, monkeypatch):
     monkeypatch.setattr(backlog, "check_publishable", refuse)
     fake = use_llm(monkeypatch, NUMBERS)
     assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
-    assert fake.calls == [extract.ASK_NUMBERS]
+    assert heads(fake.calls) == [extract.ASK_NUMBERS]
     assert (repo / MD).read_text() == before
     fake = use_llm(monkeypatch)
     assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
@@ -411,7 +412,7 @@ def test_page_whose_numbers_failed_the_check_is_asked_later(repo, monkeypatch):
     ungrounded = {**GOOD, "支援内容": "年額99,999円の商品券を郵送で配布"}
     fake = use_llm(monkeypatch, ungrounded, NUMBERS)
     assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
-    assert fake.calls == ["", extract.ASK_NUMBERS]
+    assert heads(fake.calls) == ["", extract.ASK_NUMBERS]
     assert "月額10,000円から15,000円" in (repo / MD).read_text()
 
 
@@ -419,7 +420,7 @@ def test_filled_page_is_not_asked_again_in_the_same_run(repo, monkeypatch):
     monkeypatch.setattr(backlog, "page_text", lambda url, fmt: PAGE)
     fake = use_llm(monkeypatch, VAGUE, VAGUE)
     assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
-    assert fake.calls == ["", extract.ASK_NUMBERS]  # 取り出しの中の聞き直しだけ
+    assert heads(fake.calls) == ["", extract.ASK_NUMBERS]  # 取り出しの中の聞き直しだけ
     assert (repo / f"raw/{SID}/{backlog.ASKED}").exists()
     assert git(repo, "status", "--porcelain") == ""
 
@@ -431,7 +432,7 @@ def test_pending_pages_come_before_asking_numbers(filled_vague, monkeypatch):
     git(repo, "commit", "-qm", "待ち")
     fake = use_llm(monkeypatch, GOOD, NUMBERS)
     assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
-    assert fake.calls == ["", extract.ASK_NUMBERS]
+    assert heads(fake.calls) == ["", extract.ASK_NUMBERS]
     subjects = git(repo, "log", "-2", "--format=%s").splitlines()
     assert "制度の情報を取り出す" in subjects[1]
     assert "金額が抜けていた項目を聞き直す" in subjects[0]
@@ -457,3 +458,8 @@ def test_does_not_ask_numbers_when_gpu_was_given_back(filled_vague, monkeypatch)
     assert cli.main(["--root", str(repo), "fill", "--commit"]) == 0
     assert "児童手当を支給" in (repo / MD).read_text()  # 聞き直していない
     assert len(starts) == 2
+
+
+def heads(calls):
+    """聞き直しの注意は前の答えを足すので、決まった文の部分だけで比べる。"""
+    return [c[: len(extract.ASK_NUMBERS)] for c in calls]

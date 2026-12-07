@@ -26,6 +26,8 @@ GOOD = {
     "問い合わせ": "",
 }
 COPIED = {**GOOD, "支援内容": "支給額は、3歳未満は月額15,000円、3歳以上は月額10,000円です。"}
+# 聞き直しの答えで、前の説明（「児童手当を支給」）の語が残っているもの
+KEPT = {**GOOD, "支援内容": "児童手当を3歳未満は月額15,000円、3歳以上は月額10,000円支給"}
 INFO = SourceInfo(name="w", title="t", url="u", license="不明", attribution="a", publish="事実")
 
 
@@ -223,10 +225,10 @@ def test_newlines_in_answer_are_folded():
 def test_missing_amount_is_asked_again():
     """本文に金額があるのに支援内容に数字が無ければ、数字を名指しで聞き直して使う。"""
     vague = {**GOOD, "支援内容": "児童手当を支給"}
-    llm = FakeLLM(vague, GOOD)
+    llm = FakeLLM(vague, KEPT)
     facts = extract.extract(llm, "児童手当", PAGE)
-    assert facts.sections["支援内容"] == GOOD["支援内容"]
-    assert llm.calls == ["", extract.ASK_NUMBERS]
+    assert facts.sections["支援内容"] == KEPT["支援内容"]
+    assert heads(llm.calls) == ["", extract.ASK_NUMBERS]
 
 
 def test_asked_again_answer_is_used_only_if_it_passes_checks():
@@ -241,3 +243,70 @@ def test_no_second_question_when_amount_is_present():
     llm = FakeLLM(GOOD)
     extract.extract(llm, "児童手当", PAGE)
     assert llm.calls == [""]
+
+
+def heads(calls):
+    """聞き直しの注意は前の答えを足すので、決まった文の部分だけで比べる。"""
+    return [c[: len(extract.ASK_NUMBERS)] for c in calls]
+
+
+def test_asked_again_keeps_what_the_support_is():
+    """金額だけの答えなら、前の支援内容の説明のあとにつなぐ（#230）。"""
+    vague = {**GOOD, "支援内容": "児童手当を支給"}
+    amounts = {**GOOD, "支援内容": "3歳未満月額15,000円、3歳以上月額10,000円"}
+    llm = FakeLLM(vague, amounts)
+    facts = extract.extract(llm, "児童手当", PAGE)
+    assert facts.sections["支援内容"] == "児童手当を支給。3歳未満月額15,000円、3歳以上月額10,000円"
+    assert "「児童手当を支給」" in llm.calls[1]
+
+
+def test_asked_again_answer_that_keeps_the_gist_is_used_as_is():
+    vague = {**GOOD, "支援内容": "児童手当を支給"}
+    llm = FakeLLM(vague, KEPT)
+    facts = extract.extract(llm, "児童手当", PAGE)
+    assert facts.sections["支援内容"] == KEPT["支援内容"]
+
+
+def test_target_with_numbers_is_not_rewritten_when_asked_again():
+    """対象者に元から数字があれば、聞き直しの言い換えで書き換えない（#230）。"""
+    first = {**GOOD, "対象者": "中学生まで（15歳）の子どもを育てる人", "支援内容": "児童手当を支給"}
+    retry = {**GOOD, "対象者": "15歳までの子どもの保護者"}
+    facts = extract.extract(FakeLLM(first, retry), "児童手当", PAGE)
+    assert facts.sections["対象者"] == first["対象者"]
+    assert facts.sections["支援内容"] == "児童手当を支給。" + GOOD["支援内容"]
+
+
+def test_target_without_numbers_gets_numbers_when_asked_again():
+    first = {**GOOD, "支援内容": "児童手当を支給"}
+    retry = {**GOOD, "対象者": "15歳までの子どもを育てる人"}
+    facts = extract.extract(FakeLLM(first, retry), "児童手当", PAGE)
+    assert facts.sections["対象者"] == "15歳までの子どもを育てる人"
+
+
+@pytest.mark.parametrize(
+    "old,new",
+    [
+        ("児童手当を支給", "月額10,000円を支給"),  # 「支給」だけ残って「児童手当」が消える
+        ("医療費を助成", "通院1回500円の自己負担で助成"),
+        ("児童手当を支給", "支給額は3歳未満月額15,000円"),  # 「支給額」の中の「支給」
+    ],
+)
+def test_gist_is_kept_when_only_a_common_word_remains(old, new):
+    assert extract.keep_gist(old, new) == f"{old}。{new}"
+
+
+def test_gist_is_not_joined_when_it_would_be_cut():
+    """つなぐと上限を超えるなら、切れた数字を出さないよう答えのままにする。"""
+    old = "住宅の改修" * 38  # 190 字
+    new = "補助額は工事費の2分の1、上限1,000,000円"
+    assert extract.keep_gist(old, new) == new
+
+
+def test_answer_alone_is_used_when_joined_value_fails_the_check(monkeypatch):
+    """つないだ値が検査で落ちても、答えの数字までは捨てない。"""
+    vague = {**GOOD, "支援内容": "児童手当を支給"}
+    amounts = {**GOOD, "支援内容": "3歳未満月額15,000円、3歳以上月額10,000円"}
+    real = extract.usable
+    monkeypatch.setattr(extract, "usable", lambda v, t: "。3歳" not in v and real(v, t))
+    facts = extract.extract(FakeLLM(vague, amounts), "児童手当", PAGE)
+    assert facts.sections["支援内容"] == amounts["支援内容"]

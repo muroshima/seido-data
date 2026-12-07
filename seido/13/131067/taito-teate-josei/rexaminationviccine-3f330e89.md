@@ -10,7 +10,7 @@ source_updated: '2026-12-07'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: 953b81a3e1c04c067f1a60141a7de818225250aa25a6085f22faf150a4bdc8f0
-facts_sha256: d6951e4e138131d927c243c91f857bd31b34321ad4f1b6044024551438d51cb8
+facts_sha256: 953b81a3e1c04c067f1a60141a7de818225250aa25a6085f22faf150a4bdc8f0
 ---
 
 # 風しん抗体検査・風しん予防接種費用助成

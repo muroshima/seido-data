@@ -9,7 +9,7 @@ source_id: shogakukin-716fb1a6
 source_updated: '2023-12-07'
 license: 不明
 attribution: 出雲崎町「出雲崎町 補助事業・助成金等」を加工して作成
-content_sha256: 53db9f462b1656af28594223b3fced5403d8ad37b856f6d48a70e872c9cd5609
+content_sha256: 933461b319036cda8c37221474268235f221e6d8a605dd7945f1d23ddc2bb3a2
 facts_sha256: 53db9f462b1656af28594223b3fced5403d8ad37b856f6d48a70e872c9cd5609
 ---
 

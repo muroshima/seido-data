@@ -10,7 +10,7 @@ source_updated: '2026-04-16'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 商工業・企業情報」を加工して作成
 content_sha256: 0668061af5ea7642570ccc9d28cf58ac41abce48aab83790c34fcc1d0098aa22
-facts_sha256: abe41e0926a699a029309756290e1cdc6ad53e84351c4b84f35364e8823801f6
+facts_sha256: 0668061af5ea7642570ccc9d28cf58ac41abce48aab83790c34fcc1d0098aa22
 ---
 
 # 中小企業融資制度
@@ -23,7 +23,7 @@ facts_sha256: abe41e0926a699a029309756290e1cdc6ad53e84351c4b84f35364e8823801f6
 
 ## 支援内容
 
-運転資金・設備資金の融資（最大1,000万円・3,000万円）
+運転資金・設備資金
 
 ## 期間
 

@@ -226,3 +226,26 @@ def test_source_updated_comes_from_the_page(site):
     fetched = webindex.fetch(ROW)
     got = {r.seido.title: r.seido.source_updated for r in fetched.units["131016"]}
     assert got == {"児童手当": "2026-04-01", "医療費": "2025-03-01"}
+
+
+def test_robots_redirect_loop_is_treated_as_no_robots(monkeypatch):
+    """robots.txt が自分自身への 301 を返し続けても、取得元の失敗にしない（岐阜県内）。"""
+
+    def loop(url, params=None):
+        raise urllib.error.HTTPError(url, 301, "redirect loop", {}, None)
+
+    monkeypatch.setattr(webindex.http, "get", loop)
+    webindex.robots.cache_clear()
+    assert webindex.allowed(f"{SITE}/kosodate/teate/index.html")
+    webindex.robots.cache_clear()
+
+
+def test_robots_server_error_still_fails(monkeypatch):
+    def down(url, params=None):
+        raise urllib.error.HTTPError(url, 503, "unavailable", {}, None)
+
+    monkeypatch.setattr(webindex.http, "get", down)
+    webindex.robots.cache_clear()
+    with pytest.raises(urllib.error.HTTPError):
+        webindex.allowed(f"{SITE}/kosodate/teate/index.html")
+    webindex.robots.cache_clear()

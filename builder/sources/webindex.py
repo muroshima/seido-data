@@ -131,12 +131,16 @@ def candidates(base_url: str, links: list[tuple[str, str]]) -> list[tuple[str, s
 
 @cache
 def robots(origin: str) -> urllib.robotparser.RobotFileParser | None:
-    """サイトの robots.txt。取れなければ None（制限なしとして扱う）。"""
+    """サイトの robots.txt。取れなければ None（制限なしとして扱う）。
+
+    リダイレクトが続く robots.txt は無いものとして扱う（RFC 9309 2.3.1.2）。岐阜県内の
+    自治体サイトは、robots.txt に自分自身への 301 を 1 分ほど返すことがある
+    """
     parser = urllib.robotparser.RobotFileParser()
     try:
         parser.parse(http.get(f"{origin}/robots.txt").decode("utf-8", "replace").splitlines())
     except urllib.error.HTTPError as e:
-        if e.code in GONE or e.code == 403:
+        if e.code in GONE or e.code == 403 or 300 <= e.code < 400:
             return None
         raise
     return parser

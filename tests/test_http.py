@@ -98,3 +98,21 @@ def test_response_larger_than_limit_is_rejected(monkeypatch):
     monkeypatch.setattr(http, "MAX_BYTES", 10)
     with pytest.raises(http.Blocked):
         http._open(http.urllib.request.Request("https://example.jp/"))
+
+
+def test_truncated_chunked_response_is_retried(monkeypatch):
+    """chunked の応答が途中で切れた（IncompleteRead）ときも取り直す。"""
+    monkeypatch.setattr(http, "MIN_INTERVAL", 0)
+    monkeypatch.setattr(http, "_last_request", {})
+    monkeypatch.setattr(http.time, "sleep", lambda s: None)
+    calls = []
+
+    def fake_open(req):
+        calls.append(req.full_url)
+        if len(calls) == 1:
+            raise http.http.client.IncompleteRead(b"partial")
+        return b"ok"
+
+    monkeypatch.setattr(http, "_open", fake_open)
+    assert http.get("https://example.jp/a.html") == b"ok"
+    assert len(calls) == 2

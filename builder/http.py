@@ -11,6 +11,7 @@
 - 応答は MAX_BYTES までしか読まない
 """
 
+import http.client
 import ipaddress
 import json
 import socket
@@ -107,7 +108,8 @@ def get(url: str, params: dict[str, str] | None = None, retries: int = 3) -> byt
             req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
             try:
                 return _open(req)
-            except OSError:
+            except (OSError, http.client.HTTPException):
+                # HTTPException: chunked の応答が途中で切れた（IncompleteRead）など
                 if attempt == retries - 1:
                     raise
                 time.sleep(5 * (attempt + 1))

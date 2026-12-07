@@ -10,7 +10,7 @@ source_updated: '2026-04-01'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: ac95e304449ceff747d58f55b7f0b1acb273a186cdaa01d3774b84261853b033
-facts_sha256: 5ee9d097c6337a3b77671d20fa291ade512757dfd81087113bd1b512fb1cfc93
+facts_sha256: ac95e304449ceff747d58f55b7f0b1acb273a186cdaa01d3774b84261853b033
 ---
 
 # 新たにひとり親になられた方へ（まずはこちらの情報をご覧ください）

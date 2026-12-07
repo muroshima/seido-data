@@ -10,7 +10,7 @@ source_updated: '2020-02-05'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: f8e17c70c461c2f9a70a9dcb97338f617e4cbed8f93d417fd2b787e830e3375d
-facts_sha256: 27cbae40ecac675515bc330dd3fbe9eaa0c29d375e805c09f15ac1580f4f3300
+facts_sha256: f8e17c70c461c2f9a70a9dcb97338f617e4cbed8f93d417fd2b787e830e3375d
 ---
 
 # 母子・父子自立支援プログラム策定事業
@@ -23,7 +23,7 @@ facts_sha256: 27cbae40ecac675515bc330dd3fbe9eaa0c29d375e805c09f15ac1580f4f3300
 
 ## 支援内容
 
-自立目標や支援内容のプログラム策定
+個別ニーズに応じた自立目標と支援内容のプログラム策定
 
 ## 問い合わせ
 

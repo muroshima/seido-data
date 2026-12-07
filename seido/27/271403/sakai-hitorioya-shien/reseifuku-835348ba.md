@@ -10,7 +10,7 @@ source_updated: '2026-09-18'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: d4ec05f3e8114817cbbdf5ef5f5c60e623e35ba7da4a5ec89d77145cbf3c7746
-facts_sha256: 71eec606e0274f730d8e52a1aababf8ef4da5cb457f0cb2c54aa98cc4c7071e5
+facts_sha256: d4ec05f3e8114817cbbdf5ef5f5c60e623e35ba7da4a5ec89d77145cbf3c7746
 ---
 
 # リユース制服×ひとり親応援プロジェクト「Re制服」

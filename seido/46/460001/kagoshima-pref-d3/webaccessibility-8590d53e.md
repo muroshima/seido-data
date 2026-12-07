@@ -9,7 +9,7 @@ source_id: webaccessibility-8590d53e
 source_updated: '2022-02-18'
 license: 不明
 attribution: 鹿児島県「鹿児島県 県税の減免・免除」を加工して作成
-content_sha256: b2e9dd6be80ef7c8fe280a0f8127eb52495e7ec9a32b58b0d65ee190c89b3938
+content_sha256: 262c572498faba2bee09fd2fe8ddeee4e629fafeea5fa04c67d7a739c657f122
 facts_sha256: b2e9dd6be80ef7c8fe280a0f8127eb52495e7ec9a32b58b0d65ee190c89b3938
 ---
 

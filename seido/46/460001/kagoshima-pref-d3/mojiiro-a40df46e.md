@@ -9,7 +9,7 @@ source_id: mojiiro-a40df46e
 source_updated: '2022-01-11'
 license: 不明
 attribution: 鹿児島県「鹿児島県 県税の減免・免除」を加工して作成
-content_sha256: 3470bd8628acdd71993c5559a69cdb29033c05054b57e19812d195012bf12b9d
+content_sha256: 4d13d209b186b38173db8d5ffd8bae300f0cd0c51078cfb8ba0895e467ae9ab1
 facts_sha256: 3470bd8628acdd71993c5559a69cdb29033c05054b57e19812d195012bf12b9d
 ---
 

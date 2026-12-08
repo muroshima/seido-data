@@ -6,10 +6,10 @@ support: null
 url: https://www.pref.tochigi.lg.jp/d02/kouhou/kozinzyutakutaiyoukouhozyo.html
 source: tochigi-pref-yushi-josei
 source_id: kozinzyutakutaiyoukouhozyo-989c3e1a
-source_updated: '2026-12-07'
+source_updated: '2026-12-08'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
-content_sha256: 1296d995d694acb6916b4a6106902f6ba3373ffeeebb96801214b6391bd1a649
+content_sha256: 0167bfb44fce6599cd3913b7c36184b373f6f1d15a89162a93b80ce3065cfa67
 facts_sha256: 1296d995d694acb6916b4a6106902f6ba3373ffeeebb96801214b6391bd1a649
 ---
 

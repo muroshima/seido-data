@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsusaka.mie.jp/site/syougai-wel/syougaisyairyou.html
 source: matsusaka-d3
 source_id: syougaisyairyou-09b8e011
-source_updated: '2024-12-02'
+source_updated: '2026-12-08'
 license: 不明
 attribution: 松阪市「松阪市 医療費助成・制度」を加工して作成
-content_sha256: 4337e663f2ee933e05791500bd05e0c6676869bbc6d03580fa1f6c7248d50631
+content_sha256: 56c16c13f85da06275780187d4f6427dcc915c0e2cc104455a7a5b2ce6e3ec4d
 facts_sha256: 4337e663f2ee933e05791500bd05e0c6676869bbc6d03580fa1f6c7248d50631
 ---
 

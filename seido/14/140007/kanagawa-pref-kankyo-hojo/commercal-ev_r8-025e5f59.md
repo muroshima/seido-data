@@ -6,10 +6,10 @@ support: null
 url: https://www.pref.kanagawa.jp/docs/ap4/cnt/f4259/commercal-ev_r8.html
 source: kanagawa-pref-kankyo-hojo
 source_id: commercal-ev_r8-025e5f59
-source_updated: '2026-10-22'
+source_updated: '2026-12-08'
 license: 著作権法の範囲で利用可（転載等の二次利用は事前問い合わせ）
 attribution: 神奈川県「神奈川県 かながわ脱炭素ポータル 補助金・支援」を加工して作成
-content_sha256: d012fe1fdaa1e6c5f64efde68754fd3544be43abec7840b0fc7f0bfb5b3d2834
+content_sha256: bdabe3761e4fd8ab29ac665ef2b2bc82f66058f5c567079f39074123942f5ebd
 facts_sha256: d012fe1fdaa1e6c5f64efde68754fd3544be43abec7840b0fc7f0bfb5b3d2834
 ---
 

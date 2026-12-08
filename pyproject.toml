@@ -5,6 +5,7 @@ description = "日本の支援制度を git の履歴として残すビルダー
 requires-python = ">=3.12"
 license = "MIT"
 dependencies = [
+    "cryptography>=44",
     "openpyxl>=3.1.5",
     "pypdf>=7.1.1",
     "pyyaml>=6.0.2",

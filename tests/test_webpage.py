@@ -1,3 +1,5 @@
+import io
+
 import pytest
 
 from builder import webpage
@@ -265,3 +267,16 @@ def test_tsumagoi_region_skips_menu_and_breadcrumb():
 )
 def test_updated_date(text, expected):
     assert webpage.updated_date(text) == expected
+
+
+def test_pdf_text_reads_aes_encrypted_pdf():
+    """内閣府の被災者支援制度の PDF: 開くのにパスワードは要らないが、AES で暗号化してある。"""
+    import pypdf
+
+    writer = pypdf.PdfWriter(
+        clone_from=pypdf.PdfReader(io.BytesIO(minimal_pdf("Loan 3000000 yen")))
+    )
+    writer.encrypt(user_password="", owner_password="owner", algorithm="AES-128")
+    out = io.BytesIO()
+    writer.write(out)
+    assert webpage.pdf_text(out.getvalue()) == "Loan 3000000 yen"

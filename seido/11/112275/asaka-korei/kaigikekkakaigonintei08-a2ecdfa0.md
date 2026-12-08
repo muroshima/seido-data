@@ -6,10 +6,10 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/5/kaigikekkakaigonintei08.html
 source: asaka-korei
 source_id: kaigikekkakaigonintei08-a2ecdfa0
-source_updated: '2026-12-02'
+source_updated: '2026-12-07'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
-content_sha256: 01cd33307c169a64480259dd042d80a7e13ad0ed029d9f76a2854b782bd0a972
+content_sha256: f24c6020936e18989c7522a43c34b9f62f108be234a79f5085a0d18462baa070
 facts_sha256: 01cd33307c169a64480259dd042d80a7e13ad0ed029d9f76a2854b782bd0a972
 ---
 

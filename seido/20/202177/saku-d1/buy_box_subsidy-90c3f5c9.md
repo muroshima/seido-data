@@ -9,7 +9,7 @@ source_id: buy_box_subsidy-90c3f5c9
 source_updated: '2026-07-24'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
-content_sha256: e6bcae53f1b8b5bd7d54be2e61a7e299b2364fe10c7aa8806ff6b1619bfcafea
+content_sha256: 1f1b007000fafa77de97ce5348345ec9f2ecb7d386d213bbe47800a15d8f9782
 facts_sha256: e6bcae53f1b8b5bd7d54be2e61a7e299b2364fe10c7aa8806ff6b1619bfcafea
 ---
 

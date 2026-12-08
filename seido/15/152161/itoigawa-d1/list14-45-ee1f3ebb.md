@@ -6,10 +6,10 @@ support: null
 url: https://www.city.itoigawa.lg.jp/site/kosodate/list14-45.html
 source: itoigawa-d1
 source_id: list14-45-ee1f3ebb
-source_updated: '2026-12-07'
+source_updated: '2026-12-08'
 license: 不明
 attribution: 糸魚川市「糸魚川市 支援制度」を加工して作成
-content_sha256: 01cad4e37c10e925435c3027dfaa6b22629b44e6604e359ff1adeacd825ac90d
+content_sha256: 45a4b7f1cd8a57297a396e79c56c9b3c8de407ed1874df715249bb6e9cdcda67
 facts_sha256: 01cad4e37c10e925435c3027dfaa6b22629b44e6604e359ff1adeacd825ac90d
 ---
 

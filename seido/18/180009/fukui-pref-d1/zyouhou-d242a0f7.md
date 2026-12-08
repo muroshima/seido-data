@@ -6,10 +6,10 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/sanroubu/zyouhou.html
 source: fukui-pref-d1
 source_id: zyouhou-d242a0f7
-source_updated: '2026-11-17'
+source_updated: '2026-12-08'
 license: 不明
 attribution: 福井県「福井県 産業支援制度・事例集」を加工して作成
-content_sha256: 3f87e03f37166c91249ec21bbbd3f1fd1e16eb3458d8ea98402fa8571c06e19f
+content_sha256: 7a59c3d543cc21b906e48c0e2db73e866331ba46a6ba9f0205f1846f991388ae
 facts_sha256: 3f87e03f37166c91249ec21bbbd3f1fd1e16eb3458d8ea98402fa8571c06e19f
 ---
 

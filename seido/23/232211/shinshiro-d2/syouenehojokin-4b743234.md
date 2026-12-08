@@ -6,10 +6,10 @@ support: null
 url: https://www.city.shinshiro.lg.jp/kurashi/kankyo/energy/hojyoseido/syouenehojokin.html
 source: shinshiro-d2
 source_id: syouenehojokin-4b743234
-source_updated: '2026-12-07'
+source_updated: '2026-12-08'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
-content_sha256: 7384ed33d47bdb6d961c5f66d3d120cbd4a6f33e38f9926d6d3d5251e77ef496
+content_sha256: 92b2a15972536f7f88e3ab4bfc2c81d217162e55a879ecfe29c3baad48373376
 facts_sha256: 7384ed33d47bdb6d961c5f66d3d120cbd4a6f33e38f9926d6d3d5251e77ef496
 ---
 

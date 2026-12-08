@@ -9,7 +9,7 @@ source_id: kankyo-f820d95d
 source_updated: '2025-12-16'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 住まいのお得情報」を加工して作成
-content_sha256: b36e161c007d79091c6fa2d3fccd0963f0967a4c329cf94bd2f0d2206ea84f0f
+content_sha256: d07f5f772ee2c05282ed73e1d695672db8f42fa489b7f65d861a5b142e7d4012
 facts_sha256: b36e161c007d79091c6fa2d3fccd0963f0967a4c329cf94bd2f0d2206ea84f0f
 ---
 

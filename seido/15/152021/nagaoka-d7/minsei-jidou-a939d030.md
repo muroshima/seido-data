@@ -6,10 +6,10 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate04/minsei-jidou.html
 source: nagaoka-d7
 source_id: minsei-jidou-a939d030
-source_updated: '2026-01-05'
+source_updated: '2026-12-08'
 license: 不明
 attribution: 長岡市「長岡市 助成金・サービス」を加工して作成
-content_sha256: e4eb293d11653ae5339bd8122ef3d31fe1ad343ad0d47126e44c188e2ff3fd9a
+content_sha256: 304afe24399415830a675db71b004f00b72f04037a149051b1fb513da5ea4a8b
 facts_sha256: e4eb293d11653ae5339bd8122ef3d31fe1ad343ad0d47126e44c188e2ff3fd9a
 ---
 

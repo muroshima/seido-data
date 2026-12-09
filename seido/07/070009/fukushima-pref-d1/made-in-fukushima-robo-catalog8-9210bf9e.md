@@ -6,10 +6,10 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/32021f/made-in-fukushima-robo-catalog8.html
 source: fukushima-pref-d1
 source_id: made-in-fukushima-robo-catalog8-9210bf9e
-source_updated: '2026-11-30'
+source_updated: '2026-12-09'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
-content_sha256: f4da492b2346752b151b3f3d6cf4a4d0ce2bbd024ee06ecf15f62bb169e45c00
+content_sha256: 03fd08a156b422fe69ba0b017f673a5f70fa5252d0634d134fa6f2a0d0505059
 facts_sha256: f4da492b2346752b151b3f3d6cf4a4d0ce2bbd024ee06ecf15f62bb169e45c00
 ---
 

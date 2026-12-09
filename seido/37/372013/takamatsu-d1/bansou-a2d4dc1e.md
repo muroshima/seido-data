@@ -10,7 +10,7 @@ source_updated: '2026-06-08'
 license: 不明
 attribution: 高松市「高松市 各種支援・助成」を加工して作成
 content_sha256: 52b3a379a71f7c4db2206cad44d7fe4dd64c8e30b31179e2040ee3a70b056114
-facts_sha256: 81ffcece5bec1ba7a1a7f133c8071ced171d2a226c8d5febd03f32ff26eaa206
+facts_sha256: 52b3a379a71f7c4db2206cad44d7fe4dd64c8e30b31179e2040ee3a70b056114
 ---
 
 # 高松市高松中央商店街伴走型支援事業補助金（1年目）
@@ -21,10 +21,14 @@ facts_sha256: 81ffcece5bec1ba7a1a7f133c8071ced171d2a226c8d5febd03f32ff26eaa206
 
 高松中央商店街及び振興組合連合会
 
+## 支援内容
+
+商店街ビジョン策定と実現支援。補助率50%、上限50万円。2団体採択。
+
 ## 期間
 
-令和8年4月1日～6月5日
+令和8年4月1日～令和9年2月末
 
 ## 利用方法
 
-採択申請により交付
+申請書提出で交付

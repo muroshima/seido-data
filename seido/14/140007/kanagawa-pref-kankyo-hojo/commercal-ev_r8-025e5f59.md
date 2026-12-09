@@ -10,7 +10,7 @@ source_updated: '2026-12-08'
 license: 著作権法の範囲で利用可（転載等の二次利用は事前問い合わせ）
 attribution: 神奈川県「神奈川県 かながわ脱炭素ポータル 補助金・支援」を加工して作成
 content_sha256: bdabe3761e4fd8ab29ac665ef2b2bc82f66058f5c567079f39074123942f5ebd
-facts_sha256: d012fe1fdaa1e6c5f64efde68754fd3544be43abec7840b0fc7f0bfb5b3d2834
+facts_sha256: bdabe3761e4fd8ab29ac665ef2b2bc82f66058f5c567079f39074123942f5ebd
 ---
 
 # 令和８年度神奈川県事業用等ＥＶ導入費補助金
@@ -23,7 +23,7 @@ facts_sha256: d012fe1fdaa1e6c5f64efde68754fd3544be43abec7840b0fc7f0bfb5b3d2834
 
 ## 支援内容
 
-車両購入費の一部を補助
+車両購入費の一部を補助。EVバス：購入費の1/3（上限1,500万円）、EVタクシー：1/3（上限100万円）、EVトラック：1/4（上限500万円）、EV軽トラック：上限20万円、EVレンタカー等：1/3（上限100万円）
 
 ## 期間
 

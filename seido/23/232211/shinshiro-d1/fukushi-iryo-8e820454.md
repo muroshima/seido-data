@@ -6,10 +6,10 @@ support: null
 url: https://www.city.shinshiro.lg.jp/kenko/fukushi/iryohi-jyosei/fukushi-iryo.html
 source: shinshiro-d1
 source_id: fukushi-iryo-8e820454
-source_updated: '2026-03-01'
+source_updated: '2026-12-10'
 license: 不明
 attribution: 新城市「新城市 医療費助成」を加工して作成
-content_sha256: 4606c4686534a6be8623f4602870311380a2c8907de02cb43fdf7315a20e5b8d
+content_sha256: 55050d6865b88489b86c1ed1da6c479fe14935d1d89c0dd4a9a557ee2a2ae18c
 facts_sha256: 4606c4686534a6be8623f4602870311380a2c8907de02cb43fdf7315a20e5b8d
 ---
 

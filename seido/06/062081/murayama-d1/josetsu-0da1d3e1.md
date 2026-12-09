@@ -6,10 +6,10 @@ support: null
 url: https://www.city.murayama.lg.jp/kurashi/anzen_anshin/josetsu/josetsu.html
 source: murayama-d1
 source_id: josetsu-0da1d3e1
-source_updated: '2026-11-16'
+source_updated: '2026-12-09'
 license: 不明
 attribution: 村山市「村山市 助成・融資・利子補給」を加工して作成
-content_sha256: b6524be0a4d2b5fe59846b1af5cf6f4586e30ffcc6414ca0c0ea89d8a74f9974
+content_sha256: 07e1163ad6b008be165674f716ef6534f31c19d8d6bc62d00a9f8ea2671d1419
 facts_sha256: b6524be0a4d2b5fe59846b1af5cf6f4586e30ffcc6414ca0c0ea89d8a74f9974
 ---
 

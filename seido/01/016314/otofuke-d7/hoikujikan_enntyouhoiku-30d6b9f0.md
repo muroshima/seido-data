@@ -9,7 +9,7 @@ source_id: hoikujikan_enntyouhoiku-30d6b9f0
 source_updated: null
 license: 不明
 attribution: 音更町「音更町 こども 保育園、小中学校、補助制度など、こどもに関する情報をご案内しています。」を加工して作成
-content_sha256: f97a9b7855bf99112b3d54176490f3c651b2bc8cfce5a846ccb258979d7bdf2e
+content_sha256: 04f78918c489f4a10e1a1797a4dbdc94eab2356731087c8ace7dc7d024cfaf40
 facts_sha256: f97a9b7855bf99112b3d54176490f3c651b2bc8cfce5a846ccb258979d7bdf2e
 ---
 

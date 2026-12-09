@@ -6,10 +6,10 @@ support: null
 url: https://www.city.toda.saitama.jp/site/dacco/kodomokatei-jidouteate-24.html
 source: toda-kosodate-teate
 source_id: kodomokatei-jidouteate-24-34b1a348
-source_updated: '2026-11-17'
+source_updated: '2026-12-09'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 手当・助成（子育て・教育）」を加工して作成
-content_sha256: 2fa1e62b95022856f50b27718e4f5d1a3622ebc2cc0db634631a8dfd2b806a73
+content_sha256: 1d5ab2f48c9bb6577019f37959648dd7cbbdc0550c3365072b438c2a11df9112
 facts_sha256: 2fa1e62b95022856f50b27718e4f5d1a3622ebc2cc0db634631a8dfd2b806a73
 ---
 

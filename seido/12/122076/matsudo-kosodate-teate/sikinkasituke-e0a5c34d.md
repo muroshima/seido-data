@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kosodate/matsudodekosodate/kosodatenavi/teate_jyosei/sikinkasituke.html
 source: matsudo-kosodate-teate
 source_id: sikinkasituke-e0a5c34d
-source_updated: '2026-12-01'
+source_updated: '2026-12-10'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 まつどDE子育て 各種給付・助成」を加工して作成
-content_sha256: ef0d552893869abf7143629849e23873aa1378e0f4954181c84e76250224ca38
+content_sha256: 716cd26cce2887e873dd56ea5d282835de0504c9fce746abcdbedcff43e06f12
 facts_sha256: ef0d552893869abf7143629849e23873aa1378e0f4954181c84e76250224ca38
 ---
 

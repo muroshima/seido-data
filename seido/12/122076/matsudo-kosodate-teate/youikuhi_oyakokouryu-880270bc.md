@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kosodate/matsudodekosodate/kosodatenavi/teate_jyosei/bosi-husi/youikuhi_oyakokouryu.html
 source: matsudo-kosodate-teate
 source_id: youikuhi_oyakokouryu-880270bc
-source_updated: '2026-07-01'
+source_updated: '2026-12-10'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 まつどDE子育て 各種給付・助成」を加工して作成
-content_sha256: 9270894ab4e2f28477096c26270f567245c3e7346653c6e697e1f620f87e999f
+content_sha256: 00e638d8d1f108617c543a4b41be48ce3c90434f11be8433a078cb0f6fffea0b
 facts_sha256: 9270894ab4e2f28477096c26270f567245c3e7346653c6e697e1f620f87e999f
 ---
 

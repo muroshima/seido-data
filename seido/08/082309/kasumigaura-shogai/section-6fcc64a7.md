@@ -10,7 +10,7 @@ source_updated: null
 license: 無断転載を禁止
 attribution: かすみがうら市「かすみがうら市 障害者福祉」を加工して作成
 content_sha256: 25aaba365e00e461093cad3befa46a3da37317ce68b60ca0450a491dcd94f5ad
-facts_sha256: 3a5bbaef6d5ae83470a37b2180d96c8a9918d13c35ae024f9b8d66e072e41b0c
+facts_sha256: 25aaba365e00e461093cad3befa46a3da37317ce68b60ca0450a491dcd94f5ad
 ---
 
 # 社会福祉課
@@ -28,6 +28,10 @@ facts_sha256: 3a5bbaef6d5ae83470a37b2180d96c8a9918d13c35ae024f9b8d66e072e41b0c
 ## 期間
 
 2026年12月7日掲載
+
+## 利用方法
+
+窓口での申請
 
 ## 問い合わせ
 

@@ -6,10 +6,10 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/kosodate/kenko/kosodate/hitorioya/iryo-jose.html
 source: fujisawa-kosodate-teate
 source_id: iryo-jose-e4ed97b6
-source_updated: '2026-07-08'
+source_updated: '2026-12-08'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 手当・医療助成（子育て）」を加工して作成
-content_sha256: eca04ceeccdd4840e188460ce84232d49ea32865d2cc3332aa7187cdc724a694
+content_sha256: 526d2e34b38e6bfbc39d1c9d26abaa6768076dc49137891887a778a6f0a45be7
 facts_sha256: eca04ceeccdd4840e188460ce84232d49ea32865d2cc3332aa7187cdc724a694
 ---
 

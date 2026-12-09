@@ -10,7 +10,7 @@ source_updated: '2026-04-01'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: 409f06d18d574bdf75b8e55346c2d3577da2b55166b9aa5176b0ab5959f1d50d
-facts_sha256: 3b0e5a26b21d83481030a82813f3f5e686cd7274b68bff0fee36d539d1598a8b
+facts_sha256: 409f06d18d574bdf75b8e55346c2d3577da2b55166b9aa5176b0ab5959f1d50d
 ---
 
 # 新たにひとり親になられた方へ（まずはこちらの情報をご覧ください）
@@ -23,7 +23,7 @@ facts_sha256: 3b0e5a26b21d83481030a82813f3f5e686cd7274b68bff0fee36d539d1598a8b
 
 ## 期間
 
-ひとり親になって3年以内
+ひとり親になったおおむね3年以内
 
 ## 問い合わせ
 

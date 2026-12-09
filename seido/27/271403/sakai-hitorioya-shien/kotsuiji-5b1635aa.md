@@ -10,7 +10,7 @@ source_updated: '2022-07-29'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: 55eefd1216340e18c6092da5516a9ce7459086bc2e3244d6462c3e588cc1dfbd
-facts_sha256: c0e895193a4227ba622ae7a21a32524bd47001b0d616de25da7060549194e809
+facts_sha256: 55eefd1216340e18c6092da5516a9ce7459086bc2e3244d6462c3e588cc1dfbd
 ---
 
 # 交通遺児手当

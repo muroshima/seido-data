@@ -10,7 +10,7 @@ source_updated: '2025-12-24'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: 1ab0890ae2a7cfa1f91d245eac52a9e173c15e372a29fdfcc894fb01c8b01df1
-facts_sha256: b62c5a5b21d0a3e51ca2387ec309b5ce930ea15aba5d3acc3ab69cdce681a14e
+facts_sha256: 1ab0890ae2a7cfa1f91d245eac52a9e173c15e372a29fdfcc894fb01c8b01df1
 ---
 
 # 養育費確保支援事業
@@ -23,7 +23,7 @@ facts_sha256: b62c5a5b21d0a3e51ca2387ec309b5ce930ea15aba5d3acc3ab69cdce681a14e
 
 ## 支援内容
 
-公正証書作成費用補助（上限5万円）、保証契約保証料補助（1か月分の養育費と5万円の少ない方）
+公正証書等作成費用の一部を補助（上限5万円）
 
 ## 期間
 

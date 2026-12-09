@@ -10,7 +10,7 @@ source_updated: '2026-12-07'
 license: 無断転載・複製・改変を禁止（私的使用・引用を除く）
 attribution: 取手市「取手市 補助金・助成金・給付金」を加工して作成
 content_sha256: 743b3841aa271cbe7cddc549640c71bd1890189236f58b78b88d2a8b6fa93d41
-facts_sha256: dd3f07bd6a549339e0e8cf92fb16470ce4fd35de6c2ca55b4bbdaa278a3310de
+facts_sha256: 743b3841aa271cbe7cddc549640c71bd1890189236f58b78b88d2a8b6fa93d41
 ---
 
 # 生ごみ処理機等購入補助制度
@@ -23,7 +23,7 @@ facts_sha256: dd3f07bd6a549339e0e8cf92fb16470ce4fd35de6c2ca55b4bbdaa278a3310de
 
 ## 支援内容
 
-生ごみ処理機本体の購入費用の半分を補助
+生ごみ処理機本体の購入費用の半分を補助。100円未満は切り捨て。購入額は税金・送料含む金額。
 
 ## 利用方法
 

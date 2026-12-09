@@ -10,7 +10,7 @@ source_updated: '2026-12-01'
 license: 不明
 attribution: 大分市「大分市 在宅福祉サービス（補助・助成等）」を加工して作成
 content_sha256: cdad1d52fbeb6c0dd35d4174161347dfbf27e892e63b505c1933d2704fc26baa
-facts_sha256: efcaa44369c4c67c277e14a924b1bfe6e28f1fe561e2c0cfc4c0b82a35d521b2
+facts_sha256: cdad1d52fbeb6c0dd35d4174161347dfbf27e892e63b505c1933d2704fc26baa
 ---
 
 # 障害者総合支援法に基づく自立支援医療機関の指定等について
@@ -19,7 +19,7 @@ facts_sha256: efcaa44369c4c67c277e14a924b1bfe6e28f1fe561e2c0cfc4c0b82a35d521b2
 
 ## 対象者
 
-身体障害者（更生医療）、身体障害児（育成医療）、精神疾患者（精神通院医療）
+身体障害者（18歳以上）・身体障害児（18歳未満）・精神疾患者
 
 ## 期間
 

@@ -10,7 +10,7 @@ source_updated: '2026-07-24'
 license: 不明
 attribution: 佐久市「佐久市 補助金等一覧」を加工して作成
 content_sha256: 1f1b007000fafa77de97ce5348345ec9f2ecb7d386d213bbe47800a15d8f9782
-facts_sha256: e6bcae53f1b8b5bd7d54be2e61a7e299b2364fe10c7aa8806ff6b1619bfcafea
+facts_sha256: 1f1b007000fafa77de97ce5348345ec9f2ecb7d386d213bbe47800a15d8f9782
 ---
 
 # 【宅配ボックス購入支援事業】佐久市物価高騰対応地球温暖化対策支援事業補助金
@@ -19,12 +19,8 @@ facts_sha256: e6bcae53f1b8b5bd7d54be2e61a7e299b2364fe10c7aa8806ff6b1619bfcafea
 
 ## 支援内容
 
-宅配ボックス購入費の一部を補助
-
-## 期間
-
-令和8年7月3日から受付
+市内事業者：経費の50％補助（上限1万5千円）、市外事業者：経費の33％補助（上限1万円）
 
 ## 利用方法
 
-窓口または郵送で申請
+窓口または郵送提出

@@ -10,7 +10,7 @@ source_updated: '2023-04-12'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 2239baecc65d1f2a0dfb7c341613ec0691620177c571f99ca57403a00665df82
-facts_sha256: adf9a1cff045d6cdebf4f38ceafc1be4edfa150ffc65681b3599b0b07aef35f2
+facts_sha256: 2239baecc65d1f2a0dfb7c341613ec0691620177c571f99ca57403a00665df82
 ---
 
 # 松山市小児科新規開業促進補助金
@@ -23,12 +23,16 @@ facts_sha256: adf9a1cff045d6cdebf4f38ceafc1be4edfa150ffc65681b3599b0b07aef35f2
 
 ## 支援内容
 
-小児科新規開業の費用一部を補助
+小児科開業の費用一部を補助（上限1,000万円）
 
 ## 期間
 
 開業後10年以上継続
 
+## 利用方法
+
+松山市医師会に加入
+
 ## 問い合わせ
 
-医事薬事課（電話089-911-1804）
+医事薬事課

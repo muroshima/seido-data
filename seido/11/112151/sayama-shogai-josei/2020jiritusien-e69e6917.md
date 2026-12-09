@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sayama.saitama.jp/fukushi/shogai/jiritusien/2020jiritusien.html
 source: sayama-shogai-josei
 source_id: 2020jiritusien-e69e6917
-source_updated: '2026-11-10'
+source_updated: '2026-12-08'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 障害のある方への助成・給付制度」を加工して作成
-content_sha256: d01a0887f36054fe430cf53ccd878fe2a2311a35f224c855a52551bf72b41181
+content_sha256: aa22832494e3648810afc74743297ff441702ec3c7a37da0743efa005e789269
 facts_sha256: d01a0887f36054fe430cf53ccd878fe2a2311a35f224c855a52551bf72b41181
 ---
 

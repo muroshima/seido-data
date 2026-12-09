@@ -6,10 +6,10 @@ support: null
 url: https://www.pref.tochigi.lg.jp/d02/kouhou/datsutansohojokin.html
 source: tochigi-pref-yushi-josei
 source_id: datsutansohojokin-415f3dcd
-source_updated: '2026-11-02'
+source_updated: '2026-12-09'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
-content_sha256: 2838ddf3b2111262f2d7e6e3bdc7e07e67583cb8dccded41468ba661a3eaa0a1
+content_sha256: 83cbea03f2b954f206e9c631fcb1c467d444cee7a0efaa31a07dd61aed8a7b54
 facts_sha256: 2838ddf3b2111262f2d7e6e3bdc7e07e67583cb8dccded41468ba661a3eaa0a1
 ---
 

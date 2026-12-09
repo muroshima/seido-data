@@ -10,7 +10,7 @@ source_updated: '2026-12-03'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: afcb833db048e07f9abe8066b9ce54ca6a774049aae153996eed5bed02249cc3
-facts_sha256: df5f4146d2a5ddc535164181217362094a8821b0f0603c67eace4ca9d21ae5d2
+facts_sha256: afcb833db048e07f9abe8066b9ce54ca6a774049aae153996eed5bed02249cc3
 ---
 
 # 助成金・補助金

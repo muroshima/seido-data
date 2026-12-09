@@ -10,7 +10,7 @@ source_updated: '2024-03-21'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: d2822661549988bcfa0c679242164a72ea13ead832a8ea029f99fc004124cebb
-facts_sha256: b2993cf49f7757a56546c9d38e42b2788dfaf6b5d5fb04f06300aa78cef2c24a
+facts_sha256: d2822661549988bcfa0c679242164a72ea13ead832a8ea029f99fc004124cebb
 ---
 
 # 介護保険に関するページ
@@ -19,12 +19,12 @@ facts_sha256: b2993cf49f7757a56546c9d38e42b2788dfaf6b5d5fb04f06300aa78cef2c24a
 
 ## 支援内容
 
-介護保険関係の減免措置
+利用者負担等の減免措置に対する財政支援
 
 ## 期間
 
-令和4年2月〜令和6年2月
+令和6年2月29日
 
 ## 利用方法
 
-関係機関に相談
+申請が必要

@@ -10,7 +10,7 @@ source_updated: '2026-12-08'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
 content_sha256: 7105c3273c0ae596055ed60cfb3cf1b70108abe29fe61f9baa79901b942e8900
-facts_sha256: 19fcf9c93fd059013852208df47ec88fc460af1c8427ed358f5efad259fd0b69
+facts_sha256: 7105c3273c0ae596055ed60cfb3cf1b70108abe29fe61f9baa79901b942e8900
 ---
 
 # 【募集終了】令和8年度福島県サーキュラーエコノミー促進支援事業補助金について
@@ -23,12 +23,8 @@ facts_sha256: 19fcf9c93fd059013852208df47ec88fc460af1c8427ed358f5efad259fd0b69
 
 ## 支援内容
 
-DX導入施設整備
+施設整備・DX導入・AI技術開発・調査研究
 
 ## 期間
 
-令和8年11月4日～12月2日
-
-## 利用方法
-
-事前に連絡の上、送付または来庁提出
+終了

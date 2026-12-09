@@ -6,10 +6,10 @@ support: null
 url: https://www.town.ozu.kumamoto.jp/life/sub/5/index-2.html
 source: ozu-d3
 source_id: index-2-d0d7c464
-source_updated: '2026-10-28'
+source_updated: '2026-12-08'
 license: 不明
 attribution: 大津町「大津町 補助金助成金」を加工して作成
-content_sha256: b7e6598fd5fc209422a27af18f0d7ed46fa9e5ed79aee20da1cb16f71c627124
+content_sha256: ee090d6ffe40d16c4aed599a7941f3d0a5d99043d43effca118a0fef0e2cb057
 facts_sha256: b7e6598fd5fc209422a27af18f0d7ed46fa9e5ed79aee20da1cb16f71c627124
 ---
 

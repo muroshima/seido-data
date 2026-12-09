@@ -9,7 +9,7 @@ source_id: akiyakaisyu-hojo-0d34d5ab
 source_updated: null
 license: 無断利用禁止（再利用時は要連絡）
 attribution: 北山村「北山村 住民の皆様へ」を加工して作成
-content_sha256: a4fde45440e93d7d8ddb20e00b10e251a28df536352f4ed7d966bde0e3a0807c
+content_sha256: 32fdb38014a726abd57499d65636f8ad951fd0cb8f6dc0cfdf405da09432c7d5
 facts_sha256: a4fde45440e93d7d8ddb20e00b10e251a28df536352f4ed7d966bde0e3a0807c
 ---
 

@@ -10,7 +10,7 @@ source_updated: '2026-12-08'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
 content_sha256: b741ab320dc8257da3e3fdd7551c34fcad566ed31eadace4429e11e3ebaa1bcc
-facts_sha256: 1c22184fa5085ac407b12653ec549dafb5ebbab1dd053286330a7966f229793e
+facts_sha256: b741ab320dc8257da3e3fdd7551c34fcad566ed31eadace4429e11e3ebaa1bcc
 ---
 
 # 令和8年度国及び県の企業向け補助金概要

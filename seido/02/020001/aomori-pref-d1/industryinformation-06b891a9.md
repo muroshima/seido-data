@@ -9,7 +9,7 @@ source_id: industryinformation-06b891a9
 source_updated: null
 license: 不明
 attribution: 青森県「青森県 補助金・助成金」を加工して作成
-content_sha256: 8053299d71494669a529e52b07bad5e355c050baea602d221c49a4c0fa4725f4
+content_sha256: 6b4d5ff60ef3c0cd0eb0ad5db4411aae3730af7fc4a44b08f2ed5298f6f83d20
 facts_sha256: 8053299d71494669a529e52b07bad5e355c050baea602d221c49a4c0fa4725f4
 ---
 

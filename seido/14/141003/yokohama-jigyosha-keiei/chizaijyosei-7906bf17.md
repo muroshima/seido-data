@@ -6,10 +6,10 @@ support: null
 url: https://www.city.yokohama.lg.jp/business/kigyoshien/keieishien/ip/chizaijyosei.html
 source: yokohama-jigyosha-keiei
 source_id: chizaijyosei-7906bf17
-source_updated: '2026-11-05'
+source_updated: '2026-12-09'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
-content_sha256: e79ed8f9bc34b2a96f893d43cdf7638b1429bcf87a36d3bde23f37f1432ea43b
+content_sha256: a482da4b97cba2797a62dd393cac9c19993866decb484f81f4602f9f5a22cb94
 facts_sha256: e79ed8f9bc34b2a96f893d43cdf7638b1429bcf87a36d3bde23f37f1432ea43b
 ---
 

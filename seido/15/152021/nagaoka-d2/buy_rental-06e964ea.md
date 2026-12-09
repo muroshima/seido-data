@@ -6,10 +6,10 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate02/buy_rental.html
 source: nagaoka-d2
 source_id: buy_rental-06e964ea
-source_updated: '2024-06-01'
+source_updated: '2026-12-10'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
-content_sha256: 46d482319b2c03d935d832a130fb338a8c0f16884b379bec4a86f46da44fcccb
+content_sha256: 47788f9bd11c0698067dd16ed975a49fbbc6a31fac2f4a540febac20f78911fc
 facts_sha256: 46d482319b2c03d935d832a130fb338a8c0f16884b379bec4a86f46da44fcccb
 ---
 

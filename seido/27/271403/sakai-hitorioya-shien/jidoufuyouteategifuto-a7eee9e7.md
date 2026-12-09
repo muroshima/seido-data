@@ -9,7 +9,7 @@ source_id: jidoufuyouteategifuto-a7eee9e7
 source_updated: '2026-12-04'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: 71641c20dab1037205a96161f79b6bc4ed7d3eed8c4a7bff65bd155d56b1ac79
+content_sha256: c8f5face4f78b329055cbdedca925d61cbd7904819c8f3f62292c571d64f703f
 facts_sha256: 71641c20dab1037205a96161f79b6bc4ed7d3eed8c4a7bff65bd155d56b1ac79
 ---
 

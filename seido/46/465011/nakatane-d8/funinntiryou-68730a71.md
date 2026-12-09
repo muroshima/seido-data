@@ -10,7 +10,7 @@ source_updated: '2026-12-08'
 license: 不明
 attribution: 中種子町「中種子町 離島地域不妊治療助成制度について」を加工して作成
 content_sha256: da372e6995666358ef2bfc0d8b03f7a2f938ef720a293fcac2eabea81bbbafab
-facts_sha256: e0add44b4abaa0d3c2157589dde9ad30aeb4b3c865d412b9b4a5b8e850efec7c
+facts_sha256: da372e6995666358ef2bfc0d8b03f7a2f938ef720a293fcac2eabea81bbbafab
 ---
 
 # 離島地域不妊治療助成制度について
@@ -23,7 +23,7 @@ facts_sha256: e0add44b4abaa0d3c2157589dde9ad30aeb4b3c865d412b9b4a5b8e850efec7c
 
 ## 支援内容
 
-特定不妊治療の交通費と宿泊費の一部を助成。特定不妊治療の交通費（1回の治療につき往復9回まで、高速船又は飛行機）及び宿泊費（1泊9,800円を上限とし、1回の治療につき15泊まで）を助成
+特定不妊治療の交通費と宿泊費の一部を助成
 
 ## 期間
 

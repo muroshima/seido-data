@@ -10,7 +10,7 @@ source_updated: '2026-12-08'
 license: 不明
 attribution: 長岡市「長岡市 助成金・サービス」を加工して作成
 content_sha256: 304afe24399415830a675db71b004f00b72f04037a149051b1fb513da5ea4a8b
-facts_sha256: e4eb293d11653ae5339bd8122ef3d31fe1ad343ad0d47126e44c188e2ff3fd9a
+facts_sha256: 304afe24399415830a675db71b004f00b72f04037a149051b1fb513da5ea4a8b
 ---
 
 # 民生委員・児童委員
@@ -27,8 +27,8 @@ facts_sha256: e4eb293d11653ae5339bd8122ef3d31fe1ad343ad0d47126e44c188e2ff3fd9a
 
 ## 利用方法
 
-地区の民生委員・児童委員へ相談
+地域の民生委員・児童委員に相談
 
 ## 問い合わせ
 
-自治体の福祉総務課
+福祉総務課（電話0258-39-2217）

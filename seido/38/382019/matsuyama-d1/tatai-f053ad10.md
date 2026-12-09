@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/iryo/bosikenko/tatai.html
 source: matsuyama-d1
 source_id: tatai-f053ad10
-source_updated: '2026-11-02'
+source_updated: '2026-12-10'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
-content_sha256: f7de8eaa03b2ce1762f058ddaafc1e0bfe004c338d2f6933687ea753e4afc9e4
+content_sha256: 6747e4c23fb7416a7dff042fe76894f2913c407811f3c21b618413b153183cf4
 facts_sha256: ca2c20171b115227be25d63a5e04511591ecbbcdd4a4c60a48398c028a1b3433
 ---
 

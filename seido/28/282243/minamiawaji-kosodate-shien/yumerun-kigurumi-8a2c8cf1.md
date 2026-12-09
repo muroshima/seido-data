@@ -9,7 +9,7 @@ source_id: yumerun-kigurumi-8a2c8cf1
 source_updated: '2020-01-24'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 南あわじ市「南あわじ市 子育て支援」を加工して作成
-content_sha256: 8184badd4f0a1fb5e394bf8c8ad4e66dcdb8e47b78492dd61c6b9ff1fdbb1861
+content_sha256: a4f96dc767f619b98ee50aff0f6b487620df1ddb67e6ddcfb8c1e7d5dc2804ec
 facts_sha256: 8184badd4f0a1fb5e394bf8c8ad4e66dcdb8e47b78492dd61c6b9ff1fdbb1861
 ---
 

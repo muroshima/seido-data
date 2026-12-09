@@ -9,7 +9,7 @@ source_id: jidouhuyouteate-4663591f
 source_updated: '2026-04-01'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 南あわじ市「南あわじ市 子育て支援」を加工して作成
-content_sha256: d6f59a0ab15bb998c7db8b3f24d285f2629dc9e572b5433c8a5ba2b207ba622c
+content_sha256: 2f5a8df8b31549955679bfc4e4ad55e220bacad77cb593c26748d08b2c6a59c1
 facts_sha256: d6f59a0ab15bb998c7db8b3f24d285f2629dc9e572b5433c8a5ba2b207ba622c
 ---
 

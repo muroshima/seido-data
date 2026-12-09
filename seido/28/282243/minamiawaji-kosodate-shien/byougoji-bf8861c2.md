@@ -9,7 +9,7 @@ source_id: byougoji-bf8861c2
 source_updated: '2026-04-01'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 南あわじ市「南あわじ市 子育て支援」を加工して作成
-content_sha256: ec672db5b584ae78ffe7cf72fffcdd7c56d217e8e4778d9742b40738999a915c
+content_sha256: 7eccfd4917dcac8d15d2f47dee126dee3caeed1c480d0980e013daf1aab568d8
 facts_sha256: ec672db5b584ae78ffe7cf72fffcdd7c56d217e8e4778d9742b40738999a915c
 ---
 

@@ -10,7 +10,7 @@ source_updated: '2026-12-01'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
 content_sha256: 6a46589ef6e1db0d184fa78fe47b1c75e665f4548a8f34a4794784955dcaff7c
-facts_sha256: f89ed26fa0ca032f4de0a0629cc09b674a06d28f5d0ed863264a024470c6ecd7
+facts_sha256: 6a46589ef6e1db0d184fa78fe47b1c75e665f4548a8f34a4794784955dcaff7c
 ---
 
 # 就学援助費 小学校入学前支給のご案内

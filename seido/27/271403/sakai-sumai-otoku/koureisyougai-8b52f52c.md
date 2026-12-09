@@ -10,7 +10,7 @@ source_updated: '2022-06-15'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 住まいのお得情報」を加工して作成
 content_sha256: 8d3e617b857ab4fcd153600f296e5c27afc14bb926bd6e4ad363cdc09ebaf371
-facts_sha256: 24b637c14362a7e9c80ac28ef3719bb8d0892e2a9e6f84c041499cad2c812616
+facts_sha256: 8d3e617b857ab4fcd153600f296e5c27afc14bb926bd6e4ad363cdc09ebaf371
 ---
 
 # 高齢者の方や障害のある方が利用できるもの
@@ -23,11 +23,7 @@ facts_sha256: 24b637c14362a7e9c80ac28ef3719bb8d0892e2a9e6f84c041499cad2c812616
 
 ## 支援内容
 
-住まいに関する補助・助成
-
-## 期間
-
-更新日2022年6月15日
+住まい関連の補助・助成
 
 ## 問い合わせ
 

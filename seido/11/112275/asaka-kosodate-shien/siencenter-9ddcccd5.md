@@ -10,7 +10,7 @@ source_updated: '2026-12-03'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 60ef2caef0a525efb1f2e8f6bbcb5732965600258418cdb3acef78ed6a6c0a75
-facts_sha256: 1d39a3a22d6c3c6773bab6390b92c7320c01eafa2f64afb4a2f6ec3a0c24e318
+facts_sha256: 60ef2caef0a525efb1f2e8f6bbcb5732965600258418cdb3acef78ed6a6c0a75
 ---
 
 # 子育て支援センター・子育て支援センターだより
@@ -20,10 +20,6 @@ facts_sha256: 1d39a3a22d6c3c6773bab6390b92c7320c01eafa2f64afb4a2f6ec3a0c24e318
 ## 対象者
 
 妊婦・就学前児の保護者
-
-## 支援内容
-
-育児相談・交流・遊具・絵本利用
 
 ## 問い合わせ
 

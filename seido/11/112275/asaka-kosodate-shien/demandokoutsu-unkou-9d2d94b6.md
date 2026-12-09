@@ -10,7 +10,7 @@ source_updated: '2026-11-30'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
 content_sha256: 9b27e910da5f4289342826986060bfea2047e8ea91ac6b48181e43d10a76393e
-facts_sha256: bcd667fadd0b90318723aff4ae217c4d96c15e1299142d6a72cef5460d406ceb
+facts_sha256: 9b27e910da5f4289342826986060bfea2047e8ea91ac6b48181e43d10a76393e
 ---
 
 # 朝霞市デマンド交通（タクシー補助制度）の運行

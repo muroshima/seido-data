@@ -6,10 +6,10 @@ support: null
 url: https://www.city.otsuki.yamanashi.jp/kosodate/kosodate/bannsousoudann_syussannkosodatekyuuhu.html
 source: otsuki-d3
 source_id: bannsousoudann_syussannkosodatekyuuhu-06404874
-source_updated: '2026-09-30'
+source_updated: '2026-12-10'
 license: 不明
 attribution: 大月市「大月市 伴走型相談支援・妊婦のための支援給付事業」を加工して作成
-content_sha256: 571db094746db840a2089996ed74d8504ad8ae95c4e18c7d8086e1b2645e489e
+content_sha256: 8c09f358939bb759190d101510884fbe0fccf4f700631adef8c053da7219c33b
 facts_sha256: 571db094746db840a2089996ed74d8504ad8ae95c4e18c7d8086e1b2645e489e
 ---
 

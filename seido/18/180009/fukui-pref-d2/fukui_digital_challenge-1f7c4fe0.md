@@ -9,7 +9,7 @@ source_id: fukui_digital_challenge-1f7c4fe0
 source_updated: '2026-06-10'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
-content_sha256: 154b6461415e520c9bdaa4780622790ca96b9b8919829a88fb9bdf62f41b99d2
+content_sha256: 8f3153b7fc80f960444a5d2b2680597900c9c0eb76b320db31c98d1e061efeb8
 facts_sha256: 154b6461415e520c9bdaa4780622790ca96b9b8919829a88fb9bdf62f41b99d2
 ---
 

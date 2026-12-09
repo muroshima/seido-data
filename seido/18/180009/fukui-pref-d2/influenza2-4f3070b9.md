@@ -6,10 +6,10 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/kenkou/kansensyo-yobousessyu/influenza2.html
 source: fukui-pref-d2
 source_id: influenza2-4f3070b9
-source_updated: '2026-12-09'
+source_updated: '2026-12-10'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
-content_sha256: b0ff3e1b2de924098ec89a98e7afe03f4029907eef813bbbfcb9329fe7150405
+content_sha256: 4b3a50f52ae148fd9ace341f8b4d346efde5a7533bac68229e5c9a38bb47c59c
 facts_sha256: 0e4eda7ec3b2bea2e95ca0095699b67e8620081319ada7382e3398af5d4a05a4
 ---
 

@@ -6,10 +6,10 @@ support: null
 url: https://www.city.joetsu.niigata.jp/index2.html
 source: joetsu-d1
 source_id: index2-eeecc25d
-source_updated: '2026-12-09'
+source_updated: '2026-12-10'
 license: 不明
 attribution: 上越市「上越市 医療費助成」を加工して作成
-content_sha256: 0288fed6b090250ff8f5ad9cc81f373b2500500f8be75473a19962357e58fb00
+content_sha256: b9c8185f704e17c0f811cc6a7148a39c030e8aa2b47e882a244bc82c5d2aebf7
 facts_sha256: 634515e8796f1fef1082fc4472044f4e045c25187253e8e64422d78c34bcf9af
 ---
 

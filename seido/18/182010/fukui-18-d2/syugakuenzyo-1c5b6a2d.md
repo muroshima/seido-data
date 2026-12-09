@@ -9,7 +9,7 @@ source_id: syugakuenzyo-1c5b6a2d
 source_updated: '2026-03-26'
 license: 不明
 attribution: 福井市「福井市 助成 助成・補助」を加工して作成
-content_sha256: cd95bca8cb996f6e6c5cf28f24509ebfeb83c5caa818e4ddc9c180502ab811ce
+content_sha256: bacf5a5254c4c1d1a3b535ff0b36648d6199c721e86e55bd125e972c4dd432ba
 facts_sha256: cd95bca8cb996f6e6c5cf28f24509ebfeb83c5caa818e4ddc9c180502ab811ce
 ---
 

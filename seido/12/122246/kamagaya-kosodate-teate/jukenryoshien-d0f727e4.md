@@ -10,7 +10,7 @@ source_updated: '2026-12-08'
 license: 営利目的の使用・無断転載を禁止
 attribution: 鎌ケ谷市「鎌ケ谷市 子どもの手当て・医療費助成」を加工して作成
 content_sha256: d7a73e5573ec11d2dc9f327140494032a5d240030ed5fb6e7a303ea82e22c347
-facts_sha256: 8e87bf73d4231f652f1474290da9daaa86df2e53810c4ad9bc4b38cfb14478ae
+facts_sha256: d7a73e5573ec11d2dc9f327140494032a5d240030ed5fb6e7a303ea82e22c347
 ---
 
 # こどもの大学等受験料支援金
@@ -23,7 +23,7 @@ facts_sha256: 8e87bf73d4231f652f1474290da9daaa86df2e53810c4ad9bc4b38cfb14478ae
 
 ## 支援内容
 
-大学等受験料の支払いを支援
+大学等受験料の補助（1人最大53,000円）
 
 ## 期間
 

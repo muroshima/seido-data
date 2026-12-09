@@ -10,7 +10,7 @@ source_updated: '2026-11-05'
 license: 不明
 attribution: 上田市「上田市 手当・助成・補助金のアイコン手当・助成・補助金」を加工して作成
 content_sha256: 0565ccf2df5ff0a5e809e51f0fd8b890071be56628679a0e742a7243dd102133
-facts_sha256: ccef09aae1bd8a0217b4368a3939e5fab41fa7b0bf7e3209cd0e493b22891df6
+facts_sha256: 0565ccf2df5ff0a5e809e51f0fd8b890071be56628679a0e742a7243dd102133
 ---
 
 # リサイクル・環境・動植物
@@ -23,8 +23,4 @@ facts_sha256: ccef09aae1bd8a0217b4368a3939e5fab41fa7b0bf7e3209cd0e493b22891df6
 
 ## 期間
 
-2026年10月15日
-
-## 利用方法
-
-申請
+2026年10月15日更新

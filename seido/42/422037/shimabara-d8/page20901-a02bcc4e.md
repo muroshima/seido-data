@@ -9,7 +9,7 @@ source_id: page20901-a02bcc4e
 source_updated: '2026-06-22'
 license: 不明
 attribution: 島原市「島原市 【島原市の妊産婦さんへ】妊婦健診・出産時の交通費を一部助成します！」を加工して作成
-content_sha256: 8f92debcd8230609a7a911d7dfd67c0fa62e9710831846abeea0a8c1bab07442
+content_sha256: b92d81d3e9737a8096e414cc3c040728ae2a067419c7d3c6c54a14e72e5b8350
 facts_sha256: 8f92debcd8230609a7a911d7dfd67c0fa62e9710831846abeea0a8c1bab07442
 ---
 

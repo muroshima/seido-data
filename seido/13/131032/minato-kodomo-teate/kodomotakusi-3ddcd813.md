@@ -6,10 +6,10 @@ support: null
 url: https://www.city.minato.tokyo.jp/kodomoshien/kodomotakusi.html
 source: minato-kodomo-teate
 source_id: kodomotakusi-3ddcd813
-source_updated: '2026-05-14'
+source_updated: '2026-12-10'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「手当て・助成（子ども）」を加工して作成
-content_sha256: adbbce9036aeb1598d2b4a92b2f980a2d8e985494409d143ca09058a09c8acbe
+content_sha256: 17dcbf89ee30db981d6e220e6957513e3b46fd95e023248ba65004576708eeda
 facts_sha256: adbbce9036aeb1598d2b4a92b2f980a2d8e985494409d143ca09058a09c8acbe
 ---
 

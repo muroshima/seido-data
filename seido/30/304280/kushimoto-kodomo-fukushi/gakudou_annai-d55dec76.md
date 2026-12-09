@@ -9,7 +9,7 @@ source_id: gakudou_annai-d55dec76
 source_updated: null
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 串本町「串本町 子どもの福祉・制度」を加工して作成
-content_sha256: fa80e89d491ca6f30587db18c188f30730e1331bdf188623b321796eae2db98f
+content_sha256: a4d63c296da60a48436f05525ff08c7f7aeeb2e2289b39b45d0c0d6a0f5499a9
 facts_sha256: fa80e89d491ca6f30587db18c188f30730e1331bdf188623b321796eae2db98f
 ---
 

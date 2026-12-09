@@ -9,7 +9,7 @@ source_id: infoross-6836fd7b
 source_updated: '2026-04-01'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 住まいのお得情報」を加工して作成
-content_sha256: 17cec28ebd6f15231a5b80e55bc710540e27351608dc98b2db957e7f2192583d
+content_sha256: 7d3680da0321dbc5da0ee5e5368d91fcbbfae2de6d5741321914108e11d3ce7a
 facts_sha256: 17cec28ebd6f15231a5b80e55bc710540e27351608dc98b2db957e7f2192583d
 ---
 

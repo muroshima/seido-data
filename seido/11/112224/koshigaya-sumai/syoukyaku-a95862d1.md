@@ -6,10 +6,10 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/zeikin/koteisisan_tosikeikaku/syoukyaku.html
 source: koshigaya-sumai
 source_id: syoukyaku-a95862d1
-source_updated: '2026-07-23'
+source_updated: '2026-12-11'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
-content_sha256: 84693a09d01f2026f46426afc55eeb162c944b7a0815b5579aa1e91dba908bfc
+content_sha256: da0cfb195d2e04f0b7441e1a0e67edd83f26a2517c664ad5b37cc91e634381bf
 facts_sha256: 84693a09d01f2026f46426afc55eeb162c944b7a0815b5579aa1e91dba908bfc
 ---
 

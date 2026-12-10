@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/download/kyoikubunka/sports/zenkokugekireikin.html
 source: matsuyama-d1
 source_id: zenkokugekireikin-6363be36
-source_updated: '2026-12-02'
+source_updated: '2026-12-11'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
-content_sha256: c18ae3616f35ef3bffd8bd490c05a13dfe55c8dc3dfc5176e911667a23634f96
+content_sha256: 04191bcbee8a56c1afd2e1deaf941032332dea9068cc789461cca7023f943fa4
 facts_sha256: 5798366552a25c76d166a50a46ea86a068414fb772768ab93dc71df89b26cbde
 ---
 

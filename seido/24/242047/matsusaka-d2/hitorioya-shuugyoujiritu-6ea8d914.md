@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsusaka.mie.jp/site/kosodate-zyouhou/hitorioya-shuugyoujiritu.html
 source: matsusaka-d2
 source_id: hitorioya-shuugyoujiritu-6ea8d914
-source_updated: '2024-10-25'
+source_updated: '2026-12-01'
 license: 不明
 attribution: 松阪市「松阪市 手当・助成」を加工して作成
-content_sha256: deb5c8fc9e7614dbed81220747f345143b0d1b2b587c1dee689d87d5d3abfd58
+content_sha256: 0c339eac3759fe098682536d4a73af30c67f52d893c824e0047d36269ee616e2
 facts_sha256: deb5c8fc9e7614dbed81220747f345143b0d1b2b587c1dee689d87d5d3abfd58
 ---
 

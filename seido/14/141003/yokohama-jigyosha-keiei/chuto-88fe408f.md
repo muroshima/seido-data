@@ -6,10 +6,10 @@ support: null
 url: https://www.city.yokohama.lg.jp/business/kigyoshien/keieishien/chuto.html
 source: yokohama-jigyosha-keiei
 source_id: chuto-88fe408f
-source_updated: '2026-08-12'
+source_updated: '2026-12-10'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
-content_sha256: 8329c4420f080d31e3dd137664ad9f407d41c36ceb3ade51f6ced7a5dcdfec89
+content_sha256: 135469bcc40ffeaabd73f3a3fabfd34afb67258d7b36bc29f06568dc106fba86
 facts_sha256: 8329c4420f080d31e3dd137664ad9f407d41c36ceb3ade51f6ced7a5dcdfec89
 ---
 

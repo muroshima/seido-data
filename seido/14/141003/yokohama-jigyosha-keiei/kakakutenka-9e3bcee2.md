@@ -6,10 +6,10 @@ support: null
 url: https://www.city.yokohama.lg.jp/business/kigyoshien/keieishien/kakakutenka.html
 source: yokohama-jigyosha-keiei
 source_id: kakakutenka-9e3bcee2
-source_updated: '2025-11-11'
+source_updated: '2026-12-10'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
-content_sha256: 23d2734624cb112b6b30cb4530f2bed6e1b2021d9d79579c1d84656b4e6af647
+content_sha256: 808229b781ce777e66a21a72db6cda55a48e7a0a8d165f749f7b7ae1afba1a75
 facts_sha256: 23d2734624cb112b6b30cb4530f2bed6e1b2021d9d79579c1d84656b4e6af647
 ---
 

@@ -9,7 +9,7 @@ source_id: allNewsList-a02fce20
 source_updated: null
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 高齢者の生活を支援するサービス」を加工して作成
-content_sha256: 9d214e24b8f81c0c849d0a8a2a614e29ee511e53eac70eff69902c0ffedc5856
+content_sha256: 9598446346fab64a5b08e40c65829f794b1ee1fed532cd6669d6f1104f7db6c6
 facts_sha256: 4290ffe14e002bd1c04f59cfaa07c43bc010f76d4ff8d54aff22d40a403af367
 ---
 

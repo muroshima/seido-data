@@ -6,10 +6,10 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/kondate.html
 source: nagaoka-d3
 source_id: kondate-716ea473
-source_updated: '2026-11-01'
+source_updated: '2026-12-10'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
-content_sha256: e52b55b2553f6c29e5bf1a69ff54ae8bc910106833507015e334e17d2d93d3c2
+content_sha256: a55b87de1213386d662c6a60c4d86e789acb0268dd186e1bd5712c0ebde0c5b7
 facts_sha256: e52b55b2553f6c29e5bf1a69ff54ae8bc910106833507015e334e17d2d93d3c2
 ---
 

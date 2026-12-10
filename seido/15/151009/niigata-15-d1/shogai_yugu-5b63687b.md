@@ -6,10 +6,10 @@ support: null
 url: https://www.city.niigata.lg.jp/kurashi/shigoto/sokushin/shougaisha_koyou/shogai_yugu.html
 source: niigata-15-d1
 source_id: shogai_yugu-5b63687b
-source_updated: '2026-10-21'
+source_updated: '2026-11-30'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
-content_sha256: 94fae1c7d3dfc9c912c278d3750c29c391176d187524fb88838bf6da04588485
+content_sha256: b63d4c6108dfd2fa4895aff2bff1ca23717adac6543412a1dc72c30bc56f330e
 facts_sha256: 94fae1c7d3dfc9c912c278d3750c29c391176d187524fb88838bf6da04588485
 ---
 

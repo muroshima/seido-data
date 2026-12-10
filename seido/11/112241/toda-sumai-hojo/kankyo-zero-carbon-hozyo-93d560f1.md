@@ -6,10 +6,10 @@ support: null
 url: https://www.city.toda.saitama.jp/soshiki/212/kankyo-zero-carbon-hozyo.html
 source: toda-sumai-hojo
 source_id: kankyo-zero-carbon-hozyo-93d560f1
-source_updated: '2026-12-04'
+source_updated: '2026-12-11'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 住まい」を加工して作成
-content_sha256: ff8f462305caae2ea79d3c98bb3a0e5698106ffdf6a534f780076ce27edcfc53
+content_sha256: 817694d68d8c2777cf5a96bec714c42b75529555e2bbcbee68b973f20fbf458c
 facts_sha256: ff8f462305caae2ea79d3c98bb3a0e5698106ffdf6a534f780076ce27edcfc53
 ---
 

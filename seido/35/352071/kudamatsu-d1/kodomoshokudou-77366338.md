@@ -6,10 +6,10 @@ support: null
 url: https://www.city.kudamatsu.lg.jp/kodomokatei/kodomoshokudou.html
 source: kudamatsu-d1
 source_id: kodomoshokudou-77366338
-source_updated: '2026-10-30'
+source_updated: '2026-12-10'
 license: 不明
 attribution: 下松市「下松市 相談支援・助成」を加工して作成
-content_sha256: 59b5c64efbc02c9115225f11f0acc7b032dada085188ae7a6fc840a6a7193cc9
+content_sha256: 3baa18223f928efb17a04d56efa885baa4aeba00a14357e6cd99c59b1aa4d161
 facts_sha256: 59b5c64efbc02c9115225f11f0acc7b032dada085188ae7a6fc840a6a7193cc9
 ---
 

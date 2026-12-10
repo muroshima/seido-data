@@ -6,10 +6,10 @@ support: null
 url: https://www.city.tarumizu.lg.jp/gakkokyoiku/kurashi/kosodate/kyoiku/gakkou/ryoko-jishuku.html
 source: tarumizu-d1
 source_id: ryoko-jishuku-61358d5a
-source_updated: '2026-01-29'
+source_updated: '2026-12-11'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
-content_sha256: 245e84d62f90110675f2c871853098c51a3ae7d4c68dddcf0af9dd37115317c1
+content_sha256: 5b23b97a5168bd3c68553763bcb332ce897b871ce7a35b16dac3db4dfb5752e8
 facts_sha256: 245e84d62f90110675f2c871853098c51a3ae7d4c68dddcf0af9dd37115317c1
 ---
 

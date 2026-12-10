@@ -6,10 +6,10 @@ support: null
 url: https://www.city.tarumizu.lg.jp/gakkokyoiku/kurashi/kosodate/kosodate/teate/shogaku.html
 source: tarumizu-d1
 source_id: shogaku-e1aaa1a9
-source_updated: '2026-03-23'
+source_updated: '2026-12-11'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
-content_sha256: f0b65ce9543030092c0a965be282a935d88f75331a2701cbf522f16fb51da3d9
+content_sha256: a242c27f4a9f355bc7832d8ed3b7bd5bf3e980999bd12288031b4b5d7c9f36a3
 facts_sha256: f0b65ce9543030092c0a965be282a935d88f75331a2701cbf522f16fb51da3d9
 ---
 

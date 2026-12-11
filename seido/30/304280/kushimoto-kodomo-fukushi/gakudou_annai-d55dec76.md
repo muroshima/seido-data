@@ -10,7 +10,7 @@ source_updated: null
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 串本町「串本町 子どもの福祉・制度」を加工して作成
 content_sha256: a4d63c296da60a48436f05525ff08c7f7aeeb2e2289b39b45d0c0d6a0f5499a9
-facts_sha256: fa80e89d491ca6f30587db18c188f30730e1331bdf188623b321796eae2db98f
+facts_sha256: a4d63c296da60a48436f05525ff08c7f7aeeb2e2289b39b45d0c0d6a0f5499a9
 ---
 
 # 令和8年度 学童保育所の入所案内
@@ -19,7 +19,7 @@ facts_sha256: fa80e89d491ca6f30587db18c188f30730e1331bdf188623b321796eae2db98f
 
 ## 支援内容
 
-学童保育所入所の申込受付
+学童保育所入所
 
 ## 期間
 
@@ -31,4 +31,4 @@ facts_sha256: fa80e89d491ca6f30587db18c188f30730e1331bdf188623b321796eae2db98f
 
 ## 問い合わせ
 
-串本町子育て支援センター「りぼん」
+串本町役場 こども未来課

@@ -10,7 +10,7 @@ source_updated: '2024-09-10'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 商工業・企業情報」を加工して作成
 content_sha256: 54c172a4a9a9a87d1a1bf6ed67fd12fae2267d6c234553b1f2051b1dbe945b98
-facts_sha256: e565b377962e8ac97907afa50ab403c0aebc50385c5e797e96042feeb0d8608a
+facts_sha256: 54c172a4a9a9a87d1a1bf6ed67fd12fae2267d6c234553b1f2051b1dbe945b98
 ---
 
 # 企業立地・拡大再投資に対する奨励措置

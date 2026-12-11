@@ -10,7 +10,7 @@ source_updated: '2026-12-09'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
 content_sha256: b947f157ad8b79c9543dfb7f2ae229146ee3eb32f86f4e252ddef32a6cc40f9b
-facts_sha256: 8e14aef4a60f2c5ac38bf5f906b001ad3d965d5dbf074a49269a3cbdaccf0279
+facts_sha256: b947f157ad8b79c9543dfb7f2ae229146ee3eb32f86f4e252ddef32a6cc40f9b
 ---
 
 # 福井県サービス継続支援事業補助金 (介護・障がい)について
@@ -23,8 +23,12 @@ facts_sha256: 8e14aef4a60f2c5ac38bf5f906b001ad3d965d5dbf074a49269a3cbdaccf0279
 
 ## 期間
 
-令和8年5月22日から7月31日
+障がい分野：令和8年12月9日～12月23日
 
 ## 利用方法
 
-申請フォームまたは書類提出
+申請フォームから提出
+
+## 問い合わせ
+
+福井県サービス継続支援事業補助金申請事務局（電話：050-3385-5142）

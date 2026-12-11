@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 湧別町「湧別町 補助･助成･支援」を加工して作成
 content_sha256: 59b59cc73960b4e73865badc3eb45af324bdc91e0e1ad644a6f61e03fd58baae
-facts_sha256: bfdc1672315bae1207ade9ab74c55dd0d2de06a9acb69c90f89466229885b22c
+facts_sha256: 59b59cc73960b4e73865badc3eb45af324bdc91e0e1ad644a6f61e03fd58baae
 ---
 
 # スポーツ・文化遠征費補助金

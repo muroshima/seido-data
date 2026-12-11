@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 湧別町「湧別町 補助･助成･支援」を加工して作成
 content_sha256: 93a0f9fa54f56b6ca1574b41fe24f67f4799a2ffc4da497f5200b1bf71e6ad5d
-facts_sha256: c4ad3508dc8d6288fe2bdd11fca5a4d8d09bc4264cc3af33dd28a8f3a94551a6
+facts_sha256: 93a0f9fa54f56b6ca1574b41fe24f67f4799a2ffc4da497f5200b1bf71e6ad5d
 ---
 
 # スポーツ安全保険
@@ -27,11 +27,11 @@ facts_sha256: c4ad3508dc8d6288fe2bdd11fca5a4d8d09bc4264cc3af33dd28a8f3a94551a6
 
 ## 期間
 
-毎年4月1日から3月31日
+4月1日～3月31日
 
 ## 利用方法
 
-インターネットで「スポあんネット」から申し込み
+インターネットで申し込み可能
 
 ## 問い合わせ
 

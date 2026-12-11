@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 湧別町「湧別町 補助･助成･支援」を加工して作成
 content_sha256: d58de089a90933dcdafced01cd86836d1cae4ce9d3f9ddb449488ed68c946cb1
-facts_sha256: 617e919d4aac534dfd389505fc6f3771dc34230da1d0dfa8f4910a6fb8e2ef8d
+facts_sha256: d58de089a90933dcdafced01cd86836d1cae4ce9d3f9ddb449488ed68c946cb1
 ---
 
 # スポーツや文化団体の合宿を歓迎しています
@@ -27,12 +27,12 @@ facts_sha256: 617e919d4aac534dfd389505fc6f3771dc34230da1d0dfa8f4910a6fb8e2ef8d
 
 ## 期間
 
-小学生・中学生・高校生は2泊3日以上6泊7日以内
+小学生・中学生・高校生：2泊3日以上6泊7日以内（公式大会出場時は3泊4日以上）
 
 ## 利用方法
 
-町内宿泊施設・施設利用
+町内宿泊施設・施設利用で、町外の団体を誘致
 
 ## 問い合わせ
 
-社会教育課社会教育グループ
+社会教育課社会教育グループ（電話01586-5-3132）

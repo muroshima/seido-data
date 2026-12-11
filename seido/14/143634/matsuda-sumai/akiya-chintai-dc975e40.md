@@ -10,7 +10,7 @@ source_updated: '2026-12-09'
 license: 私的使用・引用を除き無断複製・転載不可
 attribution: 松田町「松田町 住宅」を加工して作成
 content_sha256: ce62fb0933cb3f53f6a6a35e27ea054402209f0f9e342ae93743937af48008c0
-facts_sha256: 0f5552d56c50ff4278747be448218833453692113a75bca14359d9f5c08ba2f6
+facts_sha256: ce62fb0933cb3f53f6a6a35e27ea054402209f0f9e342ae93743937af48008c0
 ---
 
 # 掲載物件一覧（空家・空地バンク）

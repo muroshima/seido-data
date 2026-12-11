@@ -10,7 +10,7 @@ source_updated: '2026-12-08'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 障害福祉」を加工して作成
 content_sha256: 8e53d78d22b4706e862ac66a3e19ad17298efe2d88a61bc8981c1afa5ac8a8fc
-facts_sha256: 467d8e5b587c8c5051c3b8e2298567018e5a587db7ae35cf8460f30e3bde908f
+facts_sha256: 8e53d78d22b4706e862ac66a3e19ad17298efe2d88a61bc8981c1afa5ac8a8fc
 ---
 
 # 令和8年生活のしづらさなどに関する調査

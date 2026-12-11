@@ -9,7 +9,7 @@ source_id: kigyou_yushi_seido-2201c5f3
 source_updated: '2026-04-16'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 商工業・企業情報」を加工して作成
-content_sha256: 62e9a42b836c882aab37b751895df9c2df72029e0370ad3eb0fbab910cd0e9db
+content_sha256: 43592bf9fce7fa9a23f5305b0f3806ac88bccbf98ad192ce1b16bb7dc3d79f6c
 facts_sha256: 62e9a42b836c882aab37b751895df9c2df72029e0370ad3eb0fbab910cd0e9db
 ---
 

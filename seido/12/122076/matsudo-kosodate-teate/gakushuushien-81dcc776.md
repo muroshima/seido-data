@@ -10,7 +10,7 @@ source_updated: '2026-12-10'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 まつどDE子育て 各種給付・助成」を加工して作成
 content_sha256: 1556020d98f9e44a90e447266fbf1ef998b8c59cc6570d69ed4201ee128b4884
-facts_sha256: 9d4507b404ee4df6f96e52e36782ebbfa46c51c9d87a0aed209b0f78372aaab5
+facts_sha256: 1556020d98f9e44a90e447266fbf1ef998b8c59cc6570d69ed4201ee128b4884
 ---
 
 # 子どもの学習支援事業
@@ -31,4 +31,4 @@ facts_sha256: 9d4507b404ee4df6f96e52e36782ebbfa46c51c9d87a0aed209b0f78372aaab5
 
 ## 問い合わせ
 
-子ども未来応援課（電話047-366-7347）
+子ども未来応援課・自立相談支援センター

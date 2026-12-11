@@ -10,7 +10,7 @@ source_updated: '2026-12-09'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 まつどDE子育て 各種給付・助成」を加工して作成
 content_sha256: f26f6922278673f5d27ce4bb78379df1e099e71ee7559d3bd7088e67eab8ce35
-facts_sha256: b93486af0248a6e22250079be18f7270fb5cd0fc23821e6a36c45ddb25065000
+facts_sha256: f26f6922278673f5d27ce4bb78379df1e099e71ee7559d3bd7088e67eab8ce35
 ---
 
 # 児童手当

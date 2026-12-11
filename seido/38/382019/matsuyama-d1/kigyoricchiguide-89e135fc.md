@@ -10,7 +10,7 @@ source_updated: '2026-10-26'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: b951dfea7c2a3a1030f0a8f934ce06a3bffb0947cb8b6280bfa7cd3e9ea99a60
-facts_sha256: ce5528f4ecd1e1e60f0665470c0dd6a02640057724bb05b6900fc6e1d89cfc19
+facts_sha256: b951dfea7c2a3a1030f0a8f934ce06a3bffb0947cb8b6280bfa7cd3e9ea99a60
 ---
 
 # 企業立地ガイド
@@ -23,7 +23,7 @@ facts_sha256: ce5528f4ecd1e1e60f0665470c0dd6a02640057724bb05b6900fc6e1d89cfc19
 
 ## 期間
 
-2010年〜2026年
+2010年～2026年
 
 ## 問い合わせ
 

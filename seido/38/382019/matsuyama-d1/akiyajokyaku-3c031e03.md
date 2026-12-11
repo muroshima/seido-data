@@ -10,7 +10,7 @@ source_updated: '2026-12-02'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: ae3a0ca99e26c78ef508a71f4f4c286e6f32dfe9dbdd1dd1fd9d785fbcfc014f
-facts_sha256: 886e60daee24d7b71cf74887c885e3ed15fb710c7f5c4a646daacc9abce29245
+facts_sha256: ae3a0ca99e26c78ef508a71f4f4c286e6f32dfe9dbdd1dd1fd9d785fbcfc014f
 ---
 
 # 令和8年度（2026年度）老朽危険空家除却事業
@@ -19,7 +19,7 @@ facts_sha256: 886e60daee24d7b71cf74887c885e3ed15fb710c7f5c4a646daacc9abce29245
 
 ## 対象者
 
-解体工事の契約を検討している個人または事業者
+解体工事の契約を検討している個人または法人
 
 ## 支援内容
 
@@ -28,3 +28,11 @@ facts_sha256: 886e60daee24d7b71cf74887c885e3ed15fb710c7f5c4a646daacc9abce29245
 ## 期間
 
 解体工事の契約をする前に申請が必要
+
+## 利用方法
+
+補助金交付請求書（様式第8号）を記入し、提出
+
+## 問い合わせ
+
+住宅課

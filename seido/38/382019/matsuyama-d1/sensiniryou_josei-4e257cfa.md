@@ -10,7 +10,7 @@ source_updated: '2026-12-10'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: f31b23d2be4211fc3cdcca669f46c5a4c6fd02474c9eafcbb5a2532fa4b9a8f1
-facts_sha256: a0a65806e5d0dad041db36fd7e186fe5a5eef190b066d183e403f5bb9ef9c82b
+facts_sha256: f31b23d2be4211fc3cdcca669f46c5a4c6fd02474c9eafcbb5a2532fa4b9a8f1
 ---
 
 # 不妊治療に係る先進医療費助成事業（愛媛県との連携事業）
@@ -23,7 +23,7 @@ facts_sha256: a0a65806e5d0dad041db36fd7e186fe5a5eef190b066d183e403f5bb9ef9c82b
 
 ## 支援内容
 
-1回の申請あたり上限5万円の助成
+1回の申請あたり先進医療費の上限5万円を助成
 
 ## 期間
 

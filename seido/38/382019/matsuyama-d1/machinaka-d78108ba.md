@@ -10,7 +10,7 @@ source_updated: '2026-09-16'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 6368cf58f3ae4edd0dcc800e9d478d371665c92a241ac7ca3dea7799e6d5cbb5
-facts_sha256: 85195fa3871da0d630c99e17baf0cbce9df55d9609cc54513ae7419e79ad9bc6
+facts_sha256: 6368cf58f3ae4edd0dcc800e9d478d371665c92a241ac7ca3dea7799e6d5cbb5
 ---
 
 # まつやまライブ！まちなかパフォーマンス事業＜まちなか文化活動補助金＞
@@ -31,4 +31,4 @@ facts_sha256: 85195fa3871da0d630c99e17baf0cbce9df55d9609cc54513ae7419e79ad9bc6
 
 ## 問い合わせ
 
-文化・ことば課 089-948-6634
+文化・ことば課

@@ -10,7 +10,7 @@ source_updated: '2026-10-20'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 6bd40033c172201707ef267608af69399e1ee8c6163b6f51d40999526acd5f21
-facts_sha256: 49caaf6195b1ba74bd0f700d503d85eabc51ab9e51f9a3cf27eaba6e389f7daa
+facts_sha256: 6bd40033c172201707ef267608af69399e1ee8c6163b6f51d40999526acd5f21
 ---
 
 # 松山市愛顔っ子応援券
@@ -19,11 +19,11 @@ facts_sha256: 49caaf6195b1ba74bd0f700d503d85eabc51ab9e51f9a3cf27eaba6e389f7daa
 
 ## 対象者
 
-第2子以降の保護者
+第2子以降の乳児の保護者
 
 ## 支援内容
 
-乳児用紙おむつ購入時50,000円分応援券
+乳児用紙おむつ購入時に50,000円分応援券交付
 
 ## 期間
 

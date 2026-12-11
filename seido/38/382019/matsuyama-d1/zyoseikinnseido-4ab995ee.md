@@ -10,7 +10,7 @@ source_updated: '2026-10-06'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 01bdb2541356fc5c985e0a076d158f723e2c33b05bcb1a45eb545b21b64d069a
-facts_sha256: 58b40bee1f2345f78c78c286a29bd19bb9f70eeec7f3eac14feb0a5f40846c4b
+facts_sha256: 01bdb2541356fc5c985e0a076d158f723e2c33b05bcb1a45eb545b21b64d069a
 ---
 
 # スポーツ大会・合宿等開催助成金制度
@@ -23,11 +23,11 @@ facts_sha256: 58b40bee1f2345f78c78c286a29bd19bb9f70eeec7f3eac14feb0a5f40846c4b
 
 ## 支援内容
 
-会場費・機材費・広告費等の経費を助成
+予算内での助成金交付
 
 ## 期間
 
-大会・合宿終了後
+大会・合宿前日までに申請
 
 ## 問い合わせ
 

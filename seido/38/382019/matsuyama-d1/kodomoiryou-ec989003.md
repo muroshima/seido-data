@@ -10,7 +10,7 @@ source_updated: '2026-10-23'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 54b325a7dd3896aca93faa9055c2745a79f34d6b32c3f5e302166beb7e96644c
-facts_sha256: 80cb73ffea75c7a13462cd8462c55731c0990d1366814e31a189f0f55686fdb2
+facts_sha256: 54b325a7dd3896aca93faa9055c2745a79f34d6b32c3f5e302166beb7e96644c
 ---
 
 # 子ども医療費助成

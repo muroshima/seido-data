@@ -10,7 +10,7 @@ source_updated: '2026-12-09'
 license: 政府標準利用規約（第2.0版）準拠（CC BY 4.0互換）
 attribution: 神戸市「神戸市 子育ての助成・手当」を加工して作成
 content_sha256: 115baa28d07799eaa3dc6409316403bca547e7d144177fdf336edeb3032ef32b
-facts_sha256: ba44bd2c2e68aae3837d2d0e1705677134deabbec2afbb1808b4cfb974befb39
+facts_sha256: 115baa28d07799eaa3dc6409316403bca547e7d144177fdf336edeb3032ef32b
 ---
 
 # こども医療費助成
@@ -33,4 +33,4 @@ facts_sha256: ba44bd2c2e68aae3837d2d0e1705677134deabbec2afbb1808b4cfb974befb39
 
 ## 問い合わせ
 
-区役所の保険年金医療課またはe-KOBEでオンライン申請（一部機能停止中）
+区役所の保険年金医療課またはe-KOBEでオンライン申請可能

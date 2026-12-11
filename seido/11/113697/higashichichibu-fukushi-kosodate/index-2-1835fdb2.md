@@ -10,7 +10,7 @@ source_updated: '2026-03-26'
 license: 無断の複製・転載・改変を禁止
 attribution: 東秩父村「東秩父村 福祉・子育て」を加工して作成
 content_sha256: 3141f28e1da8a1e2fa775802d60c400b1671db3c36e98f913f0ff580115bf15c
-facts_sha256: df6bdbd05f25db26121a4f12f1953f0d899b4831a746cee611a844f9e42a9441
+facts_sha256: 3141f28e1da8a1e2fa775802d60c400b1671db3c36e98f913f0ff580115bf15c
 ---
 
 # 福祉・子育て

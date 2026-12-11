@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: おおい町「おおい町 補助・助成事業補助・助成事業について」を加工して作成
 content_sha256: a0f98574fd07ca6c61f0a26d1bdfeed9224312519f35e925e578de4dde69cf46
-facts_sha256: 519d0484052d04f7a97ecb57d5754be1dd9510286a30b69f130171b4c724314c
+facts_sha256: a0f98574fd07ca6c61f0a26d1bdfeed9224312519f35e925e578de4dde69cf46
 ---
 
 # 子育てカレンダー
@@ -19,7 +19,7 @@ facts_sha256: 519d0484052d04f7a97ecb57d5754be1dd9510286a30b69f130171b4c724314c
 
 ## 支援内容
 
-子育てに関するイベントや講座の情報提供
+子育てに関するイベントや講座の日程一覧
 
 ## 期間
 

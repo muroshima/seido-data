@@ -10,7 +10,7 @@ source_updated: '2020-04-01'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 南あわじ市「南あわじ市 子育て支援」を加工して作成
 content_sha256: 7ffcfff88abc4fd58fd3b1b329d711c6df991bbccfe90dcd297cbab816619061
-facts_sha256: 475b7c14f0145963120e303d92c605fe5447e4e935d8611bd3dec1a8a9232161
+facts_sha256: 7ffcfff88abc4fd58fd3b1b329d711c6df991bbccfe90dcd297cbab816619061
 ---
 
 # 児童虐待に関する相談

@@ -10,7 +10,7 @@ source_updated: '2026-04-01'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 南あわじ市「南あわじ市 子育て支援」を加工して作成
 content_sha256: f7334666f22f05b9622312fea2153b37b709f40cfc771b3596d63f65b2464c2b
-facts_sha256: 5e03ee72dca919ebdb726bc44ff990b1348851101d26747a2e1cc30be1ef3cf8
+facts_sha256: f7334666f22f05b9622312fea2153b37b709f40cfc771b3596d63f65b2464c2b
 ---
 
 # 出産祝金

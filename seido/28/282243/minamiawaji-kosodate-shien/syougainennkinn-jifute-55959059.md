@@ -10,7 +10,7 @@ source_updated: '2021-03-01'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 南あわじ市「南あわじ市 子育て支援」を加工して作成
 content_sha256: fe3acbe85497bfe2b671e4c23a24afe3e2c4679a64cfc8dc2f7e061c5bc198e5
-facts_sha256: 3b44e1c73d0a5551c8f3b628dbbc9cf79c49c5d19551c856fbd462e2cfa3a3f6
+facts_sha256: fe3acbe85497bfe2b671e4c23a24afe3e2c4679a64cfc8dc2f7e061c5bc198e5
 ---
 
 # 障害年金を受給中のひとり親の皆様へ
@@ -23,7 +23,7 @@ facts_sha256: 3b44e1c73d0a5551c8f3b628dbbc9cf79c49c5d19551c856fbd462e2cfa3a3f6
 
 ## 支援内容
 
-児童扶養手当と障害年金の併給が可能となり、差額を支給
+児童扶養手当と障害年金の併給が可能に
 
 ## 期間
 
@@ -31,4 +31,4 @@ facts_sha256: 3b44e1c73d0a5551c8f3b628dbbc9cf79c49c5d19551c856fbd462e2cfa3a3f6
 
 ## 利用方法
 
-申請が必要、令和3年6月30日までに子育てゆめるん課へ申し出
+申請が必要、令和3年6月30日までに子育てゆめるん課へお申し出

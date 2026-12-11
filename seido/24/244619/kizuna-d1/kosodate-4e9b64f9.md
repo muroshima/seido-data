@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 玉城町「玉城町 子育てへの支援・助成」を加工して作成
 content_sha256: 98e5bd591cb0650a50a37b8abe19b9b833b4d9606b34598188cf1e5b34131ee0
-facts_sha256: 4186550fb574d1af043b9dcb35958ffbaddb67ad1676897300c6efc3aad7502e
+facts_sha256: 98e5bd591cb0650a50a37b8abe19b9b833b4d9606b34598188cf1e5b34131ee0
 ---
 
 # 子育て支援
@@ -19,8 +19,12 @@ facts_sha256: 4186550fb574d1af043b9dcb35958ffbaddb67ad1676897300c6efc3aad7502e
 
 ## 対象者
 
-地域の子育て家庭
+0歳から18歳の児童とその保護者
+
+## 支援内容
+
+育児支援、遊び場提供、相談・指導、子育てサークル支援
 
 ## 問い合わせ
 
-保健福祉課
+保健福祉課（電話：0596-58-8203）

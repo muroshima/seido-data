@@ -10,7 +10,7 @@ source_updated: '2026-11-26'
 license: 不明
 attribution: 高知市「高知市 各補助金の受付状況」を加工して作成
 content_sha256: 7a25598bed93b1806f14f58b15031ceb6ad5554f9b892f9822ec5572d09db40f
-facts_sha256: e1280b48082936c76997c25bd6fe8ff580272d76257c4d0b0e9a414562d1c457
+facts_sha256: 7a25598bed93b1806f14f58b15031ceb6ad5554f9b892f9822ec5572d09db40f
 ---
 
 # 各補助金の受付状況
@@ -23,7 +23,7 @@ facts_sha256: e1280b48082936c76997c25bd6fe8ff580272d76257c4d0b0e9a414562d1c457
 
 ## 期間
 
-12月28日まで
+2026年12月28日まで
 
 ## 問い合わせ
 

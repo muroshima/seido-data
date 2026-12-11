@@ -10,7 +10,7 @@ source_updated: '2026-12-09'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
 content_sha256: a482da4b97cba2797a62dd393cac9c19993866decb484f81f4602f9f5a22cb94
-facts_sha256: e79ed8f9bc34b2a96f893d43cdf7638b1429bcf87a36d3bde23f37f1432ea43b
+facts_sha256: a482da4b97cba2797a62dd393cac9c19993866decb484f81f4602f9f5a22cb94
 ---
 
 # 令和８年度 横浜知財みらい企業 知的財産活動助成金のご案内

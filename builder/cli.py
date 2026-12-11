@@ -30,7 +30,7 @@ from pathlib import Path
 
 from . import BUILDER_VERSION, backlog, discover, extract, gitsync, http, registry, trial
 from . import map as map_
-from .model import SourceInfo
+from .model import SourceInfo, is_gov
 from .sources import Fetched, loader_for, source_info, stopped_at, today
 from .sources.webindex import GONE, LG, PDF, SINGLE_PAGE
 from .store import (
@@ -103,7 +103,8 @@ def page_gone(root: Path, row: dict[str, str], code: int, do_commit: bool, info)
             f"{GONE_DAYS} 日見つからなければ制度が終わったとみなして削除する。"
             "URL が変わっただけなら対応表を直す"
         )
-    return Fetched(observed, {LG.match(row["covers"]).group(1): []})
+    m = LG.match(row["covers"])
+    return Fetched(observed, {m.group(1) or m.group(2): []})
 
 
 def removal_reasons(
@@ -379,7 +380,8 @@ def update(
         print(f"未コミットの変更があるのでコミットできない:\n{dirty}", file=sys.stderr)
         return 1
 
-    names = {e["id"].removeprefix("lg:"): e["name"] for e in entities if e["lg_code"]}
+    # 団体コード（地方公共団体）・法人番号（国の機関）→ 団体名
+    names = {e["id"].split(":", 1)[1]: e["name"] for e in entities}
     failed = []
     results: dict[str, tuple[str, str, bool]] = {}  # 巡回の記録（observations.csv）
     gpu_busy = False
@@ -428,11 +430,11 @@ def update(
                         restored = True
                 # 更新が止まった取得元は、止まった時点の内容としてコミットする
                 fetched.observed = stopped_at(row) or fetched.observed
-                outside = {f"lg:{lg}" for lg in fetched.units} - registry.expand(
-                    row["covers"], entities
-                )
+                outside = {
+                    f"{'gov' if is_gov(lg) else 'lg'}:{lg}" for lg in fetched.units
+                } - registry.expand(row["covers"], entities)
                 if outside:
-                    raise ValueError(f"covers の範囲外の自治体: {sorted(outside)[:5]}")
+                    raise ValueError(f"covers の範囲外の団体: {sorted(outside)[:5]}")
                 before = len(list((root / "raw" / sid).glob("*/*.json")))
                 after = sum(len(records) for records in fetched.units.values())
                 dropped = sharp_drop(before, after)  # 許可されて書く急減か（削除の理由に使う）

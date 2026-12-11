@@ -8,7 +8,28 @@ from difflib import SequenceMatcher
 import yaml
 
 LG_CODE = re.compile(r"^\d{6}$")
+# 国の機関は法人番号（13 桁）で置く（seido/gov/<法人番号>/）
+GOV_CODE = re.compile(r"^\d{13}$")
 UNSAFE = re.compile(r"[^0-9A-Za-z._-]+")
+
+
+def is_gov(code: str) -> bool:
+    """団体のコードが国の機関の法人番号か（地方公共団体なら 6 桁の団体コード）。"""
+    return bool(GOV_CODE.match(code))
+
+
+def code_keys(code: str) -> tuple[str, str]:
+    """frontmatter と一覧で、団体のコードと名前を入れる列の名前。"""
+    return ("gov_code", "gov_name") if is_gov(code) else ("lg_code", "lg_name")
+
+
+def front_code(front: dict) -> str:
+    """制度ファイルの frontmatter から、団体のコード（団体コードか法人番号）を読む。"""
+    return front.get("lg_code") or front.get("gov_code")
+
+
+def front_name(front: dict) -> str:
+    return front.get("lg_name") or front.get("gov_name")
 
 
 def safe_id(raw_id: str) -> str:
@@ -31,7 +52,10 @@ class Seido:
 
 @dataclass
 class Record:
-    """取得元の 1 レコード。raw はそのまま raw/ に書く。seido が None なら seido/ に出さない。"""
+    """取得元の 1 レコード。raw はそのまま raw/ に書く。seido が None なら seido/ に出さない。
+
+    lg_code は地方公共団体なら団体コード（6 桁）、国の機関なら法人番号（13 桁）。
+    """
 
     lg_code: str
     lg_name: str
@@ -43,8 +67,10 @@ class Record:
     source_text: str | None = field(default=None, repr=False)
 
     def __post_init__(self) -> None:
-        if not LG_CODE.match(self.lg_code):
-            raise ValueError(f"全国地方公共団体コードは6桁: {self.lg_code!r}")
+        if not (LG_CODE.match(self.lg_code) or GOV_CODE.match(self.lg_code)):
+            raise ValueError(
+                f"団体コード（6 桁）か国の機関の法人番号（13 桁）ではない: {self.lg_code!r}"
+            )
         self.record_id = safe_id(self.record_id)
         if not self.record_id:
             raise ValueError("record_id が空")
@@ -109,8 +135,8 @@ def render(record: Record, source: SourceInfo) -> str:
     assert s is not None
     front = {
         "title": s.title,
-        "lg_code": record.lg_code,
-        "lg_name": record.lg_name,
+        code_keys(record.lg_code)[0]: record.lg_code,
+        code_keys(record.lg_code)[1]: record.lg_name,
         "support": s.support,
         "url": s.url,
         "source": source.name,

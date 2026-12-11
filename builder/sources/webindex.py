@@ -28,7 +28,8 @@ from .. import http, webpage
 from ..model import Record, Seido
 from . import Fetched, today
 
-LG = re.compile(r"^lg:(\d{6})$")
+# 1 つの団体。地方公共団体は団体コード、国の機関は法人番号
+LG = re.compile(r"^(?:lg:(\d{6})|gov:(\d{13}))$")
 NOT_HTML = re.compile(r"\.(pdf|docx?|xlsx?|csv|zip|jpe?g|png|gif|txt|pptx?)$", re.IGNORECASE)
 NOT_PAGE = re.compile(r"/cgi-bin/|/cgi-\w+/|/search/|/form/|/rss", re.IGNORECASE)
 MAX_PAGES = 300
@@ -41,8 +42,10 @@ QUERY_PAGES = "html-query"  # クエリ付きのリンクは / で終わって�
 def fetch(row: dict[str, str]) -> Fetched:
     m = LG.match(row["covers"])
     if not m:
-        raise ValueError(f"covers は 1 自治体（lg:<団体コード>）: {row['covers']!r}")
-    lg_code = m.group(1)
+        raise ValueError(
+            f"covers は 1 団体（lg:<団体コード> か gov:<法人番号>）: {row['covers']!r}"
+        )
+    lg_code = m.group(1) or m.group(2)
     index_url = row["url"]
     if not allowed(index_url):
         # 一覧ページ自体が robots.txt で禁止されている。既存のレコードは残す

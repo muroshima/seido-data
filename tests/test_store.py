@@ -69,9 +69,39 @@ def test_record_id_is_file_safe():
     )
 
 
-def test_lg_code_must_be_6_digits():
-    with pytest.raises(ValueError):
-        rec("13101", "a")
+def test_lg_code_must_be_6_digits_or_corporate_number():
+    for code in ("13101", "1310160", "800002013101"):
+        with pytest.raises(ValueError):
+            rec(code, "a")
+
+
+CAO = "2000012010019"  # 内閣府の法人番号
+
+
+def test_gov_records_go_under_seido_gov(tmp_path):
+    """国の機関の制度は seido/gov/<法人番号>/ に置き、gov_code・gov_name で団体を表す。"""
+    r = rec(CAO, "a")
+    r.lg_name = "内閣府"
+    _, seido = write_units(tmp_path, INFO, {CAO: [r]})
+    assert seido.added == [f"seido/gov/{CAO}/src/a.md"]
+    assert (tmp_path / "raw" / "src" / CAO / "a.json").exists()
+    front = store.read_front(tmp_path / seido.added[0])
+    assert front["gov_code"] == CAO and front["gov_name"] == "内閣府"
+    assert "lg_code" not in front and "lg_name" not in front
+
+    store.write_index(tmp_path)
+    lines = (tmp_path / "seido" / "gov" / "index.csv").read_text(encoding="utf-8").splitlines()
+    assert lines[0].startswith("path,gov_code,gov_name,title,")
+    assert lines[1].startswith(f"seido/gov/{CAO}/src/a.md,{CAO},内閣府,制度,")
+
+    store.append_removed(
+        tmp_path, "2026-12-11", "src", {seido.added[0]: "listing"}, {seido.added[0]: front}
+    )
+    removed = (tmp_path / "seido" / "gov" / "removed.csv").read_text(encoding="utf-8")
+    assert removed.splitlines() == [
+        "removed_on,path,gov_code,gov_name,title,source,reason",
+        f"2026-12-11,seido/gov/{CAO}/src/a.md,{CAO},内閣府,制度,src,listing",
+    ]
 
 
 def test_duplicate_in_later_unit_writes_nothing(tmp_path):
@@ -163,3 +193,14 @@ def test_repository_data_has_no_api_keys():
         text=True,
     ).stdout.split()
     assert not found, f"API キーが残っている: {found[:5]}"
+
+
+def test_gov_record_is_read_back_by_fill(tmp_path):
+    """取り出しの後追い（seido fill）が、国の機関の制度ファイルから Record を組み立て直せる。"""
+    from builder import backlog
+
+    r = rec(CAO, "a")
+    r.lg_name = "内閣府"
+    write_units(tmp_path, INFO, {CAO: [r]})
+    back = backlog.load_record(tmp_path, "src", tmp_path / f"seido/gov/{CAO}/src/a.md")
+    assert (back.lg_code, back.lg_name, back.raw) == (CAO, "内閣府", r.raw)

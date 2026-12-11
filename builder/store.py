@@ -14,7 +14,7 @@ from pathlib import Path
 
 import yaml
 
-from .model import Record, SourceInfo, check_publishable, render
+from .model import Record, SourceInfo, check_publishable, front_name, is_gov, render
 
 
 @dataclass
@@ -34,8 +34,19 @@ def raw_dir(root: Path, source: str, lg_code: str) -> Path:
     return root / "raw" / source / lg_code
 
 
+GOV = "gov"  # 国の機関の制度を置くディレクトリ（seido/gov/<法人番号>/）
+
+
 def seido_dir(root: Path, source: str, lg_code: str) -> Path:
-    return root / "seido" / lg_code[:2] / lg_code / source
+    return root / "seido" / (GOV if is_gov(lg_code) else lg_code[:2]) / lg_code / source
+
+
+def with_gov_keys(columns: tuple[str, ...], pref: str) -> tuple[str, ...]:
+    """国の機関の一覧では、lg_code・lg_name の列を gov_code・gov_name にする。"""
+    if pref != GOV:
+        return columns
+    names = {"lg_code": "gov_code", "lg_name": "gov_name"}
+    return tuple(names.get(c, c) for c in columns)
 
 
 # libyaml があれば C の safe な読み込みを使う（約 5 万ファイルを読む index が数倍速い・#185）
@@ -71,9 +82,10 @@ _index_rows: dict[Path, tuple[tuple[int, int], list]] = {}
 
 def index_csv(root: Path, pref: str) -> str:
     """seido/<pref>/index.csv の中身。制度 1 件 1 行で、frontmatter の主な項目を並べる。"""
+    columns = with_gov_keys(INDEX_COLUMNS, pref)
     out = io.StringIO()
     writer = csv.writer(out, lineterminator="\n")
-    writer.writerow(INDEX_COLUMNS)
+    writer.writerow(columns)
     paths = sorted((root / "seido" / pref).glob("*/*/*.md"))
     keys = {}
     for path in paths:
@@ -83,7 +95,7 @@ def index_csv(root: Path, pref: str) -> str:
     # 読み込みはファイルを開く待ちが大半なので、並べて読む（#185）
     with ThreadPoolExecutor(max_workers=8) as pool:
         for path, front in zip(stale, pool.map(read_front, stale), strict=True):
-            row = ["" if front.get(c) is None else front[c] for c in INDEX_COLUMNS[1:]]
+            row = ["" if front.get(c) is None else front[c] for c in columns[1:]]
             _index_rows[path] = (keys[path], row)
     for path in paths:
         writer.writerow([path.relative_to(root).as_posix(), *_index_rows[path][1]])
@@ -107,14 +119,14 @@ def append_removed(root: Path, removed_on: str, source: str, rows: dict[str, str
         assert reason in REMOVED_REASONS, reason
         front = fronts.get(path, {})
         lg_code = path.split("/")[2]
-        row = [removed_on, path, lg_code, front.get("lg_name") or "", front.get("title") or ""]
+        row = [removed_on, path, lg_code, front_name(front) or "", front.get("title") or ""]
         by_pref.setdefault(path.split("/")[1], []).append([*row, source, reason])
     for pref, new in by_pref.items():
         target = root / "seido" / pref / "removed.csv"
         out = io.StringIO()
         writer = csv.writer(out, lineterminator="\n")
         if not target.exists():
-            writer.writerow(REMOVED_COLUMNS)
+            writer.writerow(with_gov_keys(REMOVED_COLUMNS, pref))
         writer.writerows(new)
         target.parent.mkdir(parents=True, exist_ok=True)
         with target.open("a", encoding="utf-8") as f:
@@ -159,7 +171,7 @@ def write_observations(root: Path, day: str, results: dict[str, tuple[str, str, 
 
 
 def index_prefs(root: Path) -> list[str]:
-    """制度ファイルのある都道府県のコード。"""
+    """制度ファイルのある都道府県のコード（国の機関の制度があれば gov も）。"""
     return sorted({p.parent.parent.parent.name for p in (root / "seido").glob("*/*/*/*.md")})
 
 

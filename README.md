@@ -77,6 +77,7 @@ seido/<都道府県コード2桁>/index.csv                      その都道府
 seido/<都道府県コード2桁>/removed.csv                    削除した制度と理由
 seido/observations.csv                                 取得元ごとの最後に見に行った日と結果
 seido/<都道府県コード2桁>/<団体コード6桁>/<source_id>/<ID>.md   制度 1 件
+seido/gov/<法人番号13桁>/<source_id>/<ID>.md                  国の機関の制度 1 件（一覧は seido/gov/index.csv）
 raw/<source_id>/<団体コード6桁>/<ID>.json                     取得元のレコード
 registry/                                              団体と取得元の対応表
 ```
@@ -152,6 +153,7 @@ uv run pytest
 
 - `seido/<prefecture code>/index.csv`: one row per program in that prefecture (path, municipality code and name, title, monetary/in-kind, source, URL, license, attribution). See [docs/schema.md](docs/schema.md).
 - `seido/<pref>/<municipality>/<source>/<id>.md`: one program, YAML frontmatter plus sections in Japanese.
+- `seido/gov/<corporate number>/<source>/<id>.md`: one program of a national agency. Its frontmatter and `seido/gov/index.csv` use `gov_code` / `gov_name` instead of `lg_code` / `lg_name`.
 - Coverage (2026-12-02): 52,800 programs from 1,291 municipalities and 37 prefectural governments. Sources are registered for 1,324 of 1,741 municipalities; programs for newly added regions appear as the daily crawl reaches them. History starts on 2026-11-13.
 - For 87% of programs (sources that forbid redistribution or whose terms are unchecked), only short facts extracted by a local LLM are kept, not the original text. The facts can be wrong or incomplete; check the `url` page.
 - Data: CC BY 4.0 (also credit the original source in `attribution`). Code: MIT. No warranty.

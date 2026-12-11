@@ -648,3 +648,42 @@ def test_observations_record_each_source(repo, monkeypatch):
     ]
     assert run("log", "-1", "--format=%s").stdout.decode().startswith("巡回の記録（2026-01-02")
     assert not run("status", "--porcelain").stdout
+
+
+def test_national_agency_source_is_written_under_seido_gov(repo, monkeypatch):
+    """国の機関の取得元（内閣府）は seido/gov/<法人番号>/ に書き、一覧に機関名を入れる。"""
+    root, run = repo
+    cao = "2000012010019"
+    # 事実だけの取得元なので、raw は URL と題名だけ
+    r = Record(
+        lg_code=cao,
+        lg_name="",
+        record_id="a",
+        raw={"url": "https://www.bousai.go.jp/a.html", "title": "a"},
+        seido=Seido(title="a", support="金銭", url=None, source_updated=None),
+    )
+    fetched = Fetched(date(2026, 1, 1), {cao: [r]})
+    monkeypatch.setattr(cli, "loader_for", lambda row: SimpleNamespace(fetch=lambda row: fetched))
+    sid = "cao-bousai-kakusyuseido"
+    assert cli.main(["--root", str(root), "update", sid, "--commit"]) == 0
+    files = run("show", "--name-only", "--format=", "HEAD~1").stdout.decode().split()
+    assert f"seido/gov/{cao}/{sid}/a.md" in files
+    assert "seido/gov/index.csv" in files
+    lines = (root / "seido/gov/index.csv").read_text(encoding="utf-8").splitlines()
+    assert lines[1].startswith(f"seido/gov/{cao}/{sid}/a.md,{cao},内閣府,a,")
+
+
+@pytest.mark.parametrize(
+    ("sid", "unit"),
+    [
+        ("cao-bousai-kakusyuseido", "8000012010038"),  # 内閣府の取得元にデジタル庁の制度
+        ("tokyo-ods-support-132101", "2000012010019"),  # 小金井市の取得元に内閣府の制度
+    ],
+)
+def test_unit_outside_covers_is_refused(repo, monkeypatch, sid, unit):
+    """取得元の covers に無い団体・機関の制度は書かない（国の機関と自治体を取り違えない）。"""
+    root, _ = repo
+    fetched = Fetched(date(2026, 1, 1), {unit: [rec(unit, "a")]})
+    monkeypatch.setattr(cli, "loader_for", lambda row: SimpleNamespace(fetch=lambda row: fetched))
+    assert cli.main(["--root", str(root), "update", sid]) == 2  # 取り込み失敗
+    assert not (root / "seido").exists() or not list((root / "seido").glob("*/*/*/*.md"))

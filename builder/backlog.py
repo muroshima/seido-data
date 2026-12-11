@@ -27,7 +27,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from . import BUILDER_VERSION, extract, gitsync, webpage
-from .model import Record, Seido, SourceInfo, check_publishable, render
+from .model import Record, Seido, SourceInfo, check_publishable, front_code, front_name, render
 from .sources import source_info, stopped_at, today
 from .sources.webindex import PDF
 from .store import read_front, read_sections, seido_dir
@@ -69,10 +69,10 @@ def page_text(url: str, fmt: str) -> str:
 def load_record(root: Path, source_id: str, path: Path) -> Record:
     """seido/ の Markdown と raw/ の JSON から、書き出したときの Record を組み立て直す。"""
     front = read_front(path)
-    raw_path = root / "raw" / source_id / front["lg_code"] / f"{path.stem}.json"
+    raw_path = root / "raw" / source_id / front_code(front) / f"{path.stem}.json"
     return Record(
-        lg_code=front["lg_code"],
-        lg_name=front["lg_name"],
+        lg_code=front_code(front),
+        lg_name=front_name(front),
         record_id=path.stem,
         raw=json.loads(raw_path.read_text(encoding="utf-8")),
         seido=Seido(
@@ -165,7 +165,7 @@ def lacking_numbers(root: Path, source_id: str) -> list[Path]:
         sha = front.get("content_sha256")
         if not sha or front.get("facts_sha256") != sha:
             continue  # 取り出し待ち。取り出すときに聞き直しが効く
-        if asked.get(f"{front['lg_code']}/{path.stem}") == sha:
+        if asked.get(f"{front_code(front)}/{path.stem}") == sha:
             continue
         if has_numbers(read_sections(path)):
             continue

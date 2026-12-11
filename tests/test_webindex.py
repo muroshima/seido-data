@@ -249,3 +249,15 @@ def test_robots_server_error_still_fails(monkeypatch):
     with pytest.raises(urllib.error.HTTPError):
         webindex.allowed(f"{SITE}/kosodate/teate/index.html")
     webindex.robots.cache_clear()
+
+
+@pytest.mark.parametrize("covers", ["gov:2000012010019", "lg:*", "gov:*", "lg:131016;lg:131024"])
+def test_covers_is_one_local_government_or_one_national_agency(site, covers):
+    """国の機関の取得元（内閣府）は、法人番号の団体として取り込む。複数の団体はとれない。"""
+    row = {**ROW, "covers": covers, "format": "html-page"}
+    site({row["url"]: page("被災者生活再建支援制度", "住宅が全壊した世帯に最大300万円")})
+    if covers.startswith("gov:2"):
+        assert list(webindex.fetch(row).units) == ["2000012010019"]
+    else:
+        with pytest.raises(ValueError, match="1 団体"):
+            webindex.fetch(row)

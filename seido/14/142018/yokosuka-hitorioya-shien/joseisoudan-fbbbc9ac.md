@@ -10,7 +10,7 @@ source_updated: '2026-12-10'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 ひとり親家庭への支援【まとめ】」を加工して作成
 content_sha256: af63fadfeb96e59778a699fc549fbe17db59e918b797630b78cad74c02b830bd
-facts_sha256: efd3898dd6dba57dce786b585c85f2eca64aeca8d0af6d083d48cab50a8bd1c2
+facts_sha256: af63fadfeb96e59778a699fc549fbe17db59e918b797630b78cad74c02b830bd
 ---
 
 # デュオよこすか「女性のための相談室」
@@ -31,7 +31,7 @@ facts_sha256: efd3898dd6dba57dce786b585c85f2eca64aeca8d0af6d083d48cab50a8bd1c2
 
 ## 利用方法
 
-電話相談（無料）
+電話相談（無料・予約不要）
 
 ## 問い合わせ
 

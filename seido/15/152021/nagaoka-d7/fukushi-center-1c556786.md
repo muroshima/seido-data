@@ -10,7 +10,7 @@ source_updated: '2026-12-09'
 license: 不明
 attribution: 長岡市「長岡市 助成金・サービス」を加工して作成
 content_sha256: d3e2b42c3a79d49c6017b99fbd000bba11f81300ed8e47133812c15d2e013e2e
-facts_sha256: b564af60a85829e631a9d79ceb83f6612a5f814175676bb9f2c4c336ff921a60
+facts_sha256: d3e2b42c3a79d49c6017b99fbd000bba11f81300ed8e47133812c15d2e013e2e
 ---
 
 # 長岡市社会福祉センター「トモシア」

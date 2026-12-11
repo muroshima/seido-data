@@ -10,9 +10,21 @@ source_updated: null
 license: 不明
 attribution: 笠置町「笠置町 福祉・健康・子育て」を加工して作成
 content_sha256: 31aafb4db678a76a5c8f25d73b4de14360fb77a79a7b0fd9101c6c302c0b286c
-facts_sha256: 2c86a51ee4675e7eb1d82b7293407523fbdfedc88a70d8f209952902d493857f
+facts_sha256: 31aafb4db678a76a5c8f25d73b4de14360fb77a79a7b0fd9101c6c302c0b286c
 ---
 
 # 人生のできごと
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 対象者
+
+妊娠・出産
+
+## 支援内容
+
+森永乳業が子育て支援品提供
+
+## 期間
+
+2023年7月26日

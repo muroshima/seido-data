@@ -10,6 +10,7 @@
   サイトや取り直されたドメインから、巡回する機械の LAN やローカルのサービスへ向けられないように
 - 応答は MAX_BYTES までしか読まない
 - Imperva（Incapsula）の関門に当たったら、ブラウザで開いて Cookie をもらい、取り直す（browser.py）
+  関門を通ったホストへの http のリンクは https で取る（Cookie は https でしか送らない）
 """
 
 import http.client
@@ -113,6 +114,10 @@ def get(url: str, params: dict[str, str] | None = None, retries: int = 3) -> byt
         url = f"{url}?{urllib.parse.urlencode(params)}"
     url = urllib.parse.quote(url, safe=URL_SAFE)
     host = urllib.parse.urlsplit(url).netloc
+    # 関門を https で通ったホストへの http のリンク（日進市の一覧に 1 件ある）は https で取る。
+    # Cookie は http では送らないので、http のままだと関門で落ちる
+    if url.startswith("http://") and host in _cookies:
+        url = "https://" + url.removeprefix("http://")
     cleared = False  # 1 回の取得でブラウザを開くのは 1 度まで。開いた分は試行に数えない
     attempt = -1
     with _lock(host):
@@ -139,6 +144,9 @@ def get(url: str, params: dict[str, str] | None = None, retries: int = 3) -> byt
                         if cookie:
                             cleared = True
                             _cookies[host] = cookie
+                            # Cookie は https でしか送らないので、https で取り直す
+                            if url.startswith("http://"):
+                                url = "https://" + url.removeprefix("http://")
                             attempt -= 1
                             continue
                         _gate_failed.add(host)  # ブラウザが失敗した。開き直さない

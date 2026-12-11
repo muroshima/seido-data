@@ -182,13 +182,26 @@ def test_browser_is_opened_once_per_fetch(monkeypatch):
     assert len(opened) == 1
 
 
-def test_cookie_stays_with_its_host_and_https(monkeypatch):
+def test_cookie_stays_with_its_host(monkeypatch):
     sent = _serve(monkeypatch, "never")
     monkeypatch.setattr(http, "_cookies", {"a.example.jp": "incap_ses=1"})
-    for url in ("https://b.example.jp/", "http://a.example.jp/"):
-        with pytest.raises(urllib.error.HTTPError):
-            http.get(url, retries=1)
-    assert sent == [None, None]
+    with pytest.raises(urllib.error.HTTPError):
+        http.get("https://b.example.jp/", retries=1)
+    assert sent == [None]
+
+
+def test_http_link_to_cleared_host_is_fetched_over_https(monkeypatch):
+    """日進市: 一覧の中の http のリンクは、関門を通ったホストなら https で Cookie を付けて取る。"""
+    _serve(monkeypatch, "incap_ses=1")
+    monkeypatch.setattr(http, "_cookies", {"a.example.jp": "incap_ses=1"})
+    urls = []
+    serve = http._open
+    monkeypatch.setattr(http, "_open", lambda req: urls.append(req.full_url) or serve(req))
+    assert http.get("http://a.example.jp/14939.html") == b"ok"
+    # 関門を通っていないホストの http は、そのまま http で Cookie を付けずに取る
+    with pytest.raises(urllib.error.HTTPError):
+        http.get("http://b.example.jp/", retries=1)
+    assert urls == ["https://a.example.jp/14939.html", "http://b.example.jp/"]
 
 
 def test_failed_browser_falls_back_to_normal_retries(monkeypatch):
@@ -247,3 +260,15 @@ def test_only_incapsula_403_is_a_gate():
     assert not browser.challenged(_gate("https://x.example/", code=404))
     # 関門が 302 で戻し続け、urllib がリダイレクトの循環で止めたとき
     assert browser.challenged(_gate("https://x.example/", code=302))
+
+
+def test_http_url_hitting_gate_first_is_retried_over_https(monkeypatch):
+    """Cookie を持つ前に http の URL で関門に当たっても、もらった Cookie で https で取り直す。"""
+    _serve(monkeypatch, "incap_ses=1")
+    monkeypatch.setenv("SEIDO_BROWSER", "1")
+    monkeypatch.setattr(http.browser, "cookies", lambda url, ua, stop: "incap_ses=1")
+    urls = []
+    serve = http._open
+    monkeypatch.setattr(http, "_open", lambda req: urls.append(req.full_url) or serve(req))
+    assert http.get("http://a.example.jp/14939.html") == b"ok"
+    assert urls == ["http://a.example.jp/14939.html", "https://a.example.jp/14939.html"]

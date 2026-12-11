@@ -10,7 +10,7 @@ source_updated: '2026-12-10'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 紀の川市「紀の川市 障害福祉課」を加工して作成
 content_sha256: 8cecbee8769394926d39f3cf5390283a2d49a7f286ae6f577ccb8e0f28209bf9
-facts_sha256: 4c4b4b22b968192a7346a50e45a578d0253a1cd32901f1a7a134c6f110ad5d04
+facts_sha256: 8cecbee8769394926d39f3cf5390283a2d49a7f286ae6f577ccb8e0f28209bf9
 ---
 
 # 障害者基本計画・障害福祉計画・障害児福祉計画
@@ -27,7 +27,7 @@ facts_sha256: 4c4b4b22b968192a7346a50e45a578d0253a1cd32901f1a7a134c6f110ad5d04
 
 ## 期間
 
-令和9年度から実施
+平成29年～令和8年
 
 ## 問い合わせ
 

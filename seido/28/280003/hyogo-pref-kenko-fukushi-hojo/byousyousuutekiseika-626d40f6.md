@@ -10,7 +10,7 @@ source_updated: '2026-12-09'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 兵庫県「兵庫県 補助・融資（健康・福祉）」を加工して作成
 content_sha256: 6581ee03c099c666e2bc642523ab39522fbd34a2a1b5a4aa73bfb0b9a8d7162a
-facts_sha256: 84dc39ae9f0462e7b20f9cf46eb46463c90a6f972f9f6a9140dcf61c4d1c1d52
+facts_sha256: 6581ee03c099c666e2bc642523ab39522fbd34a2a1b5a4aa73bfb0b9a8d7162a
 ---
 
 # 令和8年度病床数適正化緊急支援事業
@@ -27,7 +27,7 @@ facts_sha256: 84dc39ae9f0462e7b20f9cf46eb46463c90a6f972f9f6a9140dcf61c4d1c1d52
 
 ## 期間
 
-令和8年6月23日から令和9年2月15日
+令和8年6月23日～11月30日
 
 ## 利用方法
 

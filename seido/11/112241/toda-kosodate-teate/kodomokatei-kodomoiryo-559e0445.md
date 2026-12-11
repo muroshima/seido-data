@@ -10,7 +10,7 @@ source_updated: '2026-12-09'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 手当・助成（子育て・教育）」を加工して作成
 content_sha256: 6f505a1c69d76416da1f14f2e85c79f63a4fe5f6ad315b530fe41b7463947816
-facts_sha256: 13f85bebf69827da71b8e511c5490722aa0d21cf074fafa34ed7d9eed39e522b
+facts_sha256: 6f505a1c69d76416da1f14f2e85c79f63a4fe5f6ad315b530fe41b7463947816
 ---
 
 # こども医療費助成制度
@@ -25,9 +25,9 @@ facts_sha256: 13f85bebf69827da71b8e511c5490722aa0d21cf074fafa34ed7d9eed39e522b
 
 医療費一部負担金の助成
 
-## 期間
+## 利用方法
 
-保険扱い受診時
+申請が必要
 
 ## 問い合わせ
 

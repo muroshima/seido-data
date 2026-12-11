@@ -10,7 +10,7 @@ source_updated: '2026-12-10'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: a2501d995e6f69bdc34c1b5ae57b31c9424ee317c619256ed39cf1bdfae5e0d2
-facts_sha256: bb2c17628fecdc92417f2d173df42fc4187c3bc2590c6d9b0e50aca17aeb614a
+facts_sha256: a2501d995e6f69bdc34c1b5ae57b31c9424ee317c619256ed39cf1bdfae5e0d2
 ---
 
 # 先端設備等導入計画の認定

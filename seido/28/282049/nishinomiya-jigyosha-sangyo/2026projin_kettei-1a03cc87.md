@@ -10,7 +10,7 @@ source_updated: '2026-12-10'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: 4b88aa7c32ce63fa962b5582227049991f1c917ab07bd919dd7194bc201ac818
-facts_sha256: 75a9a2cd2432c6c329fe9efe9d54dc4d5893d7c46b109facbd751ec60da72333
+facts_sha256: 4b88aa7c32ce63fa962b5582227049991f1c917ab07bd919dd7194bc201ac818
 ---
 
 # 【令和8年度外部プロ人材活用支援事業】モニター事業者と課題を解決するプロ人材が決定しました！
@@ -27,7 +27,7 @@ facts_sha256: 75a9a2cd2432c6c329fe9efe9d54dc4d5893d7c46b109facbd751ec60da72333
 
 ## 利用方法
 
-外部プロ人材との連携・業務委託
+プロ人材との連携・業務委託
 
 ## 問い合わせ
 

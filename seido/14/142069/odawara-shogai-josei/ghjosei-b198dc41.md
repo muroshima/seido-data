@@ -9,7 +9,7 @@ source_id: ghjosei-b198dc41
 source_updated: '2026-06-02'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 各種助成・給付制度（障がい）」を加工して作成
-content_sha256: a5690023c89c16eafeb0ecb35777676992f4af891b511b47fe8ce7bb48359b15
+content_sha256: 79a8f3f979d11f25b7388bc2e22be73edf7884b07b5165100c3810f4b5c34531
 facts_sha256: a5690023c89c16eafeb0ecb35777676992f4af891b511b47fe8ce7bb48359b15
 ---
 

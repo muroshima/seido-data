@@ -9,7 +9,7 @@ source_id: index-2-2cc9fe42
 source_updated: '2026-12-08'
 license: 不明
 attribution: 糸魚川市「糸魚川市 支援制度」を加工して作成
-content_sha256: 5041cca2a830c0522c9dee97aa630bdcc9c8bfe5892179a0a07630c45edacbe7
+content_sha256: f05c3541bd29c0dc9fb29c644ee2044c8c3388c428f10c82b1bb310d1a18e9e3
 facts_sha256: 5041cca2a830c0522c9dee97aa630bdcc9c8bfe5892179a0a07630c45edacbe7
 ---
 

@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 三芳町「三芳町 高齢者」を加工して作成
 content_sha256: f250a1b82c9530fa82a6482c11eca8e0b0f6bd4cb16db54655c257fa15788926
-facts_sha256: 98a42cb622d5480ecfbec5f290f43c4f2b679fb8fbd9d995e256d8ea8b3f0238
+facts_sha256: f250a1b82c9530fa82a6482c11eca8e0b0f6bd4cb16db54655c257fa15788926
 ---
 
 # 地域包括支援センター
@@ -27,7 +27,7 @@ facts_sha256: 98a42cb622d5480ecfbec5f290f43c4f2b679fb8fbd9d995e256d8ea8b3f0238
 
 ## 利用方法
 
-来所または予約制
+来所または訪問
 
 ## 問い合わせ
 

@@ -10,7 +10,7 @@ source_updated: '2026-12-11'
 license: 不明
 attribution: 大村市「大村市 障がいに関する手続き・各種助成」を加工して作成
 content_sha256: 6e98bde43ebfbd7604deac90b52256f600ecfee8942e2deb26243b170e4fd5b8
-facts_sha256: 65a00d60fc391f911652c790b92bf0e96de62bd7ed4cadd5b81964f591f48617
+facts_sha256: 6e98bde43ebfbd7604deac90b52256f600ecfee8942e2deb26243b170e4fd5b8
 ---
 
 # 特別児童扶養手当
@@ -20,6 +20,10 @@ facts_sha256: 65a00d60fc391f911652c790b92bf0e96de62bd7ed4cadd5b81964f591f48617
 ## 対象者
 
 障害児童を家庭で養育する保護者
+
+## 支援内容
+
+障害児童の月額手当（重度：58,450円、中度：38,930円）
 
 ## 期間
 

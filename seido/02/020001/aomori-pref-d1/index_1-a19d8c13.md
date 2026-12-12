@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 青森県「青森県 補助金・助成金」を加工して作成
 content_sha256: 2d56e766918a9eca0a3798daa6417fa9ec880f0b80cff91401b6e5bce63ebba8
-facts_sha256: 38369279964885b37955a4506a1fd73f5fc42a5b7998721fcacf4e568cdae3b6
+facts_sha256: 2d56e766918a9eca0a3798daa6417fa9ec880f0b80cff91401b6e5bce63ebba8
 ---
 
 # 補助金・助成金
@@ -19,20 +19,20 @@ facts_sha256: 38369279964885b37955a4506a1fd73f5fc42a5b7998721fcacf4e568cdae3b6
 
 ## 対象者
 
-介護支援専門員
+中小企業者等
 
 ## 支援内容
 
-研修受講支援
+LPガス・特別高圧電気価格高騰対策
 
 ## 期間
 
-2026年12月
+令和8年7月分～9月分
 
 ## 利用方法
 
-申請が必要
+申請
 
 ## 問い合わせ
 
-高齢福祉保険課
+地域企業支援課

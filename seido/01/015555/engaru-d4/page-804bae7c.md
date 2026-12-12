@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 遠軽町「遠軽町 遠軽町生殖補助医療交通費助成のご案内」を加工して作成
 content_sha256: 3e275db24b148eecc5688c18a1cc6d5008ffd959240831dbe47a3d40dad5baeb
-facts_sha256: ecf98262aaf61153338638942c2f89b41a68bd128aa9e813302fe2107b45b3fc
+facts_sha256: 3e275db24b148eecc5688c18a1cc6d5008ffd959240831dbe47a3d40dad5baeb
 ---
 
 # 遠軽町 遠軽町生殖補助医療交通費助成のご案内
@@ -31,8 +31,8 @@ facts_sha256: ecf98262aaf61153338638942c2f89b41a68bd128aa9e813302fe2107b45b3fc
 
 ## 利用方法
 
-保健福祉課（げんき21）に申請
+保健福祉課に申請
 
 ## 問い合わせ
 
-遠軽町民生部保健福祉課 0158-42-4813
+遠軽町民生部保健福祉課（電話：0158-42-4813）

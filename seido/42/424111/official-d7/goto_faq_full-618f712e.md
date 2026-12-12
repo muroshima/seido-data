@@ -10,7 +10,7 @@ source_updated: '2014-01-01'
 license: 不明
 attribution: 新上五島町「新上五島町 町税の減免について」を加工して作成
 content_sha256: 3b89487cc75768f6ccb3dc720835446e30b5cd33ca7e67c47a0316b55bf04039
-facts_sha256: f8fa23b7732956048f40d9f25d2e1ed5d45a4a0cab11be90258c4abdbbd712a1
+facts_sha256: 3b89487cc75768f6ccb3dc720835446e30b5cd33ca7e67c47a0316b55bf04039
 ---
 
 # 新上五島町 町税の減免について

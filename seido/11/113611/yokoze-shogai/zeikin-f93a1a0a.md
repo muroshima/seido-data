@@ -10,7 +10,7 @@ source_updated: null
 license: 無断使用・複製・転載・改変を禁止
 attribution: 横瀬町「横瀬町 障がい者福祉」を加工して作成
 content_sha256: ce118968de401f7c438c3d60400403b313578e0d52f588ec932be5a8b47e18e3
-facts_sha256: a02123d23703a1ceb78ca78e07cacce9f397491b5b52245903a5f6de3791d70c
+facts_sha256: ce118968de401f7c438c3d60400403b313578e0d52f588ec932be5a8b47e18e3
 ---
 
 # 税金

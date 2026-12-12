@@ -10,7 +10,7 @@ source_updated: '2026-12-11'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 96e30f80db6746f8033e478615bfe7192f517d2ed21cc6bbb4e9025071fb417a
-facts_sha256: cdc50be89d97b2cfa0b1e945cc7f3d5fda45ede1cf0527dc3cfcb2ab2ac2bcc3
+facts_sha256: 96e30f80db6746f8033e478615bfe7192f517d2ed21cc6bbb4e9025071fb417a
 ---
 
 # 新型コロナウイルス感染症（学校関係）
@@ -19,19 +19,19 @@ facts_sha256: cdc50be89d97b2cfa0b1e945cc7f3d5fda45ede1cf0527dc3cfcb2ab2ac2bcc3
 
 ## 対象者
 
-市内小・中学校
+学校関係
 
 ## 支援内容
 
-新型コロナウイルス感染症対策
+新型コロナウイルス感染症の対応は国や市の方針、学校の感染症対策に応じて行われる
 
 ## 期間
 
-令和3年2月29日から
+令和5年5月8日から5類感染症
 
 ## 利用方法
 
-教育委員会学校教育課に問い合わせる
+学校教育課に問い合わせる
 
 ## 問い合わせ
 

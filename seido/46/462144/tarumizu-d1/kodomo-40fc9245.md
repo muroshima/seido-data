@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: 9eec394fd9abd97e79309d4c8de6c36c43a57de46891a17b2a38312f4f1911e2
-facts_sha256: 714167af1ae013639f16f1678af9df74c8485ae871c1bffb4c594c54d6c253e2
+facts_sha256: 9eec394fd9abd97e79309d4c8de6c36c43a57de46891a17b2a38312f4f1911e2
 ---
 
 # 子ども教育（保育園・学校等）

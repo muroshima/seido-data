@@ -10,7 +10,7 @@ source_updated: '2026-12-10'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: c2bfb2bf91786fa4725e50c169623bc0e300042087bfe45cfa2cfe18b4c79d46
-facts_sha256: 2a1829366935b727ea5f9504ac69ff1fe059067057e0e0983460969aa5b1ea32
+facts_sha256: c2bfb2bf91786fa4725e50c169623bc0e300042087bfe45cfa2cfe18b4c79d46
 ---
 
 # 垂水市立図書館
@@ -19,4 +19,4 @@ facts_sha256: 2a1829366935b727ea5f9504ac69ff1fe059067057e0e0983460969aa5b1ea32
 
 ## 問い合わせ
 
-垂水市立図書館　電話：0994-32-7111
+垂水市教育委員会社会教育課社会教育係

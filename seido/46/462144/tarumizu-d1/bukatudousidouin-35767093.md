@@ -10,7 +10,7 @@ source_updated: '2026-12-11'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
 content_sha256: b3c0174fb67952c2cda79313cd5254e3ca11272cc64e49c03c96389f8cbc8c24
-facts_sha256: 11f0c29e28d608035eef647660d29e165f4cc274b14f7bb5ae1bada70ab14a34
+facts_sha256: b3c0174fb67952c2cda79313cd5254e3ca11272cc64e49c03c96389f8cbc8c24
 ---
 
 # 垂水中央中学校の部活動指導員を募集中

@@ -10,7 +10,7 @@ source_updated: '2026-01-08'
 license: 不明
 attribution: 長与町「長与町 原爆被爆者に対する支援制度」を加工して作成
 content_sha256: 09aa928cf8e969af933387815db9114b6f78f3fa682f959840bd5960bccc05c1
-facts_sha256: eccfc81b055ef1043fdc2f79bd3e7970b530cbdbb6724debb60dc1bb3be73774
+facts_sha256: 09aa928cf8e969af933387815db9114b6f78f3fa682f959840bd5960bccc05c1
 ---
 
 # 原爆被爆者に対する支援制度

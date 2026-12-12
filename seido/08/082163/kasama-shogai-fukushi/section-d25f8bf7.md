@@ -10,7 +10,7 @@ source_updated: null
 license: 私的使用・引用の範囲を除き無断転載・複製・翻訳不可
 attribution: 笠間市「笠間市 障害者福祉」を加工して作成
 content_sha256: f329f1c8f46eddacaea1b9a29b4634a421f2c313247b8b540472d8ba1368e96a
-facts_sha256: 8bec27619cabe628d62fb392379e85a710870df22d0a5977c4daa3c04e96206f
+facts_sha256: f329f1c8f46eddacaea1b9a29b4634a421f2c313247b8b540472d8ba1368e96a
 ---
 
 # 社会福祉課

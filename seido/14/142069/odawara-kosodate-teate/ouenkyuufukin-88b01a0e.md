@@ -10,7 +10,7 @@ source_updated: '2026-03-19'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 届出・手当・給付金」を加工して作成
 content_sha256: 698793d9a1d0cad15bab0f19c52ea7bd0017dfcf29c67bb2d317c48f704a9b34
-facts_sha256: 709f5d613808e71dabec905f11479adc82470a555c7a63115786d42c990aebe3
+facts_sha256: 698793d9a1d0cad15bab0f19c52ea7bd0017dfcf29c67bb2d317c48f704a9b34
 ---
 
 # 妊婦のための支援給付（旧・出産・子育て応援給付金）

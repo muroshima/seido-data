@@ -10,7 +10,7 @@ source_updated: '2026-05-26'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 届出・手当・給付金」を加工して作成
 content_sha256: 584bdadf2778ce33ddbcc05a893215510db8f347b5b4667dd9f6dbd93d2c5393
-facts_sha256: be5849543a13f1e748ba06368e79f5ce7bdaaeb247293e05276b68d918c0d9ca
+facts_sha256: 584bdadf2778ce33ddbcc05a893215510db8f347b5b4667dd9f6dbd93d2c5393
 ---
 
 # 児童手当の手続方法
@@ -35,4 +35,4 @@ facts_sha256: be5849543a13f1e748ba06368e79f5ce7bdaaeb247293e05276b68d918c0d9ca
 
 ## 問い合わせ
 
-子ども若者部子ども政策課（電話：0465-33-1453）
+小田原市子ども若者部子ども政策課（電話：0465-33-1453）

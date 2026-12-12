@@ -10,7 +10,7 @@ source_updated: '2026-10-21'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 7ed30265d4a52d6ed098e0deb6b0edc7ed9f900072000207419a15c6c4da7bac
-facts_sha256: 737b681b80602d34f95ec06ff624d33b1c74301e892e7869b34985ec06a5b8a5
+facts_sha256: 7ed30265d4a52d6ed098e0deb6b0edc7ed9f900072000207419a15c6c4da7bac
 ---
 
 # 松山市人材育成事業補助金制度
@@ -31,7 +31,7 @@ facts_sha256: 737b681b80602d34f95ec06ff624d33b1c74301e892e7869b34985ec06a5b8a5
 
 ## 利用方法
 
-研修開始14日前までに申請書を提出
+研修開始14日前までに申請書等を提出
 
 ## 問い合わせ
 

@@ -10,7 +10,7 @@ source_updated: '2024-04-01'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: e3429a124c9091ecfa9f0a8afc8f8c664a6526ea0dd0095cb16160d34913faac
-facts_sha256: 67a8800e344762b0e3e03ed9a7a971ffba162cb5308713d8051c3bab522b3f22
+facts_sha256: e3429a124c9091ecfa9f0a8afc8f8c664a6526ea0dd0095cb16160d34913faac
 ---
 
 # 私道に共同排水設備を設置する方への助成
@@ -20,6 +20,10 @@ facts_sha256: 67a8800e344762b0e3e03ed9a7a971ffba162cb5308713d8051c3bab522b3f22
 ## 対象者
 
 私道に面する建築物の所有者
+
+## 支援内容
+
+共同排水設備設置工事費の2/3を助成（1,000円未満は切り捨て）
 
 ## 期間
 

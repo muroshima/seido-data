@@ -10,7 +10,7 @@ source_updated: '2026-11-09'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: eadc7fb62d65120f11ca0d5d2afef51fd501bc45f878d9138fbe9c70e4ec2f33
-facts_sha256: f1cac030d16c057ea6a90eb1c80eba97232a9d6c3a7cee41cc831535d45cfe07
+facts_sha256: eadc7fb62d65120f11ca0d5d2afef51fd501bc45f878d9138fbe9c70e4ec2f33
 ---
 
 # 【県市連携事業】出産世帯応援事業について
@@ -27,8 +27,8 @@ facts_sha256: f1cac030d16c057ea6a90eb1c80eba97232a9d6c3a7cee41cc831535d45cfe07
 
 ## 利用方法
 
-オンライン申請・窓口・郵送
+オンライン申請、窓口、郵送
 
 ## 問い合わせ
 
-松山市子育て支援課 089-948-6016
+089-948-6016

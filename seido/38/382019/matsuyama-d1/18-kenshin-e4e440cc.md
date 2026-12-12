@@ -10,7 +10,7 @@ source_updated: '2026-10-23'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 38a1f6a4cd6604601dc7682e0e469c63a2d365d257a877f4edab7f2efd7cbaf3
-facts_sha256: bb08014f86b62589f9c3bcd90e8cdc3ff8a5516ceeb3957d5efdfda2898cb9c6
+facts_sha256: 38a1f6a4cd6604601dc7682e0e469c63a2d365d257a877f4edab7f2efd7cbaf3
 ---
 
 # 18歳からの健診
@@ -19,11 +19,11 @@ facts_sha256: bb08014f86b62589f9c3bcd90e8cdc3ff8a5516ceeb3957d5efdfda2898cb9c6
 
 ## 対象者
 
-松山市内住民で、18歳から39歳まで、勤務先などで健康診断を受ける機会のない方
+松山市住民で、健康診断機会のない18歳から39歳
 
 ## 支援内容
 
-問診・診察・身体測定・検査を含む健康診断
+問診・検査等を受けることができる
 
 ## 期間
 
@@ -31,7 +31,7 @@ facts_sha256: bb08014f86b62589f9c3bcd90e8cdc3ff8a5516ceeb3957d5efdfda2898cb9c6
 
 ## 利用方法
 
-松山市医師会健診センターで予約制
+松山市医師会健診センターで予約受診
 
 ## 問い合わせ
 

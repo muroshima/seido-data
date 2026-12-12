@@ -10,7 +10,7 @@ source_updated: '2026-05-27'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 7ba45e02581a4eaaa32300171dacba07b3551955f92ea6f6f3f6631f5538b310
-facts_sha256: 4f18c6bbcbb51157afafe5a7338ed09e3a35ae1ab806126a03c03e60516829a3
+facts_sha256: 7ba45e02581a4eaaa32300171dacba07b3551955f92ea6f6f3f6631f5538b310
 ---
 
 # 松山市地域の宝みがきサポート事業補助金

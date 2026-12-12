@@ -10,7 +10,7 @@ source_updated: '2026-04-17'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 15b9fdf1b30cbc4ad83109e78359536bcdac36f9cc5632a1111a6d15806b5c1d
-facts_sha256: 19002f532403b7c37fdef276d0fdccb1ce80ad6052f062d1747b064946570132
+facts_sha256: 15b9fdf1b30cbc4ad83109e78359536bcdac36f9cc5632a1111a6d15806b5c1d
 ---
 
 # 松山市商店街振興に伴う補助金
@@ -25,9 +25,9 @@ facts_sha256: 19002f532403b7c37fdef276d0fdccb1ce80ad6052f062d1747b064946570132
 
 共同施設設置
 
-## 期間
+## 利用方法
 
-更新日2026年4月17日
+申請
 
 ## 問い合わせ
 

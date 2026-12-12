@@ -10,7 +10,7 @@ source_updated: '2026-10-16'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: e8fd9dcadd392b9687feec7b8ae8b719197311fad75045e5c7b308d4753b92d0
-facts_sha256: 04f229b9e9cd6ffc11f970096f1c58efe18d280de9dc9c86bc4c009f35e170bb
+facts_sha256: e8fd9dcadd392b9687feec7b8ae8b719197311fad75045e5c7b308d4753b92d0
 ---
 
 # 松山市脱炭素加速化補助金
@@ -23,7 +23,7 @@ facts_sha256: 04f229b9e9cd6ffc11f970096f1c58efe18d280de9dc9c86bc4c009f35e170bb
 
 ## 支援内容
 
-共同購入制度・補助金
+太陽光発電設備、蓄電池、またはその組み合わせの導入を支援
 
 ## 期間
 
@@ -31,8 +31,8 @@ facts_sha256: 04f229b9e9cd6ffc11f970096f1c58efe18d280de9dc9c86bc4c009f35e170bb
 
 ## 利用方法
 
-共同購入の取組に参加登録（無料で契約義務なし）、補助金の申請
+共同購入の取組に参加
 
 ## 問い合わせ
 
-環境・ゼロカーボンシティ推進課
+松山市環境・ゼロカーボンシティ推進課

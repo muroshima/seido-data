@@ -10,7 +10,7 @@ source_updated: '2026-10-26'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: bb0e21e348c5a6a2aad44869b02ed04d4f1764fc8d31a9be2d99842becd7a791
-facts_sha256: b951dfea7c2a3a1030f0a8f934ce06a3bffb0947cb8b6280bfa7cd3e9ea99a60
+facts_sha256: bb0e21e348c5a6a2aad44869b02ed04d4f1764fc8d31a9be2d99842becd7a791
 ---
 
 # 企業立地ガイド
@@ -19,11 +19,15 @@ facts_sha256: b951dfea7c2a3a1030f0a8f934ce06a3bffb0947cb8b6280bfa7cd3e9ea99a60
 
 ## 対象者
 
-企業
+IT企業
 
 ## 期間
 
-2010年～2026年
+2026年10月2日
+
+## 利用方法
+
+市内大学生との交流
 
 ## 問い合わせ
 

@@ -10,7 +10,7 @@ source_updated: '2022-04-01'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: feb6b90edee1341e03b211dfabac88cf5fada28503408186f61ebbf090e37d48
-facts_sha256: d8350766ff373e8612c6b295fba28aa20f73a37097c473f8c68b68ddfb0bc2fd
+facts_sha256: feb6b90edee1341e03b211dfabac88cf5fada28503408186f61ebbf090e37d48
 ---
 
 # 雨水利用促進助成制度
@@ -24,6 +24,10 @@ facts_sha256: d8350766ff373e8612c6b295fba28aa20f73a37097c473f8c68b68ddfb0bc2fd
 ## 期間
 
 2026年度終了
+
+## 利用方法
+
+小規模・中大規模別手続き
 
 ## 問い合わせ
 

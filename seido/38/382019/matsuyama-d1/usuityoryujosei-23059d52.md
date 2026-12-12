@@ -10,7 +10,7 @@ source_updated: '2025-02-25'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 67a0c65d9838e931a443eca2ab778d320a0a849b059c2f67dde8afd58012d64e
-facts_sha256: c6d4a8c6d2ee1433bb1284c097df565b2050aad5a127056aed156ff33e9b6eea
+facts_sha256: 67a0c65d9838e931a443eca2ab778d320a0a849b059c2f67dde8afd58012d64e
 ---
 
 # 浄化槽を雨水貯留施設に改造する方への助成金
@@ -23,7 +23,7 @@ facts_sha256: c6d4a8c6d2ee1433bb1284c097df565b2050aad5a127056aed156ff33e9b6eea
 
 ## 支援内容
 
-改造工事費の3分の2（上限20万円）を助成
+改造工事費の3分の2を助成（1,000円未満は切り捨て）
 
 ## 期間
 
@@ -31,7 +31,7 @@ facts_sha256: c6d4a8c6d2ee1433bb1284c097df565b2050aad5a127056aed156ff33e9b6eea
 
 ## 利用方法
 
-工事着手前に対指定工事店を通じて申請書を提出
+工事着手前に指定工事店を通じて申請書を提出
 
 ## 問い合わせ
 

@@ -10,16 +10,12 @@ source_updated: '2026-04-01'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: ac6c2ef9edfb5bb0e3868d7d5b481af50258e19bf8f58f3b8f1f8f2da50241b0
-facts_sha256: 84e72a5d3d04b9e3f3020f5cc1e48efd6530dab4dfb4af168e4f4e07e70a54da
+facts_sha256: ac6c2ef9edfb5bb0e3868d7d5b481af50258e19bf8f58f3b8f1f8f2da50241b0
 ---
 
 # 初回産科受診料の助成
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
-
-## 対象者
-
-妊娠検査薬で陽性を確認し、松山市に住民登録があり、市民税非課税世帯等の低所得妊婦
 
 ## 支援内容
 
@@ -31,7 +27,7 @@ facts_sha256: 84e72a5d3d04b9e3f3020f5cc1e48efd6530dab4dfb4af168e4f4e07e70a54da
 
 ## 利用方法
 
-すくすく支援課に事前相談し、申請書を記入・提出
+すくすく支援課に事前相談、申請書提出、受診票交付後受診
 
 ## 問い合わせ
 

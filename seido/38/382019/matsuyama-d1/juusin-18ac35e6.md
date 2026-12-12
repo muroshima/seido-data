@@ -10,7 +10,7 @@ source_updated: '2026-11-02'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: aee70fa3e54b5a74f579981b4b3d8fd0d0a44f21083fef8885f72cfcd19f91cd
-facts_sha256: 34f608c54e657383cbaef41aa6762cc49cb4f75c585c109ce47b3b1523272511
+facts_sha256: aee70fa3e54b5a74f579981b4b3d8fd0d0a44f21083fef8885f72cfcd19f91cd
 ---
 
 # 重度心身障害者医療費助成制度
@@ -19,7 +19,7 @@ facts_sha256: 34f608c54e657383cbaef41aa6762cc49cb4f75c585c109ce47b3b1523272511
 
 ## 対象者
 
-松山市住民で健康保険加入者で、身体障害者手帳1級・2級、療育手帳A、または療育手帳Bと身体障害者手帳を併有者
+松山市住民で健康保険加入者で、身体障害者手帳1・2級または療育手帳A、B（中度）を所持者
 
 ## 支援内容
 

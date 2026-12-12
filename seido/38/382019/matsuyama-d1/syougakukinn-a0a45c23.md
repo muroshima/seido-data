@@ -10,7 +10,7 @@ source_updated: '2026-10-20'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: 0db2ccf735c48ea06f5eee956940ce8ccfef3132b8e5f80945b788e1b9956215
-facts_sha256: abc5f2524123b8a5cd60b92d36ad7f090efde517496e20417fee98dd9edd815b
+facts_sha256: 0db2ccf735c48ea06f5eee956940ce8ccfef3132b8e5f80945b788e1b9956215
 ---
 
 # 【県市連携事業】出産世帯奨学金返還支援事業について
@@ -19,11 +19,11 @@ facts_sha256: abc5f2524123b8a5cd60b92d36ad7f090efde517496e20417fee98dd9edd815b
 
 ## 対象者
 
-2026年度出産世帯、2025年度（4月1日を除く）出産世帯。市税滞納・暴力団員等は対象外。
+出産世帯で奨学金を返還した父母
 
 ## 支援内容
 
-奨学金返還費用の一部を補助。上限額20万円。
+奨学金返還費用の一部を補助（上限20万円）
 
 ## 期間
 

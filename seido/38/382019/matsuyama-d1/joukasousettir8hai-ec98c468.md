@@ -10,7 +10,7 @@ source_updated: '2026-11-10'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
 content_sha256: c808377fdef372af43d1174ba526a78ba7caadfd826dfe54ee7a44ce983da253
-facts_sha256: 0b379c734f216c635c1ba622834bbadd530a4f5193ec3ecdfd9e839feb77cbfc
+facts_sha256: c808377fdef372af43d1174ba526a78ba7caadfd826dfe54ee7a44ce983da253
 ---
 
 # 合併処理浄化槽の設置費補助金制度（R8年度（2026年度）で終了となります）
@@ -23,11 +23,11 @@ facts_sha256: 0b379c734f216c635c1ba622834bbadd530a4f5193ec3ecdfd9e839feb77cbfc
 
 ## 期間
 
-R8年度（2026年度）終了
+R8年度（2026年度）末で終了
 
 ## 利用方法
 
-設置前申請が必要
+設置工事前申請が必要
 
 ## 問い合わせ
 

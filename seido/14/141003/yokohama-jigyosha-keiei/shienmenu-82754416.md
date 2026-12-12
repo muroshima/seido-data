@@ -10,7 +10,7 @@ source_updated: '2026-12-10'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
 content_sha256: 6740d24d7e6bb3c74ef6707ccc2d1da533063f6f1e6c821d3a7c45d77b7d05a9
-facts_sha256: 73d04c02f96eaba5651011cfb35282136902d0d1bd3881414d4f6dd7f66e7b3b
+facts_sha256: 6740d24d7e6bb3c74ef6707ccc2d1da533063f6f1e6c821d3a7c45d77b7d05a9
 ---
 
 # 米国による関税措置や日産自動車株式会社の生産体制縮小により影響を受けている市内事業者の皆様へ

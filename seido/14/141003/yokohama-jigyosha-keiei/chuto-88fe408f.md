@@ -10,7 +10,7 @@ source_updated: '2026-12-10'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
 content_sha256: 135469bcc40ffeaabd73f3a3fabfd34afb67258d7b36bc29f06568dc106fba86
-facts_sha256: 8329c4420f080d31e3dd137664ad9f407d41c36ceb3ade51f6ced7a5dcdfec89
+facts_sha256: 135469bcc40ffeaabd73f3a3fabfd34afb67258d7b36bc29f06568dc106fba86
 ---
 
 # 中東情勢を踏まえた市内事業者の皆様への支援情報
@@ -21,14 +21,10 @@ facts_sha256: 8329c4420f080d31e3dd137664ad9f407d41c36ceb3ade51f6ced7a5dcdfec89
 
 市内事業者
 
-## 支援内容
-
-相談窓口・融資・助成金
-
 ## 期間
 
-2026年8月12日更新
+2026年12月10日更新
 
 ## 問い合わせ
 
-経済局中小企業振興部
+経済局中小企業振興部中小企業振興課

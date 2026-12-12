@@ -10,7 +10,7 @@ source_updated: '2026-12-11'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: bf23534e44b9e7e912c19d595b182e64fc28c5181786765baedb14a2c6d9d99b
-facts_sha256: b2b397c3ff348294583567190b75b0ecdba9c77975b534ee6a0cbad1eca4a5e8
+facts_sha256: bf23534e44b9e7e912c19d595b182e64fc28c5181786765baedb14a2c6d9d99b
 ---
 
 # 住所が変わった場合
@@ -23,4 +23,4 @@ facts_sha256: b2b397c3ff348294583567190b75b0ecdba9c77975b534ee6a0cbad1eca4a5e8
 
 ## 利用方法
 
-資産税課へ連絡
+資産税課に連絡

@@ -32,8 +32,9 @@ GPU_LOCK_WAIT = int(os.environ.get("SEIDO_GPU_LOCK_WAIT", str(2 * 3600)))
 EXTRACT_BUDGET = int(os.environ.get("SEIDO_EXTRACT_BUDGET") or 0) or None
 MAX_INPUT_CHARS = 8000
 # これより本文が短いページ（外部へのリンクを置いただけのページなど）は LLM に回さない。
-# 小さなモデルは、書かれていないことを一般論で埋めてしまう
-MIN_INPUT_CHARS = 200
+# 小さなモデルは、書かれていないことを一般論で埋めてしまう。
+# 小さな村の制度ページは、対象者・書類・金額だけで 150 字ほどしかないことがある（高山村）
+MIN_INPUT_CHARS = 100
 
 FIELDS = {
     "対象者": "誰が対象か。年齢・所得・居住などの条件",

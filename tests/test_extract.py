@@ -175,6 +175,21 @@ def test_short_pages_are_not_sent_to_llm(tmp_path):
     assert r.seido is None
 
 
+def test_short_but_complete_program_page_is_sent_to_llm(tmp_path):
+    """対象者・書類・金額だけの短い制度ページ（高山村の障がい児福祉手当、177 字）は取り出す。"""
+    text = (
+        "シェアする\nツイート\n常時介護を必要とする、重度の障がいをもつ児童（20歳未満）に支給します。\n"
+        "1 対象者\n20歳未満で重度の障がいをもつ、在宅の障がい児\n"
+        "（扶養義務者の所得制限があります）\n"
+        "2 必要な書類等\n印鑑、診断書、住民票謄本、身体障がい者手帳又は療育手帳\n"
+        "3 金額等\n1人につき 月額14,180円\n福祉・介護\n高齢者福祉\n障がい福祉\n閲覧履歴"
+    )
+    assert len(text) < 200
+    r = record(text=text)
+    assert extract.fill(tmp_path, "w", [r], session_of(FakeLLM(GOOD))) == 1
+    assert r.seido is not None
+
+
 def test_changed_page_without_llm_keeps_stale_facts_until_next_extraction(tmp_path):
     """本文が変わっても抽出なしの実行では項目を消さず、次の抽出で取り出し直す。"""
     r = record()

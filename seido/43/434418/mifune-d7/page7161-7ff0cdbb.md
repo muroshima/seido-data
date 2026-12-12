@@ -10,7 +10,7 @@ source_updated: '2026-09-08'
 license: 不明
 attribution: 御船町「御船町 児童扶養手当について」を加工して作成
 content_sha256: 8e78c33bbea673d82b75e8313c9bd7ebec4978ba196faa62ed9edd63cbfbd749
-facts_sha256: 355aa6f8f40f098e1e776c7f9d06b7d4179cfd238a9ba118b6ef60e2db3cc90c
+facts_sha256: 8e78c33bbea673d82b75e8313c9bd7ebec4978ba196faa62ed9edd63cbfbd749
 ---
 
 # 児童扶養手当について
@@ -20,6 +20,10 @@ facts_sha256: 355aa6f8f40f098e1e776c7f9d06b7d4179cfd238a9ba118b6ef60e2db3cc90c
 ## 対象者
 
 ひとり親家庭や父母がいない児童を養育する家庭
+
+## 支援内容
+
+月額48,050円（1人目）、児童2人以上は11,350円加算。所得により変更。公的年金受給者にはその額を差し引く。
 
 ## 期間
 

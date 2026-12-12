@@ -10,7 +10,7 @@ source_updated: '2017-03-02'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 手当・年金（障がい）」を加工して作成
 content_sha256: 9371abe43c4adf8e6a1988677879369be444fd28cbb6bd8f2695ad8ad427a6cc
-facts_sha256: 48705b69c9a14ab0d9c082d961cf77a2283cfc9fee38afe50649ccb32ebeecb6
+facts_sha256: 9371abe43c4adf8e6a1988677879369be444fd28cbb6bd8f2695ad8ad427a6cc
 ---
 
 # 神奈川県心身障害者扶養共済制度について
@@ -23,7 +23,7 @@ facts_sha256: 48705b69c9a14ab0d9c082d961cf77a2283cfc9fee38afe50649ccb32ebeecb6
 
 ## 支援内容
 
-保護者が死亡または重度障がいになった場合、障がい者に月額2万円（2口なら4万円）の年金支給
+保護者死亡または重度障がいとなった場合、障がい者に年金支給（1口2万円、2口4万円）
 
 ## 期間
 
@@ -31,7 +31,7 @@ facts_sha256: 48705b69c9a14ab0d9c082d961cf77a2283cfc9fee38afe50649ccb32ebeecb6
 
 ## 利用方法
 
-障がい福祉課で加入申込
+障がい福祉課で書類提出
 
 ## 問い合わせ
 

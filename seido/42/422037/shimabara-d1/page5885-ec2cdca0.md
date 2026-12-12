@@ -10,7 +10,7 @@ source_updated: '2022-08-01'
 license: 不明
 attribution: 島原市「島原市 寡婦等の「医療費助成制度」について」を加工して作成
 content_sha256: 398c5b5c051f9e2d280617884efbbc029d7da482f25304ce163add158ebe7dcf
-facts_sha256: 7062670f482fb467b5b04b2c579fe3d0bca54168f01fa24f7a7a810146c457fb
+facts_sha256: 398c5b5c051f9e2d280617884efbbc029d7da482f25304ce163add158ebe7dcf
 ---
 
 # 寡婦等の「医療費助成制度」について
@@ -27,7 +27,7 @@ facts_sha256: 7062670f482fb467b5b04b2c579fe3d0bca54168f01fa24f7a7a810146c457fb
 
 ## 利用方法
 
-資格認定申請→支給申請
+資格認定申請→受給者証送付→支給申請
 
 ## 問い合わせ
 

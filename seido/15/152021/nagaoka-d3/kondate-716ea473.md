@@ -10,7 +10,7 @@ source_updated: '2026-12-10'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
 content_sha256: a55b87de1213386d662c6a60c4d86e789acb0268dd186e1bd5712c0ebde0c5b7
-facts_sha256: e52b55b2553f6c29e5bf1a69ff54ae8bc910106833507015e334e17d2d93d3c2
+facts_sha256: a55b87de1213386d662c6a60c4d86e789acb0268dd186e1bd5712c0ebde0c5b7
 ---
 
 # 保育園献立表
@@ -23,7 +23,7 @@ facts_sha256: e52b55b2553f6c29e5bf1a69ff54ae8bc910106833507015e334e17d2d93d3c2
 
 ## 期間
 
-2026年11月
+2026年12月
 
 ## 利用方法
 

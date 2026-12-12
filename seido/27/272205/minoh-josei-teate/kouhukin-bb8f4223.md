@@ -10,7 +10,7 @@ source_updated: '2026-12-09'
 license: 文章は出所明示で引用・転載・複製可（それ以外の無断転載は禁止）
 attribution: 箕面市「箕面市 助成・手当（こんなときは）」を加工して作成
 content_sha256: c53fba684f8ed4309a2125042f3fde1fb5bd44e9ab1babcba07c2ba4bfb09494
-facts_sha256: cb5d08fc1d3c9f8ad6e41b2ce1a760e636a9521ba9cab8c6263ead5066625f1c
+facts_sha256: c53fba684f8ed4309a2125042f3fde1fb5bd44e9ab1babcba07c2ba4bfb09494
 ---
 
 # シニア活動応援交付金
@@ -19,7 +19,11 @@ facts_sha256: cb5d08fc1d3c9f8ad6e41b2ce1a760e636a9521ba9cab8c6263ead5066625f1c
 
 ## 対象者
 
-市民がメンバーで定期的に活動するシニアサークル
+65歳以上で、本市在住の市民の割合が9割以上、5人以上のシニアサークル
+
+## 支援内容
+
+サークル立ち上げ時：最大5万円（対象経費の5分の4）／イベント開催時：最大2万円（年3回まで）
 
 ## 期間
 

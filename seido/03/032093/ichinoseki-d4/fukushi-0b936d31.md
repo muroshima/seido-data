@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 一関市「一関市 国民健康保険・年金・医療費助成」を加工して作成
 content_sha256: 2f6e67160ce2916b453829cc831e2b42c496203e7ae14e8528f6e83be5d9bc76
-facts_sha256: 3aa0038becf6d70556b639af017f0de34f9032a2d7d9445ee3894ff0a4290ca9
+facts_sha256: 2f6e67160ce2916b453829cc831e2b42c496203e7ae14e8528f6e83be5d9bc76
 ---
 
 # 健康福祉
@@ -28,7 +28,3 @@ facts_sha256: 3aa0038becf6d70556b639af017f0de34f9032a2d7d9445ee3894ff0a4290ca9
 ## 期間
 
 令和8年度
-
-## 利用方法
-
-申請

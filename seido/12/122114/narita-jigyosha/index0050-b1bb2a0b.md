@@ -10,7 +10,7 @@ source_updated: null
 license: 無断での転用・転載はご遠慮ください（サイトのフッター表記）
 attribution: 成田市「成田市 事業者の方へ」を加工して作成
 content_sha256: f769f0bd1857db7c4d4814f72ae269a42f49f0abc48617ea0954eb0519e725e8
-facts_sha256: 2edbcd487c8974bb2b3604fb213e9effe1eaeaf2d6bcfb15956d274357f2d352
+facts_sha256: f769f0bd1857db7c4d4814f72ae269a42f49f0abc48617ea0954eb0519e725e8
 ---
 
 # 入札・契約

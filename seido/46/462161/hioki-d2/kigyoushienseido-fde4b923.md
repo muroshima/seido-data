@@ -10,7 +10,7 @@ source_updated: '2021-12-08'
 license: 不明
 attribution: 日置市「日置市 企業支援制度」を加工して作成
 content_sha256: 38b6b7d3a2f09e4958734381fc17f8599b10d93f3a0c29242d97df26c6cdefdf
-facts_sha256: 10dfa17a363e636b770badcafd31b03cbb9951bddd1110f8015d2a1c29b3d886
+facts_sha256: 38b6b7d3a2f09e4958734381fc17f8599b10d93f3a0c29242d97df26c6cdefdf
 ---
 
 # 企業支援制度
@@ -27,4 +27,4 @@ facts_sha256: 10dfa17a363e636b770badcafd31b03cbb9951bddd1110f8015d2a1c29b3d886
 
 ## 利用方法
 
-認定申請
+申請

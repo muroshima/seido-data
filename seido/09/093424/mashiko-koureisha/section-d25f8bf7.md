@@ -9,7 +9,7 @@ source_id: section-d25f8bf7
 source_updated: null
 license: 許可なく引用・転載・加工することを禁止
 attribution: 益子町「益子町 高齢者福祉」を加工して作成
-content_sha256: 5a436d7e1a8201ffb9ed60cec88cfda4976aa76c66451574ac90916ec4daa94b
+content_sha256: 0948b5a03ae48f464f63d68ca69677ed1366510da137ae2ffc6bf40d24e079ee
 facts_sha256: 5a436d7e1a8201ffb9ed60cec88cfda4976aa76c66451574ac90916ec4daa94b
 ---
 

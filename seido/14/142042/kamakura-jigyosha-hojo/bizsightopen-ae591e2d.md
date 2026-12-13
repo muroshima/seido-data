@@ -6,10 +6,10 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/shoukou/bizsightopen.html
 source: kamakura-jigyosha-hojo
 source_id: bizsightopen-ae591e2d
-source_updated: '2026-11-18'
+source_updated: '2026-12-14'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 創業・企業支援」を加工して作成
-content_sha256: 6bccf695c209d0ccb9107616d66e600d098b704261b735e30d2c901a6b33d965
+content_sha256: 171034462136f3bf2a8545c1f834e4de75f95da9e42c1a2d09dd5ab5fd9a7bc8
 facts_sha256: 6bccf695c209d0ccb9107616d66e600d098b704261b735e30d2c901a6b33d965
 ---
 

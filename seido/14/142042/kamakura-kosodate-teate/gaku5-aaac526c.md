@@ -6,10 +6,10 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/gakumu/gaku5.html
 source: kamakura-kosodate-teate
 source_id: gaku5-aaac526c
-source_updated: '2026-06-02'
+source_updated: '2026-12-11'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 手当・助成（子育て）」を加工して作成
-content_sha256: b6bea6889958650fe16d1cb1cc6dfd0247364ea0c90e1f7ae320330256210654
+content_sha256: 1b375c8414fdba14233b0a2e813feaba5b69d1ed0d2a813b348ffbb3800518fa
 facts_sha256: b6bea6889958650fe16d1cb1cc6dfd0247364ea0c90e1f7ae320330256210654
 ---
 

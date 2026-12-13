@@ -6,10 +6,10 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kyoikushomu/kurashi/kosodate/kyoiku/sesaku/hyoka.html
 source: tarumizu-d1
 source_id: hyoka-175a1f6d
-source_updated: '2026-01-29'
+source_updated: '2026-12-14'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
-content_sha256: 9d846c22c7522460920eabbcee40df9bf5b2ab49b73bd6e4fc7e279cf0a40adc
+content_sha256: 7349abeef18bfffddd099ffe447d04e7936e1e6c6635ee0e53cf04120c8973be
 facts_sha256: 9d846c22c7522460920eabbcee40df9bf5b2ab49b73bd6e4fc7e279cf0a40adc
 ---
 

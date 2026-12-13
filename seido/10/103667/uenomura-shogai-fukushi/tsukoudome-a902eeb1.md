@@ -1,5 +1,5 @@
 ---
-title: 通行止めのお知らせ（令和8年11月15日現在）
+title: 通行止めのお知らせ（令和8年12月14日現在）
 lg_code: '103667'
 lg_name: 上野村
 support: null
@@ -9,11 +9,11 @@ source_id: tsukoudome-a902eeb1
 source_updated: null
 license: 不明
 attribution: 上野村「上野村 障害者福祉」を加工して作成
-content_sha256: 57f3576d7f605aebebc4f9fca42ecc5ec56f9f26f00313250e788ee3abf49b36
+content_sha256: 72692c51efaef820f6abaec0d08f0ee0fee1e0eb3174b1f9e96e35f8ee38ca14
 facts_sha256: 57f3576d7f605aebebc4f9fca42ecc5ec56f9f26f00313250e788ee3abf49b36
 ---
 
-# 通行止めのお知らせ（令和8年11月15日現在）
+# 通行止めのお知らせ（令和8年12月14日現在）
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
 

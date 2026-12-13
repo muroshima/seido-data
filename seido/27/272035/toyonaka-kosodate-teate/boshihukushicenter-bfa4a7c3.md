@@ -6,10 +6,10 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/kosodate/teate_josei/hitorioya/boshihukushicenter.html
 source: toyonaka-kosodate-teate
 source_id: boshihukushicenter-bfa4a7c3
-source_updated: '2026-11-25'
+source_updated: '2026-12-11'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当て・助成・支援（子育て）」を加工して作成
-content_sha256: f0b578a51630f3c4263bbbd6a9fc9172b916bf6f283a045823ebbf0b9885a22a
+content_sha256: 91667b2917ae982e466c65819d1cf27d3fefd7ddedf41ab23f751a449e5cf304
 facts_sha256: f0b578a51630f3c4263bbbd6a9fc9172b916bf6f283a045823ebbf0b9885a22a
 ---
 

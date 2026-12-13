@@ -6,10 +6,10 @@ support: null
 url: https://www.pref.tochigi.lg.jp/f03/akitenpo-sogyo.html
 source: tochigi-pref-yushi-josei
 source_id: akitenpo-sogyo-0584b55d
-source_updated: '2024-11-29'
+source_updated: '2026-12-14'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
-content_sha256: ac7cac51705174d6341ba4304c7a8f338edaf300e4e9ed4edd7caef66452b7be
+content_sha256: df7f53a8812ad3dafe1851647d3a237951b993aa511cf16ad8f15eba9b251594
 facts_sha256: ac7cac51705174d6341ba4304c7a8f338edaf300e4e9ed4edd7caef66452b7be
 ---
 

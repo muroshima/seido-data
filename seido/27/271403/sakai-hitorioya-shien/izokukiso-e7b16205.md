@@ -9,7 +9,7 @@ source_id: izokukiso-e7b16205
 source_updated: '2026-04-01'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: b1732ff811af18d7d4d61b94e5787f368b49826c4043cf47dc726e4fb7710df6
+content_sha256: a41e08217be8db815a37d5991550098be81c5e49d62d0d7291566aca2116afd6
 facts_sha256: 98f9701bda3f96751fa2d95b12d87b304f4fa019dcf0ae096853b745727e83e2
 ---
 

@@ -6,10 +6,10 @@ support: null
 url: https://www.city.niigata.lg.jp/business/shoko/shokoshien/sogyoshien/R8_entrepreneur-su.html
 source: niigata-15-d1
 source_id: R8_entrepreneur-su-8e1046e7
-source_updated: '2026-09-30'
+source_updated: '2026-12-14'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
-content_sha256: 81a8926f9bc328257b307126d7a8e1f1cf74e7dc319e87b2929ff99697ea207b
+content_sha256: 58f3df20d96ecd83671922c8d30c9b8dac02d9e12c115064a3d7a63801f8a77a
 facts_sha256: 81a8926f9bc328257b307126d7a8e1f1cf74e7dc319e87b2929ff99697ea207b
 ---
 

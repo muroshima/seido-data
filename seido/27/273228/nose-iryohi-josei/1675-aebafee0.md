@@ -6,10 +6,10 @@ support: null
 url: http://www.town.nose.osaka.jp/kurashi/kaigo_fukushi_iryo/iryo/1675.html
 source: nose-iryohi-josei
 source_id: 1675-aebafee0
-source_updated: '2023-04-01'
+source_updated: '2026-12-14'
 license: 無断転載を禁止
 attribution: 能勢町「能勢町 医療」を加工して作成
-content_sha256: a9cc9edc5cca9827fcd07b869ce883e9a1cde482b51818cb66aa91256eaf6b1f
+content_sha256: 83e8c7fc593c6992d419c682867207df1feec26e31151faf15d8151bc407d1ef
 facts_sha256: a9cc9edc5cca9827fcd07b869ce883e9a1cde482b51818cb66aa91256eaf6b1f
 ---
 

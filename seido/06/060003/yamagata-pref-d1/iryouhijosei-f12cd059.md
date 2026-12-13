@@ -6,10 +6,10 @@ support: null
 url: https://www.pref.yamagata.jp/090001/kenfuku/iryo/kansen/kansenshou/iryouhijosei.html
 source: yamagata-pref-d1
 source_id: iryouhijosei-f12cd059
-source_updated: '2026-11-13'
+source_updated: '2026-12-11'
 license: 不明
 attribution: 山形県「山形県 助成・支援制度」を加工して作成
-content_sha256: 2baac963704371e19a58a9111b34f958a87f13391f5ac054ca9f622c4913dc67
+content_sha256: 46a3040e217738a89b283f434e31c447b8aa5a17b6ff6b0ae63015a7260737e7
 facts_sha256: 2baac963704371e19a58a9111b34f958a87f13391f5ac054ca9f622c4913dc67
 ---
 

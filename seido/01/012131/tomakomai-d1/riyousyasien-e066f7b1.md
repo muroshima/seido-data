@@ -9,7 +9,7 @@ source_id: riyousyasien-e066f7b1
 source_updated: null
 license: 不明
 attribution: 苫小牧市「苫小牧市 子育て支援医療・ひとり親家庭等医療費助成制度」を加工して作成
-content_sha256: 98eef4bcf642a04e22ec9d9119060d8a7f72b1cab8c88a9c0416dd67ddaad7fd
+content_sha256: a395ec9dc9ba8a1e6077a97452329196a9a76c42aa5b50de7e27e7fb5f79c30a
 facts_sha256: 98eef4bcf642a04e22ec9d9119060d8a7f72b1cab8c88a9c0416dd67ddaad7fd
 ---
 

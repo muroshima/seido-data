@@ -9,7 +9,7 @@ source_id: kaseguchikara-bosyu-030785ff
 source_updated: '2026-11-17'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
-content_sha256: 4e253ba01475e70e49b8c89b9ef4d1bedc6639bc51b16ed1c32f50452460c35c
+content_sha256: 5bf84d308884a3491c3eb0542c40cca6883df725a687014278309f5e227e9509
 facts_sha256: 4e253ba01475e70e49b8c89b9ef4d1bedc6639bc51b16ed1c32f50452460c35c
 ---
 

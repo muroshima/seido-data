@@ -6,10 +6,10 @@ support: null
 url: https://web.pref.hyogo.lg.jp/kf05/shuushokushien.html
 source: hyogo-pref-kenko-fukushi-hojo
 source_id: shuushokushien-6dcbc56c
-source_updated: '2026-12-11'
+source_updated: '2026-12-14'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 兵庫県「兵庫県 補助・融資（健康・福祉）」を加工して作成
-content_sha256: 58dbe24493c648d34f9fb668332434796b0e8d26e7e1ee475405903b0ee38259
+content_sha256: c1dc521114fed896684920fe2895a8cf52195c58fb93f36947fbd536d16fa91e
 facts_sha256: 58dbe24493c648d34f9fb668332434796b0e8d26e7e1ee475405903b0ee38259
 ---
 

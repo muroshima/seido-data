@@ -9,7 +9,7 @@ source_id: hoshou_hojyo_seido-02ae9a18
 source_updated: '2022-12-19'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 商工業・企業情報」を加工して作成
-content_sha256: 834133a0e580bb07f6859af796415153a6a313fcb7c3b4ebb3c1823e190cdd53
+content_sha256: 66642b65b0ca8593fa3b9f44696784bc42493d928951d31dc3547b2bc51217cf
 facts_sha256: d17b89479557a2bcf80a4a996cf8a5fee81b493c432121b2c8e4af2b0f458a16
 ---
 

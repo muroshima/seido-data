@@ -9,7 +9,7 @@ source_id: seisanseikouzyou-752c4e19
 source_updated: '2025-05-07'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 商工業・企業情報」を加工して作成
-content_sha256: bceca5cf17f6327fd433d24ef21b2f93b8dba70611c15a0fa1bb966a8b83c588
+content_sha256: b3d9d2c2a806d5d905344bcb61840ceb20c4d1c87122026c778fc8ee360796b1
 facts_sha256: 0e81af46049da28e9c2745719e47055a10a1fca427afde8ef3d4df8e7e5c2bf6
 ---
 

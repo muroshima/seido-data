@@ -6,10 +6,10 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/free_ed.html
 source: nagaoka-d3
 source_id: free_ed-38cdecdc
-source_updated: '2026-10-01'
+source_updated: '2026-12-15'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
-content_sha256: 1a43e9e460d4bb45f0dc73cdb529c49d23defda45bd1708ced83d1326f1eb3d4
+content_sha256: e049c3883dfd2582fb0004b8d3ac21705e939b2fb5d26e5b5af1762bd7dcf8b5
 facts_sha256: 1a43e9e460d4bb45f0dc73cdb529c49d23defda45bd1708ced83d1326f1eb3d4
 ---
 

@@ -6,10 +6,10 @@ support: null
 url: https://www.city.omura.nagasaki.jp/shien/kenko/fukushi/shogaisha/syurousien/hatarakitai.html
 source: omura-d5
 source_id: hatarakitai-a1ae4080
-source_updated: '2026-12-03'
+source_updated: '2026-12-15'
 license: 不明
 attribution: 大村市「大村市 障がいに関する手続き・各種助成」を加工して作成
-content_sha256: 763e50d03d6ae663720362c72c0c0b13c835a33d1e03fcad77fae7c7850053f2
+content_sha256: 04e13417a10c74b75605bb38cfacbc2bfd4837846dfd875baf5a8e03aae1c002
 facts_sha256: 763e50d03d6ae663720362c72c0c0b13c835a33d1e03fcad77fae7c7850053f2
 ---
 

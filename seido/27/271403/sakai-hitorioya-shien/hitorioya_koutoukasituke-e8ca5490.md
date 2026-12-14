@@ -9,7 +9,7 @@ source_id: hitorioya_koutoukasituke-e8ca5490
 source_updated: '2026-08-03'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: 78f1f840a49d511ee6e76390effa23ab3c6d67fc2f018b8f526c8234e6e3943e
+content_sha256: f35a253ce3665436fa3b5986fead3bea4c144e4939d7c7953f29c2e83f66d7a8
 facts_sha256: da775efe781a4022ecd9b2ce67078fba85411471c55378c1fe2c6f76094cb7e7
 ---
 

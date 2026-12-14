@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sakai.lg.jp/kosodate/hughug/hitorioya/jidoufuyouteategifuto.html
 source: sakai-hitorioya-shien
 source_id: jidoufuyouteategifuto-a7eee9e7
-source_updated: '2026-12-04'
+source_updated: '2026-12-15'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: 626522dbf8d6f3d775c9ef59813c77ca15a4ed6335dd54328988353972c460bd
+content_sha256: f80d3293982588ee827a067c85515e6cab31c027d19e929bd015aac41fbb6130
 facts_sha256: 71641c20dab1037205a96161f79b6bc4ed7d3eed8c4a7bff65bd155d56b1ac79
 ---
 

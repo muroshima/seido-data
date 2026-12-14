@@ -9,7 +9,7 @@ source_id: kaiteninte-cafd4e34
 source_updated: '2025-05-15'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
-content_sha256: 461a8e428a7a080e2daa1b2dedacad9e40a340204d882085111d4b289dd6a5f9
+content_sha256: 075d67a3146e525dcbd3a531d199605c8bb564dd47ad7740bd61334db2a6c931
 facts_sha256: 461a8e428a7a080e2daa1b2dedacad9e40a340204d882085111d4b289dd6a5f9
 ---
 

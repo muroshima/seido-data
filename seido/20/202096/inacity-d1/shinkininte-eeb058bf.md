@@ -9,7 +9,7 @@ source_id: shinkininte-eeb058bf
 source_updated: '2025-05-15'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
-content_sha256: cdfb57952e8f8200b0661c2a99b071122f83d91c0c81a05e46f1bc7220b7707b
+content_sha256: 85e54b88260e4bd91db20edc0e2ec35499284cdd6adee50cb4a26e8b957f002e
 facts_sha256: cdfb57952e8f8200b0661c2a99b071122f83d91c0c81a05e46f1bc7220b7707b
 ---
 

@@ -9,7 +9,7 @@ source_id: jidoteate-7b288095
 source_updated: '2025-05-16'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
-content_sha256: 13bae0d24eb8b490f9171fe1e1ac33ba72c0175b6e799dd5bcd711f07a0e4776
+content_sha256: 4d7a34636e8a26228361659a8c0f73e39b55d9a476a41c538f217aa90a952e22
 facts_sha256: 13bae0d24eb8b490f9171fe1e1ac33ba72c0175b6e799dd5bcd711f07a0e4776
 ---
 

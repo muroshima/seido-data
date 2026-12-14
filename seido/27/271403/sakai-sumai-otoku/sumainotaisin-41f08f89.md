@@ -9,7 +9,7 @@ source_id: sumainotaisin-41f08f89
 source_updated: '2025-12-16'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 住まいのお得情報」を加工して作成
-content_sha256: 5ccab4947f1543c35ac34e3e7b240606eed31f7c53db3e2a8fe7d41630200498
+content_sha256: 3e91114c500cf546b8109f563d5cac22115e4877f410e65146a0c4132d98b8af
 facts_sha256: fa4629f4da7908f7014708074a6a3db822c4d9e5bfff5308ac1e870965a982c9
 ---
 

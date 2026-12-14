@@ -6,10 +6,10 @@ support: null
 url: https://www.city.taito.lg.jp/kenkohukusi/shogai/teate/sha/tokubetuteate.html
 source: taito-teate-josei
 source_id: tokubetuteate-5fb273be
-source_updated: '2026-08-01'
+source_updated: '2026-12-15'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
-content_sha256: 68ab4d1d280f57aaa978e5c6c21b67a4903876b7968cbf9bbf025c0972b476d0
+content_sha256: 4fbefcec40747c1889712137fadf08408f28f4cc88e5de6aa6221c35ef161048
 facts_sha256: 68ab4d1d280f57aaa978e5c6c21b67a4903876b7968cbf9bbf025c0972b476d0
 ---
 

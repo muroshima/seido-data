@@ -6,10 +6,10 @@ support: null
 url: https://web.pref.hyogo.lg.jp/sr07/kaseguchikara.html
 source: hyogo-pref-jigyosha-hojo
 source_id: kaseguchikara-e11854f4
-source_updated: '2026-11-30'
+source_updated: '2026-12-08'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 兵庫県「兵庫県 補助・融資（しごと・産業）」を加工して作成
-content_sha256: 4ba6f58e473001e10fd7f1b7d4852e6d63498a73f66e96d7b3cdd25731be369e
+content_sha256: 98b9f8eece9d3502d64cae5081a4b7142dd6753d9e60fd3710f92a600694f28b
 facts_sha256: 4ba6f58e473001e10fd7f1b7d4852e6d63498a73f66e96d7b3cdd25731be369e
 ---
 

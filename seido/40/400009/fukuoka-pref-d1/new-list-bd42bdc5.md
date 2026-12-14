@@ -6,10 +6,10 @@ support: null
 url: https://www.pref.fukuoka.lg.jp/contents/new-list.html
 source: fukuoka-pref-d1
 source_id: new-list-bd42bdc5
-source_updated: '2026-03-16'
+source_updated: '2026-12-15'
 license: 不明
 attribution: 福岡県「福岡県 補助事業・制度資金」を加工して作成
-content_sha256: 6c31d7b9c7009640d74b60ec4f42213203c8bddafa6f209f29a22ec6c2b00545
+content_sha256: 4fcc88fc4f32dd969e72969101e6aa85652624b7ba891da229f27c39d572c87c
 facts_sha256: 6c31d7b9c7009640d74b60ec4f42213203c8bddafa6f209f29a22ec6c2b00545
 ---
 

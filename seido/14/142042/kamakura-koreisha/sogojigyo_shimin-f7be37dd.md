@@ -6,10 +6,10 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/kaigo/sogojigyo_shimin.html
 source: kamakura-koreisha
 source_id: sogojigyo_shimin-f7be37dd
-source_updated: '2026-11-04'
+source_updated: '2026-12-15'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 高齢者福祉・介護保険」を加工して作成
-content_sha256: 214d0c300eeb26b3a93b2e225dc7169cbbcae7d27d649da4255b98aef53da4e4
+content_sha256: d4edb8ecf1d0114842a2cb18b769084f6318d41c553af6d71d2db2407bcb763d
 facts_sha256: 214d0c300eeb26b3a93b2e225dc7169cbbcae7d27d649da4255b98aef53da4e4
 ---
 

@@ -6,10 +6,10 @@ support: null
 url: https://www.town.uryu.hokkaido.jp/docs/smileteiju.html
 source: uryu-d1
 source_id: smileteiju-52310690
-source_updated: '2022-06-10'
+source_updated: '2026-04-01'
 license: 不明
 attribution: 雨竜町「雨竜町 手当・助成・制度」を加工して作成
-content_sha256: 0deea32c8f84113766e3d1c44f719feb6448d1405f81acdb70efca591357f844
+content_sha256: 174a33cd105b3722b020a1c0938783d25652278adf021d81c2f12b819bb9dbe2
 facts_sha256: 0deea32c8f84113766e3d1c44f719feb6448d1405f81acdb70efca591357f844
 ---
 

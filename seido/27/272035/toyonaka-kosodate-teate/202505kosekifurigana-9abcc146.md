@@ -9,7 +9,7 @@ source_id: 202505kosekifurigana-9abcc146
 source_updated: '2025-10-01'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当て・助成・支援（子育て）」を加工して作成
-content_sha256: 994a41534465fe741dd38ed214c5965964523f4c0131ad3e2b57cd7c7529a24b
+content_sha256: ef4ae4ae33b87420351d2d7f9e1bd2d2f18dabada1a8602f3a141bfa31c49074
 facts_sha256: 994a41534465fe741dd38ed214c5965964523f4c0131ad3e2b57cd7c7529a24b
 ---
 

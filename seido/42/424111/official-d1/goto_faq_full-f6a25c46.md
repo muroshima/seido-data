@@ -9,7 +9,7 @@ source_id: goto_faq_full-f6a25c46
 source_updated: '2014-03-01'
 license: 不明
 attribution: 新上五島町「新上五島町 福祉医療費助成事業」を加工して作成
-content_sha256: 74ac298ddd88745517618b6c9ecb93b14a393ab2dcb379e492fb839cff6c70be
+content_sha256: 330db77070c3188b0885c0237eb4a9f6efd237e07edb650bab6a219d900821b1
 facts_sha256: 74ac298ddd88745517618b6c9ecb93b14a393ab2dcb379e492fb839cff6c70be
 ---
 

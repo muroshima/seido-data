@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/fukushi/korei/koureishakazoku/keiroumassa-ji.html
 source: matsuyama-d1
 source_id: keiroumassa-ji-14d24ab2
-source_updated: '2026-11-13'
+source_updated: '2026-12-14'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
-content_sha256: fd13ee1aa0627b885289cd22064b94aae6d3d50351042d6aa3b6e3ead6d6454f
+content_sha256: 2d334f4974f92b723f92a9916015bc1542140cb0f52acbe9bbcb7a9c800b2e35
 facts_sha256: fd13ee1aa0627b885289cd22064b94aae6d3d50351042d6aa3b6e3ead6d6454f
 ---
 

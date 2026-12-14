@@ -9,7 +9,7 @@ source_id: sankahosyu-ffff1526
 source_updated: '2024-04-01'
 license: 不明
 attribution: 鹿児島県「鹿児島県 助成・手当」を加工して作成
-content_sha256: 6af1a33cabbe21f57cc9299161a106288f75713581196dc0bfc92e48f6a486bd
+content_sha256: b98fede7e94282d1d80128526113ea8c656667463842250f797f4da478e4ffb4
 facts_sha256: 6af1a33cabbe21f57cc9299161a106288f75713581196dc0bfc92e48f6a486bd
 ---
 

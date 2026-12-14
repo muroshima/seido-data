@@ -6,10 +6,10 @@ support: null
 url: https://www.town.kudoyama.lg.jp/kyouiku/gakkou/katei-kyoiku-sien_kirara.html
 source: kudoyama-kosodate
 source_id: katei-kyoiku-sien_kirara-e72016c6
-source_updated: '2026-06-17'
+source_updated: '2026-12-15'
 license: 無断使用禁止（非営利の個人利用を除く・転載時は要連絡）
 attribution: 九度山町「九度山町 育児・子育て（ライフイベント）」を加工して作成
-content_sha256: 94261bcb23d4662e5b6220cb3310f607e2386314c672e97a2d35216a0cdf4340
+content_sha256: 238e3da469cfc49635806905d6c45bf6ed5b19ced1ff55fb032034ccc51b7aba
 facts_sha256: 94261bcb23d4662e5b6220cb3310f607e2386314c672e97a2d35216a0cdf4340
 ---
 

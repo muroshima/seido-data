@@ -6,10 +6,10 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/kurashi/seikatukankyo/kankyo/ekojyosei/smarthouse2022.html
 source: tokorozawa-hojo-kyufu
 source_id: smarthouse2022-d6c98c81
-source_updated: '2026-12-11'
+source_updated: '2026-12-15'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 補助・給付・貸付（かんたんあれこれ検索）」を加工して作成
-content_sha256: 1e87050d7a1072cdf4c3eb3b03a8765c96c19fb8be31647fddca1577ebc71a68
+content_sha256: a67fc118b3369cdc81b143bc487162e7c30b14bf2ebfd2b5d090ab645761c771
 facts_sha256: 1e87050d7a1072cdf4c3eb3b03a8765c96c19fb8be31647fddca1577ebc71a68
 ---
 

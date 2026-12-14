@@ -6,10 +6,10 @@ support: null
 url: https://www.city.chiba.jp/keizainosei/keizai/sangyo/h24safetynet.html
 source: chiba-city-jigyosha-shien
 source_id: h24safetynet-5be20a7c
-source_updated: '2026-11-02'
+source_updated: '2026-12-15'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 経営・起業の支援」を加工して作成
-content_sha256: 366be0d5f943e96d6826267b3bbbc8caa8069c54ce267a2ae13da1d803cd81b7
+content_sha256: 650730553574eb60a29d791d99c7241b51b5d80e5ae16ccaa8bd48d00831a3e2
 facts_sha256: 366be0d5f943e96d6826267b3bbbc8caa8069c54ce267a2ae13da1d803cd81b7
 ---
 

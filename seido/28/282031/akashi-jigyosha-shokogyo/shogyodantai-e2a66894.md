@@ -6,10 +6,10 @@ support: null
 url: https://www.city.akashi.lg.jp/sangyou/sangyou_ka/machizukuri/shokogyo/kee/shogyodantai.html
 source: akashi-jigyosha-shokogyo
 source_id: shogyodantai-e2a66894
-source_updated: '2026-05-18'
+source_updated: '2026-12-15'
 license: 無断で複製・転用不可
 attribution: 明石市「明石市 商工業」を加工して作成
-content_sha256: 70356c920a26b8a4fe2eddb5731619adaa7320729d013e5e85dbff3d439ee992
+content_sha256: bd1971b0ed45f7bf6ce2886ca74478be9c092521ae044ce8b31f19fc24cc0663
 facts_sha256: 70356c920a26b8a4fe2eddb5731619adaa7320729d013e5e85dbff3d439ee992
 ---
 

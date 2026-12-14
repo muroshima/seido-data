@@ -9,7 +9,7 @@ source_id: saigaijidengen_ev-phv-a245deb0
 source_updated: '2026-07-08'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
-content_sha256: d4789913f1fecd519c2dc36bf9a23cc348674e9573650e39ef50019e22d4e4c0
+content_sha256: 6d076809a1f2182e32e52f301a7365d3c03128992f5dde487a41bb78f0741aef
 facts_sha256: d4789913f1fecd519c2dc36bf9a23cc348674e9573650e39ef50019e22d4e4c0
 ---
 

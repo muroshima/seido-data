@@ -6,10 +6,10 @@ support: null
 url: https://www.town.ama.shimane.jp/kurashi-tetsuduki/kosodate-kyoiku/kosodate/v2szkp1au0
 source: ama-d1
 source_id: v2szkp1au0-c3703fa9
-source_updated: '2026-08-13'
+source_updated: '2026-12-15'
 license: 不明
 attribution: 海士町「海士町 お手続き子ども医療費・通院費助成子育て」を加工して作成
-content_sha256: 63b7ef7ff2238fafbeabb054c00b4c6691df7389f6007a1b94fcb02cd0737394
+content_sha256: c4d5c788cbe3b409bdf44fcb84ad275a19be5d9fe73378d71351567d73aee1d8
 facts_sha256: 63b7ef7ff2238fafbeabb054c00b4c6691df7389f6007a1b94fcb02cd0737394
 ---
 

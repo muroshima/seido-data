@@ -9,7 +9,7 @@ source_id: ICTmimamori-6e4aef1a
 source_updated: '2026-04-01'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 高齢者の生活を支援するサービス」を加工して作成
-content_sha256: ead45807493754a947cc9f9a3b64ed0fe5445bcf620c3bb4082818d05e78c584
+content_sha256: adb9b16afc2417026a2ba0b98d7a6dbb435e44af19983a35b2b3324152f12c93
 facts_sha256: ead45807493754a947cc9f9a3b64ed0fe5445bcf620c3bb4082818d05e78c584
 ---
 

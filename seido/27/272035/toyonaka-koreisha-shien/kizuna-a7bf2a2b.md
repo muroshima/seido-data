@@ -9,7 +9,7 @@ source_id: kizuna-a7bf2a2b
 source_updated: '2026-08-06'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 高齢者の生活を支援するサービス」を加工して作成
-content_sha256: 3418c41a0191cc77a8a54acb58cecc46569acf1d039d35fb7bf7d2bb4fbffdf8
+content_sha256: cd6cc4b2e77ab9ea28eca2017b7515a4989c2e43a738ca64d9591f61bd2541ee
 facts_sha256: 3418c41a0191cc77a8a54acb58cecc46569acf1d039d35fb7bf7d2bb4fbffdf8
 ---
 

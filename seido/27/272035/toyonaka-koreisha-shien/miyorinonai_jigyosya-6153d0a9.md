@@ -9,7 +9,7 @@ source_id: miyorinonai_jigyosya-6153d0a9
 source_updated: '2026-04-01'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 高齢者の生活を支援するサービス」を加工して作成
-content_sha256: 77c7e6314b52ca363e8cd4cbe57ed465879c01670e27d55cf1b22d06ee3a08bb
+content_sha256: 332cfded72a41151ac065552c79440b401511387b54f45c8e56afa2d766db095
 facts_sha256: 77c7e6314b52ca363e8cd4cbe57ed465879c01670e27d55cf1b22d06ee3a08bb
 ---
 

@@ -9,7 +9,7 @@ source_id: touroku-ec052238
 source_updated: '2024-08-30'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 高齢者の生活を支援するサービス」を加工して作成
-content_sha256: 5262263b08423a0e9284ab622ef9b3e60a6d85f7cd521667f442123a64168771
+content_sha256: 3798378904cf023d9961c81a73292f4b7546123c92597408ce615114ffac1dc4
 facts_sha256: 5262263b08423a0e9284ab622ef9b3e60a6d85f7cd521667f442123a64168771
 ---
 

@@ -9,7 +9,7 @@ source_id: allNewsList-cb124203
 source_updated: null
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
-content_sha256: 59d5817d30ba0c8a22c0e3609eb22a0274a373b55eddb5d74a13e0a19d5c7c2c
+content_sha256: 8ca74f8e581205b4fa08f5aeb07f8c1799b1df01013d0159d992d6a56b766371
 facts_sha256: 353cf6c225b62f43dafc3051cb9b07bb0232bee1b4faa0450c398724141bc481
 ---
 

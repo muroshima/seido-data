@@ -213,6 +213,32 @@ def test_query_pages_format_takes_query_links_as_pages(site):
     assert [r.raw["title"] for r in records] == ["児童手当"]
 
 
+def test_numbered_article_page_is_a_program_page_not_a_listing(site):
+    """小樽市: 一覧から記事 /docs/<番号>/ へリンクする。/ で終わっても制度ページ。"""
+    index = f"{SITE}/categories/bunya/kosodate/kodomo_iryo/"
+    article = f"{SITE}/docs/2024062400026/"
+    site(
+        {
+            index: page(
+                "こどもの医療",
+                links=[
+                    (article, "こども医療費助成制度"),
+                    (f"{SITE}/categories/kubun/madoguti/", "窓口"),
+                ],
+            ),
+            article: page("こども医療費助成制度"),
+        }
+    )
+    records = webindex.fetch({**ROW, "url": index}).units["131016"]
+    assert [r.raw["title"] for r in records] == ["こども医療費助成制度"]
+
+
+def test_long_numbered_directory_is_still_a_listing():
+    """矢巾町の /soshiki/jyumin/kurashi/17123198613702/ は一覧。番号だけでは記事にしない。"""
+    assert webindex.is_listing(f"{SITE}/soshiki/jyumin/kurashi/17123198613702/")
+    assert not webindex.is_listing(f"{SITE}/life/docs/2025052900014/")
+
+
 def test_source_updated_comes_from_the_page(site):
     """制度ページの更新日を source_updated に入れる。本文に無ければページ全体から読む。"""
     a, b = f"{SITE}/kosodate/teate/a.html", f"{SITE}/kosodate/teate/b.html"

@@ -12,6 +12,7 @@
 - 一覧ページが index.html や / で終わる索引なら、その配下の下位の一覧を 1 階層だけ辿る。
   辿った先に制度ページへのリンクが無ければ、それ自体を制度ページとして扱う
 - 配下にない一覧ページへのリンク（サイトのカテゴリメニュー）は辿らない
+- /docs/<番号>/ のような記事ページは、/ で終わっても一覧ではなく制度ページとして扱う
 - 制度ページは本文のハッシュだけを raw/ に置き、本文は照合用に Record.source_text に持つ
 
 制度の情報（対象者・金額など）はここでは埋めない。別の段階（LLM の抽出）で埋める。
@@ -37,6 +38,8 @@ GONE = (404, 410)
 SINGLE_PAGE = "html-page"  # 一覧ではなく制度ページそのもの。リンクは辿らない
 PDF = "pdf"  # 制度の説明の PDF そのもの。題名は対応表の名前
 QUERY_PAGES = "html-query"  # クエリ付きのリンクは / で終わっても制度ページ
+# 記事に番号を振る CMS の記事ページ（小樽市の /docs/2020120700879/）。/ で終わっても一覧ではない
+ARTICLE = re.compile(r"/(?:docs?|documents?|articles?)/\d{8,}/$")
 
 
 def fetch(row: dict[str, str]) -> Fetched:
@@ -157,6 +160,8 @@ def allowed(url: str) -> bool:
 
 def is_listing(url: str) -> bool:
     path = urllib.parse.urlsplit(url).path
+    if ARTICLE.search(path):
+        return False
     return path.endswith("/") or path.endswith("/index.html") or path.endswith("/index.htm")
 
 

@@ -9,7 +9,7 @@ source_id: kamiomutsu-ebee61ea
 source_updated: '2026-08-20'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 高齢者生活支援」を加工して作成
-content_sha256: 5b333be2b8b1ca14469784c29044790ddf7e076813fe460d43b8a24a78e06f42
+content_sha256: c3a1087d7c891b20b067ea141dd902cfacb749d48a617a73148bafb66b65d99b
 facts_sha256: c2350569f941b4bf9d68cfe6897c68b92c5518b1013bc26bffe35a15cfd3018e
 ---
 

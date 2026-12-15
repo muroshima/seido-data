@@ -9,7 +9,7 @@ source_id: goto_faq_full-e9303652
 source_updated: '2014-03-06'
 license: 不明
 attribution: 新上五島町「新上五島町 長寿祝金」を加工して作成
-content_sha256: 4a42a8888a3897382098f95e914f3f64bf28ca26d6d4cf539925b2bfcd48b132
+content_sha256: 02e14043ae14c35faf61f804db77a89453905dbe375929ff3df526d2df81a204
 facts_sha256: 9d3e2ff2f0700d37cfeb96fc13233d5e6b64f7e59537b7c58dfa00cc0bf583df
 ---
 

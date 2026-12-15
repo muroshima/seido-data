@@ -9,7 +9,7 @@ source_id: bukkakoutou-5f09437a
 source_updated: null
 license: 不明
 attribution: 青森県「青森県 補助金・助成金」を加工して作成
-content_sha256: 0b46c5391f6f3479db6d42e8b5b0c24dcfe669eb83a5ff0552aeb612ec10ce0f
+content_sha256: 66c072fae344abe0c18ccb6dfc03243531e1cdf6868898652229b5a0739cac27
 facts_sha256: null
 ---
 

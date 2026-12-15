@@ -9,7 +9,7 @@ source_id: kankyoutaisaku-38277296
 source_updated: '2025-08-07'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 補助金・助成制度（産業振興）」を加工して作成
-content_sha256: 87d4a2d80bfa0a6eb9694910cc69fd980ff69f419ff4664e88a1a8f665790d1b
+content_sha256: 2026ecb0da144a198b4d24429d0b163fd4294c181cba9e0ea2b25c42dbf148ee
 facts_sha256: 87d4a2d80bfa0a6eb9694910cc69fd980ff69f419ff4664e88a1a8f665790d1b
 ---
 

@@ -9,7 +9,7 @@ source_id: sokusinseibi-4c6a473a
 source_updated: '2025-09-30'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 補助金・助成制度（産業振興）」を加工して作成
-content_sha256: 97ebfd9244bbacf3dd1601d93056b76866b0f566203beb138181411436ac0137
+content_sha256: 529f4ff667e82cf026881301e1ba9918d5c3770a9ad8fbae7056044e8fc28677
 facts_sha256: 97ebfd9244bbacf3dd1601d93056b76866b0f566203beb138181411436ac0137
 ---
 

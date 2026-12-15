@@ -6,10 +6,10 @@ support: null
 url: https://www.city.hiratsuka.kanagawa.jp/kodomo/page-c_00121.html
 source: hiratsuka-kosodate-shien
 source_id: page-c_00121-ccb87a5f
-source_updated: '2026-12-04'
+source_updated: '2026-12-16'
 license: 不明
 attribution: 平塚市「平塚市 子育て支援」を加工して作成
-content_sha256: 5343c74cad4b08c83af739064dfc7c28a7882a7740f74fd392bb2e3dd3bd02ee
+content_sha256: 8eeb4cb84bdda3ce34acd77fd048b8bdd50405ecd8b3fb364e4f56fd19adc88d
 facts_sha256: 5343c74cad4b08c83af739064dfc7c28a7882a7740f74fd392bb2e3dd3bd02ee
 ---
 

@@ -6,10 +6,10 @@ support: null
 url: https://www.city.ashiya.lg.jp/shougai/zyosei.html
 source: ashiya-shogai-fukushi
 source_id: zyosei-0a324aad
-source_updated: '2020-07-27'
+source_updated: '2026-12-16'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 障がい者福祉」を加工して作成
-content_sha256: 5f97961a61b2a0e2a295c1c42883ba499f165351345caef3a7b5f64160ae847c
+content_sha256: c68fa680b7c3f8b9988cccc4234c3a91bcd682ba9f93c40246a79db99aa68370
 facts_sha256: null
 ---
 

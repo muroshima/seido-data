@@ -9,7 +9,7 @@ source_id: bus-timetable-3c9a5654
 source_updated: null
 license: 不明
 attribution: 雲南市「雲南市 定住支援（助成）」を加工して作成
-content_sha256: 28b5e89f3d0eab9385785fa5f33a05f0308a772d1adb2e88c6eaabd2c30076d0
+content_sha256: 627c373165d8b49c2dccc92eef13977796c8ae689454c560f74f23738083a2d8
 facts_sha256: 28b5e89f3d0eab9385785fa5f33a05f0308a772d1adb2e88c6eaabd2c30076d0
 ---
 

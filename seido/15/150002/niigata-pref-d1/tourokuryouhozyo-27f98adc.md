@@ -9,7 +9,7 @@ source_id: tourokuryouhozyo-27f98adc
 source_updated: '2026-04-01'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
-content_sha256: f2ba1ec2a6e1cecc6afd0c756b25f5a44a640522dc368ea1d76d771f8f8bddb7
+content_sha256: ee9c17220b565dab4dde41c7e904e85d8e816ce96404f0eaa9e6818a19de48ba
 facts_sha256: f2ba1ec2a6e1cecc6afd0c756b25f5a44a640522dc368ea1d76d771f8f8bddb7
 ---
 

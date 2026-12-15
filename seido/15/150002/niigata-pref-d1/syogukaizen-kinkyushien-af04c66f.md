@@ -6,10 +6,10 @@ support: null
 url: https://www.pref.niigata.lg.jp/sec/shougaifukushi/syogukaizen-kinkyushien.html
 source: niigata-pref-d1
 source_id: syogukaizen-kinkyushien-af04c66f
-source_updated: '2026-05-11'
+source_updated: '2026-12-16'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
-content_sha256: 37cee41bb1b1128cf46cd66f217e4ff8d91c7ca55c910bb40b0ade07ae2382ca
+content_sha256: e9de0b409beb7978b45524f0c599507ba26e4935dc5fb7570448cc683c637bfd
 facts_sha256: 37cee41bb1b1128cf46cd66f217e4ff8d91c7ca55c910bb40b0ade07ae2382ca
 ---
 

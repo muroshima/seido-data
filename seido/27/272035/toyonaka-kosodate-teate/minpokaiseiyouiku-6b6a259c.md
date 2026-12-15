@@ -9,7 +9,7 @@ source_id: minpokaiseiyouiku-6b6a259c
 source_updated: '2026-04-17'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当て・助成・支援（子育て）」を加工して作成
-content_sha256: 418f026c23b02d0bc3ee3245e5682be285fcd91fc721eec1321210a0370e9432
+content_sha256: 692d5e8117b03111efb19a4ef3d80a45d758b44bb2d0a171f8bb0a1d489e25ce
 facts_sha256: 418f026c23b02d0bc3ee3245e5682be285fcd91fc721eec1321210a0370e9432
 ---
 

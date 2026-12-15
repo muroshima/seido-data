@@ -9,7 +9,7 @@ source_id: home-c00cfac5
 source_updated: null
 license: 不明
 attribution: 玉川村「玉川村 届出・証明 戸籍、証明書、料金・給付金、電子申請・住基、国民健康保険、その他」を加工して作成
-content_sha256: 87852e29db630f0f4fab47c747c588ecccdc325f3e6286ad077849fbfd27ec42
+content_sha256: d624e457ee2ace00f278b76d68df0a86444b47b1f86659e3a58ce3537e1d0c94
 facts_sha256: cc3fef0e65a4e23859b4d932355946fa8691f6734f9becfbde728164e45d5f28
 ---
 

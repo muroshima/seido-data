@@ -6,10 +6,10 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/hokatsushien/ninntisyoukafe.html
 source: saijo-d2
 source_id: ninntisyoukafe-fe857aa6
-source_updated: '2026-04-01'
+source_updated: '2026-12-16'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
-content_sha256: cf5dca1399b57d7d88d58336c241e340c1941699d3eca6604ac1899e5b3e19d2
+content_sha256: a14db42265accf9a32af2cb4fe4feb095695458e4ad4dffdb7c26cab6b0c22b1
 facts_sha256: cf5dca1399b57d7d88d58336c241e340c1941699d3eca6604ac1899e5b3e19d2
 ---
 

@@ -10,7 +10,7 @@ source_updated: '2026-12-14'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 育児支援」を加工して作成
 content_sha256: eccd4895c0a1e5b00ed461edd21cef341b2c88b0473461bd51af67c7f7adac49
-facts_sha256: 2a4c29079122dfe87cc5ccf17d1f47c532969d0fc6445d002bbddf43be9c31fb
+facts_sha256: eccd4895c0a1e5b00ed461edd21cef341b2c88b0473461bd51af67c7f7adac49
 ---
 
 # ラクイク～楽しく子育て～

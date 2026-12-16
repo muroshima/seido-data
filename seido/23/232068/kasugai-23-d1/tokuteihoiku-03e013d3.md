@@ -6,10 +6,10 @@ support: null
 url: https://www.city.kasugai.lg.jp/kosodate/shien/1002339/tokuteihoiku.html
 source: kasugai-23-d1
 source_id: tokuteihoiku-03e013d3
-source_updated: '2024-01-10'
+source_updated: '2026-12-17'
 license: 不明
 attribution: 春日井市「春日井市 手当・助成・子育て支援」を加工して作成
-content_sha256: eb45ce9c013600ef62d7bd1b9230004725749f728a1e07a6d7337640f18ed77b
+content_sha256: e90ad04a8b208cb143456486544f639bb416a337d38df93ef6a3af2dfdf2720e
 facts_sha256: null
 ---
 

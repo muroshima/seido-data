@@ -10,7 +10,7 @@ source_updated: '2026-12-16'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
 content_sha256: f5f256090c8f5850e171b46bfd44cdf8a7b291ecf643e4c2f8c9db036edac53e
-facts_sha256: 5544e3783b6a19ad19673a78805d9113744ede6a44daa8595da91db183433b6c
+facts_sha256: f5f256090c8f5850e171b46bfd44cdf8a7b291ecf643e4c2f8c9db036edac53e
 ---
 
 # デジタル化支援
@@ -27,11 +27,7 @@ facts_sha256: 5544e3783b6a19ad19673a78805d9113744ede6a44daa8595da91db183433b6c
 
 ## 期間
 
-7月～8月（講座）、7月～2月（伴走支援）
-
-## 利用方法
-
-キックオフセミナー参加またはアーカイブ視聴後申込み
+7月～8月実施予定
 
 ## 問い合わせ
 

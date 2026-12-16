@@ -10,7 +10,7 @@ source_updated: '2026-12-16'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
 content_sha256: 46bce05e58fcd5cbc11123093339138496bcfc53176167ee9cc1efd15825341a
-facts_sha256: 998586b62e5bccf58108972ee11440e40e7fc04f423b063b732eda305cab5c22
+facts_sha256: 46bce05e58fcd5cbc11123093339138496bcfc53176167ee9cc1efd15825341a
 ---
 
 # 事業承継・M&A支援事業
@@ -23,7 +23,7 @@ facts_sha256: 998586b62e5bccf58108972ee11440e40e7fc04f423b063b732eda305cab5c22
 
 ## 支援内容
 
-事業承継を支援し、雇用確保を実現
+事業承継の支援
 
 ## 利用方法
 

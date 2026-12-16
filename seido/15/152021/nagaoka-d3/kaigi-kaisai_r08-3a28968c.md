@@ -6,10 +6,10 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/seido/kaigi-kaisai_r08.html
 source: nagaoka-d3
 source_id: kaigi-kaisai_r08-3a28968c
-source_updated: '2026-08-25'
+source_updated: '2026-12-17'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
-content_sha256: bb74c17e204eb11683ecc1d3035e13a68d77c6a60039511f4ff28465e1ec2670
+content_sha256: 639cee0c54fed08d8b79d6d3b31e98135a1fc91c9f7ea0cd2660ccb1695cfd54
 facts_sha256: bb74c17e204eb11683ecc1d3035e13a68d77c6a60039511f4ff28465e1ec2670
 ---
 

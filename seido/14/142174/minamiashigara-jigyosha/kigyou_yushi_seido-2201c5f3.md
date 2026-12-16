@@ -10,7 +10,7 @@ source_updated: '2026-04-16'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 商工業・企業情報」を加工して作成
 content_sha256: dfd2fb94bd65173670d0474753c5e00993e784aa3cf09bf026b352496f50023a
-facts_sha256: 62e9a42b836c882aab37b751895df9c2df72029e0370ad3eb0fbab910cd0e9db
+facts_sha256: dfd2fb94bd65173670d0474753c5e00993e784aa3cf09bf026b352496f50023a
 ---
 
 # 中小企業融資制度
@@ -19,7 +19,7 @@ facts_sha256: 62e9a42b836c882aab37b751895df9c2df72029e0370ad3eb0fbab910cd0e9db
 
 ## 対象者
 
-市内で1年以上同一事業を営む中小企業（資本金・従業員数に応じた条件）
+市内で1年以上同一事業を営む中小企業（資本金や従業員数に応じた条件あり）
 
 ## 支援内容
 

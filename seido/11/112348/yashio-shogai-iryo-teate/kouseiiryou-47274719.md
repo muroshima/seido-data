@@ -6,10 +6,10 @@ support: null
 url: https://www.city.yashio.lg.jp/kenko/shogaishafukushi/iryouhijyosei/kouseiiryou.html
 source: yashio-shogai-iryo-teate
 source_id: kouseiiryou-47274719
-source_updated: '2026-11-20'
+source_updated: '2026-12-11'
 license: 無断使用・複製・転載・改変を禁止
 attribution: 八潮市「八潮市 医療費助成・手当（障がい者福祉）」を加工して作成
-content_sha256: 44975a9a7540221a4fa5a13ed2dfe6d627682fadc746a3c063a64b361c046ba8
+content_sha256: 3f59b4dd758e7e3aefc16b600b45211bf2a8e075db15c75f8488e118da5e0456
 facts_sha256: 44975a9a7540221a4fa5a13ed2dfe6d627682fadc746a3c063a64b361c046ba8
 ---
 

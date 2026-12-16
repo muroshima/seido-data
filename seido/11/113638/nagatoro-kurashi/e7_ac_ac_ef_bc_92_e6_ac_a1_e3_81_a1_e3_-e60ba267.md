@@ -10,9 +10,13 @@ source_updated: null
 license: 不明
 attribution: 長瀞町「長瀞町 くらし・健康・福祉」を加工して作成
 content_sha256: 38c36d067e0ce9f8fb2d141f31a6018b4555a6793edffc36def8e740793555af
-facts_sha256: null
+facts_sha256: 38c36d067e0ce9f8fb2d141f31a6018b4555a6793edffc36def8e740793555af
 ---
 
 # 第２次ちちぶ環境基本計画
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 問い合わせ
+
+町民課 電話0494-66-3111 内線125・126 FAX0494-66-3564

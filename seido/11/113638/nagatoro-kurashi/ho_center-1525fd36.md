@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 長瀞町「長瀞町 くらし・健康・福祉」を加工して作成
 content_sha256: a37e08ef34beba6999b115e0041ac66c6f73b17a930b84b6787dd7f64e98d0fe
-facts_sha256: null
+facts_sha256: a37e08ef34beba6999b115e0041ac66c6f73b17a930b84b6787dd7f64e98d0fe
 ---
 
 # 保健センター

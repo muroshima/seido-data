@@ -10,7 +10,7 @@ source_updated: '2026-09-03'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当て・助成・支援（子育て）」を加工して作成
 content_sha256: c8579d31c5e6a68999be4fa0596268995e03e9c65348975e541862f2671eded4
-facts_sha256: 3c3f50e553b3bf8c61878c7287acac609fd5a4e2ba849648fa0e61d2f6da7eba
+facts_sha256: c8579d31c5e6a68999be4fa0596268995e03e9c65348975e541862f2671eded4
 ---
 
 # 母子父子寡婦福祉資金
@@ -27,8 +27,8 @@ facts_sha256: 3c3f50e553b3bf8c61878c7287acac609fd5a4e2ba849648fa0e61d2f6da7eba
 
 ## 利用方法
 
-本人申請・事前相談（予約制）
+事前相談（予約制）
 
 ## 問い合わせ
 
-こども未来部 子育て給付課 家庭給付係
+こども未来部 子育て給付課

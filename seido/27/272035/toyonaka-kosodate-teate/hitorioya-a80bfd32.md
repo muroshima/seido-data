@@ -10,7 +10,7 @@ source_updated: '2024-03-01'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当て・助成・支援（子育て）」を加工して作成
 content_sha256: 9ec5d1f6423026ca5fcbda0d080215386bcabb6ed3bd8559e565433d510d4f09
-facts_sha256: ca1d90f0d7c961610426d9f1cfe66c26bd42cc899e8b2766bfe1c1033c4b134d
+facts_sha256: 9ec5d1f6423026ca5fcbda0d080215386bcabb6ed3bd8559e565433d510d4f09
 ---
 
 # ひとり親家庭に関する支援制度や手続きを調べる

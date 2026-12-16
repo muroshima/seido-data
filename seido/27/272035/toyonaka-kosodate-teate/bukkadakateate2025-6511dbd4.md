@@ -10,7 +10,7 @@ source_updated: '2026-09-03'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当て・助成・支援（子育て）」を加工して作成
 content_sha256: ea951014fddd552fe56d4e487a2f18ce2908e3e11ed7a12254e3c2735c4c51ae
-facts_sha256: 7e429f8c544fa927d9e3ea96b72ae2e1fb258ef8f75b84359b98a011e1a4c746
+facts_sha256: ea951014fddd552fe56d4e487a2f18ce2908e3e11ed7a12254e3c2735c4c51ae
 ---
 
 # 物価高対応子育て応援手当
@@ -23,7 +23,7 @@ facts_sha256: 7e429f8c544fa927d9e3ea96b72ae2e1fb258ef8f75b84359b98a011e1a4c746
 
 ## 支援内容
 
-物価高に対応した子育て支援
+物価高に対応した子育て支援。18歳以下の児童1人当たり2万円を支給
 
 ## 期間
 

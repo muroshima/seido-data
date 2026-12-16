@@ -10,7 +10,7 @@ source_updated: '2026-09-01'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当て・助成・支援（子育て）」を加工して作成
 content_sha256: 328b567d151527d281c15d9e80ed19a238ec6619dc7334916e5d19b03573fe59
-facts_sha256: 5b888cfcb851c5e8cbec25fefaab6aa1f0260623adc2b61b0335481f7492ba89
+facts_sha256: 328b567d151527d281c15d9e80ed19a238ec6619dc7334916e5d19b03573fe59
 ---
 
 # 子育て短期支援事業(ショートステイ宿泊型・日帰り型)

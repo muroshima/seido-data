@@ -10,7 +10,7 @@ source_updated: '2023-04-28'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当て・助成・支援（子育て）」を加工して作成
 content_sha256: db913f23e1e410ba9c6084dbc5722f24f07e39f8b88e45b2de0cc289dedfb31c
-facts_sha256: 230324b526c8c2974cd113d962ad54d29dbbc18e83c12c7b3d52d2fb963d7770
+facts_sha256: db913f23e1e410ba9c6084dbc5722f24f07e39f8b88e45b2de0cc289dedfb31c
 ---
 
 # 母子生活支援施設への入所

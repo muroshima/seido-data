@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 船橋市「船橋市 子育てに関する手当・助成」を加工して作成
 content_sha256: 5ba565098f79ccacc11dbba0d19f6a0273a9f729af2d612579193efd6445ee79
-facts_sha256: 525da795c442d8d8e100880467c6095f9b5d0c63a0ad007c28d7643608c9abbb
+facts_sha256: 5ba565098f79ccacc11dbba0d19f6a0273a9f729af2d612579193efd6445ee79
 ---
 
 # ひとり親家庭等への支援
@@ -23,7 +23,7 @@ facts_sha256: 525da795c442d8d8e100880467c6095f9b5d0c63a0ad007c28d7643608c9abbb
 
 ## 支援内容
 
-学習・キャリア支援
+無料招待・講座・セミナー
 
 ## 期間
 

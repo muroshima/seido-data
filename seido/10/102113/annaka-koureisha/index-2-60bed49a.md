@@ -10,7 +10,7 @@ source_updated: '2026-12-16'
 license: 許可なく使用・複製・転載・改変を禁止
 attribution: 安中市「安中市 高齢者」を加工して作成
 content_sha256: 1bea8d0ce30cda241d2e196b3cf9b56cdf5f324a16b0acb39678c179afb73606
-facts_sha256: b96dbe62171eaa6bdab6c495f7e2a353b6f4a7e21887a08b092026e3a93c53e6
+facts_sha256: 1bea8d0ce30cda241d2e196b3cf9b56cdf5f324a16b0acb39678c179afb73606
 ---
 
 # 高齢者
@@ -23,8 +23,4 @@ facts_sha256: b96dbe62171eaa6bdab6c495f7e2a353b6f4a7e21887a08b092026e3a93c53e6
 
 ## 支援内容
 
-地域での交流機会
-
-## 期間
-
-2026年10月1日
+介護サービス

@@ -10,7 +10,7 @@ source_updated: '2026-04-09'
 license: 不明
 attribution: 東庄町「東庄町 補助金・助成金」を加工して作成
 content_sha256: 21425f9a8813f8e890967a650cff32a0e2532a6b40aec931e1236cbae5888876
-facts_sha256: 119b6feb40e7bd658fa07209cd7918789fdbb298588bfb6a15c8ca09ec0769d8
+facts_sha256: 21425f9a8813f8e890967a650cff32a0e2532a6b40aec931e1236cbae5888876
 ---
 
 # 介護保険住宅改修支援助成事業
@@ -31,4 +31,4 @@ facts_sha256: 119b6feb40e7bd658fa07209cd7918789fdbb298588bfb6a15c8ca09ec0769d8
 
 ## 利用方法
 
-申請書・要綱を提出
+申請書・要綱を提出し、交付申請を行う

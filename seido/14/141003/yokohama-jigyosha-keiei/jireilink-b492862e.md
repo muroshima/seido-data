@@ -6,10 +6,10 @@ support: null
 url: https://www.city.yokohama.lg.jp/business/kigyoshien/keieishien/M_A/jireilink.html
 source: yokohama-jigyosha-keiei
 source_id: jireilink-b492862e
-source_updated: '2022-09-20'
+source_updated: '2026-12-17'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
-content_sha256: 1b249880531387e479e131797882f3a0edf82430ac4b6ffdbb1348991dce0256
+content_sha256: 5cf6fb93f121342f99c717fc312b17cbdc28fde3774b7468bd5ce76ebe363af1
 facts_sha256: 1b249880531387e479e131797882f3a0edf82430ac4b6ffdbb1348991dce0256
 ---
 

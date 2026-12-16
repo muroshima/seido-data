@@ -10,7 +10,7 @@ source_updated: null
 license: 無断転載を禁止（転載は担当課の承認が必要）
 attribution: 埼玉県「埼玉県 中小企業支援」を加工して作成
 content_sha256: 36b9746d80643ecf8a04bd4052095f1bded4958e71bdb332ecfebbea5c4adf97
-facts_sha256: a87c4ff0619a40cb5f1ed4fd8d56a0864b5ad8d8c52072358efe1a1bf46094ba
+facts_sha256: 36b9746d80643ecf8a04bd4052095f1bded4958e71bdb332ecfebbea5c4adf97
 ---
 
 # 中小企業等の組合制度について
@@ -19,11 +19,15 @@ facts_sha256: a87c4ff0619a40cb5f1ed4fd8d56a0864b5ad8d8c52072358efe1a1bf46094ba
 
 ## 対象者
 
-中小企業等
+中小企業
 
 ## 支援内容
 
-経営資源の補完・連携
+経営資源の補完
+
+## 利用方法
+
+定款変更・設立申請
 
 ## 問い合わせ
 

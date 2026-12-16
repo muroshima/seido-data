@@ -10,7 +10,7 @@ source_updated: '2026-12-16'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 補助・給付・貸付（かんたんあれこれ検索）」を加工して作成
 content_sha256: eff12ff3b7c98b9699c9b98fa58b2aebc24a99809b6b81a294df52b126261795
-facts_sha256: bdb113a9f9ce2dbd7444da23460191e995ca8b35d5ce5eb7238f3f2a38242753
+facts_sha256: eff12ff3b7c98b9699c9b98fa58b2aebc24a99809b6b81a294df52b126261795
 ---
 
 # 小児慢性特定疾病医療費助成制度
@@ -31,8 +31,4 @@ facts_sha256: bdb113a9f9ce2dbd7444da23460191e995ca8b35d5ce5eb7238f3f2a38242753
 
 ## 利用方法
 
-申請窓口で手続き
-
-## 問い合わせ
-
-狭山保健所または所沢市保健医療課
+新規申請は狭山保健所、所沢市役所保健医療課

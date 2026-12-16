@@ -10,7 +10,7 @@ source_updated: '2026-08-01'
 license: 無断転載を禁止（個人的な使用・引用を除く。引用・転載時は出所を明示）
 attribution: 習志野市「習志野市 障がい者 手当・医療・税金・公共料金」を加工して作成
 content_sha256: a17e4e5241a3dcdb8e092d682a8f114061135ba96ecd291bf6a60daf2dce90b6
-facts_sha256: 72ca929ffeb6204934889a2a4fa5f1e4814b58adbfd67ac75d13f6be1c9e4e2f
+facts_sha256: a17e4e5241a3dcdb8e092d682a8f114061135ba96ecd291bf6a60daf2dce90b6
 ---
 
 # 心身障害者福祉手当（県）
@@ -31,4 +31,4 @@ facts_sha256: 72ca929ffeb6204934889a2a4fa5f1e4814b58adbfd67ac75d13f6be1c9e4e2f
 
 ## 問い合わせ
 
-千葉県習志野市障がい福祉課（電話：047-453-9206）
+障がい福祉課（千葉県習志野市鷺沼2丁目1番1号、電話047-453-9206）

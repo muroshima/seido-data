@@ -10,7 +10,7 @@ source_updated: '2026-12-15'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 子育てへの助成」を加工して作成
 content_sha256: f5eac6f4ab9ff9f2200201dd77a7e23769f9d85589e25d8ed7b114a82abfb179
-facts_sha256: ff01d106c69eea9b9460746fe731addaf7dc03f21c07459484bbd310f126db23
+facts_sha256: f5eac6f4ab9ff9f2200201dd77a7e23769f9d85589e25d8ed7b114a82abfb179
 ---
 
 # 小児慢性特定疾病医療支援
@@ -27,7 +27,7 @@ facts_sha256: ff01d106c69eea9b9460746fe731addaf7dc03f21c07459484bbd310f126db23
 
 ## 利用方法
 
-申請が必要、指定医療機関で治療
+申請が必要、保健福祉センター健康課で手続き
 
 ## 問い合わせ
 

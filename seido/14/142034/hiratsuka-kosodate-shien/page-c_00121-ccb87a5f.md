@@ -10,7 +10,7 @@ source_updated: '2026-12-16'
 license: 不明
 attribution: 平塚市「平塚市 子育て支援」を加工して作成
 content_sha256: 8eeb4cb84bdda3ce34acd77fd048b8bdd50405ecd8b3fb364e4f56fd19adc88d
-facts_sha256: 5343c74cad4b08c83af739064dfc7c28a7882a7740f74fd392bb2e3dd3bd02ee
+facts_sha256: 8eeb4cb84bdda3ce34acd77fd048b8bdd50405ecd8b3fb364e4f56fd19adc88d
 ---
 
 # ファミリー・サポート・センター
@@ -19,7 +19,7 @@ facts_sha256: 5343c74cad4b08c83af739064dfc7c28a7882a7740f74fd392bb2e3dd3bd02ee
 
 ## 対象者
 
-支援会員：市内在住20歳以上、心身健康。依頼会員：市内在住、0歳～小学校6年生の保護者。
+市内在住の20歳以上
 
 ## 支援内容
 

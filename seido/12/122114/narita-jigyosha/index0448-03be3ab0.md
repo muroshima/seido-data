@@ -10,7 +10,7 @@ source_updated: null
 license: 無断での転用・転載はご遠慮ください（サイトのフッター表記）
 attribution: 成田市「成田市 事業者の方へ」を加工して作成
 content_sha256: 26ed50d7d8ff6d9e5d7b9e175e010cfb2dfcd32e1a5d5b93b9ac63568a2c901e
-facts_sha256: null
+facts_sha256: 26ed50d7d8ff6d9e5d7b9e175e010cfb2dfcd32e1a5d5b93b9ac63568a2c901e
 ---
 
 # 農地に関する申請書のダウンロード

@@ -9,7 +9,7 @@ source_id: hitorioya-d5a0a3fa
 source_updated: '2026-03-05'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: 68d6178f7264d0081b599aef3d3b954df0104e780a7d02b49af0c2252fc1d3b2
+content_sha256: d4300e8f8a4e99eb6850e88382680be47335a61aef7f4187bd45f0d5bf067a64
 facts_sha256: 283a293ba2c7b9ac4e372e2434dbbc8299a2cb181af2f6eb3643c76b3b462ca5
 ---
 

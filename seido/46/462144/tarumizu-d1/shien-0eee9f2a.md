@@ -9,7 +9,7 @@ source_id: shien-0eee9f2a
 source_updated: '2026-12-15'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
-content_sha256: 9fab58690fefffce2f947902e0a2eec80549b92d01877199d10bcab3d48bf9ed
+content_sha256: a3a0532fe40c4b8f1a6f73e16aec087bfb5f5b4fefb06f7ed384ca359245439e
 facts_sha256: a7116d0ab01d0943c2e6d57bcd27f04d258e0425c4e910fba598778f7bd37b32
 ---
 

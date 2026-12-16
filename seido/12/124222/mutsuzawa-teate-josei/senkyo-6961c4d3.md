@@ -10,7 +10,7 @@ source_updated: null
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 睦沢町「睦沢町 手当・助成」を加工して作成
 content_sha256: dc3ec3b4337493121eb7ec7b940f8a80f6693dc040dd79b4901c79eb6e78b788
-facts_sha256: null
+facts_sha256: dc3ec3b4337493121eb7ec7b940f8a80f6693dc040dd79b4901c79eb6e78b788
 ---
 
 # 選挙

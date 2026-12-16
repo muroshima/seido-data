@@ -10,13 +10,9 @@ source_updated: null
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 睦沢町「睦沢町 手当・助成」を加工して作成
 content_sha256: 830153ac73cf279f6ace5cc79de33cd8cbb3e5d997185e28817548945cda2f16
-facts_sha256: 8a115cb822cad43f0e69b113005ff66935893db5f4e3622067bc669709d9a360
+facts_sha256: 830153ac73cf279f6ace5cc79de33cd8cbb3e5d997185e28817548945cda2f16
 ---
 
 # 町からのお知らせ
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
-
-## 期間
-
-令和８年９月台風２５号

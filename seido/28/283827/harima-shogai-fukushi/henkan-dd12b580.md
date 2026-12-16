@@ -6,10 +6,10 @@ support: null
 url: https://www.town.harima.lg.jp/fukushi/kenko/fukushi/shogaisha/shogaishashien/seshinshogaisha/henkan.html
 source: harima-shogai-fukushi
 source_id: henkan-dd12b580
-source_updated: '2024-02-01'
+source_updated: '2026-11-26'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 障がい者福祉」を加工して作成
-content_sha256: 1c253ef8edb36369d7aec4e3858d6f545bd89984f38fd0f40e4dda8eda65d69e
+content_sha256: 65f9f9cc37535a65baf9c0d32dfed31ba97f49517a8894c982be4ff68cdba648
 facts_sha256: 1c253ef8edb36369d7aec4e3858d6f545bd89984f38fd0f40e4dda8eda65d69e
 ---
 

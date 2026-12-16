@@ -6,10 +6,10 @@ support: null
 url: https://www.town.harima.lg.jp/fukushi/kenko/fukushi/shogaisha/shogaisyatetyou/seisintetyou.html
 source: harima-shogai-fukushi
 source_id: seisintetyou-7d74b809
-source_updated: '2024-02-01'
+source_updated: '2026-11-26'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 障がい者福祉」を加工して作成
-content_sha256: af68962763df152aedfb33af4ef7c9b130c200c0554df9362e31c3dd437cc46b
+content_sha256: 61ccc00fd4b83065e23da2a660d7a839414350eecf07e83fb3ca0faeff413dc6
 facts_sha256: af68962763df152aedfb33af4ef7c9b130c200c0554df9362e31c3dd437cc46b
 ---
 

@@ -6,10 +6,10 @@ support: null
 url: https://www.town.harima.lg.jp/fukushi/kenko/fukushi/shogaisha/shogaishashien/shakaisanka/kotsuhi.html
 source: harima-shogai-fukushi
 source_id: kotsuhi-fe9ec136
-source_updated: '2025-01-06'
+source_updated: '2026-12-07'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 障がい者福祉」を加工して作成
-content_sha256: 3c5d9b3874e714a389551e85133bec89a7876ffe79056927ab465aeb1604c1ef
+content_sha256: 7c757b1aa9591d450f46f536ac5bfc930be0f0817e78b715a3193ca6cbf35493
 facts_sha256: 3c5d9b3874e714a389551e85133bec89a7876ffe79056927ab465aeb1604c1ef
 ---
 

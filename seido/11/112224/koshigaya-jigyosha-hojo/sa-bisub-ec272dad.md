@@ -9,7 +9,7 @@ source_id: sa-bisub-ec272dad
 source_updated: '2026-06-10'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 補助金のご案内（事業者）」を加工して作成
-content_sha256: 8c6ed51415f011efcf05cc0ea6716b3adaf76e071ad52b3c3a948d9aee8c05a9
+content_sha256: 1ece3c7eb578f5a8e88dba05c1ccf7712299a6a691d8a97dbed625691ae6bdf2
 facts_sha256: 8c6ed51415f011efcf05cc0ea6716b3adaf76e071ad52b3c3a948d9aee8c05a9
 ---
 

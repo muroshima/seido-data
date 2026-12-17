@@ -9,7 +9,7 @@ source_id: welfare-1bc660e6
 source_updated: '2026-04-01'
 license: 不明
 attribution: 飯島町「飯島町 人間ドックの補助金」を加工して作成
-content_sha256: d6225276cc0d2dcf677e3f7611bb344d75172773db78141d2f894e4f93125c47
+content_sha256: 3a2d6f5a8abde538435b34946ad9976170cd1382117c7eb3dcc3026e94b109a9
 facts_sha256: d6225276cc0d2dcf677e3f7611bb344d75172773db78141d2f894e4f93125c47
 ---
 

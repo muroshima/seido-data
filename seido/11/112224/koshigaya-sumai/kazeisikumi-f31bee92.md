@@ -6,10 +6,10 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/zeikin/koteisisan_tosikeikaku/kazeisikumi.html
 source: koshigaya-sumai
 source_id: kazeisikumi-f31bee92
-source_updated: '2024-04-01'
+source_updated: '2026-12-07'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
-content_sha256: 48eb416d8604bec1c356b7dfe87c03f342bac46bdb6a47e8838a839dba0fbc9a
+content_sha256: 51eb30087ad1564e73d5162c1a09d3ce136cfafd43dd89cdc5bb6d89a6cc07cf
 facts_sha256: 48eb416d8604bec1c356b7dfe87c03f342bac46bdb6a47e8838a839dba0fbc9a
 ---
 

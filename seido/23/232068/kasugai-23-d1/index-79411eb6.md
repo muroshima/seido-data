@@ -6,10 +6,10 @@ support: null
 url: https://www.city.kasugai.lg.jp/kosodate/shien/1002399/index.html
 source: kasugai-23-d1
 source_id: index-79411eb6
-source_updated: '2026-11-20'
+source_updated: '2026-12-18'
 license: 不明
 attribution: 春日井市「春日井市 手当・助成・子育て支援」を加工して作成
-content_sha256: 8e296bfe43cae4cc57e0564f35fb5b58386847498c7ddc8f5662b3a00c127045
+content_sha256: a5087b5d7cad3a9ef4e803bb4fe3ce54c5b6f7a6dff90d5eb1d5256e08ccbf5c
 facts_sha256: null
 ---
 

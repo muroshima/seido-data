@@ -9,7 +9,7 @@ source_id: life-c27ccc23
 source_updated: '2026-09-24'
 license: 不明
 attribution: 飯島町「飯島町 移住・定住関連の補助金・支援」を加工して作成
-content_sha256: fe10f9d8ef0e5a96a69d9a83036247aa74c4fa4320f8e35a846890266f0a033b
+content_sha256: 4534f1572c2fa4616590b849217a1cf4d6961ef7fd71c4da1f687325b4449d1b
 facts_sha256: fe10f9d8ef0e5a96a69d9a83036247aa74c4fa4320f8e35a846890266f0a033b
 ---
 

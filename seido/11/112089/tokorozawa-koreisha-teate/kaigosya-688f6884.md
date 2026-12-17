@@ -6,10 +6,10 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/kenko/koureisyafukushi/zaitaku/teatejoseizei/kaigosya.html
 source: tokorozawa-koreisha-teate
 source_id: kaigosya-688f6884
-source_updated: '2025-10-03'
+source_updated: '2026-12-17'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 手当・助成・税（高齢者）」を加工して作成
-content_sha256: 55d503b157ff922bbc41bd1f59cc1fbeb18c9ae8933253444260c7343382dab4
+content_sha256: 0e5a75c90ea3ef30dde3fc54266e855435d6cfa558e695e94144a3fe9a0aec89
 facts_sha256: 55d503b157ff922bbc41bd1f59cc1fbeb18c9ae8933253444260c7343382dab4
 ---
 

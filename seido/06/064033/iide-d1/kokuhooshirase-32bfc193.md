@@ -9,7 +9,7 @@ source_id: kokuhooshirase-32bfc193
 source_updated: null
 license: 不明
 attribution: 飯豊町「飯豊町 各種給付」を加工して作成
-content_sha256: 44cbd555b3d55ab756325d24cf75e834993a336dc13df2d8458189e211fc6016
+content_sha256: 389916c8c78235598ec9f5d540f75684fc18c30f5c048145e3d882b3011bf0c4
 facts_sha256: 44cbd555b3d55ab756325d24cf75e834993a336dc13df2d8458189e211fc6016
 ---
 

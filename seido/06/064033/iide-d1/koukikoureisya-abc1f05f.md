@@ -9,7 +9,7 @@ source_id: koukikoureisya-abc1f05f
 source_updated: null
 license: 不明
 attribution: 飯豊町「飯豊町 各種給付」を加工して作成
-content_sha256: 5ef2197803f07385ce87694e25447a11c29dc1d2483e01e359b21520520a24b4
+content_sha256: 3917e35440aa31e03fa1847f8227fa13cbd696897f479f2e34c2376b0f0a37b5
 facts_sha256: 5ef2197803f07385ce87694e25447a11c29dc1d2483e01e359b21520520a24b4
 ---
 

@@ -9,7 +9,7 @@ source_id: syussannikujiitijikin-47a4d918
 source_updated: null
 license: 不明
 attribution: 飯豊町「飯豊町 各種給付」を加工して作成
-content_sha256: 22bcdb46cf4feb691e3618a1f200ed6b5b65949fbe00c8699669cf11d43e0371
+content_sha256: ef76556273616b2c8657c5829c9295b69d23f44e740d9fc010f3eaffbcf9dc05
 facts_sha256: 22bcdb46cf4feb691e3618a1f200ed6b5b65949fbe00c8699669cf11d43e0371
 ---
 

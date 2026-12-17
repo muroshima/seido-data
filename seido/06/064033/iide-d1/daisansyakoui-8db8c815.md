@@ -9,7 +9,7 @@ source_id: daisansyakoui-8db8c815
 source_updated: null
 license: 不明
 attribution: 飯豊町「飯豊町 各種給付」を加工して作成
-content_sha256: 01014772fff0be8addc42fdfe3b6384072ed66c40891d11e6191a18d0af23f59
+content_sha256: 49ca26f5b8a1b03e90a389093cafe679ef9c6323eb7c45f83945c0e4d979825b
 facts_sha256: 01014772fff0be8addc42fdfe3b6384072ed66c40891d11e6191a18d0af23f59
 ---
 

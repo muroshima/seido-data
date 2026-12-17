@@ -9,7 +9,7 @@ source_id: yobousessyukodomoyou-4df49386
 source_updated: null
 license: 不明
 attribution: 飯豊町「飯豊町 子育て支援制度」を加工して作成
-content_sha256: 5ae447afab18e7ac1bb4d4a80ce19826961652159dbec1b95a511b10093ea90c
+content_sha256: eda82aeb581901e0be54d3f31b401df993d652e91312a38b91aa890abf4178f7
 facts_sha256: 5ae447afab18e7ac1bb4d4a80ce19826961652159dbec1b95a511b10093ea90c
 ---
 

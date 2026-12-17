@@ -9,7 +9,7 @@ source_id: kyuujituiryoukikan-4fa316a3
 source_updated: null
 license: 不明
 attribution: 飯豊町「飯豊町 子育て支援制度」を加工して作成
-content_sha256: 5a8654cf18794fbaa8cbd6f15bc9bccb210a635871651ed66b81c5698b7bc9e7
+content_sha256: 8c787bf9fa2d6369fb2e373fc043a3902c48ebc1e5f5c493fb2abc6759b5241b
 facts_sha256: 5a8654cf18794fbaa8cbd6f15bc9bccb210a635871651ed66b81c5698b7bc9e7
 ---
 

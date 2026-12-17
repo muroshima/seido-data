@@ -9,7 +9,7 @@ source_id: funinchiryojosei-96c4445d
 source_updated: null
 license: 不明
 attribution: 飯豊町「飯豊町 子育て支援制度」を加工して作成
-content_sha256: 81b03afb785c2ba1bc44105e7186a85f29a3bd16c2f51da83e401f06acc4b92a
+content_sha256: a387ad6f37f0679a755d6da393a17033139e379100ea2927fca95c25c1a049e9
 facts_sha256: 81b03afb785c2ba1bc44105e7186a85f29a3bd16c2f51da83e401f06acc4b92a
 ---
 

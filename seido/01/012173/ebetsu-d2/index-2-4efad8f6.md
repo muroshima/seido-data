@@ -9,7 +9,7 @@ source_id: index-2-4efad8f6
 source_updated: '2026-04-01'
 license: 不明
 attribution: 江別市「江別市 医療助成課」を加工して作成
-content_sha256: 087c95c7cc3f9be2106f91e39566ce642379e2c75d1dd8bf61b3488b3175657a
+content_sha256: 8249d73bf56c3c9b3c228ce89fca8c2ebd9f2425f2eaa6d5e5084810fef4e820
 facts_sha256: 087c95c7cc3f9be2106f91e39566ce642379e2c75d1dd8bf61b3488b3175657a
 ---
 

@@ -9,7 +9,7 @@ source_id: fukushi-seido-05796613
 source_updated: null
 license: 不明
 attribution: 飯豊町「飯豊町 障がい者各種手当て」を加工して作成
-content_sha256: 525c3aa788c5dc7b9ec46f158b4966145a0533cd456d85bed0e25debfcddedf3
+content_sha256: daf12d9e4ae7d3533492896cdd7a05ed815ad3f4987acf42f7de6905264296bf
 facts_sha256: 525c3aa788c5dc7b9ec46f158b4966145a0533cd456d85bed0e25debfcddedf3
 ---
 

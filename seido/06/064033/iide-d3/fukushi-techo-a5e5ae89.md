@@ -9,7 +9,7 @@ source_id: fukushi-techo-a5e5ae89
 source_updated: null
 license: 不明
 attribution: 飯豊町「飯豊町 障がい者各種手当て」を加工して作成
-content_sha256: b6b2e387eaaa4e4d569929db423fca69a74866f5788d743b701e1848fc9398c5
+content_sha256: 65cfeb78ff86eca83503b5781a54778a10c39278ca619c66e1e5647448eee6d3
 facts_sha256: b6b2e387eaaa4e4d569929db423fca69a74866f5788d743b701e1848fc9398c5
 ---
 

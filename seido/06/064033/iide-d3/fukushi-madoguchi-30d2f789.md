@@ -9,7 +9,7 @@ source_id: fukushi-madoguchi-30d2f789
 source_updated: null
 license: 不明
 attribution: 飯豊町「飯豊町 障がい者各種手当て」を加工して作成
-content_sha256: e1069b621f29c0a595a998769e1cae7c620df8f154082ee1caaf1b51cefb2cc3
+content_sha256: 80057f50900bcf87aa52b0f932686eec03a3773dd087171876406ce545d80282
 facts_sha256: e1069b621f29c0a595a998769e1cae7c620df8f154082ee1caaf1b51cefb2cc3
 ---
 

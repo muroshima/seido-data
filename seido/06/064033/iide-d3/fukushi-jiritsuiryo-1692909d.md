@@ -9,7 +9,7 @@ source_id: fukushi-jiritsuiryo-1692909d
 source_updated: null
 license: 不明
 attribution: 飯豊町「飯豊町 障がい者各種手当て」を加工して作成
-content_sha256: 3f2d33e141e07084da70e37cd118c2aadfdc23395a90440a185378fc6385c2fd
+content_sha256: 18aa62a76966f2ca01ab144cd62a3a46f42be3a904d02d417f6efee9ec2c95bb
 facts_sha256: 3f2d33e141e07084da70e37cd118c2aadfdc23395a90440a185378fc6385c2fd
 ---
 

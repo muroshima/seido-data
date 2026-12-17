@@ -9,7 +9,7 @@ source_id: fukushi-kyousainenkin-f35d7ee0
 source_updated: null
 license: 不明
 attribution: 飯豊町「飯豊町 障がい者各種手当て」を加工して作成
-content_sha256: d267020a7b47642f4d4cbce6400221fd403bc394b57b2fe18c775d195724759a
+content_sha256: a6586536e48b6643e1fdc8a16ceba8f76e4ec0c44fedc15a1454eb1759a347c3
 facts_sha256: d267020a7b47642f4d4cbce6400221fd403bc394b57b2fe18c775d195724759a
 ---
 

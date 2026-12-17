@@ -9,7 +9,7 @@ source_id: fukushi-teate-ebf9601d
 source_updated: null
 license: 不明
 attribution: 飯豊町「飯豊町 障がい者各種手当て」を加工して作成
-content_sha256: 53a470a23c35964d5da56d71fa141863439d9b9d79990cf22831a637a6487988
+content_sha256: a86624627b42db7ef4050f1b72dd1a0fe2271792ef90a883bcb36465d7c0fe8c
 facts_sha256: 53a470a23c35964d5da56d71fa141863439d9b9d79990cf22831a637a6487988
 ---
 

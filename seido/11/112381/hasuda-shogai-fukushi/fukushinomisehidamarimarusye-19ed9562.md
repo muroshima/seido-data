@@ -6,10 +6,10 @@ support: null
 url: https://www.city.hasuda.saitama.jp/shogai/kenko/shogai/fukushinomisehidamarimarusye.html
 source: hasuda-shogai-fukushi
 source_id: fukushinomisehidamarimarusye-19ed9562
-source_updated: '2026-12-04'
+source_updated: '2026-12-17'
 license: 権利者の許可なく複製・転用・販売等の二次利用を禁止
 attribution: 蓮田市「蓮田市 障がい者福祉」を加工して作成
-content_sha256: eb7c158e47aba4641f8c03d8bdb577ac456e4c8f8e0da00d419d403137cf8b4b
+content_sha256: 9477e62e22fccf47d595173e76eaa976bbd6acb44b4d64826574c8fdad48e396
 facts_sha256: eb7c158e47aba4641f8c03d8bdb577ac456e4c8f8e0da00d419d403137cf8b4b
 ---
 

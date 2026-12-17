@@ -9,7 +9,7 @@ source_id: welfare-890c4f70
 source_updated: '2026-05-26'
 license: 不明
 attribution: 飯島町「飯島町 飯島町風しん予防接種費用助成事業」を加工して作成
-content_sha256: 24f0e4cc976e62c5f5371c64fef7c7ec9f926e7eeb090538e144febd145b1359
+content_sha256: af9991f1695fdafba99f60bc00e0d9dd997eec594654068146b39097d5489fc2
 facts_sha256: 24f0e4cc976e62c5f5371c64fef7c7ec9f926e7eeb090538e144febd145b1359
 ---
 

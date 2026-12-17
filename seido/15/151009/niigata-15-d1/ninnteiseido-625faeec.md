@@ -6,10 +6,10 @@ support: null
 url: https://www.city.niigata.lg.jp/iryo/kenko/hokenkenko/ninnteiseido.html
 source: niigata-15-d1
 source_id: ninnteiseido-625faeec
-source_updated: '2026-12-15'
+source_updated: '2026-12-17'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
-content_sha256: 119a93f54202a3a776bb5ea57ca79510c845d48e71df237ba65d7c3ab2c9d66d
+content_sha256: 66e1ac36e96d6f56ab978bbc4336138e554596960a18b332be14366ec1b8e242
 facts_sha256: 96f75f3e79ad99275e862916b48a572c9dc350069ff5b0c8c864aff9b3358b3a
 ---
 

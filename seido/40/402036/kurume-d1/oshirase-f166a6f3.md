@@ -6,10 +6,10 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/oshirase.html
 source: kurume-d1
 source_id: oshirase-f166a6f3
-source_updated: '2026-12-16'
+source_updated: '2026-12-18'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
-content_sha256: f2a7133aa546da156f664c086a081736daa101dc315e595c57d2ae16697797ce
+content_sha256: b86603146c6eccfa1eb2572e95ea6b29793263ef723586563a0f0e1d7880dd98
 facts_sha256: 6230335438767ecbcecda2459cbda996a9beb71652630241d0920de9e5c584fe
 ---
 

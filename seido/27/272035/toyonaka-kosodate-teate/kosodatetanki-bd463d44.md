@@ -6,10 +6,10 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/kosodate/teate_josei/hitorioya/kosodatetanki.html
 source: toyonaka-kosodate-teate
 source_id: kosodatetanki-bd463d44
-source_updated: '2026-09-01'
+source_updated: '2026-12-17'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当て・助成・支援（子育て）」を加工して作成
-content_sha256: 328b567d151527d281c15d9e80ed19a238ec6619dc7334916e5d19b03573fe59
+content_sha256: 807ca46c9561cb5f959d54a0c0388e3d0bde4998bb45aaa6a193ca464b4e5303
 facts_sha256: 328b567d151527d281c15d9e80ed19a238ec6619dc7334916e5d19b03573fe59
 ---
 

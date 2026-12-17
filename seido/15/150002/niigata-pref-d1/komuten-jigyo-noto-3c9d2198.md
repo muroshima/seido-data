@@ -9,7 +9,7 @@ source_id: komuten-jigyo-noto-3c9d2198
 source_updated: '2026-04-01'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
-content_sha256: 668d12a0e1f81343e9274ff469c24fd1ce481122fbe3fb0d69817b7973df35a1
+content_sha256: 05f1c6bc59e068666bc2d2e1eae38a5215099500d562e8f6b8536e9430d2b065
 facts_sha256: 668d12a0e1f81343e9274ff469c24fd1ce481122fbe3fb0d69817b7973df35a1
 ---
 

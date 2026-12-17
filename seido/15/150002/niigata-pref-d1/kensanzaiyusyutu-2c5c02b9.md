@@ -9,7 +9,7 @@ source_id: kensanzaiyusyutu-2c5c02b9
 source_updated: '2025-09-25'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
-content_sha256: d588eb3635b74053ff9be950346b5dfb9251b463b91fb8be7314a9d1677f2265
+content_sha256: 643f20347b22f57e9d7be8090b70bc464d98c38add6d17eea7cad680f2dbaaef
 facts_sha256: d588eb3635b74053ff9be950346b5dfb9251b463b91fb8be7314a9d1677f2265
 ---
 

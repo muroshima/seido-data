@@ -9,7 +9,7 @@ source_id: kinkyutuhosoti_hojo-8a490d43
 source_updated: null
 license: 不明
 attribution: 生坂村「生坂村 緊急通報装置等設置補助金交付事業」の概要について」を加工して作成
-content_sha256: 71fc34d080a53bda1be6ae8d882210cdb3caf07f526fa2e9a7159174d7dcf3f1
+content_sha256: 1f6db98668c46ddbf6570b3374da8072d6c37b5b79b61c0eec8e8bfb2f31e57c
 facts_sha256: 1f6db98668c46ddbf6570b3374da8072d6c37b5b79b61c0eec8e8bfb2f31e57c
 ---
 

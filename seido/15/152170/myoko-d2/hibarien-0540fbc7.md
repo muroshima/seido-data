@@ -9,7 +9,7 @@ source_id: hibarien-0540fbc7
 source_updated: null
 license: 不明
 attribution: 妙高市「妙高市 子どもの医療・医療費助成」を加工して作成
-content_sha256: 7a92cddaf42c0e5bc6861c0b2b65d03ca76f495e76974b64c13f39c287b56507
+content_sha256: b4dfa649e49aacae5953099565af67e5edfd931ee388edde199957aa16bb68fe
 facts_sha256: d49968082da22470448622d95b150323128cc1911defc481ad71bc62cfdc55ed
 ---
 

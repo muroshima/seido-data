@@ -9,7 +9,7 @@ source_id: r8hajishuwa-3cec797e
 source_updated: null
 license: 不明
 attribution: 三芳町「三芳町 障がい者」を加工して作成
-content_sha256: ae374c1738460e26cf4a021bc2a583c7825ad1807357c523ca4b5b21ebdcc973
+content_sha256: c0a1b8108be8aaa12b1bb65b84159866692d48e4b92fbea56e34102aefd55c59
 facts_sha256: ae374c1738460e26cf4a021bc2a583c7825ad1807357c523ca4b5b21ebdcc973
 ---
 

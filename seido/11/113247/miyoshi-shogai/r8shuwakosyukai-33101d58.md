@@ -9,7 +9,7 @@ source_id: r8shuwakosyukai-33101d58
 source_updated: null
 license: 不明
 attribution: 三芳町「三芳町 障がい者」を加工して作成
-content_sha256: 112656c6615cce2dfaaf899d30df5ffce7ed3f7acb449b7c71ac058a3e338b68
+content_sha256: 04423cb31a3c453803e47188959b92233428fed0b799be094c8d9272c679ee71
 facts_sha256: 112656c6615cce2dfaaf899d30df5ffce7ed3f7acb449b7c71ac058a3e338b68
 ---
 

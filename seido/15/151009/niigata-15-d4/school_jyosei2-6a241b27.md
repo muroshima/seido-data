@@ -6,10 +6,10 @@ support: null
 url: https://www.city.niigata.lg.jp/kosodate/gakko/school_jyosei/school_jyosei2.html
 source: niigata-15-d4
 source_id: school_jyosei2-6a241b27
-source_updated: '2026-04-01'
+source_updated: '2026-12-11'
 license: 不明
 attribution: 新潟市「新潟市 学校教育の助成・補助金」を加工して作成
-content_sha256: d592775b3d08e606c65913d934076f404f6e915921048da4f59ba0aed76e9535
+content_sha256: a88b26d122075743804ece3b162dab3755c86c2e627e56cd829c75af307558ea
 facts_sha256: d592775b3d08e606c65913d934076f404f6e915921048da4f59ba0aed76e9535
 ---
 

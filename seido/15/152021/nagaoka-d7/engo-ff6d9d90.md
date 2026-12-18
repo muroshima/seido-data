@@ -6,10 +6,10 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate04/engo.html
 source: nagaoka-d7
 source_id: engo-ff6d9d90
-source_updated: '2019-04-01'
+source_updated: '2026-12-18'
 license: 不明
 attribution: 長岡市「長岡市 助成金・サービス」を加工して作成
-content_sha256: 0a01a006d32c97c11a3cc34e896a270cd43ae2bf75819f7a02c427049a0f003e
+content_sha256: 0a27d7ec628d66ef4af8017eb4bdc8f25599d936c8d756b362e37cd7770c3b68
 facts_sha256: 0a01a006d32c97c11a3cc34e896a270cd43ae2bf75819f7a02c427049a0f003e
 ---
 

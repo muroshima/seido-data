@@ -6,10 +6,10 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate04/cyoikin.html
 source: nagaoka-d7
 source_id: cyoikin-f2c18d20
-source_updated: '2026-11-29'
+source_updated: '2026-12-18'
 license: 不明
 attribution: 長岡市「長岡市 助成金・サービス」を加工して作成
-content_sha256: 77fb882be1e2a95413963422093e3504d6d26bf95c271d21292e98cddfd0dd5e
+content_sha256: b2c5016a54cc007dabc123a280b646d14e9377db3cb195610762324f8e19e3af
 facts_sha256: 77fb882be1e2a95413963422093e3504d6d26bf95c271d21292e98cddfd0dd5e
 ---
 

@@ -6,10 +6,10 @@ support: null
 url: https://www.town.atsuma.lg.jp/life/1/3/index-2.html
 source: atsuma-d1
 source_id: index-2-74e86ac1
-source_updated: '2026-10-01'
+source_updated: '2026-12-18'
 license: 不明
 attribution: 厚真町「厚真町 補助・助成・支援」を加工して作成
-content_sha256: 7afd8b0a323945421052d001a76ff9c442b440e88d819198af29dab3186be259
+content_sha256: 1c8ac0e192b0136def13b81863a2fa812010f2a21e5cbf7150bea4b3220cba35
 facts_sha256: 7afd8b0a323945421052d001a76ff9c442b440e88d819198af29dab3186be259
 ---
 

@@ -6,10 +6,10 @@ support: null
 url: https://www.pref.tochigi.lg.jp/d02/kouhou/r7kosodatesienn.html
 source: tochigi-pref-yushi-josei
 source_id: r7kosodatesienn-7f1c7cac
-source_updated: '2026-12-14'
+source_updated: '2026-12-18'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
-content_sha256: 09ac04371fe991a9815fdadb1b8e6c6d3897da818f3634c11a78f72efc74917b
+content_sha256: 50127893fdb2590af7d47b8a41430af93e2896c3a491fbe24b4e9cce0d4eee1c
 facts_sha256: 09ac04371fe991a9815fdadb1b8e6c6d3897da818f3634c11a78f72efc74917b
 ---
 

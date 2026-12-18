@@ -6,10 +6,10 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kosodateshien/kurashi/kosodate/kodomo/satooyaseido.html
 source: tarumizu-d1
 source_id: satooyaseido-b93c5f65
-source_updated: '2025-01-29'
+source_updated: '2026-12-18'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
-content_sha256: 6fb1ecac12cf0e8e7618a3ebdb6a1fe7ecc1a416e5f4af510464ea22e118c480
+content_sha256: 0cc91492f6b66b24eaa58d213f437bd941eb40fcf5fe215f83ce24e931a865f3
 facts_sha256: 6fb1ecac12cf0e8e7618a3ebdb6a1fe7ecc1a416e5f4af510464ea22e118c480
 ---
 

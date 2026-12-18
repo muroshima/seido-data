@@ -6,10 +6,10 @@ support: null
 url: https://web.pref.hyogo.lg.jp/kf15/r2chiikiiryoukaigosougoukakuhokikin/byousyousuutekiseika.html
 source: hyogo-pref-kenko-fukushi-hojo
 source_id: byousyousuutekiseika-626d40f6
-source_updated: '2026-12-09'
+source_updated: '2026-12-18'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 兵庫県「兵庫県 補助・融資（健康・福祉）」を加工して作成
-content_sha256: 6581ee03c099c666e2bc642523ab39522fbd34a2a1b5a4aa73bfb0b9a8d7162a
+content_sha256: bb3975bde95bfb46a72bd23a34810a33936c60f5056ef326ae41bebe6e5e3a42
 facts_sha256: 6581ee03c099c666e2bc642523ab39522fbd34a2a1b5a4aa73bfb0b9a8d7162a
 ---
 

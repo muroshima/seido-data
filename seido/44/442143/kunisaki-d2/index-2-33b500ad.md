@@ -6,10 +6,10 @@ support: null
 url: https://www.city.kunisaki.oita.jp/life/sub/7/index-2.html
 source: kunisaki-d2
 source_id: index-2-33b500ad
-source_updated: '2026-12-09'
+source_updated: '2026-12-18'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
-content_sha256: ab0c69ed42965c8816d78989051f553022f3ce790703efea9b376737252b6b75
+content_sha256: f460aa4d0caf7b089263ee27749fc1f70e9be819d2af907369f3411e40f0b66f
 facts_sha256: ab0c69ed42965c8816d78989051f553022f3ce790703efea9b376737252b6b75
 ---
 

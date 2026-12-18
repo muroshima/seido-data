@@ -6,10 +6,10 @@ support: null
 url: https://www.city.kunisaki.oita.jp/soshiki/kankyo-eisei/syo-enekaden.html
 source: kunisaki-d2
 source_id: syo-enekaden-b7847b9d
-source_updated: '2026-12-01'
+source_updated: '2026-12-18'
 license: 不明
 attribution: 国東市「国東市 補助金助成金」を加工して作成
-content_sha256: 4bb6e6f6a976c0bb7c6cd81e607545453743401e1423b92f87531cd9a4ed00c6
+content_sha256: bbe54be80558a9398e6b372e61f6b36690126176e5d925f700d8b38a2b883e0e
 facts_sha256: 4bb6e6f6a976c0bb7c6cd81e607545453743401e1423b92f87531cd9a4ed00c6
 ---
 

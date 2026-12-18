@@ -6,10 +6,10 @@ support: null
 url: https://www.city.edogawa.tokyo.jp/e047/kosodate/kosodate/seiboryoku.html
 source: edogawa-kosodate-teateshien
 source_id: seiboryoku-dbe6a2af
-source_updated: '2026-12-16'
+source_updated: '2026-12-18'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 江戸川区「児童手当・子ども医療費助成・ひとり親への支援」を加工して作成
-content_sha256: 3fcf7114500560008c45ccf9e453ab668de5ed110302a67668462bc7db1ab1dc
+content_sha256: 4f79fe7cb7982ec4a3de70dd037c64509bc9487d54ec4b652a30ff0269f24a19
 facts_sha256: 3fcf7114500560008c45ccf9e453ab668de5ed110302a67668462bc7db1ab1dc
 ---
 

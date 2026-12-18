@@ -6,10 +6,10 @@ support: null
 url: https://www.city.yokohama.lg.jp/business/kigyoshien/keieishien/kaihatsu/torihiki/goudou.html
 source: yokohama-jigyosha-keiei
 source_id: goudou-5bbe9160
-source_updated: '2026-09-03'
+source_updated: '2026-12-16'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
-content_sha256: a60fe50ed6d5a76a82078e0890495719cb8d22f538c9593979682eced655c369
+content_sha256: 053564e1ddaf058d9092d304a5aba75f85f5ca6ba71ba472dadd23ef1994f131
 facts_sha256: a60fe50ed6d5a76a82078e0890495719cb8d22f538c9593979682eced655c369
 ---
 

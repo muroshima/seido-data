@@ -6,10 +6,10 @@ support: null
 url: https://www.city.yokohama.lg.jp/business/kigyoshien/keieishien/kaihatsu/torihiki/shoudannkai.html
 source: yokohama-jigyosha-keiei
 source_id: shoudannkai-41f6b08c
-source_updated: '2026-09-25'
+source_updated: '2026-12-16'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
-content_sha256: 5967f23455f3b63eca7f20a9da9ac9f15aab2159eeba3249d9b99caed73b4cda
+content_sha256: 0a95b9b77acc51306986409660b847e113024d326c9a349c71e7a05b839df2a1
 facts_sha256: 5967f23455f3b63eca7f20a9da9ac9f15aab2159eeba3249d9b99caed73b4cda
 ---
 

@@ -9,7 +9,7 @@ source_id: nav_hojyokin-66d5d746
 source_updated: null
 license: 不明
 attribution: 人吉市「人吉市 補助金一覧」を加工して作成
-content_sha256: 2620ef264adba899f4b1b07f11de9edbc54e83bda1adfb581400c70e9f942129
+content_sha256: 580755402cdda61272e56e35bfae181f99349eb69184de912cd40f1952b20bbf
 facts_sha256: 3b8d481e0ce196da71d153c2db14b40c9e8ac43d4f1621f1029d767f3ea94f71
 ---
 

@@ -9,7 +9,7 @@ source_id: komusubijutaku2-06c0a2c4
 source_updated: '2026-12-10'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
-content_sha256: 5b702c5c4afe8d862907bc8d95be17f59501135b8839b88fcbd3086702ea16fd
+content_sha256: d7acb605573003f82e51c56bced094c6a311af0862148fb0ef0edcfe3485ea30
 facts_sha256: 5b702c5c4afe8d862907bc8d95be17f59501135b8839b88fcbd3086702ea16fd
 ---
 

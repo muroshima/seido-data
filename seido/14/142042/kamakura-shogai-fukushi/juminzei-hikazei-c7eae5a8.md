@@ -6,10 +6,10 @@ support: null
 url: https://www.city.kamakura.kanagawa.jp/shiminzei/zeimokubetsu/juminzei-hikazei.html
 source: kamakura-shogai-fukushi
 source_id: juminzei-hikazei-c7eae5a8
-source_updated: '2026-04-22'
+source_updated: '2026-11-27'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 障害者福祉」を加工して作成
-content_sha256: 85c55f6b47293962bb0103baaecae852822f16b95127e490df66538a409944af
+content_sha256: 3d0a931d35df07efeb45a5a2e6f1bdcac459b9a597dd3308f7914521ba3b7415
 facts_sha256: 85c55f6b47293962bb0103baaecae852822f16b95127e490df66538a409944af
 ---
 

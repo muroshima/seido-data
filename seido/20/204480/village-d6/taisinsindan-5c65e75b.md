@@ -9,7 +9,7 @@ source_id: taisinsindan-5c65e75b
 source_updated: null
 license: 不明
 attribution: 生坂村「生坂村 木造住宅耐震診断事業・耐震補強工事補助事業」を加工して作成
-content_sha256: 71fc34d080a53bda1be6ae8d882210cdb3caf07f526fa2e9a7159174d7dcf3f1
+content_sha256: ca8724915a13aef93ef3c9d0d72aa6bce293f90d748e2e4c97c8e1e5941b50c6
 facts_sha256: ca8724915a13aef93ef3c9d0d72aa6bce293f90d748e2e4c97c8e1e5941b50c6
 ---
 

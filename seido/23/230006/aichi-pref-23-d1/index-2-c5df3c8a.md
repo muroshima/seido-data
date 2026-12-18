@@ -6,10 +6,10 @@ support: null
 url: https://www.pref.aichi.jp/life/sub/2/index-2.html
 source: aichi-pref-23-d1
 source_id: index-2-c5df3c8a
-source_updated: '2026-11-02'
+source_updated: '2026-12-19'
 license: 不明
 attribution: 愛知県「愛知県 「助成金・補助金」」を加工して作成
-content_sha256: 54e25cdfff27e0dd3b2e4a0c75834398b0f5df01e6d338c5c022358e4056db23
+content_sha256: ebf233f84b17cc75f07193df6440bdf3579472c23c53ee691f375a80c84f6093
 facts_sha256: null
 ---
 

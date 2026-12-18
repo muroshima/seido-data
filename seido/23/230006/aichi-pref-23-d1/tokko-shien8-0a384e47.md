@@ -6,10 +6,10 @@ support: null
 url: https://www.pref.aichi.jp/press-release/tokko-shien8.html
 source: aichi-pref-23-d1
 source_id: tokko-shien8-0a384e47
-source_updated: '2026-10-16'
+source_updated: '2026-12-19'
 license: 不明
 attribution: 愛知県「愛知県 「助成金・補助金」」を加工して作成
-content_sha256: 6ab042c07804dfca535d11c6b9b7a4ad3b1f31a5c0185141c37d70a87d46edd7
+content_sha256: f49a5ac64dba8b5f7ebf5aa50e4ad97ffeec397e2b24a2b5517211cddb1588cb
 facts_sha256: null
 ---
 

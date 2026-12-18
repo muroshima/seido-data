@@ -6,10 +6,10 @@ support: null
 url: https://www.pref.toyama.jp/1301/sangyou/shoukoukensetsu/shoukougyou/keizai_package.html
 source: toyama-pref-d2
 source_id: keizai_package-c4d32849
-source_updated: '2026-11-13'
+source_updated: '2026-12-18'
 license: 不明
 attribution: 富山県「富山県 助成・融資」を加工して作成
-content_sha256: 994ae66152e2736931465314a0c59c3d5edc61d44e97640057838d786a7f42bc
+content_sha256: ebe115f8ccc037d094b73875891d663581ee0b3437f01f09597c82cdde563119
 facts_sha256: 994ae66152e2736931465314a0c59c3d5edc61d44e97640057838d786a7f42bc
 ---
 

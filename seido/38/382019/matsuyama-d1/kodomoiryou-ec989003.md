@@ -9,7 +9,7 @@ source_id: kodomoiryou-ec989003
 source_updated: '2026-10-23'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
-content_sha256: 5c422cdbf26683f8c011c3102059a98ee30850347e3877fd7dc801f163c0797b
+content_sha256: 60480e43a7e3a61fd602894129fc62774258e455e3a954a0109f5cc6284914b8
 facts_sha256: ba668cf908463ba31cba19da1bf09e58c44d3ea7e04df3858b45727f09798e99
 ---
 

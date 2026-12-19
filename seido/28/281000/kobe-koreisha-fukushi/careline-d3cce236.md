@@ -10,14 +10,14 @@ source_updated: '2026-12-17'
 license: 政府標準利用規約（第2.0版）準拠（CC BY 4.0互換）
 attribution: 神戸市「神戸市 高齢者福祉」を加工して作成
 content_sha256: 70f4401e0c02e12c95c9ac60d7a72b7fcc4cecc4bd1a4de80c67afbf9170fda0
-facts_sha256: 31a98f295355b3c6fb0aa23bb8b9ca7758fc09679f9404f9f12275da4d8aa05d
+facts_sha256: 70f4401e0c02e12c95c9ac60d7a72b7fcc4cecc4bd1a4de80c67afbf9170fda0
 ---
 
 # 緊急通報システム（ケアライン119）
 
 ## 支援内容
 
-地域協力者と消防が協力して救護
+近隣協力者と消防が協力して救護
 
 ## 期間
 
@@ -25,8 +25,8 @@ facts_sha256: 31a98f295355b3c6fb0aa23bb8b9ca7758fc09679f9404f9f12275da4d8aa05d
 
 ## 利用方法
 
-自宅電話でケアライン119に通報
+自宅電話からケアライン119に通報
 
 ## 問い合わせ
 
-消防署・区役所保健福祉部
+神戸市内消防署・区役所保健福祉部

@@ -10,7 +10,7 @@ source_updated: '2026-12-15'
 license: 無断で複製・転用不可
 attribution: 明石市「明石市 商工業」を加工して作成
 content_sha256: bd1971b0ed45f7bf6ce2886ca74478be9c092521ae044ce8b31f19fc24cc0663
-facts_sha256: 70356c920a26b8a4fe2eddb5731619adaa7320729d013e5e85dbff3d439ee992
+facts_sha256: bd1971b0ed45f7bf6ce2886ca74478be9c092521ae044ce8b31f19fc24cc0663
 ---
 
 # 商業団体補助
@@ -21,9 +21,13 @@ facts_sha256: 70356c920a26b8a4fe2eddb5731619adaa7320729d013e5e85dbff3d439ee992
 
 商店街等
 
+## 支援内容
+
+イベント実施経費の一部を補助。上限50万円。
+
 ## 利用方法
 
-申請
+申請が必要
 
 ## 問い合わせ
 

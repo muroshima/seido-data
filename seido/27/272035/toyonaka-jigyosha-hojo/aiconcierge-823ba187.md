@@ -10,7 +10,7 @@ source_updated: '2026-01-28'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 補助金・助成制度（産業振興）」を加工して作成
 content_sha256: 9722c005312d363596a09bcccc8f86c63528d6b93e8021f092fffb2a6d784ed3
-facts_sha256: e244df76198bd561531071ad8b0d1331754b942ea44662db0f2c99061886deff
+facts_sha256: 9722c005312d363596a09bcccc8f86c63528d6b93e8021f092fffb2a6d784ed3
 ---
 
 # AIコンシェルジュ派遣事業について

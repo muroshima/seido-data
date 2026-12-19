@@ -10,7 +10,7 @@ source_updated: '2026-04-01'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 補助金・助成制度（産業振興）」を加工して作成
 content_sha256: d71c74d718b73d6004ab5980fb36980b264a255e507a9c6e1de3ab8ea1545b92
-facts_sha256: 600f20666de71aebcb053c123e953eda19f1f784e3049c2096fd6e9500cf705c
+facts_sha256: d71c74d718b73d6004ab5980fb36980b264a255e507a9c6e1de3ab8ea1545b92
 ---
 
 # 令和8年度人材確保促進補助金について

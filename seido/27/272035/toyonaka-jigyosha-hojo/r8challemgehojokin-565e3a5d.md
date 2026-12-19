@@ -10,7 +10,7 @@ source_updated: '2026-08-10'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 補助金・助成制度（産業振興）」を加工して作成
 content_sha256: ef2ac55fb2f1afa336f7d783c9d1945bfc0f04a4ff33ae43c3edd47310e531c1
-facts_sha256: 3a635516b719ffcf87782f82422d2bd20438d8faa882a095166769680f4b56e1
+facts_sha256: ef2ac55fb2f1afa336f7d783c9d1945bfc0f04a4ff33ae43c3edd47310e531c1
 ---
 
 # 令和8年度チャレンジ事業補助金について（採択事業者を決定しました）
@@ -19,7 +19,11 @@ facts_sha256: 3a635516b719ffcf87782f82422d2bd20438d8faa882a095166769680f4b56e1
 
 ## 対象者
 
-中小企業者、NPO、団体、コミュニティビジネス
+中小企業者、NPO、コミュニティビジネス団体
+
+## 支援内容
+
+補助率1/2、上限150万円
 
 ## 期間
 

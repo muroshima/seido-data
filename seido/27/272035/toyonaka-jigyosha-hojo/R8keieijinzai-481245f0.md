@@ -10,7 +10,7 @@ source_updated: '2026-04-01'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 補助金・助成制度（産業振興）」を加工して作成
 content_sha256: 628850b72a7d13f91aeda99f66dcecde7ff1829f0e1a95e384bbe04b098ed04a
-facts_sha256: 10a1a399595c0fd5d5dd06ba99521528448174b98b3145301342a5fc0cc8feda
+facts_sha256: 628850b72a7d13f91aeda99f66dcecde7ff1829f0e1a95e384bbe04b098ed04a
 ---
 
 # 令和8年度経営人材成長支援補助金について
@@ -23,7 +23,7 @@ facts_sha256: 10a1a399595c0fd5d5dd06ba99521528448174b98b3145301342a5fc0cc8feda
 
 ## 支援内容
 
-経営能力向上等のための受講料・参加費の一部を補助
+セミナーや経営塾等の受講費一部を補助
 
 ## 期間
 
@@ -31,4 +31,4 @@ facts_sha256: 10a1a399595c0fd5d5dd06ba99521528448174b98b3145301342a5fc0cc8feda
 
 ## 利用方法
 
-受講・参加終了後に申込
+受講終了後に申込

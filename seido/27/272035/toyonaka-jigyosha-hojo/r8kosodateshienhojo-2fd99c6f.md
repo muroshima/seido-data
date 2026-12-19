@@ -10,7 +10,7 @@ source_updated: '2026-08-10'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 補助金・助成制度（産業振興）」を加工して作成
 content_sha256: 1d34e966d6b3d5890648be62506c3d421151a64f2323fbdab03dd5dced508ba6
-facts_sha256: 6f10bd9c496b462082ebda1d9b73b2ef5cf3baa5a54ae3866c8966726ce31f65
+facts_sha256: 1d34e966d6b3d5890648be62506c3d421151a64f2323fbdab03dd5dced508ba6
 ---
 
 # 令和8年度子育て支援サービス事業補助金について（採択事業者を決定しました）

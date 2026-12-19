@@ -10,7 +10,7 @@ source_updated: '2023-04-01'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 補助金・助成制度（産業振興）」を加工して作成
 content_sha256: 727c2ae3cace358fcdb9e42268802e5505dd537b652706f102b97d11e9ad3d9f
-facts_sha256: 85dcbb6f77a8790f93739b1cc5cd1efb8389df2feb8aeee7197ff7d5e246cae3
+facts_sha256: 727c2ae3cace358fcdb9e42268802e5505dd537b652706f102b97d11e9ad3d9f
 ---
 
 # 信用保証料助成制度

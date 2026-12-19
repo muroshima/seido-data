@@ -10,7 +10,7 @@ source_updated: '2026-10-02'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 補助金・助成制度（産業振興）」を加工して作成
 content_sha256: a9e5284cf60028aed6c65575d9b0c731d6f28742ce118a05ec11d5c1c4fed137
-facts_sha256: 4636031e6ddbca375d31214ee047b22bfb214e2e55c3ef7a10c25af7013c913b
+facts_sha256: a9e5284cf60028aed6c65575d9b0c731d6f28742ce118a05ec11d5c1c4fed137
 ---
 
 # 令和8年度商品高付加価値化応援金について

@@ -10,7 +10,7 @@ source_updated: '2026-02-02'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 補助金・助成制度（産業振興）」を加工して作成
 content_sha256: 0cfce47d23929ca53fff4e92dababdfa5c1df492eb03c1b0a57ca1ef56180b6d
-facts_sha256: 5f43305b3730c586f0160bbfd0389d351700d499ce5a6735356c64ee48a6bd8a
+facts_sha256: 0cfce47d23929ca53fff4e92dababdfa5c1df492eb03c1b0a57ca1ef56180b6d
 ---
 
 # 令和7年度IT化促進補助金の申し込み受付は終了しました
@@ -20,6 +20,10 @@ facts_sha256: 5f43305b3730c586f0160bbfd0389d351700d499ce5a6735356c64ee48a6bd8a
 ## 対象者
 
 ITコンシェルジュから提案を受けた中小企業者
+
+## 支援内容
+
+対象経費の2分の1補助（上限10万円）
 
 ## 期間
 

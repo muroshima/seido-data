@@ -10,7 +10,7 @@ source_updated: '2026-04-01'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 補助金・助成制度（産業振興）」を加工して作成
 content_sha256: 2ecbab78587aeae69c9f98988528e50db7921fd67d5434ef5460bbbd3838fb5f
-facts_sha256: 74914f399dc0d19b1c4ac5a9d7c251f9e20ed23a2db42a5f88af95c019b3c1a1
+facts_sha256: 2ecbab78587aeae69c9f98988528e50db7921fd67d5434ef5460bbbd3838fb5f
 ---
 
 # 令和8年度ITコンシェルジュ派遣事業について

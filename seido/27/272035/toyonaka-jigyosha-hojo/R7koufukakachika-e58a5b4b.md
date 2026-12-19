@@ -10,7 +10,7 @@ source_updated: '2026-02-02'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 補助金・助成制度（産業振興）」を加工して作成
 content_sha256: b5236cbe4555ef29698fdf157e674465e328a0ad8e7f5a52a05aa880eb602d23
-facts_sha256: 9196c0b55cc64f54ecbe338a13e0351ec5a3db3cfad24568a9a269517960eb45
+facts_sha256: b5236cbe4555ef29698fdf157e674465e328a0ad8e7f5a52a05aa880eb602d23
 ---
 
 # 令和7年度商品高付加価値化応援金の申し込み受付は終了しました

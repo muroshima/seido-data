@@ -10,7 +10,7 @@ source_updated: '2026-12-16'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
 content_sha256: 0a95b9b77acc51306986409660b847e113024d326c9a349c71e7a05b839df2a1
-facts_sha256: 5967f23455f3b63eca7f20a9da9ac9f15aab2159eeba3249d9b99caed73b4cda
+facts_sha256: 0a95b9b77acc51306986409660b847e113024d326c9a349c71e7a05b839df2a1
 ---
 
 # 受発注商談会
@@ -23,7 +23,7 @@ facts_sha256: 5967f23455f3b63eca7f20a9da9ac9f15aab2159eeba3249d9b99caed73b4cda
 
 ## 支援内容
 
-新規取引先開拓・情報収集
+取引先開拓・情報収集
 
 ## 期間
 

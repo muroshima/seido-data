@@ -10,7 +10,7 @@ source_updated: '2026-12-17'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 住宅」を加工して作成
 content_sha256: fff027555138603657839e82db770aca7d5df3c943e1a98ad18790cb7f214f8c
-facts_sha256: 28cd823c81be9435dd9c2f6486969d8d9ad69e20e3c664a0a32f1027a847531a
+facts_sha256: fff027555138603657839e82db770aca7d5df3c943e1a98ad18790cb7f214f8c
 ---
 
 # 木造住宅の耐震化推進に係る取組支援ツールについて

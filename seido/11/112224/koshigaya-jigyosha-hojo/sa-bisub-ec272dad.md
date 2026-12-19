@@ -10,7 +10,7 @@ source_updated: '2026-06-10'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 補助金のご案内（事業者）」を加工して作成
 content_sha256: 0c50df11dc8d85afee4476ea67d63257e14f6c8302b53f4e8e97c563d63a8ad0
-facts_sha256: 8c6ed51415f011efcf05cc0ea6716b3adaf76e071ad52b3c3a948d9aee8c05a9
+facts_sha256: 0c50df11dc8d85afee4476ea67d63257e14f6c8302b53f4e8e97c563d63a8ad0
 ---
 
 # 住民主体サービス（サービス・活動B）について
@@ -31,4 +31,4 @@ facts_sha256: 8c6ed51415f011efcf05cc0ea6716b3adaf76e071ad52b3c3a948d9aee8c05a9
 
 ## 問い合わせ
 
-高齢福祉課（048-963-9187）
+高齢福祉課(963-9187)

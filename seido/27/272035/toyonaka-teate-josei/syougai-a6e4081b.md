@@ -10,7 +10,7 @@ source_updated: '2026-10-15'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当・助成等（分野横断）」を加工して作成
 content_sha256: 43175d92382a516307467072261fa7035c946f5183318ee00dcbb08a2f027b47
-facts_sha256: cb53ff4a3828c5a17057b78cd4e6aacf72f2f96260e149f5ca7ca541ea86fefd
+facts_sha256: 43175d92382a516307467072261fa7035c946f5183318ee00dcbb08a2f027b47
 ---
 
 # 重度障害者医療費助成制度

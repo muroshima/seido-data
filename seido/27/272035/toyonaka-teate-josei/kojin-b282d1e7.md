@@ -10,7 +10,7 @@ source_updated: '2023-05-15'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当・助成等（分野横断）」を加工して作成
 content_sha256: fcc6b4a00634699c0ca6b17c1af849fef613e4a3a232b3731253dc40494bcf82
-facts_sha256: ef28966fe5280494f61cc2468f2a2ea8dcdabec4ab7b715fca8b9443c65325e6
+facts_sha256: fcc6b4a00634699c0ca6b17c1af849fef613e4a3a232b3731253dc40494bcf82
 ---
 
 # 個人情報の取り扱いについて
@@ -19,4 +19,4 @@ facts_sha256: ef28966fe5280494f61cc2468f2a2ea8dcdabec4ab7b715fca8b9443c65325e6
 
 ## 問い合わせ
 
-豊中市総合コールセンター（06-6858-5050）
+豊中市総合コールセンター 06-6858-5050

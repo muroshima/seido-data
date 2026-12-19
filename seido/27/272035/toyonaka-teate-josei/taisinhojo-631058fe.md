@@ -10,7 +10,7 @@ source_updated: '2026-04-01'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当・助成等（分野横断）」を加工して作成
 content_sha256: ae964518a866832934ed82d14b5ad8d44ff14ab7c3ee1a18c810394c5eace7b3
-facts_sha256: 13ec33451f06ea73ad79a9ad9584de1ba6f1f8ca934cc2532a259f80e7d6ec3d
+facts_sha256: ae964518a866832934ed82d14b5ad8d44ff14ab7c3ee1a18c810394c5eace7b3
 ---
 
 # 耐震補助制度について

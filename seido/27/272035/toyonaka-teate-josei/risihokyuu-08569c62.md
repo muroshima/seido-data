@@ -10,7 +10,7 @@ source_updated: '2024-07-04'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当・助成等（分野横断）」を加工して作成
 content_sha256: 7eab98185e3b11ef6a29ef8d2512937f33890050998e3e2cdeef81aaa33d4fc6
-facts_sha256: d121da0b062342a1b33008b97819f4cdf333bc811e453bebf0e4847e0cc0ce9d
+facts_sha256: 7eab98185e3b11ef6a29ef8d2512937f33890050998e3e2cdeef81aaa33d4fc6
 ---
 
 # 豊中市・日本政策金融公庫国民生活事業利子補給金制度

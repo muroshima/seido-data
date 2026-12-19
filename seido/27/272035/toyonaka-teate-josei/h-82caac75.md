@@ -10,7 +10,7 @@ source_updated: '2026-10-08'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当・助成等（分野横断）」を加工して作成
 content_sha256: a09d304765bb0f69aa28c5457681906f0ba44231a7c4c075c7b97537e580b277
-facts_sha256: 9bb915869ce7a8b3a6b8e3cc91b28044ee4cddff17213b637fba5c1ad558c358
+facts_sha256: a09d304765bb0f69aa28c5457681906f0ba44231a7c4c075c7b97537e580b277
 ---
 
 # ひとり親家庭等医療費助成制度

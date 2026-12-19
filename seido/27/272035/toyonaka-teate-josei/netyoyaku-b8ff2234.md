@@ -10,7 +10,7 @@ source_updated: '2026-09-29'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当・助成等（分野横断）」を加工して作成
 content_sha256: 5795a84473619fb74bb7c8bdad8cf959d13a70ed2995293b21afc058d7964299
-facts_sha256: 32b2fe498ee7299cee9f3f0d1654f15e2a1a080dfd04e7cc2a9dcf907c2ea3be
+facts_sha256: 5795a84473619fb74bb7c8bdad8cf959d13a70ed2995293b21afc058d7964299
 ---
 
 # 市民課・庄内出張所・新千里出張所 インターネット予約
@@ -31,7 +31,7 @@ facts_sha256: 32b2fe498ee7299cee9f3f0d1654f15e2a1a080dfd04e7cc2a9dcf907c2ea3be
 
 ## 利用方法
 
-窓口予約ページから予約
+インターネットで予約
 
 ## 問い合わせ
 

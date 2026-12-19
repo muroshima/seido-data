@@ -10,7 +10,7 @@ source_updated: '2026-09-03'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当・助成等（分野横断）」を加工して作成
 content_sha256: d56c9347b137f18fe006e9d0699921ba7477a9d5350581760fe8c5744e68c38b
-facts_sha256: cc3524df1c79ae6d53840a10d68e2f2df21985c12a16e57ec5eefd469074daa9
+facts_sha256: d56c9347b137f18fe006e9d0699921ba7477a9d5350581760fe8c5744e68c38b
 ---
 
 # 自立支援教育訓練給付金
@@ -20,10 +20,6 @@ facts_sha256: cc3524df1c79ae6d53840a10d68e2f2df21985c12a16e57ec5eefd469074daa9
 ## 対象者
 
 豊中市在住で20歳未満の子を育てている者
-
-## 支援内容
-
-指定教育訓練講座受講時の給付
 
 ## 期間
 

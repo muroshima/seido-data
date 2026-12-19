@@ -10,7 +10,7 @@ source_updated: null
 license: 無断転載を禁止
 attribution: かすみがうら市「かすみがうら市 障害者福祉」を加工して作成
 content_sha256: 77fc4f9378d85de8d443a8395a70cedea247d0b6ccd19a827881d75cb1120404
-facts_sha256: 25aaba365e00e461093cad3befa46a3da37317ce68b60ca0450a491dcd94f5ad
+facts_sha256: 77fc4f9378d85de8d443a8395a70cedea247d0b6ccd19a827881d75cb1120404
 ---
 
 # 社会福祉課

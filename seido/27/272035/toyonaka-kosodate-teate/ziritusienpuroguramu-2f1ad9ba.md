@@ -10,7 +10,7 @@ source_updated: '2026-09-03'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当て・助成・支援（子育て）」を加工して作成
 content_sha256: 60d4e269d441eb509930de392638ee3ef3d926e3788199b877b8fcfcdb59c837
-facts_sha256: 09bd64ccea421db6891ddf3b9923a0029eddad830b8780c9460f764d63abd9ae
+facts_sha256: 60d4e269d441eb509930de392638ee3ef3d926e3788199b877b8fcfcdb59c837
 ---
 
 # 母子・父子自立支援プログラム策定事業
@@ -23,7 +23,7 @@ facts_sha256: 09bd64ccea421db6891ddf3b9923a0029eddad830b8780c9460f764d63abd9ae
 
 ## 支援内容
 
-自立目標を設定し、就労支援や訓練費用の支援を行う
+自立目標を設定し、就労支援や訓練費用支援を行う
 
 ## 問い合わせ
 

@@ -10,7 +10,7 @@ source_updated: '2024-02-29'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当て・助成・支援（子育て）」を加工して作成
 content_sha256: 847b5eab0cdaa43e0e5eb4cf098082d1de8f2be419545a772a2387249ff9d83f
-facts_sha256: cf7f27e294dc1612c3e2cf1ff5c685a2cd4e6f4b8619b68284a3922d846eed95
+facts_sha256: 847b5eab0cdaa43e0e5eb4cf098082d1de8f2be419545a772a2387249ff9d83f
 ---
 
 # 【終了しました】カタログギフト「とよなかっ子スマイル」

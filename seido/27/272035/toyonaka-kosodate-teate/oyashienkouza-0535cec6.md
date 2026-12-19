@@ -10,7 +10,7 @@ source_updated: '2026-11-19'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当て・助成・支援（子育て）」を加工して作成
 content_sha256: 02fb91a06477b1e282176b489bd354cdbf1e6b3e6c1564d15e46b80a56e8072f
-facts_sha256: 6858f40b217b63785f4cce28ffb9fa40a4b04f61176c40ca718d15a4cc5e3c79
+facts_sha256: 02fb91a06477b1e282176b489bd354cdbf1e6b3e6c1564d15e46b80a56e8072f
 ---
 
 # 親支援講座

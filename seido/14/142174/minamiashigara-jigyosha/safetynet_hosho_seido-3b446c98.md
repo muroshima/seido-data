@@ -9,7 +9,7 @@ source_id: safetynet_hosho_seido-3b446c98
 source_updated: '2024-08-29'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 商工業・企業情報」を加工して作成
-content_sha256: 1d607394559e82f5947557be0489bc4a1b07170f7029801008d2d67bcc2a4fd9
+content_sha256: 8a2b9d7b055b77d9c4b5607b19690ec0ba66faa8f4511e9dd612dc7d789dc124
 facts_sha256: 1d607394559e82f5947557be0489bc4a1b07170f7029801008d2d67bcc2a4fd9
 ---
 

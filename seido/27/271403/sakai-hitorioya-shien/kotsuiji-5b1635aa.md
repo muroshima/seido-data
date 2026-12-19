@@ -10,7 +10,7 @@ source_updated: '2022-07-29'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: 738ba01bf9df9c31b2276b0edabe5b9dff882cbcb937fa241d94bd3923a23a5b
-facts_sha256: 55eefd1216340e18c6092da5516a9ce7459086bc2e3244d6462c3e588cc1dfbd
+facts_sha256: 738ba01bf9df9c31b2276b0edabe5b9dff882cbcb937fa241d94bd3923a23a5b
 ---
 
 # 交通遺児手当
@@ -31,7 +31,7 @@ facts_sha256: 55eefd1216340e18c6092da5516a9ce7459086bc2e3244d6462c3e588cc1dfbd
 
 ## 利用方法
 
-申請書等を提出し、子ども家庭課に申請
+申請書等を提出し、子ども家庭課で受付
 
 ## 問い合わせ
 

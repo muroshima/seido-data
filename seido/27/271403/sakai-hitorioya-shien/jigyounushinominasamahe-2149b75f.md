@@ -10,7 +10,7 @@ source_updated: '2026-02-27'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: 0c93a6ce9befe777fed4e6465614708bd8095bba2f2197eff266f79a3002c1cb
-facts_sha256: f19026c280ce72264c356e9458b3248dee3dc9714ea9907e9efa85e378119b25
+facts_sha256: 0c93a6ce9befe777fed4e6465614708bd8095bba2f2197eff266f79a3002c1cb
 ---
 
 # 事業主の皆さまへ「ひとり親」の就労をご支援ください
@@ -31,4 +31,4 @@ facts_sha256: f19026c280ce72264c356e9458b3248dee3dc9714ea9907e9efa85e378119b25
 
 ## 問い合わせ
 
-堺市こども家庭課
+堺市こども青少年局 こども家庭課

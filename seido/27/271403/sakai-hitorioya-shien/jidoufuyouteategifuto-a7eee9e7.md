@@ -10,7 +10,7 @@ source_updated: '2026-12-15'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: 3d22c18fa906b7aa4bfc2dda3dfb40eab6105469a7bbd445bc5fe2aa5421cd6f
-facts_sha256: 71641c20dab1037205a96161f79b6bc4ed7d3eed8c4a7bff65bd155d56b1ac79
+facts_sha256: 3d22c18fa906b7aa4bfc2dda3dfb40eab6105469a7bbd445bc5fe2aa5421cd6f
 ---
 
 # 物価高騰対策支援事業として児童扶養手当受給世帯へのギフト券支給を進めます
@@ -27,8 +27,12 @@ facts_sha256: 71641c20dab1037205a96161f79b6bc4ed7d3eed8c4a7bff65bd155d56b1ac79
 
 ## 期間
 
-令和8年10月分受給者
+令和8年10月分
+
+## 利用方法
+
+ゆうパックで送付
 
 ## 問い合わせ
 
-こどもの未来応援室
+こどもの未来応援室（072-228-0244）

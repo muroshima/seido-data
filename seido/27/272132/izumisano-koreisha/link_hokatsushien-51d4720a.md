@@ -10,7 +10,7 @@ source_updated: '2021-07-26'
 license: 無断使用・無断転載を禁止
 attribution: 泉佐野市「泉佐野市 高齢福祉について」を加工して作成
 content_sha256: 8619e526d8d841ca281872a92d9efed3fa6d680fa2c7d4547822b343530aed86
-facts_sha256: null
+facts_sha256: 8619e526d8d841ca281872a92d9efed3fa6d680fa2c7d4547822b343530aed86
 ---
 
 # 基幹包括支援センターいずみさのについて

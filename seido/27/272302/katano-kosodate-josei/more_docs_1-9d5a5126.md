@@ -10,7 +10,7 @@ source_updated: null
 license: 出典明示で引用・転載可（著作権法の範囲・改変不可）
 attribution: 交野市「交野市 子育て各種助成」を加工して作成
 content_sha256: 9ed38b033b3a075356c39422eb93bb78b4d5bde1f8d7e5c4bd2440f868ba30cf
-facts_sha256: 75970a87fc7d78b2f765d2e9dbb667fd26d502c72c6b6c7e3a0611de0cb2ef48
+facts_sha256: 9ed38b033b3a075356c39422eb93bb78b4d5bde1f8d7e5c4bd2440f868ba30cf
 ---
 
 # 子育て各種助成
@@ -21,13 +21,17 @@ facts_sha256: 75970a87fc7d78b2f765d2e9dbb667fd26d502c72c6b6c7e3a0611de0cb2ef48
 
 多子世帯
 
+## 支援内容
+
+給付金（1月31日まで）
+
 ## 期間
 
-2026年11月16日
+2026年12月15日
 
 ## 利用方法
 
-子育て支援課
+申請
 
 ## 問い合わせ
 

@@ -10,7 +10,7 @@ source_updated: null
 license: 出典明示で引用・転載可（著作権法の範囲・改変不可）
 attribution: 交野市「交野市 子育て各種助成」を加工して作成
 content_sha256: 65cf3302e41f4474b9a620345da0e0b8c91275e3a3db7858727e8ca4ba403aa3
-facts_sha256: d7cb047926da1dd18e84f9796e2434a4e95f9e447f7b658f0349b74a9d2d3d15
+facts_sha256: 65cf3302e41f4474b9a620345da0e0b8c91275e3a3db7858727e8ca4ba403aa3
 ---
 
 # 子育て各種助成
@@ -23,4 +23,8 @@ facts_sha256: d7cb047926da1dd18e84f9796e2434a4e95f9e447f7b658f0349b74a9d2d3d15
 
 ## 期間
 
-令和6年10月から変更
+1月31日まで
+
+## 利用方法
+
+申請

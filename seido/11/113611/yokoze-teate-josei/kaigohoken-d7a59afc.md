@@ -10,16 +10,12 @@ source_updated: null
 license: 無断使用・複製・転載・改変を禁止
 attribution: 横瀬町「横瀬町 手当・助成」を加工して作成
 content_sha256: 1ec6f37bb6bd72ce8a9b30aad3612ea9ed7421086e34c69357024fb8d13f35ec
-facts_sha256: 2874fe4cfbc78d7f3d4e106dcb7d34fd0c296d876fd5d75c446fd02930fb2d04
+facts_sha256: 1ec6f37bb6bd72ce8a9b30aad3612ea9ed7421086e34c69357024fb8d13f35ec
 ---
 
 # 介護保険
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
-
-## 対象者
-
-高齢者
 
 ## 利用方法
 

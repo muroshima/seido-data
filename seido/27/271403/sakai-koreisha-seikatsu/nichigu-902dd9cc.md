@@ -10,7 +10,7 @@ source_updated: '2026-08-20'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 高齢者生活支援」を加工して作成
 content_sha256: 420e037033e617ef27deb33cbd53654f6e547a3b1eefd8a778eac75aee7ae9ed
-facts_sha256: 5f3c4f43c60bb3bf28b0a42714cf06778b96263ad8ec81d42d1d7ccf9419e282
+facts_sha256: 420e037033e617ef27deb33cbd53654f6e547a3b1eefd8a778eac75aee7ae9ed
 ---
 
 # 高齢者日常生活用具給付等事業
@@ -19,7 +19,7 @@ facts_sha256: 5f3c4f43c60bb3bf28b0a42714cf06778b96263ad8ec81d42d1d7ccf9419e282
 
 ## 対象者
 
-ひとり暮らし高齢者等で要介護認定を受け、指定の自立度を満たす者
+要介護認定を受けたひとり暮らし高齢者（市民税課税世帯は除く）
 
 ## 支援内容
 

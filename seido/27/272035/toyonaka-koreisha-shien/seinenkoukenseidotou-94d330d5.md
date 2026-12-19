@@ -10,7 +10,7 @@ source_updated: '2025-02-04'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 高齢者の生活を支援するサービス」を加工して作成
 content_sha256: 2e6c801e902bd49dab331a38ffa20b47744310536ff4b50bd90e4cb75def6cd3
-facts_sha256: 72294da0cc2a503e7e48ba5f7dc43b32966b75fd8a87c03719d9042de672518d
+facts_sha256: 2e6c801e902bd49dab331a38ffa20b47744310536ff4b50bd90e4cb75def6cd3
 ---
 
 # 成年後見制度等

@@ -10,7 +10,7 @@ source_updated: '2024-06-07'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 高齢者の生活を支援するサービス」を加工して作成
 content_sha256: a3d759d7abab5a58127de3ac617e801efc343a7743a43908c755af596b7adc84
-facts_sha256: 0c683add7e3958e278491c7aec19b274331fc2329ea9eb60adcbf89693f0af8d
+facts_sha256: a3d759d7abab5a58127de3ac617e801efc343a7743a43908c755af596b7adc84
 ---
 
 # とよなか安心キット

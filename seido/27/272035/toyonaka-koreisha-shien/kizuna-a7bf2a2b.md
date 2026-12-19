@@ -10,7 +10,7 @@ source_updated: '2026-08-06'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 高齢者の生活を支援するサービス」を加工して作成
 content_sha256: cd6cc4b2e77ab9ea28eca2017b7515a4989c2e43a738ca64d9591f61bd2541ee
-facts_sha256: 3418c41a0191cc77a8a54acb58cecc46569acf1d039d35fb7bf7d2bb4fbffdf8
+facts_sha256: cd6cc4b2e77ab9ea28eca2017b7515a4989c2e43a738ca64d9591f61bd2541ee
 ---
 
 # 緊急通報システム ホットライン「きずな」
@@ -19,11 +19,11 @@ facts_sha256: 3418c41a0191cc77a8a54acb58cecc46569acf1d039d35fb7bf7d2bb4fbffdf8
 
 ## 対象者
 
-65歳以上でひとり暮らしまたは同居世帯員の就労状況により独居となる方
+65歳以上で独居または週4日以上独居の世帯
 
 ## 利用方法
 
-緊急ボタンまたはペンダントを押す
+緊急ボタンまたはペンダントで通報
 
 ## 問い合わせ
 

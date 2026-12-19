@@ -10,7 +10,7 @@ source_updated: '2021-12-15'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 高齢者の生活を支援するサービス」を加工して作成
 content_sha256: ea21971633354f9b1951a43dd086b4bfe7db07bf80ba600e16e1414e8a004a98
-facts_sha256: 3abace017074b67c52606b90c84494e646505e16d374796edd4bc9b39aeebe09
+facts_sha256: ea21971633354f9b1951a43dd086b4bfe7db07bf80ba600e16e1414e8a004a98
 ---
 
 # 軽度生活援助

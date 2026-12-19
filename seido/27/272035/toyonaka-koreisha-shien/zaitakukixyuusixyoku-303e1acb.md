@@ -10,7 +10,7 @@ source_updated: '2023-04-05'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 高齢者の生活を支援するサービス」を加工して作成
 content_sha256: a97da5e85a9729a9641ddd2a9d4574cc893e5f3e34a9587db3fe521b0e21ad52
-facts_sha256: 5c149c158ae752c697e50fd52e4214facab09d080164f9d59d35fb512d8c1c05
+facts_sha256: a97da5e85a9729a9641ddd2a9d4574cc893e5f3e34a9587db3fe521b0e21ad52
 ---
 
 # 在宅給食サービス

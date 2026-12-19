@@ -10,7 +10,7 @@ source_updated: '2026-11-24'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 高齢者の生活を支援するサービス」を加工して作成
 content_sha256: 941e32ae57dfa2386ad38aea89362ddf3790938e450f3d67f16123a9bb6783f4
-facts_sha256: f7edef7113a5c7f8b8c67e5a4a45599044c6cbd3e23bb977b301374050fbaaf0
+facts_sha256: 941e32ae57dfa2386ad38aea89362ddf3790938e450f3d67f16123a9bb6783f4
 ---
 
 # 高齢者外出支援（送迎）サービス事業 ～ほのぼの号～

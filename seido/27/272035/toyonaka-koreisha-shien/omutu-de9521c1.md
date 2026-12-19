@@ -10,7 +10,7 @@ source_updated: '2026-04-01'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 高齢者の生活を支援するサービス」を加工して作成
 content_sha256: 5fb866613087db0b48c0eef1f74212ff1ac9391d9f56c7bd3fc2f4bb8d7a9782
-facts_sha256: b6225a421f2155ac4df58632cc3dac37cf4c0796b1edf1fa1ec4fbfc7c9dc6ba
+facts_sha256: 5fb866613087db0b48c0eef1f74212ff1ac9391d9f56c7bd3fc2f4bb8d7a9782
 ---
 
 # 介護用品（おむつ）の給付
@@ -23,7 +23,7 @@ facts_sha256: b6225a421f2155ac4df58632cc3dac37cf4c0796b1edf1fa1ec4fbfc7c9dc6ba
 
 ## 支援内容
 
-月1回、紙おむつを現物給付（要介護4・5は8千円分、要介護3は5千円分）
+月1回、紙おむつを現物給付（要介護4・5は8千円分まで、要介護3は5千円分まで）
 
 ## 期間
 
@@ -35,4 +35,4 @@ facts_sha256: b6225a421f2155ac4df58632cc3dac37cf4c0796b1edf1fa1ec4fbfc7c9dc6ba
 
 ## 問い合わせ
 
-長寿安心課 06-6858-2856
+豊中市長寿安心課 06-6858-2856

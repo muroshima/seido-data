@@ -10,7 +10,7 @@ source_updated: '2026-03-19'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 高齢者の生活を支援するサービス」を加工して作成
 content_sha256: 28171f190feebeae1b00147f902b3a561d0a0841d6a71cff80cf8877cdc18b6d
-facts_sha256: 51f818b76df887fb4ad00c5ea592ae3d43ad63f36ae08a472646b75e1b6584f2
+facts_sha256: 28171f190feebeae1b00147f902b3a561d0a0841d6a71cff80cf8877cdc18b6d
 ---
 
 # ひとり暮らし高齢者および認知症高齢者等への福祉サービス

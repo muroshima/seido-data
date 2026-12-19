@@ -10,7 +10,7 @@ source_updated: '2025-10-01'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 高齢者の生活を支援するサービス」を加工して作成
 content_sha256: ef4ae4ae33b87420351d2d7f9e1bd2d2f18dabada1a8602f3a141bfa31c49074
-facts_sha256: 994a41534465fe741dd38ed214c5965964523f4c0131ad3e2b57cd7c7529a24b
+facts_sha256: ef4ae4ae33b87420351d2d7f9e1bd2d2f18dabada1a8602f3a141bfa31c49074
 ---
 
 # 戸籍に振り仮名が記載される制度が始まりました
@@ -31,7 +31,7 @@ facts_sha256: 994a41534465fe741dd38ed214c5965964523f4c0131ad3e2b57cd7c7529a24b
 
 ## 利用方法
 
-本籍地市区町村長から通知
+本籍地の市区町村長から通知を受け、届出が必要
 
 ## 問い合わせ
 

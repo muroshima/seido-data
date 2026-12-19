@@ -10,7 +10,7 @@ source_updated: '2026-04-01'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 高齢者の生活を支援するサービス」を加工して作成
 content_sha256: 29106c027f40146b6cd140769a4d26b0a8c0c95fd92b42a7d10552e42d52545b
-facts_sha256: d11db39d0a332f2a9a28006ebba2d04b3502b88376aeda1e8e77715650253295
+facts_sha256: 29106c027f40146b6cd140769a4d26b0a8c0c95fd92b42a7d10552e42d52545b
 ---
 
 # おむつの医療費控除

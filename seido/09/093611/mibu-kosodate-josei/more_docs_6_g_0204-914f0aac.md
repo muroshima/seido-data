@@ -10,13 +10,17 @@ source_updated: null
 license: 無断で複製・転用することを禁止
 attribution: 壬生町「壬生町 子育て > 助成・手当」を加工して作成
 content_sha256: 65da2494cbf4d82b4885a6b6c5a6ff0834dcffeaf34c99e5e46fb6b7d7df1bea
-facts_sha256: 3654e150fdc0a123915fbe2a522894a6a221d138e9a85497c60c1dc21d22252e
+facts_sha256: 65da2494cbf4d82b4885a6b6c5a6ff0834dcffeaf34c99e5e46fb6b7d7df1bea
 ---
 
 # 助成・手当
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
 
+## 対象者
+
+児童
+
 ## 支援内容
 
-児童手当の支給
+医療費助成

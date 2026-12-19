@@ -10,7 +10,7 @@ source_updated: '2026-06-12'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 各種手当・助成（親子の健康・福祉）」を加工して作成
 content_sha256: 2b28c09c6649cd63c140733b3b2e10bedf965c47adf4b231ca2c9f43121cee39
-facts_sha256: ed15c45d7b5b3f5b3de9ac0cd6616b08f293ae0da3393de0cab0442a630b89d3
+facts_sha256: 2b28c09c6649cd63c140733b3b2e10bedf965c47adf4b231ca2c9f43121cee39
 ---
 
 # 児童手当－請求・届出が必要なケース一覧
@@ -23,7 +23,7 @@ facts_sha256: ed15c45d7b5b3f5b3de9ac0cd6616b08f293ae0da3393de0cab0442a630b89d3
 
 ## 支援内容
 
-児童手当の支給・変更・打ち切りに関する手続き
+児童手当の支給・変更・終了に関する手続き
 
 ## 利用方法
 
@@ -31,4 +31,4 @@ facts_sha256: ed15c45d7b5b3f5b3de9ac0cd6616b08f293ae0da3393de0cab0442a630b89d3
 
 ## 問い合わせ
 
-横浜市こども青少年局こども家庭課
+横浜市こども青少年局こども家庭課(手当給付係)

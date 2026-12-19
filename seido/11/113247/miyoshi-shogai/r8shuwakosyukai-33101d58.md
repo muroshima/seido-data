@@ -10,7 +10,7 @@ source_updated: null
 license: 不明
 attribution: 三芳町「三芳町 障がい者」を加工して作成
 content_sha256: 04423cb31a3c453803e47188959b92233428fed0b799be094c8d9272c679ee71
-facts_sha256: 112656c6615cce2dfaaf899d30df5ffce7ed3f7acb449b7c71ac058a3e338b68
+facts_sha256: 04423cb31a3c453803e47188959b92233428fed0b799be094c8d9272c679ee71
 ---
 
 # 令和8年度手話講習会
@@ -19,11 +19,15 @@ facts_sha256: 112656c6615cce2dfaaf899d30df5ffce7ed3f7acb449b7c71ac058a3e338b68
 
 ## 支援内容
 
-手話講習会
+実践的な手話会話表現を学ぶ
 
 ## 期間
 
-令和8年4月～令和9年3月
+令和9年1月22日から3月19日
+
+## 利用方法
+
+福祉課窓口、FAX、電話、申込みフォーム、チラシの二次元コードで申込み
 
 ## 問い合わせ
 

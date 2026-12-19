@@ -10,7 +10,7 @@ source_updated: '2025-04-01'
 license: 無断複製・転用を禁止
 attribution: 茨木市「茨木市 補助金・助成金（子育て・教育）」を加工して作成
 content_sha256: 48dfbb1870eab95fdd8d9d6bb72c9d534a885dfdea70705905dbaf76af5744ea
-facts_sha256: 12c9af7d5bd71576dc2cf0016a7e2a7a972d9c047b37dbe194e8ee56d06ce36a
+facts_sha256: 48dfbb1870eab95fdd8d9d6bb72c9d534a885dfdea70705905dbaf76af5744ea
 ---
 
 # 妊婦健康診査
@@ -27,7 +27,7 @@ facts_sha256: 12c9af7d5bd71576dc2cf0016a7e2a7a972d9c047b37dbe194e8ee56d06ce36a
 
 ## 期間
 
-妊娠24週未満は4週間に1回、24～36週は2週間に1回、36週以降は1週間に1回。
+妊娠24週未満4回、24～36週6回、36週以降4回。
 
 ## 利用方法
 

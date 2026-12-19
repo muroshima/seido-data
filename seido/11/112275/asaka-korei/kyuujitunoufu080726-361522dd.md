@@ -10,7 +10,7 @@ source_updated: '2026-12-17'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: 29adab2114e1d99c3d81ea4f531365fa41dd510c61c6b0c4afaf151ba870babd
-facts_sha256: e72dc78b1b7b8ba0f5c089934d928937cc766000bbfa6a7236a5a53fce7b4e4d
+facts_sha256: 29adab2114e1d99c3d81ea4f531365fa41dd510c61c6b0c4afaf151ba870babd
 ---
 
 # 休日に後期高齢者医療保険料の納付相談ができます（令和8年12月20日）

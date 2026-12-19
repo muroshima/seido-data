@@ -10,7 +10,7 @@ source_updated: '2026-12-17'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: 79e8000f9908887c41fcf28c740517cef5b9b77148035d1694f3ba7d1b85a54c
-facts_sha256: 47ab711be43a8ca79bb8c510529e3af94d3b342e29f96cbb7c0e006749fa2ef8
+facts_sha256: 79e8000f9908887c41fcf28c740517cef5b9b77148035d1694f3ba7d1b85a54c
 ---
 
 # 大人の歯の健診【令和８年度は終了しました】

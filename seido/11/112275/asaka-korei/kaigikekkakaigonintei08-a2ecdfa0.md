@@ -10,7 +10,7 @@ source_updated: '2026-12-17'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
 content_sha256: c2e88cbef38cd26a09c1f4613b1ac189bb0bdd9d83a6185006ca6846c66ca272
-facts_sha256: 377d4a425f3ad8145ab0f7513f9eb0cbf3d81c0d953556c09fa8377024223f79
+facts_sha256: c2e88cbef38cd26a09c1f4613b1ac189bb0bdd9d83a6185006ca6846c66ca272
 ---
 
 # 令和8年度会議結果 （介護認定審査会）

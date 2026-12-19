@@ -10,7 +10,7 @@ source_updated: '2026-06-26'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 届出・手当・給付金」を加工して作成
 content_sha256: 6c14791d2f14ad5b586c185c87bd30140d6b35bac9c53edc4e4553f3c1a42e17
-facts_sha256: 4cec4800a59e77ef332b87ff04706467283521a8465d66c720f31283882972d4
+facts_sha256: 6c14791d2f14ad5b586c185c87bd30140d6b35bac9c53edc4e4553f3c1a42e17
 ---
 
 # 神奈川県母子・父子・寡婦福祉資金貸付制度（就学支度資金・修学資金）

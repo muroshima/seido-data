@@ -10,7 +10,7 @@ source_updated: '2017-03-02'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 届出・手当・給付金」を加工して作成
 content_sha256: 5ae18f8c767b66f74d0e1eb235cdb8839e20836090c70df2fb07e8bc759534e2
-facts_sha256: 8be469b912073f5cca598b601e99ab10ae23ca6e06e0ba8dd7063fff06041ea4
+facts_sha256: 5ae18f8c767b66f74d0e1eb235cdb8839e20836090c70df2fb07e8bc759534e2
 ---
 
 # 神奈川県在宅重度障害者等手当
@@ -19,7 +19,7 @@ facts_sha256: 8be469b912073f5cca598b601e99ab10ae23ca6e06e0ba8dd7063fff06041ea4
 
 ## 対象者
 
-神奈川県内に半年以上居住し、重度障がい者等
+神奈川県内に半年以上居住し、在宅の重度障がい者等
 
 ## 支援内容
 

@@ -10,7 +10,7 @@ source_updated: '2026-03-16'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 届出・手当・給付金」を加工して作成
 content_sha256: b2fa40ac17dd47b0c71614c136bc12b8431c3e7f17139d105e512fdfea3ec6a9
-facts_sha256: adf70a8bd86521ea61437e0e8379b39853be65ada2d55c5acea3790446452bef
+facts_sha256: b2fa40ac17dd47b0c71614c136bc12b8431c3e7f17139d105e512fdfea3ec6a9
 ---
 
 # 障害児福祉手当について
@@ -19,11 +19,11 @@ facts_sha256: adf70a8bd86521ea61437e0e8379b39853be65ada2d55c5acea3790446452bef
 
 ## 対象者
 
-20歳未満で、常時介護が必要な在宅の重度障がい児
+在宅の重度障がい児（20歳未満）で、常時介護が必要な方
 
 ## 支援内容
 
-月額16,560円を年4回支給
+月額16,560円（年4回一括支給）
 
 ## 期間
 

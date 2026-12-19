@@ -10,7 +10,7 @@ source_updated: '2026-12-16'
 license: 許可なく使用・複製・転載・改変を禁止
 attribution: 安中市「安中市 高齢者」を加工して作成
 content_sha256: dec8abd5c27d072c5bde70acf5100b91ea366f2464ca9f7bc060620148a30f3b
-facts_sha256: 1bea8d0ce30cda241d2e196b3cf9b56cdf5f324a16b0acb39678c179afb73606
+facts_sha256: dec8abd5c27d072c5bde70acf5100b91ea366f2464ca9f7bc060620148a30f3b
 ---
 
 # 高齢者
@@ -23,4 +23,8 @@ facts_sha256: 1bea8d0ce30cda241d2e196b3cf9b56cdf5f324a16b0acb39678c179afb73606
 
 ## 支援内容
 
-介護サービス
+地域包括支援センター
+
+## 期間
+
+2026年6月24日

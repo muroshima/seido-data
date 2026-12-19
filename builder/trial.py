@@ -2,7 +2,10 @@
 （seido regress）。
 
 trial:   対応表の行（または候補の CSV の行）を、書き込まずに取り込み、取得元ごとのページ数と題名、
-         題名のうち制度らしいものの割合を出す。--apply で対応表の status・checked・note に反映する
+         題名のうち制度らしいものの割合を出す。--apply で対応表の status・checked・note に反映する。
+         一覧（html）として 1 ページも取れなかった行は、そのページ自体を制度ページ（html-page）と
+         して取り直す。題名が制度らしく本文が抽出の下限以上なら、format を html-page にして採る
+         （倶知安町の候補は、本文のリンクがパンくずだけの制度ページだった）
 regress: 取得元ごとに、取り込んだページの ID・題名・本文のハッシュを JSON に書き出す。
          取ったバイト列はディスクに保存するので、旧のコード（git worktree）と新のコードで
          同じページを読んで比べられる
@@ -19,8 +22,10 @@ from dataclasses import dataclass, field
 from datetime import date
 from pathlib import Path
 
-from . import http
+from . import http, webpage
+from .extract import MIN_INPUT_CHARS
 from .sources import loader_for
+from .sources.webindex import candidates
 
 WORKERS = 16
 # 題名のうち制度らしいもの（PROGRAM に当たり NOISE に当たらない）の割合がこれ以上なら取り込む
@@ -37,6 +42,13 @@ NOISE = re.compile(
     r"見つからない|サイトマップ|アクセス|組織|課$|係$|センター$|入札|採用|報告|結果|統計|"
     r"アンケート|パブリックコメント|よくある|FAQ|リンク|トップ|ホーム|一覧$"
 )
+# 分類の語だけでできた題名（「手当・助成」「各種補助金等」）。一覧ページの題名
+GENERIC_TITLE = re.compile(
+    r"^(?:各種|手当て?|助成金?|補助金?|補助事業|支援|給付金?|制度|融資|貸付|国保|医療|等|など|や|と"
+    r"|[・、（）()\s])+$"
+)
+# 題名の頭の団体名（discover の候補の name は「増毛町 結婚祝い金等制度」）
+ENTITY_PREFIX = re.compile(r"^\S+?[都道府県市区町村]\s+")
 # note の末尾に足す試行の結果。取り直したら置き換える
 TRIAL_NOTE = re.compile(r"(^| / )\d{4}-\d{2}-\d{2} の試行で[^/]*$")
 
@@ -50,6 +62,8 @@ class Result:
     source_id: str
     titles: list[str] = field(default_factory=list)
     error: str | None = None
+    # 一覧として取れず、制度ページとして取り直して採ったときの format（html-page）
+    format: str | None = None
 
     @property
     def ratio(self) -> float:
@@ -59,11 +73,13 @@ class Result:
         """取込中にしてよいか。1 ページだけの行（html-page）は、取れれば取り込む。"""
         if self.error or not self.titles:
             return False
+        fmt = self.format or fmt
         return fmt == "html-page" or self.ratio >= ADOPT
 
     def verdict(self, fmt: str) -> str:
         if not self.adopt(fmt):
             return "NG"
+        fmt = self.format or fmt
         return "OK" if fmt == "html-page" or self.ratio >= CHECK else "CHECK"
 
 
@@ -80,9 +96,62 @@ def try_row(row: dict) -> Result:
     if loader is None:
         return Result(row["source_id"], error="取り込み方が無い（kind・format を確かめる）")
     try:
-        return Result(row["source_id"], titles_of(loader.fetch(row)))
+        titles = titles_of(loader.fetch(row))
     except Exception as e:  # noqa: BLE001 1 つの失敗で、ほかを止めない
         return Result(row["source_id"], error=f"{type(e).__name__}: {e}"[:200])
+    if titles or row["format"] != "html":
+        return Result(row["source_id"], titles)
+    return as_page(row, loader)
+
+
+def as_page(row: dict, loader) -> Result:
+    """一覧として 1 ページも取れなかった行を、制度ページとして取り直す。
+
+    本文領域のリンクがパンくずなど上位の一覧へのものだけのページは、一覧ではなく制度ページ
+    そのもののことが多い。本文が短いページ（JavaScript で描くページや、本文領域の判定が
+    合っていないページ）と、題名が制度らしくないページは採らず、理由を error に書く。
+    """
+    try:
+        fetched = loader.fetch(dict(row, format="html-page"))
+    except Exception as e:  # noqa: BLE001
+        return Result(row["source_id"], error=f"一覧から 0 ページ。{type(e).__name__}: {e}"[:200])
+    records = [r for rs in fetched.units.values() for r in rs]
+    if not records:
+        return Result(row["source_id"], error="一覧から 0 ページ")
+    title, length = titles_of(fetched)[0], len(records[0].source_text or "")
+    if length < MIN_INPUT_CHARS:
+        return Result(row["source_id"], error=f"一覧から 0 ページ。本文 {length} 字（「{title}」）")
+    if not is_program(title):
+        return Result(row["source_id"], error=f"一覧から 0 ページ。題名「{title}」が制度らしくない")
+    try:
+        links = count_links(row["url"])
+    except Exception as e:  # noqa: BLE001
+        return Result(row["source_id"], error=f"一覧から 0 ページ。{type(e).__name__}: {e}"[:200])
+    if looks_like_listing(title, length, links):
+        return Result(
+            row["source_id"],
+            error=f"一覧から 0 ページ。一覧らしい（「{title}」本文 {length} 字・リンク {links}）",
+        )
+    return Result(row["source_id"], [title], format="html-page")
+
+
+def count_links(url: str) -> int:
+    """ページの本文領域にある、同じサイトの HTML ページへのリンクの数。"""
+    return len(candidates(url, webpage.fetch(url).links))
+
+
+def looks_like_listing(title: str, length: int, links: int) -> bool:
+    """制度ページとして取り直したページが、実は一覧ページらしいか。
+
+    配下に無い一覧へのリンクだけを並べた一覧（いわき市の「手当・助成」）は、一覧としても
+    0 ページになる。題名が分類の語だけのもの（「障害者医療費助成制度」のような制度名は当たらない）
+    と、本文が短くリンクが並ぶものを一覧とみなす。
+    リンクの数と本文の長さの比では決めない（和水町の制度ページは本文の領域にメニューの
+    リンクが 94 あり、本文はリンク 1 つあたり 29 字だった）
+    """
+    if GENERIC_TITLE.match(ENTITY_PREFIX.sub("", title)):
+        return True
+    return (length < 200 and links >= 3) or (length < 400 and links >= 10)
 
 
 def trial(rows: list[dict]) -> list[Result]:
@@ -94,6 +163,8 @@ def report(rows: list[dict], results: list[Result], out=None) -> None:
     out = out or sys.stdout
     for row, res in zip(rows, results, strict=True):
         head = f"{res.verdict(row['format'])}\t{res.source_id}\tn={len(res.titles)}"
+        if res.format:
+            head += f"\t→ {res.format}"
         if res.error:
             print(f"{head}\t{res.error}", file=out)
             continue
@@ -123,6 +194,9 @@ def apply(
     out = list(registry_rows)
     for row, res in zip(tried, results, strict=True):
         target = by_id.get(row["source_id"])
+        # 取込中の一覧の行は、0 ページでも format を変えない。サイトの改装などで一時的に取れない
+        # だけかもしれず、html-page にすると以後は一覧ページ 1 件しか取り込まなくなる
+        switch = res.format and (target is None or target["status"] != "取込中")
         if target is None:
             if not res.adopt(row["format"]):
                 continue
@@ -132,9 +206,15 @@ def apply(
             target.update({k: v for k, v in row.items() if k not in ("status", "checked", "note")})
         if res.adopt(row["format"]):
             target["status"] = "取込中"
+            if switch:
+                target["format"] = res.format
         target["checked"] = today.isoformat()
         if res.error:
             found = f"失敗（{res.error[:80]}）"
+        elif res.format and not switch:
+            found = f"一覧から0ページ（{res.format} なら1ページ。format は変えていない）"
+        elif res.format:
+            found = f"一覧から0ページ、{res.format} として1ページ"
         elif row["format"] == "html-page":
             found = f"{len(res.titles)}ページ"
         else:

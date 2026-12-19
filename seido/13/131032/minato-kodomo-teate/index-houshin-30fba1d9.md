@@ -10,7 +10,7 @@ source_updated: null
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「手当て・助成（子ども）」を加工して作成
 content_sha256: 9e6d4c940d7a9687b8e89f9f7804a27b9408b4e5bbf89512699363ef30cf1e94
-facts_sha256: 016124cfbc6d19a99e330a7812ef24515336bdb177ab9185581df12037950d7d
+facts_sha256: 9e6d4c940d7a9687b8e89f9f7804a27b9408b4e5bbf89512699363ef30cf1e94
 ---
 
 # 方針・計画等
@@ -24,3 +24,7 @@ facts_sha256: 016124cfbc6d19a99e330a7812ef24515336bdb177ab9185581df12037950d7d
 ## 支援内容
 
 状況確認
+
+## 問い合わせ
+
+港区児童福祉審議会

@@ -10,7 +10,7 @@ source_updated: '2026-12-18'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 くらしの目的別 助成・手当」を加工して作成
 content_sha256: 89564412b594485d67d4c9494199582b14c70cd322c0309fe7c95baa27147cd2
-facts_sha256: 880a6ea8b55e059402f39e5d08e2b520a7a4bbfa79eb70e6d0ecacc4a9d9c6d5
+facts_sha256: 89564412b594485d67d4c9494199582b14c70cd322c0309fe7c95baa27147cd2
 ---
 
 # 親元近居・同居住宅取得支援

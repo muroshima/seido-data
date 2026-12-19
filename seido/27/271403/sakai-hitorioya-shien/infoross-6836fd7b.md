@@ -9,7 +9,7 @@ source_id: infoross-6836fd7b
 source_updated: '2026-04-01'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: 04bea7240977492d4dfc31e1491ff4f03376a47e95ee15663f6995b3e31f341f
+content_sha256: 237dc8c6580f28c2c0ab359d2fd8d28fb45f1957cd0aeb1f917c7a5fb708d28f
 facts_sha256: 04bea7240977492d4dfc31e1491ff4f03376a47e95ee15663f6995b3e31f341f
 ---
 

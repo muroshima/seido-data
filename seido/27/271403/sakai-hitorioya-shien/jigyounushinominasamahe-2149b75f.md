@@ -9,7 +9,7 @@ source_id: jigyounushinominasamahe-2149b75f
 source_updated: '2026-02-27'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: 0c93a6ce9befe777fed4e6465614708bd8095bba2f2197eff266f79a3002c1cb
+content_sha256: 5d75fbe572fa7a2eaaf3cfe50c0c68ccc5e7460d81266510d50f405611aff63b
 facts_sha256: 0c93a6ce9befe777fed4e6465614708bd8095bba2f2197eff266f79a3002c1cb
 ---
 

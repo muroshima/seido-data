@@ -10,7 +10,7 @@ source_updated: '2022-06-15'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 住まいのお得情報」を加工して作成
 content_sha256: a0ebc648681de763e6a00019c78646460efcf5fa59a0b6cbed7dfa7b8e926ecf
-facts_sha256: 8d3e617b857ab4fcd153600f296e5c27afc14bb926bd6e4ad363cdc09ebaf371
+facts_sha256: a0ebc648681de763e6a00019c78646460efcf5fa59a0b6cbed7dfa7b8e926ecf
 ---
 
 # 高齢者の方や障害のある方が利用できるもの

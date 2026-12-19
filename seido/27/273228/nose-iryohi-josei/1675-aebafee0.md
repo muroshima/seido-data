@@ -10,12 +10,16 @@ source_updated: '2026-12-14'
 license: 無断転載を禁止
 attribution: 能勢町「能勢町 医療」を加工して作成
 content_sha256: 83e8c7fc593c6992d419c682867207df1feec26e31151faf15d8151bc407d1ef
-facts_sha256: a9cc9edc5cca9827fcd07b869ce883e9a1cde482b51818cb66aa91256eaf6b1f
+facts_sha256: 83e8c7fc593c6992d419c682867207df1feec26e31151faf15d8151bc407d1ef
 ---
 
 # 能勢町国民健康保険診療所について
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 支援内容
+
+訪問診療
 
 ## 問い合わせ
 

@@ -6,10 +6,10 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate04/leaflet-sonae.html
 source: nagaoka-d7
 source_id: leaflet-sonae-a7636a48
-source_updated: '2025-06-27'
+source_updated: '2026-12-21'
 license: 不明
 attribution: 長岡市「長岡市 助成金・サービス」を加工して作成
-content_sha256: 0fa2b06ad97da42c5bd1d7e1f8347adc7abf2d39f67ef38455b6bd1acbc047a8
+content_sha256: 73103497184f3deadcb6adfd2072efa9d08c7d5540dcf543662f942d49d3420d
 facts_sha256: 0fa2b06ad97da42c5bd1d7e1f8347adc7abf2d39f67ef38455b6bd1acbc047a8
 ---
 

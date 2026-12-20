@@ -9,7 +9,7 @@ source_id: more_docs-all-3006edfd
 source_updated: '2026-06-01'
 license: 許可なく複製・転用・販売を禁止
 attribution: 玉村町「玉村町 高齢者・介護支援」を加工して作成
-content_sha256: 5253b68468f6c76d6e362915290a6f1ecd32ae674eab67489f01f386e0a76ef9
+content_sha256: 8df76e9fd62e467f9e3f725b4af401ebb8d292fce8939de496dd349013c1126b
 facts_sha256: 5253b68468f6c76d6e362915290a6f1ecd32ae674eab67489f01f386e0a76ef9
 ---
 

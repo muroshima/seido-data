@@ -6,10 +6,10 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/kosodate/teate_josei/kosodate/kodomoteate2013.html
 source: toyonaka-teate-josei
 source_id: kodomoteate2013-6d8cea12
-source_updated: '2026-11-10'
+source_updated: '2026-12-21'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当・助成等（分野横断）」を加工して作成
-content_sha256: 777bfe47b921dbc6c33b32ce36cbba74a91b5d249be3e0b97dde9a1edc7ca760
+content_sha256: 201af0cc561d498d0be73f30e4062185756b61b7a6b8b8c22ad1f3163aacb7a0
 facts_sha256: 777bfe47b921dbc6c33b32ce36cbba74a91b5d249be3e0b97dde9a1edc7ca760
 ---
 

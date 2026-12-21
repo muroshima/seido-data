@@ -6,10 +6,10 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/kurashi/zeikin/shinkoku/zyuusyusinnkoku.html
 source: tokorozawa-hojo-kyufu
 source_id: zyuusyusinnkoku-e9890d8a
-source_updated: '2024-11-21'
+source_updated: '2026-12-21'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 補助・給付・貸付（かんたんあれこれ検索）」を加工して作成
-content_sha256: e564a75d6c0617d56e60f16690c39d7b49aaae46e1feaa4df054b792290c9dfa
+content_sha256: fb62ceccf93e324fa0e56a455b5023519b5393d246a2473c1780cd241a661f49
 facts_sha256: e564a75d6c0617d56e60f16690c39d7b49aaae46e1feaa4df054b792290c9dfa
 ---
 

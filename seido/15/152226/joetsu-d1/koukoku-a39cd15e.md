@@ -6,10 +6,10 @@ support: null
 url: https://www.city.joetsu.niigata.jp/soshiki/koho/koukoku.html
 source: joetsu-d1
 source_id: koukoku-a39cd15e
-source_updated: '2026-09-11'
+source_updated: '2026-12-21'
 license: 不明
 attribution: 上越市「上越市 医療費助成」を加工して作成
-content_sha256: 09a82584f96016f546b7f76cad0454b9597e0412b173953488efc8bc0f0aa11f
+content_sha256: 2a27f416721ccf9cd3f01753e2cfaccf211cb779b2c85bc0513bb4d160540c5b
 facts_sha256: 09a82584f96016f546b7f76cad0454b9597e0412b173953488efc8bc0f0aa11f
 ---
 

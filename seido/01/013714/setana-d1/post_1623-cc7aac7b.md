@@ -9,7 +9,7 @@ source_id: post_1623-cc7aac7b
 source_updated: null
 license: 不明
 attribution: せたな町「せたな町 医療費助成」を加工して作成
-content_sha256: 769343d0fc460414bfcaefb380d191a1242d3444b2774260651057c50724433c
+content_sha256: 509a84c0d4e234e27c03a149428d63b3228317c8b8cd8f72765c6d29bccb281f
 facts_sha256: 769343d0fc460414bfcaefb380d191a1242d3444b2774260651057c50724433c
 ---
 

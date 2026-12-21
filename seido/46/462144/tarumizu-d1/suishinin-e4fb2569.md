@@ -6,10 +6,10 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kenko/kurashi/kosodate/kosodate/sodan/suishinin.html
 source: tarumizu-d1
 source_id: suishinin-e4fb2569
-source_updated: '2025-01-29'
+source_updated: '2026-12-21'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
-content_sha256: 233a53d060fdd2927ecb0ffe7546689f01bdb2f7dfd56cad8cc524e78d9cbbc8
+content_sha256: 492b4c154634ffa72ad317b6f72b8342cf910c9a8e7938bddc44dba944819342
 facts_sha256: 233a53d060fdd2927ecb0ffe7546689f01bdb2f7dfd56cad8cc524e78d9cbbc8
 ---
 

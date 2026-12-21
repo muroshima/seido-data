@@ -6,10 +6,10 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kenko/kurashi/kosodate/kodomo/annai.html
 source: tarumizu-d1
 source_id: annai-ead71abb
-source_updated: '2025-01-29'
+source_updated: '2026-12-21'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
-content_sha256: ad0df16067f44bcf6f16fe46b377ef56060353344054dfefa908cccebbb4159c
+content_sha256: 38fc6c7d730803a039bb88943151016cdf2b637bb80819aec52b7520e72490ec
 facts_sha256: ad0df16067f44bcf6f16fe46b377ef56060353344054dfefa908cccebbb4159c
 ---
 

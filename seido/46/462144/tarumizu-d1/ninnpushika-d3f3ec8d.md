@@ -6,10 +6,10 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kenko/kurashi/kosodate/ninshin/ninnpushika.html
 source: tarumizu-d1
 source_id: ninnpushika-d3f3ec8d
-source_updated: '2026-04-01'
+source_updated: '2026-12-21'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
-content_sha256: c97aee267831409a585173b53dbde26c7fe79bfcf9f36743b217365cfbf1b3f4
+content_sha256: cff9694b5241b46232b0920e5cb0a0b5f61ff932b150b487633a1b7c69db3315
 facts_sha256: c97aee267831409a585173b53dbde26c7fe79bfcf9f36743b217365cfbf1b3f4
 ---
 

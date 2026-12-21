@@ -6,10 +6,10 @@ support: null
 url: https://www.city.tarumizu.lg.jp/shakaikyoiku/kurashi/kosodate/shizengakko/ono.html
 source: tarumizu-d1
 source_id: ono-ca088e3e
-source_updated: '2026-01-29'
+source_updated: '2026-12-21'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
-content_sha256: ea4ae98d14031a5987df3c5fb640ef6b44c5726262c7e86331970c9aba576ba3
+content_sha256: fcc4dd04dac86a2c6b12c35e220b11ca4a4eb111b8048c7dfee3c61ceb5264eb
 facts_sha256: ea4ae98d14031a5987df3c5fb640ef6b44c5726262c7e86331970c9aba576ba3
 ---
 

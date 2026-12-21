@@ -6,10 +6,10 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kenko/kurashi/kosodate/senter/ninshinsos.html
 source: tarumizu-d1
 source_id: ninshinsos-40f40775
-source_updated: '2025-01-29'
+source_updated: '2026-12-21'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
-content_sha256: 67b3db8788a5a920a8b9a3eb3af5f2a64a26b977d223690824bdfe2b6a4ffe0c
+content_sha256: 3dbf8897d53dd08c5f91144f8a635006a1f6926b71d551a3cb2d270f38ab2c27
 facts_sha256: 67b3db8788a5a920a8b9a3eb3af5f2a64a26b977d223690824bdfe2b6a4ffe0c
 ---
 

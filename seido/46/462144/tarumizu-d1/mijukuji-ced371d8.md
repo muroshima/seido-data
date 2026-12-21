@@ -6,10 +6,10 @@ support: null
 url: https://www.city.tarumizu.lg.jp/kenko/kurashi/kenko/iryo/mijukuji.html
 source: tarumizu-d1
 source_id: mijukuji-ced371d8
-source_updated: '2025-01-29'
+source_updated: '2026-12-21'
 license: 不明
 attribution: 垂水市「垂水市 子育て手当・助成制度」を加工して作成
-content_sha256: cdec2ee131cde39d2d85ead5f81a060e0f661e8d72099adcbc4027b8fd45d47b
+content_sha256: df6b11a40194e9045e963ad4a2b376a046783df00a5ffcc464a6e784e2ba8cf9
 facts_sha256: cdec2ee131cde39d2d85ead5f81a060e0f661e8d72099adcbc4027b8fd45d47b
 ---
 

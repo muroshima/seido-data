@@ -9,7 +9,7 @@ source_id: iryohi-a8f145bf
 source_updated: '2025-02-10'
 license: 不明
 attribution: 大船渡市「大船渡市 医療費」を加工して作成
-content_sha256: fbdd932c49ce2ecff5b6ef289b0c257243ef9d1e6b1ff732894441ca9d6bb726
+content_sha256: c0f8bd09175398befd2c1d3e18da768d04aa4c26ce4c9fc0b765530df39cc4b5
 facts_sha256: null
 ---
 

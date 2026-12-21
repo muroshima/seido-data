@@ -9,7 +9,7 @@ source_id: shougaisha-shien-0f5e57d0
 source_updated: '2025-11-28'
 license: 不明
 attribution: 美郷町「美郷町 障がい者支援制度」を加工して作成
-content_sha256: 4167ae17b4a8f8b3a189b1b2b855e1fcb43a9528f3c1193136e3386e090d67ca
+content_sha256: 79c6bdd99a5bde66ac6012033f922931623f41831922290ef1d96fb15de966cb
 facts_sha256: 4167ae17b4a8f8b3a189b1b2b855e1fcb43a9528f3c1193136e3386e090d67ca
 ---
 

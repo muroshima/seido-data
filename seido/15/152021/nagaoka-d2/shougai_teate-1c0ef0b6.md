@@ -6,10 +6,10 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate03/teate/shougai_teate.html
 source: nagaoka-d2
 source_id: shougai_teate-1c0ef0b6
-source_updated: '2026-04-01'
+source_updated: '2026-12-21'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
-content_sha256: f9f7aebb3ec5e1915247ca1e984a3bc06beb47dd5cb7d4c6d90aeecb11d6bc40
+content_sha256: 1548ded6608f9e3a004fd09a8a948688dd710fc7c858e08ecaf50ca40ee9b78f
 facts_sha256: f9f7aebb3ec5e1915247ca1e984a3bc06beb47dd5cb7d4c6d90aeecb11d6bc40
 ---
 

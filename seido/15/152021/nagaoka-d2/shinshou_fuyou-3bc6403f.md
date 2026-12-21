@@ -6,10 +6,10 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate03/teate/shinshou_fuyou.html
 source: nagaoka-d2
 source_id: shinshou_fuyou-3bc6403f
-source_updated: '2025-04-01'
+source_updated: '2026-12-21'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
-content_sha256: 062dbe852e5f7c71cf71600f3315d5ac20a673e738e912cb391112a9548f1c3e
+content_sha256: 8ef5688f4376e0c486b011179a31ad4d9a4273d3796d37dbd45cfce94b6fea05
 facts_sha256: 062dbe852e5f7c71cf71600f3315d5ac20a673e738e912cb391112a9548f1c3e
 ---
 

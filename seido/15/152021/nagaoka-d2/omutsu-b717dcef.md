@@ -6,10 +6,10 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate03/teate/omutsu.html
 source: nagaoka-d2
 source_id: omutsu-b717dcef
-source_updated: '2026-04-01'
+source_updated: '2026-12-21'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
-content_sha256: 5e6d4be6e19619195a11e857f9eae35ea43aab24285fcfa923019d9482fddabb
+content_sha256: 30411f557662e581527b0d1cad09ca8f2647aae6482056f3cf1fcecdb8753dca
 facts_sha256: 5e6d4be6e19619195a11e857f9eae35ea43aab24285fcfa923019d9482fddabb
 ---
 

@@ -6,10 +6,10 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate03/teate/hohoemi.html
 source: nagaoka-d2
 source_id: hohoemi-34aa2453
-source_updated: '2025-04-01'
+source_updated: '2026-12-21'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
-content_sha256: 427e42e2e052f130e55816aeed4386b3d29aed3f6d778c36e0e4380ccdd55e78
+content_sha256: 4ce59cc99d1b29c225e7da69186a70979ce463a1226dfa9a728bb65e16c45e82
 facts_sha256: 427e42e2e052f130e55816aeed4386b3d29aed3f6d778c36e0e4380ccdd55e78
 ---
 

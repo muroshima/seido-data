@@ -9,7 +9,7 @@ source_id: shogakukin-cec3013a
 source_updated: null
 license: 不明
 attribution: 幌加内町「幌加内町 奨学金貸付制度と高等学校生徒下宿費等補助事業」を加工して作成
-content_sha256: fdb8036cb66a37a5dd2429598555bca42d03a09e23e8cdfa5b119fbfe2207cf8
+content_sha256: 93f03cd4d033ce269ee1dc265a5f69919fa88836f920c10aab266774b3a6c365
 facts_sha256: fdb8036cb66a37a5dd2429598555bca42d03a09e23e8cdfa5b119fbfe2207cf8
 ---
 

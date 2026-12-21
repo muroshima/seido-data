@@ -9,7 +9,7 @@ source_id: jidouteate_kaishi-e4d323c9
 source_updated: '2026-11-06'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 届出・手当・給付金」を加工して作成
-content_sha256: 98ccdc35b89338234f434f39be0904ba303295f673e0e0dd2f568df27383727f
+content_sha256: ced2745787432be4841cd3737f49eb02e4e59c7401cc30be2db16ce90c271e5f
 facts_sha256: 98ccdc35b89338234f434f39be0904ba303295f673e0e0dd2f568df27383727f
 ---
 

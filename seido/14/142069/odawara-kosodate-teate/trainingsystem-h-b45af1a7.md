@@ -9,7 +9,7 @@ source_id: trainingsystem-h-b45af1a7
 source_updated: '2026-06-02'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 届出・手当・給付金」を加工して作成
-content_sha256: c3df5c2f1ba5e23172b13b47e38f8c15a473ee2ca63be905cf396fbd56cc4f15
+content_sha256: f70e117732cb0ac48333d260d49006bd6a33c62463aec5349204a814fa3cb5c3
 facts_sha256: c3df5c2f1ba5e23172b13b47e38f8c15a473ee2ca63be905cf396fbd56cc4f15
 ---
 

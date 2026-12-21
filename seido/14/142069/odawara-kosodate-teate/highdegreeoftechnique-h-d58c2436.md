@@ -9,7 +9,7 @@ source_id: highdegreeoftechnique-h-d58c2436
 source_updated: '2026-06-26'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 届出・手当・給付金」を加工して作成
-content_sha256: a32fc60f696dab2bbf26b06e6b8e3d692debddfe37beed39556dc105b2e12f64
+content_sha256: a790ddfe08896080dae35f51e183dddb99a0c9efc991b3ee183ac2619645d657
 facts_sha256: a32fc60f696dab2bbf26b06e6b8e3d692debddfe37beed39556dc105b2e12f64
 ---
 

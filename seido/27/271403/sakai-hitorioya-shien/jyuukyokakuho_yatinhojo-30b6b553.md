@@ -9,7 +9,7 @@ source_id: jyuukyokakuho_yatinhojo-30b6b553
 source_updated: '2026-07-01'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: e609887039ed36a8a7dca4b59a93af9507a72ab7990aba285497f902aa9fcbd6
+content_sha256: 54de46ad08d74cdc9c995d9b7014f6cf2572aba2bca9436d883e58daf7539b3c
 facts_sha256: null
 ---
 

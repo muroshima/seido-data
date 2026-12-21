@@ -9,7 +9,7 @@ source_id: shienshisetsu-c6de4071
 source_updated: '2012-12-19'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: a3fbe079754204a4bee90bf5659eb1ac99df91b7f2164f26e8598b4537584028
+content_sha256: 070e338d952eae246ad512b9470037385cde8a66d00710c7e1f907796397fd3b
 facts_sha256: 96934d9ccd2670b39499200c9cfaa463114d7b0786f67c08b2e116d88296f285
 ---
 

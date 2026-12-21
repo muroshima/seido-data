@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sakai.lg.jp/kosodate/hughug/hitorioya/boshifushi/shikinkashitsuke.html
 source: sakai-hitorioya-shien
 source_id: shikinkashitsuke-c3424641
-source_updated: '2026-09-01'
+source_updated: '2026-12-21'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: a8973e23bd3096dd8d631bd996107d1e2f896bb0da4360d4ab13bd5739ac8e90
+content_sha256: 7f117c47f776a0113cb0e9e33ccd490ce45ec98eb951a8ea8dddb30a66f3c630
 facts_sha256: 172bf02ef828b31894bc0bcc3a1bd5636da9a3db13a120adb601b4202559ae23
 ---
 

@@ -9,7 +9,7 @@ source_id: df_filename_koutouginou-1f09e182
 source_updated: '2026-10-15'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: 7e243288b35bb59e3641466b6621af20e4b9ecb3fee7327e174e343278a6a207
+content_sha256: 85468b8d9940c5af5d5ffe4781ca6a0d74fea895307d5154312e14e80905cdc2
 facts_sha256: 8a249565f475453545ad6278570a026ae64b0ae99c5bde7f051637b95d10deef
 ---
 

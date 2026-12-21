@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/fukushi/jido/kodomoiryou.html
 source: matsuyama-d1
 source_id: kodomoiryou-ec989003
-source_updated: '2026-10-23'
+source_updated: '2026-12-21'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
-content_sha256: 60480e43a7e3a61fd602894129fc62774258e455e3a954a0109f5cc6284914b8
+content_sha256: 4e3c6b360543634b1f8955cd2d049435221267c1f8c3cef5e6a27402977797d3
 facts_sha256: ba668cf908463ba31cba19da1bf09e58c44d3ea7e04df3858b45727f09798e99
 ---
 

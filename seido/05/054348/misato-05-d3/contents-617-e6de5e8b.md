@@ -9,7 +9,7 @@ source_id: contents-617-e6de5e8b
 source_updated: '2016-06-22'
 license: 不明
 attribution: 美郷町「美郷町 任意風しん予防接種費用助成」を加工して作成
-content_sha256: b73293da261f45a213f1ad126559a0cf7318d9be32dbdb4a086301040aad2128
+content_sha256: 0e8b3976e906477f52836def7e83a3aae90241101fd6fa8c784195379c9f26a6
 facts_sha256: b73293da261f45a213f1ad126559a0cf7318d9be32dbdb4a086301040aad2128
 ---
 

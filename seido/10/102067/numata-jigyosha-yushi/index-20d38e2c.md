@@ -6,10 +6,10 @@ support: null
 url: https://www.city.numata.gunma.jp/jigyosha/chusho/yushi/1010407/index.html
 source: numata-jigyosha-yushi
 source_id: index-20d38e2c
-source_updated: '2026-11-30'
+source_updated: '2026-12-21'
 license: 無断転載を禁止
 attribution: 沼田市「沼田市 融資・補助金（中小企業振興）」を加工して作成
-content_sha256: 955b61a7d0387e5e0eca3bdb2a30aa633e5521e2a3eee198ff9ccec9f16e4bfb
+content_sha256: 7c82023556d7c0b9d7ea8e3a075cddd1bdfd92b3f857fd97c3cb5d081f1215d3
 facts_sha256: 955b61a7d0387e5e0eca3bdb2a30aa633e5521e2a3eee198ff9ccec9f16e4bfb
 ---
 

@@ -9,7 +9,7 @@ source_id: juudo-aed5b2fd
 source_updated: null
 license: 無断使用・複製・転載・改変等を禁止（著作権法上認められた場合を除く）
 attribution: 山添村「山添村 福祉・医療・健康」を加工して作成
-content_sha256: 1a6aeefc394b44a458a8cd1792155a21f1cf1d29eed861f5b971399e2205c12c
+content_sha256: 2981d4d40b560b5064241759cd28f5bcc96cd80d0fba3d0e937062c3e7ccfec0
 facts_sha256: 1a6aeefc394b44a458a8cd1792155a21f1cf1d29eed861f5b971399e2205c12c
 ---
 

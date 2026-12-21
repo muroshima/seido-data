@@ -9,7 +9,7 @@ source_id: seido-ec966973
 source_updated: null
 license: 無断使用・複製・転載・改変等を禁止（著作権法上認められた場合を除く）
 attribution: 山添村「山添村 福祉・医療・健康」を加工して作成
-content_sha256: afa91c7bde7805d89760be922dc17e75fc4f59b5c361ed0576347d177f365de4
+content_sha256: f320a9698e4644cdd44db6ccc56b85eff33dc601092d25086d6252045514e969
 facts_sha256: afa91c7bde7805d89760be922dc17e75fc4f59b5c361ed0576347d177f365de4
 ---
 

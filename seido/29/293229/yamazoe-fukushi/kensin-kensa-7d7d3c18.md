@@ -9,7 +9,7 @@ source_id: kensin-kensa-7d7d3c18
 source_updated: null
 license: 無断使用・複製・転載・改変等を禁止（著作権法上認められた場合を除く）
 attribution: 山添村「山添村 福祉・医療・健康」を加工して作成
-content_sha256: 7941057f774d6455dee339011c68aea4fd2d09bb06fca107b5cf5894aa36db23
+content_sha256: b9f7921c82fb18cd5b19615fd7dcc7a3d415e89bf68d5558ea19b451780eacb7
 facts_sha256: 7941057f774d6455dee339011c68aea4fd2d09bb06fca107b5cf5894aa36db23
 ---
 

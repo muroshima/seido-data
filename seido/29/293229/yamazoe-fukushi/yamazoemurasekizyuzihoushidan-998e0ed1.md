@@ -9,7 +9,7 @@ source_id: yamazoemurasekizyuzihoushidan-998e0ed1
 source_updated: null
 license: 無断使用・複製・転載・改変等を禁止（著作権法上認められた場合を除く）
 attribution: 山添村「山添村 福祉・医療・健康」を加工して作成
-content_sha256: 26bac2b27a4289d3dc54008c80ba81358520c5476c779dcd35be45caa0b65f34
+content_sha256: 701dd3d986909f26d05bbc2d12d8f036893a28435361f669da75e993cd38336c
 facts_sha256: 26bac2b27a4289d3dc54008c80ba81358520c5476c779dcd35be45caa0b65f34
 ---
 

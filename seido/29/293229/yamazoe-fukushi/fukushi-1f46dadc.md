@@ -9,7 +9,7 @@ source_id: fukushi-1f46dadc
 source_updated: null
 license: 無断使用・複製・転載・改変等を禁止（著作権法上認められた場合を除く）
 attribution: 山添村「山添村 福祉・医療・健康」を加工して作成
-content_sha256: e63ab67f097a50be60caf77083aed5c15bb566aecd0192b1efc8ad8f4e939a11
+content_sha256: 7b6698c8c3e4d7af7fd75fdf897a6f906677753d79337ba599b559e355d61013
 facts_sha256: e63ab67f097a50be60caf77083aed5c15bb566aecd0192b1efc8ad8f4e939a11
 ---
 

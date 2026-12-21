@@ -9,7 +9,7 @@ source_id: -69ffee7c
 source_updated: null
 license: 無断使用・複製・転載・改変等を禁止（著作権法上認められた場合を除く）
 attribution: 山添村「山添村 福祉・医療・健康」を加工して作成
-content_sha256: a307fb7014ff3efbf0f6771b9710c5218bc45b81f25fe0c44e3ed2e0b814fba3
+content_sha256: 77bf27bde0609128452f70b21115bd1a54e6106783d56065a6bd42ce57a69784
 facts_sha256: a307fb7014ff3efbf0f6771b9710c5218bc45b81f25fe0c44e3ed2e0b814fba3
 ---
 

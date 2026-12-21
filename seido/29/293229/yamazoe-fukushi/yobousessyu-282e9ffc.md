@@ -9,7 +9,7 @@ source_id: yobousessyu-282e9ffc
 source_updated: null
 license: 無断使用・複製・転載・改変等を禁止（著作権法上認められた場合を除く）
 attribution: 山添村「山添村 福祉・医療・健康」を加工して作成
-content_sha256: 17bd8a610fa640253597d6b805fc0a3e3a711a5286c0c3b3e99e1421cfb536a5
+content_sha256: 107850e04e513df71fdcd647a0de9811b0a5d8ad39a7c28100c2162222cc8bf7
 facts_sha256: 6e02c10e2a6c80f953fe131a7f75c2f51ff75c3e4eaf0b1cdbb2a6bd5fb82335
 ---
 

@@ -9,7 +9,7 @@ source_id: index-2-d0d7c464
 source_updated: '2026-12-08'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
-content_sha256: 8ae94aa1d110eb98dddd5ad1ec4c0dd7978206524b813fd5c139558434d8a525
+content_sha256: aeb5384f4dcdfa6afd8fac3c17cf321b34c4a194250a8021e5c45a712d7bae3c
 facts_sha256: 0d3fec49e51a4f81674ddd296ae7c5098d08c64b8690f1c2f4e85a11f4f9f4df
 ---
 

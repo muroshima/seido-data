@@ -9,7 +9,7 @@ source_id: kakakukoutoushien-c59e7a9b
 source_updated: '2026-06-26'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
-content_sha256: 92c050dee75e77c06ad224c0eb808ff68450745cc18e105daab3ee2ae3ff8c07
+content_sha256: 258ce7afa71aad14becdff7be7a2a5d79109fe8bb90ea53b8951661d3e75e4a9
 facts_sha256: 92c050dee75e77c06ad224c0eb808ff68450745cc18e105daab3ee2ae3ff8c07
 ---
 

@@ -6,10 +6,10 @@ support: null
 url: https://www.city.minoh.lg.jp/iryouseido/pmh.html
 source: minoh-josei-teate
 source_id: pmh-ff369f6e
-source_updated: '2026-11-25'
+source_updated: '2026-12-21'
 license: 文章は出所明示で引用・転載・複製可（それ以外の無断転載は禁止）
 attribution: 箕面市「箕面市 助成・手当（こんなときは）」を加工して作成
-content_sha256: e6a385573a5eb3b6df684725aeca976e6cdf68a67679d65d8706043d5169c82c
+content_sha256: 3034d040838c635349c6b7d3407b557a85411d801552f24195319e7e362b76e2
 facts_sha256: e6a385573a5eb3b6df684725aeca976e6cdf68a67679d65d8706043d5169c82c
 ---
 

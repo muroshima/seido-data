@@ -6,10 +6,10 @@ support: null
 url: https://www.pref.tochigi.lg.jp/e03/welfare/koureisha/kaigohoken/r8bukkakoutou.html
 source: tochigi-pref-yushi-josei
 source_id: r8bukkakoutou-055bf1eb
-source_updated: '2026-11-09'
+source_updated: '2026-12-22'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
-content_sha256: 3d0f5843856471f6b76888f7d689e9986154ae884eb00c4aa8c7b2f6406ccbcb
+content_sha256: 2e7c40f06ca4fdd1a4679db6e79362a7b238ccd19611282502a5c76e167be0e4
 facts_sha256: 3d0f5843856471f6b76888f7d689e9986154ae884eb00c4aa8c7b2f6406ccbcb
 ---
 

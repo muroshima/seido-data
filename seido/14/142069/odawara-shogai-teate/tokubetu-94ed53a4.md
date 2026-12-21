@@ -9,7 +9,7 @@ source_id: tokubetu-94ed53a4
 source_updated: '2026-04-24'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 手当・年金（障がい）」を加工して作成
-content_sha256: 9c25b533814fcc673ac713be0f2d3638020484eb9bd622d504bb0d25f4ebfd4f
+content_sha256: 8a619e7ffd263de42e9b9d7233efd17b70b4a35c58f6dc583e2e543de2f86cc8
 facts_sha256: 9c25b533814fcc673ac713be0f2d3638020484eb9bd622d504bb0d25f4ebfd4f
 ---
 

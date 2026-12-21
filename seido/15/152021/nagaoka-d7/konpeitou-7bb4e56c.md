@@ -6,10 +6,10 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate04/hikikomori/konpeitou.html
 source: nagaoka-d7
 source_id: konpeitou-7bb4e56c
-source_updated: '2026-03-02'
+source_updated: '2026-12-21'
 license: 不明
 attribution: 長岡市「長岡市 助成金・サービス」を加工して作成
-content_sha256: e8d05dd04eb273d5b2204524b96549104760a502b85e3b7d8bf789280e28ebc6
+content_sha256: a7d5ff2fa1c22fb988f7532e293749515562fb12d599dfe76190b58dbe7f83a3
 facts_sha256: null
 ---
 

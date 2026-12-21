@@ -6,10 +6,10 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/kentikubutunotaisin/tokuteikenchiku.html
 source: inacity-d1
 source_id: tokuteikenchiku-398e447b
-source_updated: '2022-04-01'
+source_updated: '2026-12-18'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
-content_sha256: 6955e115c8b3886fdc0d9fd4d67755118e250c47786e0494fcc52c6c8329682a
+content_sha256: 9d6bb72073921339bf8850b67ca7fe9950aee749d4057b77449b953d7e78a6cc
 facts_sha256: 6955e115c8b3886fdc0d9fd4d67755118e250c47786e0494fcc52c6c8329682a
 ---
 

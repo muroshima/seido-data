@@ -6,10 +6,10 @@ support: null
 url: https://www.inacity.jp/kurashi/hojo_enjo/kentikubutunotaisin/daikibozouseitimap.html
 source: inacity-d1
 source_id: daikibozouseitimap-81c62e57
-source_updated: '2021-04-12'
+source_updated: '2026-12-18'
 license: 不明
 attribution: 伊那市「伊那市 補助・支援制度」を加工して作成
-content_sha256: a1f62409950a01e483543c3c337f8c5915409939c3027bfa59f42f685f2e338f
+content_sha256: 2759f7a7e1305c59fedf370d81545c715aca723cc4e08225c0eb3633adecbf5d
 facts_sha256: a1f62409950a01e483543c3c337f8c5915409939c3027bfa59f42f685f2e338f
 ---
 

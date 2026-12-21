@@ -9,7 +9,7 @@ source_id: post_480-abc367ca
 source_updated: '2026-07-31'
 license: 不明
 attribution: 坂町「坂町 生活困窮者自立支援制度」を加工して作成
-content_sha256: 8d3548e8c6e90ddf9c50c384eefa31e340a1b73c396ff2a2b82dcafb6ba39c7f
+content_sha256: c7fffb3d7bd5fd25890c642c7025920f56213bc53e3f43fa79528fd2083b1803
 facts_sha256: null
 ---
 

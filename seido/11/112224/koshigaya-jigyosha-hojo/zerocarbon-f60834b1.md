@@ -6,10 +6,10 @@ support: null
 url: https://www.city.koshigaya.saitama.jp/kurashi_shisei/kurashi/kankyo/kankyoseisaku/zerocarbon.html
 source: koshigaya-jigyosha-hojo
 source_id: zerocarbon-f60834b1
-source_updated: '2026-12-11'
+source_updated: '2026-12-18'
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 補助金のご案内（事業者）」を加工して作成
-content_sha256: 054f250a072c7c95eb059cb437b991ce0ea9ad8c58d71a88b5ec5659eaf05905
+content_sha256: 3b30734c2e09d11e6d22c61c35e000c348c2870a05930fd0d0f6b157d3f998b4
 facts_sha256: 054f250a072c7c95eb059cb437b991ce0ea9ad8c58d71a88b5ec5659eaf05905
 ---
 

@@ -6,10 +6,10 @@ support: null
 url: https://www.city.kasugai.lg.jp/kosodate/shien/1033221/kodomoteate.html
 source: kasugai-23-d1
 source_id: kodomoteate-7fae4c0b
-source_updated: '2026-12-05'
+source_updated: '2026-12-22'
 license: 不明
 attribution: 春日井市「春日井市 手当・助成・子育て支援」を加工して作成
-content_sha256: 8e9c16d861ba72b2d20b7faa3e210027bccd05768cfec35cc32766161536d3d5
+content_sha256: 2ff5bccd007b5e214594bb88e3e6b1df46225ff32553c9c50d931877839fe629
 facts_sha256: null
 ---
 

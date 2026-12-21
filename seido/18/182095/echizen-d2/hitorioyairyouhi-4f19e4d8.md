@@ -1,5 +1,5 @@
 ---
-title: 助成、手当
+title: ひとり親家庭等医療費助成制度
 lg_code: '182095'
 lg_name: 越前市
 support: null
@@ -9,11 +9,11 @@ source_id: hitorioyairyouhi-4f19e4d8
 source_updated: '2025-09-01'
 license: 不明
 attribution: 越前市「越前市 手当医療助成制度」を加工して作成
-content_sha256: d74f604f56d8133a033c2082b637a4b595f7a2b9bc55529b01e1a5ac1ff54792
+content_sha256: a7f97fbe892831405163f57686d6a7502f8890809daa4cce91b538a84f74e6f8
 facts_sha256: d74f604f56d8133a033c2082b637a4b595f7a2b9bc55529b01e1a5ac1ff54792
 ---
 
-# 助成、手当
+# ひとり親家庭等医療費助成制度
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
 

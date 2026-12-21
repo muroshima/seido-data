@@ -9,7 +9,7 @@ source_id: safe_2-eaca1043
 source_updated: '2026-05-01'
 license: 不明
 attribution: 高松市「高松市 各種支援・助成」を加工して作成
-content_sha256: 14ef1b5f7e6d7988aedb01bb48623f3c8eb7775e5c88cc70ad10d50e0dc91f01
+content_sha256: 883c9bccbcccb0c40bc2c4491c241fdc0c6bcc2559ad0a52b8e5bbd623976d68
 facts_sha256: 14ef1b5f7e6d7988aedb01bb48623f3c8eb7775e5c88cc70ad10d50e0dc91f01
 ---
 

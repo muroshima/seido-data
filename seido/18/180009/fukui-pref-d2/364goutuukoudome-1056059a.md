@@ -6,10 +6,10 @@ support: null
 url: https://www.pref.fukui.lg.jp/doc/mikuni-doboku/tsukoukisei/364goutuukoudome.html
 source: fukui-pref-d2
 source_id: 364goutuukoudome-1056059a
-source_updated: '2026-12-16'
+source_updated: '2026-12-21'
 license: 不明
 attribution: 福井県「福井県 aiding 助成・融資」を加工して作成
-content_sha256: ca75c7cf145d06a521c9ca411d4bbdf002baba491635ffeb4599e8d812b02925
+content_sha256: 47b2b3240b536d1f7b028e6dafec47e093818ec10333f5a4735ec3e49b9f2db7
 facts_sha256: 1257c0ff1cef9dea42f28448d211b2f0a9004981bbb5ac58fb10bd2c064b451d
 ---
 

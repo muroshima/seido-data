@@ -74,6 +74,7 @@ SKIP_CLASSES = {
     "boxBreadcrumb",
     "bread-rubbish",  # 足利市などの CMS のパンくず
     "genre-contents-office",  # 同じ CMS の一覧の、記事ごとの担当課へのリンク
+    "recommend-similarity",  # SHIRASAGI の「このページと関連性の高いページ」。中身が入れ替わる
     "pagenavi",  # 佐用町のページ送り
     "postprint",  # 天川村の印刷用ページへのリンク
     "pph__container",  # 曽爾村などの CMS のパンくず
@@ -170,10 +171,19 @@ class _Collector(HTMLParser):
                 self.text.append("\n")
             return
         self.stack.append(tag)
-        if self.skip_at is None and (
-            (tag in SKIP_TAGS and not (tag == "aside" and (classes | {a.get("id")}) & KEEP_ASIDE))
-            or classes & SKIP_CLASSES
-            or a.get("id") in SKIP_IDS
+        if (
+            self.skip_at is None
+            and (
+                (
+                    tag in SKIP_TAGS
+                    and not (tag == "aside" and (classes | {a.get("id")}) & KEEP_ASIDE)
+                    # <article> の中の <header> は記事の見出し。サイト共通のヘッダーではない
+                    # （芦別市などの SHIRASAGI は、一覧の各記事のリンクを <article><header> に置く）
+                    and not (tag == "header" and "article" in self.stack[:-1])
+                )
+                or classes & SKIP_CLASSES
+                or a.get("id") in SKIP_IDS
+            )
         ):
             self.skip_at = len(self.stack)
         if self.skip_at is not None:

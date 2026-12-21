@@ -139,6 +139,31 @@ def test_heading_in_site_header_is_not_the_title_when_region_is_body():
     assert page.title == ""
 
 
+def test_header_inside_article_is_read():
+    """SHIRASAGI の一覧（芦別市）。各記事のリンクは <article><header> の中にある。"""
+    html = (
+        '<body><header><h1>芦別市</h1></header><div id="main"><header><h1>医療助成</h1></header>'
+        '<div class="pages"><article><header><time>2022年9月8日</time>'
+        '<h2><a href="/docs/5018.html">重度障害の方</a></h2></header></article></div></div></body>'
+    )
+    page = webpage.parse(html, "https://www.city.ashibetsu.hokkaido.jp/fukushi/iryo/")
+    assert page.title == "医療助成"
+    assert page.text == "2022年9月8日\n重度障害の方"
+    assert page.links == [("https://www.city.ashibetsu.hokkaido.jp/docs/5018.html", "重度障害の方")]
+
+
+def test_recommended_pages_are_ignored():
+    """北杜市の推薦欄も <article><header> にリンクを置く。中身が入れ替わるので読まない。"""
+    html = (
+        "<body><main><h1>医療費助成</h1><p>本文</p>"
+        '<div class="recommend-similarity contents"><h2>このページと関連性の高いページ</h2>'
+        '<article><header><h3><a href="/docs/33153.html">人間ドック</a></h3></header></article>'
+        "</div></main></body>"
+    )
+    page = webpage.parse(html, "https://www.city.hokuto.yamanashi.jp/a.html")
+    assert (page.text, page.links) == ("医療費助成\n本文", [])
+
+
 def test_search_breadcrumb_and_side_menu_inside_region_are_ignored():
     html = (
         '<body><div id="content"><div class="boxKeywordSearch">検索</div>'

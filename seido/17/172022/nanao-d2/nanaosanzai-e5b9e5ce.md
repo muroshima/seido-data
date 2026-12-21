@@ -6,10 +6,10 @@ support: null
 url: https://www.city.nanao.lg.jp/nourin/kurashi/sumai/sumai/hojokin/nanaosanzai.html
 source: nanao-d2
 source_id: nanaosanzai-e5b9e5ce
-source_updated: '2026-12-07'
+source_updated: '2026-12-18'
 license: 不明
 attribution: 七尾市「七尾市 住まいに関係する補助金」を加工して作成
-content_sha256: 02a26f9a872e733c8ac77adc2b1175438a9651bf55cc35af7fcc4f78ac40be98
+content_sha256: d2e8e4017845c639d7346b5c7ed422b9c04e1908c90a46bd38636cbfdbe65a68
 facts_sha256: 02a26f9a872e733c8ac77adc2b1175438a9651bf55cc35af7fcc4f78ac40be98
 ---
 

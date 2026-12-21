@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sayama.saitama.jp/fukushi/shogai/joseikyufu/2020hosouguhi.html
 source: sayama-shogai-josei
 source_id: 2020hosouguhi-58f0359b
-source_updated: '2024-10-31'
+source_updated: '2026-12-18'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 障害のある方への助成・給付制度」を加工して作成
-content_sha256: f8e7fdf6c4ba781180b2d6400b5d9762aaf9fecda063291af7994c529d0adc4a
+content_sha256: 9c8ae0b3f18b11444acaeef1f31b6e29e29d677572a19ec57225d33733650a5c
 facts_sha256: f8e7fdf6c4ba781180b2d6400b5d9762aaf9fecda063291af7994c529d0adc4a
 ---
 

@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sayama.saitama.jp/fukushi/shogai/joseikyufu/2020jyudonitijouseik.html
 source: sayama-shogai-josei
 source_id: 2020jyudonitijouseik-4cae1263
-source_updated: '2026-08-21'
+source_updated: '2026-12-18'
 license: 無断で複製・転用不可（CC表記のあるデータのみ二次利用可）
 attribution: 狭山市「狭山市 障害のある方への助成・給付制度」を加工して作成
-content_sha256: c33309f2d45a06d1ed0e43b195a8dc7efc244420f131fa0ace855846cb636ac8
+content_sha256: 6ed49c47b5ca39f0a2b66cfa2424114bc62cca8c079fff47607328195b8b5290
 facts_sha256: c33309f2d45a06d1ed0e43b195a8dc7efc244420f131fa0ace855846cb636ac8
 ---
 

@@ -6,10 +6,10 @@ support: null
 url: https://www.city.fukui.lg.jp/fukusi/hoken/kyufu/gassan.html
 source: fukui-18-d4
 source_id: gassan-df778580
-source_updated: '2014-12-22'
+source_updated: '2025-04-01'
 license: 不明
 attribution: 福井市「福井市 国民健康保険の各種給付」を加工して作成
-content_sha256: 2199d886f97f5a83a8049babe82b63dd55c42fd5b05f6123759c77943e979385
+content_sha256: a50639a0ccb8973ed8ad0c0d277c2170850caa5594603306ba58ad0e195e633c
 facts_sha256: 2199d886f97f5a83a8049babe82b63dd55c42fd5b05f6123759c77943e979385
 ---
 

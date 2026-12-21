@@ -9,7 +9,7 @@ source_id: contents-4810-feb835f4
 source_updated: '2024-04-02'
 license: 不明
 attribution: 美郷町「美郷町 おたふくかぜ予防接種の一部助成について」を加工して作成
-content_sha256: e07d4b51962124872e604e13c09432ccbcc65c1fa83ebcd16cc7d7bc1339d2f0
+content_sha256: fdb57f55f710f6b4784f353c4f01cec874a5641261c63fcb5921872a117ecd39
 facts_sha256: e07d4b51962124872e604e13c09432ccbcc65c1fa83ebcd16cc7d7bc1339d2f0
 ---
 

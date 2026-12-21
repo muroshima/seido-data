@@ -9,7 +9,7 @@ source_id: contents-4918-f6b7fd3b
 source_updated: '2024-10-01'
 license: 不明
 attribution: 美郷町「美郷町 美郷町軽度・中等度難聴者補聴器購入費助成事業」を加工して作成
-content_sha256: 8404a73e9ae9777e25c4b8f4f57771ad1f3b77aefd9734de584ffc21f35e639d
+content_sha256: 1f325e44fd110165df4a3183948ab70df2736ea998fb1b498c0bb6cb4fec986d
 facts_sha256: 8404a73e9ae9777e25c4b8f4f57771ad1f3b77aefd9734de584ffc21f35e639d
 ---
 

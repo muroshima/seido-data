@@ -1,5 +1,5 @@
 ---
-title: その他のサービス・助成
+title: 意思疎通支援事業（手話通訳員・要約筆記員の派遣）
 lg_code: '182095'
 lg_name: 越前市
 support: null
@@ -9,11 +9,11 @@ source_id: isisotuusien-98e44f68
 source_updated: '2024-06-13'
 license: 不明
 attribution: 越前市「越前市 その他のサービス・助成」を加工して作成
-content_sha256: fef23e379a3686fe5361d1b10cc52e709d4b6643845f75a00e2536acf2a74f29
+content_sha256: 9609e82b46338d7af75e9e1d5ccbca6c7461b40b79978a1741a747daf04a7af9
 facts_sha256: fef23e379a3686fe5361d1b10cc52e709d4b6643845f75a00e2536acf2a74f29
 ---
 
-# その他のサービス・助成
+# 意思疎通支援事業（手話通訳員・要約筆記員の派遣）
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
 

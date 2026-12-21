@@ -1,5 +1,5 @@
 ---
-title: その他のサービス・助成
+title: 補装具の給付
 lg_code: '182095'
 lg_name: 越前市
 support: null
@@ -9,11 +9,11 @@ source_id: hosougu-cdea0fa2
 source_updated: '2025-11-12'
 license: 不明
 attribution: 越前市「越前市 その他のサービス・助成」を加工して作成
-content_sha256: 1eece78c934c73b0141330a7ef26c6f01cb0b7203cc0f3be691c753bd1389816
+content_sha256: e8f5d302fa3fd26b91d4c88901f334d346908e39677a428245fb65c1083dee12
 facts_sha256: 1eece78c934c73b0141330a7ef26c6f01cb0b7203cc0f3be691c753bd1389816
 ---
 
-# その他のサービス・助成
+# 補装具の給付
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
 

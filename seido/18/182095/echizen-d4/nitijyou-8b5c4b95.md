@@ -1,5 +1,5 @@
 ---
-title: その他のサービス・助成
+title: 日常生活用具の給付
 lg_code: '182095'
 lg_name: 越前市
 support: null
@@ -9,11 +9,11 @@ source_id: nitijyou-8b5c4b95
 source_updated: '2025-01-10'
 license: 不明
 attribution: 越前市「越前市 その他のサービス・助成」を加工して作成
-content_sha256: 69424eebf9aa00423e69c16cc281da84bb8569161e7b878ca937eed94c3d483f
+content_sha256: 97b5e3f8c4843473fa6d4624ee5e9de8f8f52ee29168a9b93d0cbb5a3a405eac
 facts_sha256: 69424eebf9aa00423e69c16cc281da84bb8569161e7b878ca937eed94c3d483f
 ---
 
-# その他のサービス・助成
+# 日常生活用具の給付
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
 

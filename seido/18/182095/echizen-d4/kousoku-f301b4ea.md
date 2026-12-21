@@ -1,5 +1,5 @@
 ---
-title: その他のサービス・助成
+title: 有料道路における障害者割引制度について
 lg_code: '182095'
 lg_name: 越前市
 support: null
@@ -9,11 +9,11 @@ source_id: kousoku-f301b4ea
 source_updated: '2025-01-10'
 license: 不明
 attribution: 越前市「越前市 その他のサービス・助成」を加工して作成
-content_sha256: 8a789d4f95a8983e2952693c7f773ae488f4229b004948252b0776306cc3ed33
+content_sha256: d9f363e91fe0f131ab4e1a236c0f45a39ac3b963aa25621aa6e27fe26e0a0861
 facts_sha256: 8a789d4f95a8983e2952693c7f773ae488f4229b004948252b0776306cc3ed33
 ---
 
-# その他のサービス・助成
+# 有料道路における障害者割引制度について
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
 

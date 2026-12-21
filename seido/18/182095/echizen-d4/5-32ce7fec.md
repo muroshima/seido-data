@@ -1,5 +1,5 @@
 ---
-title: おしらせ
+title: 障害者ですが、自宅のトイレを改修しました。申請すると補助が出ると聞いたのですが。
 lg_code: '182095'
 lg_name: 越前市
 support: null
@@ -9,11 +9,11 @@ source_id: 5-32ce7fec
 source_updated: '2023-11-27'
 license: 不明
 attribution: 越前市「越前市 その他のサービス・助成」を加工して作成
-content_sha256: dbdb6d096dc3b0dc20ddfc9403eb292e05458d54a14cd45e5ce6f0fcea50e15c
+content_sha256: e2e04c0fdf9c0cd53116b246dfdf86c9d95fd6894aaaf72590e662718e38bbd1
 facts_sha256: dbdb6d096dc3b0dc20ddfc9403eb292e05458d54a14cd45e5ce6f0fcea50e15c
 ---
 
-# おしらせ
+# 障害者ですが、自宅のトイレを改修しました。申請すると補助が出ると聞いたのですが。
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
 

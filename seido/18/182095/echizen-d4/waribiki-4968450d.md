@@ -1,5 +1,5 @@
 ---
-title: その他のサービス・助成
+title: 公共交通機関運賃などの割引について
 lg_code: '182095'
 lg_name: 越前市
 support: null
@@ -9,11 +9,11 @@ source_id: waribiki-4968450d
 source_updated: '2025-04-01'
 license: 不明
 attribution: 越前市「越前市 その他のサービス・助成」を加工して作成
-content_sha256: ca3857086d1a20b8372755b5753602f55a4c9510a3eb44081425d667f6d94cff
+content_sha256: 5b8c5ea2c69da0ab13b532f32c36fc40fbc4481010ab755eecb1e21867679b12
 facts_sha256: ca3857086d1a20b8372755b5753602f55a4c9510a3eb44081425d667f6d94cff
 ---
 
-# その他のサービス・助成
+# 公共交通機関運賃などの割引について
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
 

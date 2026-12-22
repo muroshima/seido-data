@@ -6,10 +6,10 @@ support: null
 url: https://www.city.kanoya.lg.jp/kokanri/kyoiku/kosodate/shien/childseat.html
 source: kanoya-d2
 source_id: childseat-e141916d
-source_updated: '2026-12-02'
+source_updated: '2026-12-22'
 license: 不明
 attribution: 鹿屋市「鹿屋市 支援制度」を加工して作成
-content_sha256: 02fd4a4b376ccf8f6780904b84698006f9c5f8144914a9c9056814ff97eb3bb4
+content_sha256: 4fc912bf4c32e5a2e1f066e19e3a88933fbdb36c2ffea768472201fd7f5cdc7d
 facts_sha256: 02fd4a4b376ccf8f6780904b84698006f9c5f8144914a9c9056814ff97eb3bb4
 ---
 

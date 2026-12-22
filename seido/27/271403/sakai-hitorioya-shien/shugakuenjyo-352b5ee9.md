@@ -1,18 +1,18 @@
 ---
-title: 手当や給付について知りたい
+title: 就学援助
 lg_code: '271403'
 lg_name: 堺市
 support: null
-url: https://www.city.sakai.lg.jp/kita/annai/gyomuannai/kosodate/teate.html
+url: https://www.city.sakai.lg.jp/kosodate/kyoiku/tetsuzuki/hojo/shugakuenjyo.html
 source: sakai-hitorioya-shien
-source_id: teate-995fc33a
-source_updated: '2025-04-28'
+source_id: shugakuenjyo-352b5ee9
+source_updated: '2026-04-15'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: aa91d308294ae7796785ee6fa29e47ff2ebf4ebc672da4170c284efc9d692ae4
+content_sha256: f1b3c566125e748298f434c12a61576547448b8660b5610ff6c34a7b9efda6c4
 facts_sha256: null
 ---
 
-# 手当や給付について知りたい
+# 就学援助
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。

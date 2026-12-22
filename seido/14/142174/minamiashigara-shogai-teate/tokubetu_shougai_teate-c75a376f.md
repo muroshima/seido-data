@@ -9,7 +9,7 @@ source_id: tokubetu_shougai_teate-c75a376f
 source_updated: '2026-07-13'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 障害者への手当・年金」を加工して作成
-content_sha256: 514005d268754073f5dc3aa9bc4f3bb7e7dfb41e387d51d8b7850091dafeb6a4
+content_sha256: 9377939b67c6c91217921fa7fb8806584706de78fdd6ed56d48ec892e6cb245a
 facts_sha256: 514005d268754073f5dc3aa9bc4f3bb7e7dfb41e387d51d8b7850091dafeb6a4
 ---
 

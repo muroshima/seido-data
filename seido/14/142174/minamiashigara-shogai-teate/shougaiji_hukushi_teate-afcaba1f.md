@@ -9,7 +9,7 @@ source_id: shougaiji_hukushi_teate-afcaba1f
 source_updated: '2026-07-13'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 障害者への手当・年金」を加工して作成
-content_sha256: 400b2d7c9f5d8f9ade9e152f51548695aaa3d074e295f242fca72ca033efa403
+content_sha256: 092706b9fb2fe198d7082810aae14908963cc5860fe5427ab7f88ef9db37b5c6
 facts_sha256: 400b2d7c9f5d8f9ade9e152f51548695aaa3d074e295f242fca72ca033efa403
 ---
 

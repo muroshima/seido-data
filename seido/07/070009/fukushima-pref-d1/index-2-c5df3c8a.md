@@ -6,10 +6,10 @@ support: null
 url: https://www.pref.fukushima.lg.jp/life/sub/2/index-2.html
 source: fukushima-pref-d1
 source_id: index-2-c5df3c8a
-source_updated: '2026-12-10'
+source_updated: '2026-12-22'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
-content_sha256: 8861b40ff40fe322467ee2c46013048f534a1b7fd4d9684a42bf36eb49cdf97f
+content_sha256: 08be265f496671c301ff0b7561f84ea7972f9367c3b272e36a099fab800792b9
 facts_sha256: 8861b40ff40fe322467ee2c46013048f534a1b7fd4d9684a42bf36eb49cdf97f
 ---
 

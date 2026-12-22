@@ -6,10 +6,10 @@ support: null
 url: https://www.city.yotsukaido.chiba.jp/shisei/jorei/bangoseido/my_number/denshishinsei.html
 source: yotsukaido-kosodate-teate
 source_id: denshishinsei-72cc727b
-source_updated: '2024-10-16'
+source_updated: '2026-12-22'
 license: 無断複製・転用を禁止（私的利用・引用を除く）
 attribution: 四街道市「四街道市 お子さんの手当・助成」を加工して作成
-content_sha256: 09a021c5e24847332d86a6c2117e4603fb71d017bf6dae491003bbb26a40cd8a
+content_sha256: 4ae55f8cc46397c8061f3406653a54c32f93b40eb2e8294e486fd166b955ea38
 facts_sha256: 09a021c5e24847332d86a6c2117e4603fb71d017bf6dae491003bbb26a40cd8a
 ---
 

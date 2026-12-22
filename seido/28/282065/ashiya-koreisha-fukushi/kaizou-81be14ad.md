@@ -6,10 +6,10 @@ support: null
 url: https://www.city.ashiya.lg.jp/kounen/kaizou.html
 source: ashiya-koreisha-fukushi
 source_id: kaizou-81be14ad
-source_updated: '2024-08-06'
+source_updated: '2026-12-22'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 高齢者福祉」を加工して作成
-content_sha256: 2d202e80de3b9f8dd7539935223b35b57a3bdbeb82bc9ad7dc599fa3e6c91ee0
+content_sha256: b3065a13f570d5471dbf0fbbe67c8d4f61920ac344e4ee4469b0ab9ad43a0fe1
 facts_sha256: 2d202e80de3b9f8dd7539935223b35b57a3bdbeb82bc9ad7dc599fa3e6c91ee0
 ---
 

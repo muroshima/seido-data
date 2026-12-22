@@ -6,10 +6,10 @@ support: null
 url: https://www.city.yokosuka.kanagawa.jp/4402/gaikokujin.html
 source: yokosuka-jigyosha-hojo
 source_id: gaikokujin-df7d27fd
-source_updated: '2026-12-16'
+source_updated: '2026-12-22'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 経済・産業振興」を加工して作成
-content_sha256: 7a49998fec1d8033943fa581572739f62a073bcb8dc0af0bd5205c5224ecc1f6
+content_sha256: 5a474f24bbcab8b985bf013afaa09773c2f6789868e04e04aa77886312ba286c
 facts_sha256: 7a49998fec1d8033943fa581572739f62a073bcb8dc0af0bd5205c5224ecc1f6
 ---
 

@@ -9,7 +9,7 @@ source_id: kokuho-kyuufu-b1a7bd7c
 source_updated: null
 license: 不明
 attribution: 一関市「一関市 国民健康保険の給付」を加工して作成
-content_sha256: dd689b10139714606117cb7a4531367de18351be57cbeca8a5391710880195e3
+content_sha256: 6f03f67cadc4728186e36b932c0890ec07df92637fdf2c70f7f5e6b2807f96c6
 facts_sha256: null
 ---
 

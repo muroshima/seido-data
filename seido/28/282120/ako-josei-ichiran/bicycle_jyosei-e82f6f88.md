@@ -6,10 +6,10 @@ support: null
 url: http://www.city.ako.lg.jp/kenkou/kodomo/bicycle_jyosei.html
 source: ako-josei-ichiran
 source_id: bicycle_jyosei-e82f6f88
-source_updated: '2025-11-01'
+source_updated: '2026-12-01'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
-content_sha256: 5273f409324dd353eb36966d45184908ba1a12d30d377b940b3d4f33c539a494
+content_sha256: 7800d45f423309d436e9341e2e5c5009e99a7d3888a3dbd6c1116bf1a451f313
 facts_sha256: 5273f409324dd353eb36966d45184908ba1a12d30d377b940b3d4f33c539a494
 ---
 

@@ -152,6 +152,22 @@ def test_header_inside_article_is_read():
     assert page.links == [("https://www.city.ashibetsu.hokkaido.jp/docs/5018.html", "重度障害の方")]
 
 
+def test_nav_inside_article_is_read():
+    """滝上町の一覧。下位のページへのリンクは <article><nav> の中にある。外の <nav> は読まない。"""
+    html = (
+        '<body><nav><a href="/">トップ</a></nav><main id="contents"><article id="mainContents">'
+        '<h2>医療費助成について</h2><nav id="categoryNavi"><ul>'
+        '<li><a href="/kurashi/iryohijosei/nyuyoji.html">子ども医療給付事業</a></li></ul></nav>'
+        '</article><nav id="localNavi"><a href="/kurashi/iryohijosei/">医療費助成について</a></nav>'
+        "</main></body>"
+    )
+    page = webpage.parse(html, "https://town.takinoue.hokkaido.jp/kurashi/iryohijosei/")
+    assert page.text == "医療費助成について\n子ども医療給付事業"
+    assert page.links == [
+        ("https://town.takinoue.hokkaido.jp/kurashi/iryohijosei/nyuyoji.html", "子ども医療給付事業")
+    ]
+
+
 def test_recommended_pages_are_ignored():
     """北杜市の推薦欄も <article><header> にリンクを置く。中身が入れ替わるので読まない。"""
     html = (

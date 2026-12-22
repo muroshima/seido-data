@@ -38,8 +38,13 @@ GONE = (404, 410)
 SINGLE_PAGE = "html-page"  # 一覧ではなく制度ページそのもの。リンクは辿らない
 PDF = "pdf"  # 制度の説明の PDF そのもの。題名は対応表の名前
 QUERY_PAGES = "html-query"  # クエリ付きのリンクは / で終わっても制度ページ
-# 記事に番号を振る CMS の記事ページ（小樽市の /docs/2020120700879/）。/ で終わっても一覧ではない
-ARTICLE = re.compile(r"/(?:docs?|documents?|articles?)/\d{8,}/$")
+# / で終わっても一覧ではない記事ページ。記事に番号を振る CMS（小樽市の /docs/2020120700879/）と、
+# 投稿日を URL に入れる WordPress（坂町の /2024/12/24/児童手当-2/）。日付だけの月別・日別の
+# 一覧（/2024/12/）は、最後が数字だけになるので含めない
+ARTICLE = re.compile(
+    r"/(?:docs?|documents?|articles?)/\d{8,}/$"
+    r"|/(?:19|20)\d\d/\d\d/(?:\d\d/)?[^/]*[^/\d][^/]*/$"
+)
 
 
 def fetch(row: dict[str, str]) -> Fetched:

@@ -233,6 +233,23 @@ def test_numbered_article_page_is_a_program_page_not_a_listing(site):
     assert [r.raw["title"] for r in records] == ["こども医療費助成制度"]
 
 
+def test_wordpress_dated_post_is_a_program_page_not_a_listing(site):
+    """坂町（WordPress）: 一覧から投稿 /2024/12/24/<名前>/ へリンクする。これも制度ページ。"""
+    index = f"{SITE}/category/kosodate/jidouteate/"
+    post = f"{SITE}/2024/12/24/%e5%85%90%e7%ab%a5%e6%89%8b%e5%bd%93-2/"
+    site({index: page("児童手当", links=[(post, "児童手当")]), post: page("児童手当")})
+    records = webindex.fetch({**ROW, "url": index}).units["131016"]
+    assert [r.raw["title"] for r in records] == ["児童手当"]
+
+
+@pytest.mark.parametrize(
+    "path",
+    ["/2024/12/", "/2024/12/24/", "/2024/12/page/2/", "/category/2024/"],
+)
+def test_date_archives_are_still_listings(path):
+    assert webindex.is_listing(f"{SITE}{path}")
+
+
 def test_long_numbered_directory_is_still_a_listing():
     """矢巾町の /soshiki/jyumin/kurashi/17123198613702/ は一覧。番号だけでは記事にしない。"""
     assert webindex.is_listing(f"{SITE}/soshiki/jyumin/kurashi/17123198613702/")

@@ -177,9 +177,10 @@ class _Collector(HTMLParser):
                 (
                     tag in SKIP_TAGS
                     and not (tag == "aside" and (classes | {a.get("id")}) & KEEP_ASIDE)
-                    # <article> の中の <header> は記事の見出し。サイト共通のヘッダーではない
-                    # （芦別市などの SHIRASAGI は、一覧の各記事のリンクを <article><header> に置く）
-                    and not (tag == "header" and "article" in self.stack[:-1])
+                    # <article> の中の <header> と <nav> は記事の一部。サイト共通の部品ではない
+                    # （芦別市などの SHIRASAGI は一覧の各記事のリンクを <article><header> に、
+                    # 滝上町は下位のページへのリンクを <article><nav> に置く）
+                    and not (tag in ("header", "nav") and "article" in self.stack[:-1])
                 )
                 or classes & SKIP_CLASSES
                 or a.get("id") in SKIP_IDS

@@ -9,7 +9,7 @@ source_id: contents-3163-1713aa1d
 source_updated: '2017-05-09'
 license: 不明
 attribution: 美郷町「美郷町 がん患者用補正具購入費用助成」を加工して作成
-content_sha256: 0cceb8eba414cc0e65022a48a1e8838de8f63973dd38a5f8b6939fa2ad910529
+content_sha256: 65da975082a00d43eba62ace429883b4c3b34d35f7e6b297eeeb237fc91ff2bc
 facts_sha256: 9cf89fcdcf6323e96bc5b43c1da69de88e995ec6d556853c5ad66d6aed816279
 ---
 

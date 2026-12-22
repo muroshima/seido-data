@@ -9,7 +9,7 @@ source_id: jite-seikyu-0396d12a
 source_updated: '2026-10-27'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 各種手当・助成（親子の健康・福祉）」を加工して作成
-content_sha256: 8d20fe8f7b79ab19ae0ac4669b4d594c0e210a77ae7ff0c587e8c5b2f20f7c2f
+content_sha256: 28a81f7a1aed07a21a5c3eca3a5b620799c9f39340b5b4ca16ff36a0b89e93d2
 facts_sha256: 8d20fe8f7b79ab19ae0ac4669b4d594c0e210a77ae7ff0c587e8c5b2f20f7c2f
 ---
 

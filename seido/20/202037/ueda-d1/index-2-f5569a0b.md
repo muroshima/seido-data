@@ -9,7 +9,7 @@ source_id: index-2-f5569a0b
 source_updated: '2026-12-01'
 license: 不明
 attribution: 上田市「上田市 手当・助成・補助金のアイコン手当・助成・補助金」を加工して作成
-content_sha256: bc9bba3b4beaeac10fbb66b5b5b32fc70ad07793164d5a3957c4c4808af32998
+content_sha256: b417c081a5c85948d1e633bfc041b9b57c207c048532196e49fef481bdae9408
 facts_sha256: 47f82971d58ed2b47acd9aeb1f3062c32c63e3b9bb393ccd46b3abf30ccb3d4c
 ---
 

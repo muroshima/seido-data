@@ -9,7 +9,7 @@ source_id: firm_location-156f8945
 source_updated: '2025-02-06'
 license: 不明
 attribution: 遊佐町「遊佐町 企業立地・助成」を加工して作成
-content_sha256: 5d379428b9fb2cef9faa239a7e3b5521830f6f6a308b258cceb022ee8b822e35
+content_sha256: 546275718c597a8a81982ad37aede01958596ef28eb92f5566f604f6f99ecbbd
 facts_sha256: null
 ---
 

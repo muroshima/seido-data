@@ -6,10 +6,10 @@ support: null
 url: https://www.city.ryugasaki.ibaraki.jp/fukushi/syogaisya-hukusi/keikaku-hourei/2ndsuicideprevention.html
 source: ryugasaki-shogai-fukushi
 source_id: 2ndsuicideprevention-7c506eb8
-source_updated: '2026-12-18'
+source_updated: '2026-12-22'
 license: 無断使用・転載を禁止（記事紹介時は出典表記を依頼）
 attribution: 龍ケ崎市「龍ケ崎市 障がい者福祉」を加工して作成
-content_sha256: a226f4a842133cb789148568f8d3686587dc150106fded3cbb71b60c7a3a7bf8
+content_sha256: 6cf39d2555aa80b64883da623a72dd68f29ba1e9d946641a363de67680b5a0af
 facts_sha256: a226f4a842133cb789148568f8d3686587dc150106fded3cbb71b60c7a3a7bf8
 ---
 

@@ -6,10 +6,10 @@ support: null
 url: https://www.city.ryugasaki.ibaraki.jp/fukushi/syogaisya-hukusi/keikaku-hourei/8thdwplan4thcdwplan.html
 source: ryugasaki-shogai-fukushi
 source_id: 8thdwplan4thcdwplan-43c25b0e
-source_updated: '2026-12-18'
+source_updated: '2026-12-22'
 license: 無断使用・転載を禁止（記事紹介時は出典表記を依頼）
 attribution: 龍ケ崎市「龍ケ崎市 障がい者福祉」を加工して作成
-content_sha256: ef3611ec66a2f11479e883fd62d8a73157fe89b0f994218fe3d007a4ef448ecd
+content_sha256: 8bd4f82631b56db5d7f235777440c4e84459881ced225218889ee8e72ee6acff
 facts_sha256: ef3611ec66a2f11479e883fd62d8a73157fe89b0f994218fe3d007a4ef448ecd
 ---
 

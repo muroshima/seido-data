@@ -6,7 +6,7 @@ support: null
 url: https://www.pref.kagoshima.jp/ae08/kenko-fukushi/kodomo/byoki/shinseido.html
 source: kagoshima-pref-d1
 source_id: shinseido-54ced2dc
-source_updated: '2026-12-14'
+source_updated: '2026-12-22'
 license: 不明
 attribution: 鹿児島県「鹿児島県 助成・手当」を加工して作成
 content_sha256: 816db999a52780b4d03b6025a32b62d1322422d99deb8159d5ac0c1f1dbe4a0d

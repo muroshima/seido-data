@@ -1,19 +1,19 @@
 ---
-title: 【募集開始】省CO2技術導入支援補助金について
+title: 【募集終了】省CO2技術導入支援補助金について
 lg_code: '440001'
 lg_name: 大分県
 support: null
 url: https://www.pref.oita.jp/soshiki/13090/syouco2gijyutuhojyo.html
 source: oita-pref-d1
 source_id: syouco2gijyutuhojyo-720c85ea
-source_updated: '2026-07-24'
+source_updated: '2026-12-22'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
-content_sha256: 18d0b5a5135cf82ec65791d200ea8f10770187a1eb25f8b881836470b064ab0c
+content_sha256: 3454c3ee5db08f4821442d1d32ddbb96bca9c609a8da01c1ff660e6fa7ea6b95
 facts_sha256: 18d0b5a5135cf82ec65791d200ea8f10770187a1eb25f8b881836470b064ab0c
 ---
 
-# 【募集開始】省CO2技術導入支援補助金について
+# 【募集終了】省CO2技術導入支援補助金について
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
 

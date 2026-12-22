@@ -6,10 +6,10 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/talkroom.html
 source: nagaoka-d3
 source_id: talkroom-553bc89e
-source_updated: '2026-12-15'
+source_updated: '2026-12-22'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
-content_sha256: acc08c7851390e6ea67dda1b2b2073245aacfe3bd53dd08787bb35616b45a85e
+content_sha256: e9492ba73644d105aec8297c7d6d3b3c25cdbb8bd459f3f492b382bfd307557a
 facts_sha256: b22bd8609a8766185db9ff16f9e875cd07b0ab314ba5fdb803ad7e0fae560b22
 ---
 

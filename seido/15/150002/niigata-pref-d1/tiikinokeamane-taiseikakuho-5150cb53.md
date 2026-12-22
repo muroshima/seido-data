@@ -9,7 +9,7 @@ source_id: tiikinokeamane-taiseikakuho-5150cb53
 source_updated: '2026-10-19'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
-content_sha256: 94f04a496f6229fe56d1835ee2e043103fd829a8f90738dba31ed7e148272502
+content_sha256: 429178ff76c7827488088060d502ad19283fc7dca6796c66a7450e34e924f546
 facts_sha256: 94f04a496f6229fe56d1835ee2e043103fd829a8f90738dba31ed7e148272502
 ---
 

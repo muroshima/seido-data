@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsusaka.mie.jp/site/hojyoshien/haradajiroshogakukin.html
 source: matsusaka-d2
 source_id: haradajiroshogakukin-93efd22c
-source_updated: '2026-12-10'
+source_updated: '2026-12-22'
 license: 不明
 attribution: 松阪市「松阪市 手当・助成」を加工して作成
-content_sha256: 354714c5ced2c893c8c9f3d32caba6460b42d0ca407b2246f3c7624b086d0d91
+content_sha256: bf79007061c3e2aa47c80b67cda56f36fed8d9d15f963297cd3ee219b3f7d101
 facts_sha256: 354714c5ced2c893c8c9f3d32caba6460b42d0ca407b2246f3c7624b086d0d91
 ---
 

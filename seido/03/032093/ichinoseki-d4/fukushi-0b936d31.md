@@ -9,7 +9,7 @@ source_id: fukushi-0b936d31
 source_updated: null
 license: 不明
 attribution: 一関市「一関市 国民健康保険・年金・医療費助成」を加工して作成
-content_sha256: e194105b0862f8f902be38f587d431dea8387a2cf655a85624eb9845961ca322
+content_sha256: 07d06b33d5163e650217b12fee63198d4efef01fb29d221f08ed5b108732dbaf
 facts_sha256: 2f6e67160ce2916b453829cc831e2b42c496203e7ae14e8528f6e83be5d9bc76
 ---
 

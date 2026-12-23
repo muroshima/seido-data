@@ -6,10 +6,10 @@ support: null
 url: https://www.nishi.or.jp/kosodate/teate/tokubetsujidoufuyou/tokujitokyuhyo.html
 source: nishinomiya-kosodate-teate
 source_id: tokujitokyuhyo-a0ab7ac2
-source_updated: '2026-09-15'
+source_updated: '2026-09-17'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 手当・助成（子育て）」を加工して作成
-content_sha256: d4782f5168389a034cb809ffd5cdc7151033e3e7f1218239da5412e135804a30
+content_sha256: 1eb07a88554a08617d961c3c93383d027ed65bb91d6e16dfb02f61b59f40eff7
 facts_sha256: d4782f5168389a034cb809ffd5cdc7151033e3e7f1218239da5412e135804a30
 ---
 

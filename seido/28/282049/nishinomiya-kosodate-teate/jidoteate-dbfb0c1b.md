@@ -6,10 +6,10 @@ support: null
 url: https://www.nishi.or.jp/kosodate/teate/jidoteate/jidoteate.html
 source: nishinomiya-kosodate-teate
 source_id: jidoteate-dbfb0c1b
-source_updated: '2026-08-13'
+source_updated: '2026-12-23'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 手当・助成（子育て）」を加工して作成
-content_sha256: 25fa0a220f7dfaee95c6015a4389f0e1e1a2dfa480e604987fbd7851a6c8b155
+content_sha256: 8e51b8383b040110631fdd97de58cae1f6e9c2c9e62b731b85dae3105b2242b7
 facts_sha256: 25fa0a220f7dfaee95c6015a4389f0e1e1a2dfa480e604987fbd7851a6c8b155
 ---
 

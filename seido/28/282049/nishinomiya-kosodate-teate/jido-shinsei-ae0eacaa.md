@@ -6,10 +6,10 @@ support: null
 url: https://www.nishi.or.jp/kosodate/teate/jidoteate/jido-shinsei.html
 source: nishinomiya-kosodate-teate
 source_id: jido-shinsei-ae0eacaa
-source_updated: '2025-03-26'
+source_updated: '2026-12-23'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 手当・助成（子育て）」を加工して作成
-content_sha256: 0bc760ecd175215e4120b7bd7d6a8180166b7401ffeb87ea3e4a5e303ed27c5b
+content_sha256: b8c9a2e3b51fd3df0a09079cc6d6c2c222a1b45986024d68bfcdc3d0fa970cfc
 facts_sha256: 0bc760ecd175215e4120b7bd7d6a8180166b7401ffeb87ea3e4a5e303ed27c5b
 ---
 

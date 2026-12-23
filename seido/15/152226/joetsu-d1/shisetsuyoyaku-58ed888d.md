@@ -6,10 +6,10 @@ support: null
 url: https://www.city.joetsu.niigata.jp/soshiki/gyoukaku/shisetsuyoyaku.html
 source: joetsu-d1
 source_id: shisetsuyoyaku-58ed888d
-source_updated: '2026-04-01'
+source_updated: '2026-12-23'
 license: 不明
 attribution: 上越市「上越市 医療費助成」を加工して作成
-content_sha256: 194da9278ec3e201e05904a0a404841cccac651edd0ae6a44d34a9a2ec41f3be
+content_sha256: f4dfd3d299f51dde53c1bd1c87acfb3b66499a1f782b380776eb90a1102caa6f
 facts_sha256: 194da9278ec3e201e05904a0a404841cccac651edd0ae6a44d34a9a2ec41f3be
 ---
 

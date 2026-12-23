@@ -1,5 +1,5 @@
 ---
-title: 【申請受付中】埼玉県特別高圧受電事業者等支援金について
+title: 【申請受付終了】埼玉県特別高圧受電事業者等支援金について
 lg_code: '110001'
 lg_name: 埼玉県
 support: null
@@ -9,11 +9,11 @@ source_id: tokkou-shienkin-2c8b0ab0
 source_updated: null
 license: 無断転載を禁止（転載は担当課の承認が必要）
 attribution: 埼玉県「埼玉県 中小企業支援」を加工して作成
-content_sha256: f1f663489bc78abd041ca8bb0c4b133f139a4e82f30b6fdaf72cec699293983c
+content_sha256: 1e037c3f184eddd45fb6fa1611f7de087fbfc7acad491e10b51c957b8bdc61af
 facts_sha256: f1f663489bc78abd041ca8bb0c4b133f139a4e82f30b6fdaf72cec699293983c
 ---
 
-# 【申請受付中】埼玉県特別高圧受電事業者等支援金について
+# 【申請受付終了】埼玉県特別高圧受電事業者等支援金について
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
 

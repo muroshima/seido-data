@@ -6,10 +6,10 @@ support: null
 url: https://www.city.ashiya.lg.jp/shougai/iryozyosei.html
 source: ashiya-shogai-fukushi
 source_id: iryozyosei-86c94fdb
-source_updated: '2024-09-06'
+source_updated: '2026-11-20'
 license: 出所を明示すれば引用・転載・複製可（無断転載は不可）
 attribution: 芦屋市「芦屋市 障がい者福祉」を加工して作成
-content_sha256: e4851fa0a58360d199784d505bfba50612e943a891c0321eba068b121a729d62
+content_sha256: 1435f6aa6a6e2f4d3447e8a6f057181b31b7c7c28d95ac3250edd93fae6ea1c9
 facts_sha256: e4851fa0a58360d199784d505bfba50612e943a891c0321eba068b121a729d62
 ---
 

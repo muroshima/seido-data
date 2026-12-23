@@ -6,10 +6,10 @@ support: null
 url: https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fukushi/annai/online.html
 source: yokohama-shogai-teate
 source_id: online-5bce20f8
-source_updated: '2026-12-22'
+source_updated: '2026-12-23'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 手当・年金・給付金・貸付（障害福祉）」を加工して作成
-content_sha256: 3c5520d4f2e8cbbc1a04dea1543c3324284429b18b89fdee9ca0c6dd3d526d22
+content_sha256: 39ec7c4ad9fadb908dbff61cf777feca96830cf7ecc366263572467e65c9ac73
 facts_sha256: f7ac50de49569a8925a8416960a4efcc9e92a7043fd7626fcf4c18ae1253689e
 ---
 

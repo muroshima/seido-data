@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kosodate/matsudodekosodate/kosodatenavi/teate_jyosei/jidouteateseido.html
 source: matsudo-kosodate-teate
 source_id: jidouteateseido-538070cc
-source_updated: '2026-12-09'
+source_updated: '2026-12-23'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 まつどDE子育て 各種給付・助成」を加工して作成
-content_sha256: f26f6922278673f5d27ce4bb78379df1e099e71ee7559d3bd7088e67eab8ce35
+content_sha256: 103c9ac82456611fa4bdabcb0525a2b5dcf5d55b6bb384639756c09dcba1414b
 facts_sha256: f26f6922278673f5d27ce4bb78379df1e099e71ee7559d3bd7088e67eab8ce35
 ---
 

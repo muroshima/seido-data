@@ -9,7 +9,7 @@ source_id: kurumaisuchusha-92451196
 source_updated: '2026-09-09'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 高齢福祉 制度・サービス」を加工して作成
-content_sha256: 21542882e8f6c8dcb084088e41ecacf07c785142277320905cdfcf4ad556ff8c
+content_sha256: 4ed2ca01d7f6c84b913ecedc818c0e5a4ba2f9c2899c0d5b51fd33d23582cc10
 facts_sha256: 21542882e8f6c8dcb084088e41ecacf07c785142277320905cdfcf4ad556ff8c
 ---
 

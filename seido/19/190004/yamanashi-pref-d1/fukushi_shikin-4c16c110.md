@@ -6,10 +6,10 @@ support: null
 url: https://www.pref.yamanashi.jp/hokensom/fukushi_kikaku/fukushi_shikin.html
 source: yamanashi-pref-d1
 source_id: fukushi_shikin-4c16c110
-source_updated: '2026-10-02'
+source_updated: '2026-12-18'
 license: 不明
 attribution: 山梨県「山梨県 給付・助成制度」を加工して作成
-content_sha256: ef51dcea647ad019b7e492c88e126047433409ce2d172a88d6fabe3fddb7f01e
+content_sha256: 85c3535c20c3a0cd7de4d619dcfeb029b2023600d8fc2e63733ea246685fb467
 facts_sha256: ef51dcea647ad019b7e492c88e126047433409ce2d172a88d6fabe3fddb7f01e
 ---
 

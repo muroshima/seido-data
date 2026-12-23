@@ -6,10 +6,10 @@ support: null
 url: https://www.city.takamatsu.kagawa.jp/jigyosha/shien_josei/shiki/tinnginnhikiage.html
 source: takamatsu-d1
 source_id: tinnginnhikiage-5756f54e
-source_updated: '2026-09-19'
+source_updated: '2026-12-23'
 license: 不明
 attribution: 高松市「高松市 各種支援・助成」を加工して作成
-content_sha256: 73aee4a6c6bc29aa1222c87320ad2049a006f3818a41274ac0eb71fc4d6677fb
+content_sha256: 9b4a49e674b566a7354138f59280df91f9036ea7d0967c6d1dffcd891dc9a975
 facts_sha256: 73aee4a6c6bc29aa1222c87320ad2049a006f3818a41274ac0eb71fc4d6677fb
 ---
 

@@ -9,7 +9,7 @@ source_id: chokakushogai-9649c240
 source_updated: '2026-09-02'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 障害福祉制度」を加工して作成
-content_sha256: c9b898c0c95aa0f7da06e00c2b8738e361a41a5d81ea371a17865334d41dd997
+content_sha256: 258223495f3b27ee1c928bc8479db8617a1894697f534398b280017df7f6cddc
 facts_sha256: c9b898c0c95aa0f7da06e00c2b8738e361a41a5d81ea371a17865334d41dd997
 ---
 

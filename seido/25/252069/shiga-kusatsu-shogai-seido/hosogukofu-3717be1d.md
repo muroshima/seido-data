@@ -9,7 +9,7 @@ source_id: hosogukofu-3717be1d
 source_updated: '2024-12-24'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 障害福祉制度」を加工して作成
-content_sha256: 715cb1bd2c5d0b773ef64a00f2bf25ee476b83a6cf2be20b07c9d070fc9fd43a
+content_sha256: 8d82d00939e5ba46450fb71576345b561ae64415e631a391cdeb54096d372033
 facts_sha256: 715cb1bd2c5d0b773ef64a00f2bf25ee476b83a6cf2be20b07c9d070fc9fd43a
 ---
 

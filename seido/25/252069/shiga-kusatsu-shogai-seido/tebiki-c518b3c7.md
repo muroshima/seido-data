@@ -9,7 +9,7 @@ source_id: tebiki-c518b3c7
 source_updated: '2026-08-01'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 障害福祉制度」を加工して作成
-content_sha256: 112c5b552d811ab83af40c9f445e0e7d7172914a51f8f3d67e9cc1a3b9068001
+content_sha256: 0d284d0bd927be1d4c193798ab24a50d6bd23c62e7c0a21e78e978b4afe413f1
 facts_sha256: 112c5b552d811ab83af40c9f445e0e7d7172914a51f8f3d67e9cc1a3b9068001
 ---
 

@@ -9,7 +9,7 @@ source_id: yogukyufu-707c0229
 source_updated: '2025-03-31'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 障害福祉制度」を加工して作成
-content_sha256: 1d1114f706849edaa169228d1ff015f7d4d0fc0f2b7cabbbdab6f49fca664087
+content_sha256: c9bb87bdfbcc18f1b767c35ad06f9ef4688317553e0191e42de5f8ee98992885
 facts_sha256: 1d1114f706849edaa169228d1ff015f7d4d0fc0f2b7cabbbdab6f49fca664087
 ---
 

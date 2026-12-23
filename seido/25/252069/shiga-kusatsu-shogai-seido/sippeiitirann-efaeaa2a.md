@@ -9,7 +9,7 @@ source_id: sippeiitirann-efaeaa2a
 source_updated: '2024-05-09'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 障害福祉制度」を加工して作成
-content_sha256: e506d2656ed630d1211b8b10941188c02d84649f5a9a3fdab968ea46fe8a73b7
+content_sha256: 5b96646636aa6f80530527542d92832666cb39098ddb1eef98787daf66958a1d
 facts_sha256: e506d2656ed630d1211b8b10941188c02d84649f5a9a3fdab968ea46fe8a73b7
 ---
 

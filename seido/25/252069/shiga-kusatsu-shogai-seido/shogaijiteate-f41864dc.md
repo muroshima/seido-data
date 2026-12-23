@@ -9,7 +9,7 @@ source_id: shogaijiteate-f41864dc
 source_updated: '2026-08-17'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 障害福祉制度」を加工して作成
-content_sha256: 53133d7f5145cff6a281678ec5eb7cc12eb2d9f1fb53b269440940a52e630a26
+content_sha256: a9d42397fd1849e627cb7f1f305a2e600f8973f56c93794a31c7fc2914c6dac5
 facts_sha256: 53133d7f5145cff6a281678ec5eb7cc12eb2d9f1fb53b269440940a52e630a26
 ---
 

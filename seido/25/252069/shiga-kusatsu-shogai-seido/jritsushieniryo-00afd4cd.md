@@ -9,7 +9,7 @@ source_id: jritsushieniryo-00afd4cd
 source_updated: '2026-09-09'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 障害福祉制度」を加工して作成
-content_sha256: 5d67c8a0bdf354998bb9f67531cb6b6f25ec9860b4e72b489665bf4ed4c36c6e
+content_sha256: 3c14b9f9689ec110e4391a59347af740577ab55eb52f2e1baace72a990391946
 facts_sha256: 5d67c8a0bdf354998bb9f67531cb6b6f25ec9860b4e72b489665bf4ed4c36c6e
 ---
 

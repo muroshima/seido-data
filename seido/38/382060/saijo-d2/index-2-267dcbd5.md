@@ -6,10 +6,10 @@ support: null
 url: https://www.city.saijo.ehime.jp/life/1/42/index-2.html
 source: saijo-d2
 source_id: index-2-267dcbd5
-source_updated: '2026-09-14'
+source_updated: '2026-12-23'
 license: 不明
 attribution: 西条市「西条市 補助・助成」を加工して作成
-content_sha256: e11c8ad050c962d468f77ca05259221232b8f26dc5e71c3eb60949411a1f2145
+content_sha256: 7b1f61c341c6e3d1a63af92d74ed37715ff73c7310fe93eb6c8f5ebbfb07928c
 facts_sha256: a2a8d28c8733275f55c5b5e93c291a5a6cc9839e605d15e7f456c734ea83026f
 ---
 

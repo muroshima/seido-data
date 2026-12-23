@@ -6,7 +6,7 @@ support: null
 url: https://www.city.kanoya.lg.jp/syoukou/kyuzin.html
 source: kanoya-d3
 source_id: kyuzin-fa7ab580
-source_updated: '2024-01-18'
+source_updated: '2025-01-18'
 license: 不明
 attribution: 鹿屋市「鹿屋市 補助金制度」を加工して作成
 content_sha256: ec2e3437598c1ddbbcd0ab827c1ac88c45d9572efc097e9b9200917001d28682

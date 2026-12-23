@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sendai.jp/kodomo-somu/kurashi/kenkotofukushi/kosodate/shukufuku.html
 source: sendai-d1
 source_id: shukufuku-ab973cd0
-source_updated: '2026-12-04'
+source_updated: '2026-12-23'
 license: 不明
 attribution: 仙台市「仙台市 各種支援・助成・給付」を加工して作成
-content_sha256: 4f99e3626de03b8105324bf9955e0ba1ba55461d95cbb5fa14744083899ad9aa
+content_sha256: b47627b19d6e7b394651d7b41ea57be0e226c94a4e589e3fdc88d207d06de7c7
 facts_sha256: 4f99e3626de03b8105324bf9955e0ba1ba55461d95cbb5fa14744083899ad9aa
 ---
 

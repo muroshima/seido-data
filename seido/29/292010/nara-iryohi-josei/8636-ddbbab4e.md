@@ -6,10 +6,10 @@ support: null
 url: https://www.city.nara.lg.jp/site/kosodate/8636.html
 source: nara-iryohi-josei
 source_id: 8636-ddbbab4e
-source_updated: '2026-11-30'
+source_updated: '2026-12-23'
 license: 無断で複製・転用を禁止（著作権法上認められた場合を除く）
 attribution: 奈良市「奈良市 医療費の助成、支援など」を加工して作成
-content_sha256: 15a31e9548931e31e47989bd6e086828b45567bfb5e206897ab28becf412149a
+content_sha256: aa0b257c814e95be34c653f53933009b7c4cc9525180e966168d7c395d18fd72
 facts_sha256: 15a31e9548931e31e47989bd6e086828b45567bfb5e206897ab28becf412149a
 ---
 

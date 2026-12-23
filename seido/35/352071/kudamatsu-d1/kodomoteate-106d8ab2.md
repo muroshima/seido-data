@@ -6,10 +6,10 @@ support: null
 url: https://www.city.kudamatsu.lg.jp/kosodateshien/fukushi/jidou/kodomoteate.html
 source: kudamatsu-d1
 source_id: kodomoteate-106d8ab2
-source_updated: '2026-11-02'
+source_updated: '2026-12-23'
 license: 不明
 attribution: 下松市「下松市 相談支援・助成」を加工して作成
-content_sha256: 1a923432da08acf1ec8a0b103a5cd9021c61617fb76fb8f2388729e79b545676
+content_sha256: c568476c30f632eb15f521c7a5e88a5fbea0e1d6a0e99544b9c75366f5c6abb9
 facts_sha256: 1a923432da08acf1ec8a0b103a5cd9021c61617fb76fb8f2388729e79b545676
 ---
 

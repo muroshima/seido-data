@@ -9,7 +9,7 @@ source_id: youikuhi_kakuho-44920ced
 source_updated: '2025-12-24'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: c6d03a381a3662a5ef05299cb79fdff56b2b51e0c4093ed31a81fc1cce8ffdcc
+content_sha256: 3beea41b5cd53dabbf59196072e02330da97a0c83c84438e6763563241d402d5
 facts_sha256: 4e3c1c12a99747c82e7ce31e55770114705dbc74a9f55c75c4c87597a35653d0
 ---
 

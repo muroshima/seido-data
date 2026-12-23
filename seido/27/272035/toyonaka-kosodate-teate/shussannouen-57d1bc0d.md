@@ -6,10 +6,10 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/kosodate/teate_josei/ninshin/shussannouen.html
 source: toyonaka-kosodate-teate
 source_id: shussannouen-57d1bc0d
-source_updated: '2026-06-18'
+source_updated: '2026-12-18'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当て・助成・支援（子育て）」を加工して作成
-content_sha256: 0e284aafd067a3b06499c034c7c31146afb6f2f1d83bf49540fc012556633b12
+content_sha256: 323e6d2537f400a17580df616859dcfa6a35f96ecf38bc3089957608d3f89935
 facts_sha256: 0e284aafd067a3b06499c034c7c31146afb6f2f1d83bf49540fc012556633b12
 ---
 

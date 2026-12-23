@@ -6,10 +6,10 @@ support: null
 url: https://www.city.tagajo.miyagi.jp/kokuho/kenko/shogaisha/kakusyuteate/shinshinshogai.html
 source: tagajo-d1
 source_id: shinshinshogai-f63f37fd
-source_updated: '2025-10-02'
+source_updated: '2026-12-23'
 license: 不明
 attribution: 多賀城市「多賀城市 各種手当・助成」を加工して作成
-content_sha256: 3eadf94315e22d9b66fa39a995dfd5f8f54a1f43a59891cd61e59977b587ded2
+content_sha256: e2e7f73921135a762d56f1ff5251623cc8e4e35bdff2b58612cd9a331feaadb1
 facts_sha256: 3eadf94315e22d9b66fa39a995dfd5f8f54a1f43a59891cd61e59977b587ded2
 ---
 

@@ -9,7 +9,7 @@ source_id: r8_iryofukushi_kaigo_seeds_boshu-d3923f18
 source_updated: '2026-07-14'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助 > 商工業・企業立地」を加工して作成
-content_sha256: 41f52f3636574c5a8c01ecdf49c9445b90c4cfeb4e95d4b085657e5781f9a973
+content_sha256: 7bf182509ae2a82dde43fa0f0c7241b13f4a06e848c489f64ce1dff64c18ecfa
 facts_sha256: 41f52f3636574c5a8c01ecdf49c9445b90c4cfeb4e95d4b085657e5781f9a973
 ---
 

@@ -9,7 +9,7 @@ source_id: kigyouritti_shourei-4c5fec24
 source_updated: '2024-09-10'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 商工業・企業情報」を加工して作成
-content_sha256: 1dd883b0824141d4c34fa53bd59bca201a42c88b02128632cb454eab8da51076
+content_sha256: 942c3017600a3e735845bdcc98e59cc829df2cfe1a87c0315581869cf261eb26
 facts_sha256: dde88c6dfe48eeb6a6a4eecd11bb1b35e2f9b88c7145e91c6d2229a9c88cb996
 ---
 

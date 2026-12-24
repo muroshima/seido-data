@@ -9,7 +9,7 @@ source_id: section-8b1ec270
 source_updated: null
 license: 許可なく使用・複製・転載を禁止（私的利用等を除く）
 attribution: 境町「境町 医療費助成」を加工して作成
-content_sha256: a4c2f4bf106213e41d7007f264e16d0db7aa44b90dfddcdcc9ef26471ad8423f
+content_sha256: d630f860fa9f7548605d973946357c7d60b696446cfce88c5e05104df1df3a7b
 facts_sha256: a4c2f4bf106213e41d7007f264e16d0db7aa44b90dfddcdcc9ef26471ad8423f
 ---
 

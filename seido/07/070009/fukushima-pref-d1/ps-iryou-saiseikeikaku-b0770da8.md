@@ -6,10 +6,10 @@ support: null
 url: https://www.pref.fukushima.lg.jp/site/portal/ps-iryou-saiseikeikaku.html
 source: fukushima-pref-d1
 source_id: ps-iryou-saiseikeikaku-b0770da8
-source_updated: '2026-11-02'
+source_updated: '2026-12-01'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
-content_sha256: 7b21b188fcf79d64ff8b236dd7603dc60d566dcbdec73a73cfe6166eca35de55
+content_sha256: 2f45e8431beb79ec2638dc40b61db1b695db9b6bdc24173e066d514866e2aa1c
 facts_sha256: 7b21b188fcf79d64ff8b236dd7603dc60d566dcbdec73a73cfe6166eca35de55
 ---
 

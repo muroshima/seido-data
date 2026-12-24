@@ -6,10 +6,10 @@ support: null
 url: https://www.pref.fukushima.lg.jp/sec/36055a/kaizenshikin.html
 source: fukushima-pref-d1
 source_id: kaizenshikin-36895186
-source_updated: '2026-05-29'
+source_updated: '2026-09-01'
 license: 不明
 attribution: 福島県「福島県 助成金・補助金」を加工して作成
-content_sha256: 1cf28a953fc27db497a6a25a3cbd73e353127cc3173800519deba1ddf9eeba45
+content_sha256: a079917b37c60dcdc935ee1caf0ed2c1d9c5c1fd6a41a411caaaa61b92b95823
 facts_sha256: 1cf28a953fc27db497a6a25a3cbd73e353127cc3173800519deba1ddf9eeba45
 ---
 

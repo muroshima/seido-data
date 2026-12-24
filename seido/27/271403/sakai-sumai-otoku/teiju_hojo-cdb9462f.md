@@ -9,7 +9,7 @@ source_id: teiju_hojo-cdb9462f
 source_updated: '2026-12-21'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 住まいのお得情報」を加工して作成
-content_sha256: 26c6bf9984224713510039b410341c6ec23fcc1435cda8b7d2f5d1e78c8e46bb
+content_sha256: a3038f5c074823f968c619bb1d04d1ef3b25f4386b648c63d660c9807ef08b4b
 facts_sha256: null
 ---
 

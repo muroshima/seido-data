@@ -6,10 +6,10 @@ support: null
 url: https://www.city.minato.tokyo.jp/kodomokyufu/kenko/ninshin/shussan/jose.html
 source: minato-kodomo-teate
 source_id: jose-0baadd14
-source_updated: '2026-07-23'
+source_updated: '2026-12-24'
 license: 無断転載禁止（転載は要連絡）
 attribution: 港区「手当て・助成（子ども）」を加工して作成
-content_sha256: 53d0e104b61a404143aeb008689977d2db6af9edc62e791f52add48b3b285540
+content_sha256: 900c3506a9280ac5ef9edf30459c54865d192acfc4ff10070aa7dbb573ce94f6
 facts_sha256: 53d0e104b61a404143aeb008689977d2db6af9edc62e791f52add48b3b285540
 ---
 

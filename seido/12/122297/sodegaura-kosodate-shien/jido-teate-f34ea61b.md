@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sodegaura.lg.jp/site/happy-net/jido-teate.html
 source: sodegaura-kosodate-shien
 source_id: jido-teate-f34ea61b
-source_updated: '2024-10-01'
+source_updated: '2026-12-24'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 育児支援」を加工して作成
-content_sha256: 1756b3da8915cebe8f217455ca38b1661d4fbffde778166c7d2eb246eb36ac25
+content_sha256: 560079540e8a7464721d466bb8140b6806bfdfa9ec2bb013ab2c571e436371e4
 facts_sha256: 1756b3da8915cebe8f217455ca38b1661d4fbffde778166c7d2eb246eb36ac25
 ---
 

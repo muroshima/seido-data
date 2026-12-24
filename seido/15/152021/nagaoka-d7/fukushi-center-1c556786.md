@@ -6,10 +6,10 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/fukushi/cate04/fukushi-center.html
 source: nagaoka-d7
 source_id: fukushi-center-1c556786
-source_updated: '2026-12-21'
+source_updated: '2026-12-24'
 license: 不明
 attribution: 長岡市「長岡市 助成金・サービス」を加工して作成
-content_sha256: 5af1f5c4a4855a52e5ba16c167ce6240ed1da720e007ee54c88c5c1ca0f755e9
+content_sha256: 496ee19f21354d1793ddc2d3fcd0691a3ab96a20d667e22f6dc5213f1369d864
 facts_sha256: d3e2b42c3a79d49c6017b99fbd000bba11f81300ed8e47133812c15d2e013e2e
 ---
 

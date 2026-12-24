@@ -9,7 +9,7 @@ source_id: industry-18a4490e
 source_updated: null
 license: 不明
 attribution: 遊佐町「遊佐町 助成・支援」を加工して作成
-content_sha256: 16a8d839c9e5b7d79358af1dd62a8eefbcea225e47a086e467b52f29dcc1986e
+content_sha256: 87280d0ab7159589c7947293a249f3ada7af7a1612352887e90b45ece4a8ffe6
 facts_sha256: 1e5965e32af533ebd188f2ed8cf2c9711e11288c9e16930f4caaa595f8894916
 ---
 

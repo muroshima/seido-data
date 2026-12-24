@@ -9,7 +9,7 @@ source_id: azukeru-058bb368
 source_updated: null
 license: 不明
 attribution: つるぎ町「つるぎ町 手当てや助成制度、イベントなど子育てに関する情報を紹介しています。」を加工して作成
-content_sha256: ce2337bbb75a65ea137480379653e19044b26a3c52437c34e09dbff5e2d19c6a
+content_sha256: bcf09c09944f6781e75b3933a0cd1654fd646d8382629a85655e064a3a791967
 facts_sha256: null
 ---
 

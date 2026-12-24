@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsudo.chiba.jp/iryoutoshi/healthcare/adult_vaccination/taijyouhousin.html
 source: matsudo-josei-teate
 source_id: taijyouhousin-ea60b38b
-source_updated: '2026-06-30'
+source_updated: '2026-12-24'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 くらしの目的別 助成・手当」を加工して作成
-content_sha256: d9d87a4241b5096423ed3b4347051b8e1749db3fcfa629c42244d8ea8f621539
+content_sha256: 5afaf7e1ca0021cb3cc0d56aec1894ee63b1fbf3f4e2c4ec16b832036d1f1bd8
 facts_sha256: d9d87a4241b5096423ed3b4347051b8e1749db3fcfa629c42244d8ea8f621539
 ---
 

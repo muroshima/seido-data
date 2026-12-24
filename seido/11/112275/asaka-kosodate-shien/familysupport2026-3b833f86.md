@@ -6,10 +6,10 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/familysupport2026.html
 source: asaka-kosodate-shien
 source_id: familysupport2026-3b833f86
-source_updated: '2026-11-24'
+source_updated: '2026-12-24'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
-content_sha256: 438375e5ea1274e68a07d8a23408aa891a20a6ee0e625edbee121109047f610d
+content_sha256: a8c26788f20fcc21a21a8fd0c978547ed0eb483657e888d964bd9bace8065f56
 facts_sha256: 438375e5ea1274e68a07d8a23408aa891a20a6ee0e625edbee121109047f610d
 ---
 

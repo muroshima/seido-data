@@ -6,10 +6,10 @@ support: null
 url: https://www.city.nagaoka.niigata.jp/kosodate/cate02/recipe.html
 source: nagaoka-d3
 source_id: recipe-562daa53
-source_updated: '2026-12-01'
+source_updated: '2026-12-25'
 license: 不明
 attribution: 長岡市「長岡市 手当・助成・支援等」を加工して作成
-content_sha256: f58048e350d7d66cc60ccf8c749089da8197fe2430b00abe2d9bc80a5aa657f3
+content_sha256: 720ef1ce653ca88bbb2469c154258198a8dbde68fb096b74c3b3d4a051235426
 facts_sha256: f58048e350d7d66cc60ccf8c749089da8197fe2430b00abe2d9bc80a5aa657f3
 ---
 

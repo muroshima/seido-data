@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kosodate/matsudodekosodate/kosodatenavi/teate_jyosei/kodomo_iryou_annai/kodomoiryouhi.html
 source: matsudo-kosodate-teate
 source_id: kodomoiryouhi-bce36a8c
-source_updated: '2026-11-18'
+source_updated: '2026-12-23'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 まつどDE子育て 各種給付・助成」を加工して作成
-content_sha256: aada570bb5d3f2149415f7feffb7f65c845e6a86615fa6f2cd1d0f0b4181a0c4
+content_sha256: a16f88c2ee4d5bee846498ceecca969765ce6edb2519fa5faa464eba9fb3e863
 facts_sha256: aada570bb5d3f2149415f7feffb7f65c845e6a86615fa6f2cd1d0f0b4181a0c4
 ---
 

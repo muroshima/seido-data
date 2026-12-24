@@ -6,10 +6,10 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/61/asakashifuninkensafuikusyoukensa2021.html
 source: asaka-iryohi-josei
 source_id: asakashifuninkensafuikusyoukensa2021-f68739d4
-source_updated: '2026-04-01'
+source_updated: '2026-12-24'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 医療費助成」を加工して作成
-content_sha256: 9d1c4eac250d581388b6847d79e67fa02eea110ff7fba4e330a7ef0596eea05f
+content_sha256: 02e5dabff5276f4da2a5dacf53857b898ac20f9d689bf2a67962c8b45c1d74c3
 facts_sha256: 9d1c4eac250d581388b6847d79e67fa02eea110ff7fba4e330a7ef0596eea05f
 ---
 

@@ -6,10 +6,10 @@ support: null
 url: https://www.city.anjo.aichi.jp/kurasu/kosodate/teateshien/kodomoteate.html
 source: anjo-23-d1
 source_id: kodomoteate-2e88b52d
-source_updated: '2026-10-05'
+source_updated: '2026-12-23'
 license: 不明
 attribution: 安城市「安城市 手当・助成」を加工して作成
-content_sha256: debff703517703c0c4968afa6933b8c433f8a2a6ec74900f6e01043d75d239c6
+content_sha256: cc3550af5615e5769253260f038da764d1e4d9243c818ca5456a4ea038d4383a
 facts_sha256: null
 ---
 

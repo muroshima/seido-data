@@ -6,10 +6,10 @@ support: null
 url: https://www.city.yokohama.lg.jp/kosodate-kyoiku/oyakokenko/teate/teate/jite-denshi.html
 source: yokohama-kosodate-teate
 source_id: jite-denshi-79e1f6c6
-source_updated: '2026-12-21'
+source_updated: '2026-12-24'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 各種手当・助成（親子の健康・福祉）」を加工して作成
-content_sha256: 6d23b7ab5eae8b4bbd7b2cc1134ae11b10fbea8a2532a76d81e05154b6c789a1
+content_sha256: 1456b6c8eeeccba7ad0319aae3e37074de77d6bc364c58730a9453ffc5d5cf5c
 facts_sha256: 94323c628d8d18a6df178a995f5273afd47952a4563903e12bd61fcac88a49cc
 ---
 

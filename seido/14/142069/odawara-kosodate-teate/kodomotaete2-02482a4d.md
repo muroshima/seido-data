@@ -6,10 +6,10 @@ support: null
 url: https://www.city.odawara.kanagawa.jp/field/edu-ch/kosodate/assistance/childallowance/kodomotaete2.html
 source: odawara-kosodate-teate
 source_id: kodomotaete2-02482a4d
-source_updated: '2026-12-22'
+source_updated: '2026-12-24'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 届出・手当・給付金」を加工して作成
-content_sha256: 16f0cacf79887262f796b700246f2ad843ff953128b7902c87b5db783847e6e8
+content_sha256: 17f265ff7fcae69a5d1085d3703b72e0182e2420e22f7f4a00e94086b5374d90
 facts_sha256: 6eb2ce49b697d8397f0079bffa3fdbae3bccc423e8e21c26fe554b496114658c
 ---
 

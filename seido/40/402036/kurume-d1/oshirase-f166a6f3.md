@@ -9,7 +9,7 @@ source_id: oshirase-f166a6f3
 source_updated: '2026-12-24'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
-content_sha256: 4614146db97d04715d1f7366d7ec9bfbc01350df7392e3ad82b0dd0d109ec0dc
+content_sha256: be23ce32c1a96c207c1c8b1b2c8f8295b7c5319fbb0860d449aa6fb51bfc6afe
 facts_sha256: 6230335438767ecbcecda2459cbda996a9beb71652630241d0920de9e5c584fe
 ---
 

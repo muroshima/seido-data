@@ -6,10 +6,10 @@ support: null
 url: https://www.city.ebina.kanagawa.jp/guide/shogaisha/shogaisha/1017641/index.html
 source: ebina-shogai
 source_id: index-a2fc1c87
-source_updated: '2026-03-10'
+source_updated: '2026-12-24'
 license: 無断使用・転載・二次利用を禁止（個人的・非営利の複製は可）
 attribution: 海老名市「海老名市 障がいのある方・事業所の方へ」を加工して作成
-content_sha256: 22d7b62461ff0413dcdfd271daf49e532f13b842000bbb61165adf5d12691334
+content_sha256: 31846283e8449fd10a35d5ff7cbdddc96193115c7384cc143efd38d919c08ba4
 facts_sha256: 22d7b62461ff0413dcdfd271daf49e532f13b842000bbb61165adf5d12691334
 ---
 

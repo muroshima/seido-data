@@ -9,7 +9,7 @@ source_id: index-2-dd06390e
 source_updated: '2026-12-01'
 license: 不明
 attribution: 西川町「西川町 財布補助金」を加工して作成
-content_sha256: 189502ebd519db043c7dc3b102d61967d277f69f5b86fa95d729a870e16e460d
+content_sha256: 9ebfdbdb1dcb8ce4dc45b6fbade84abcf4882b5523d81b98427786172a9e1275
 facts_sha256: 189502ebd519db043c7dc3b102d61967d277f69f5b86fa95d729a870e16e460d
 ---
 

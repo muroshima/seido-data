@@ -6,10 +6,10 @@ support: null
 url: https://www.city.minoh.lg.jp/kodomo/teate/teate2.html
 source: minoh-josei-teate
 source_id: teate2-77c89ba3
-source_updated: '2026-10-21'
+source_updated: '2026-12-23'
 license: 文章は出所明示で引用・転載・複製可（それ以外の無断転載は禁止）
 attribution: 箕面市「箕面市 助成・手当（こんなときは）」を加工して作成
-content_sha256: f5f4c2f5908dbc68e1bf6e1c9d54fbd99c6f800e5459d6979edce7964b2b926a
+content_sha256: c1fb88e67888cb50f506b74d1aaf36dea2a30ee71445e847c4637d7b949ef081
 facts_sha256: f5f4c2f5908dbc68e1bf6e1c9d54fbd99c6f800e5459d6979edce7964b2b926a
 ---
 

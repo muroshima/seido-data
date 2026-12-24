@@ -6,10 +6,10 @@ support: null
 url: https://www.city.adachi.tokyo.jp/oyako/k-kyoiku/kosodate/teate-tokubetsujido.html
 source: adachi-kosodate-teate
 source_id: teate-tokubetsujido-705dfd98
-source_updated: '2026-05-01'
+source_updated: '2026-12-24'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「手当・医療費助成（子育て）」を加工して作成
-content_sha256: fbd04c2e7f6f33608bdb4810b25e91d411279378cb7a41f1719f46e54a5ae87b
+content_sha256: 195dafc7455429fd4a4ac1f21862309bd87e4e4ab6480a7083aac170b3c73735
 facts_sha256: fbd04c2e7f6f33608bdb4810b25e91d411279378cb7a41f1719f46e54a5ae87b
 ---
 

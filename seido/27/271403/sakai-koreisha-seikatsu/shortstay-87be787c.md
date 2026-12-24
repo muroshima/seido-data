@@ -9,7 +9,7 @@ source_id: shortstay-87be787c
 source_updated: '2025-09-10'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 高齢者生活支援」を加工して作成
-content_sha256: ce5fffec610b438bd4becaea195e0c2b919d717108175d8c0e4b92f5e9875322
+content_sha256: 807c4da5394a56c78981e321a825176a5514bc7e2aa4b0e060ea4d8ff8ac6e02
 facts_sha256: 73a189d90e3704d38ccda6349e51ee727d7d6625c3f8bd0dc233b728101c4ef8
 ---
 

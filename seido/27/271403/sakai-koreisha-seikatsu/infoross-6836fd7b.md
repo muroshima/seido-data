@@ -9,7 +9,7 @@ source_id: infoross-6836fd7b
 source_updated: '2026-04-01'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 高齢者生活支援」を加工して作成
-content_sha256: 61426f98f7e1ddbb63a545b666c3b2767a9c9238669a5153fa441071ae38258e
+content_sha256: 698f511ec5288768436b9615f2406907b15de5602fe337cbbf84ee8513d7d548
 facts_sha256: 04bea7240977492d4dfc31e1491ff4f03376a47e95ee15663f6995b3e31f341f
 ---
 

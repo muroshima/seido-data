@@ -6,10 +6,10 @@ support: null
 url: https://www.city.kagoshima.lg.jp/kosodate/kodomofuku/kosodate/kosodate/teate/sedo/doisho.html
 source: kagoshima-46-d1
 source_id: doisho-83d0716e
-source_updated: '2025-08-27'
+source_updated: '2026-12-24'
 license: 不明
 attribution: 鹿児島市「鹿児島市 こども医療費助成制度」を加工して作成
-content_sha256: d904258993703240fe0fdbc3d96db19e9c74af4de8f6a9054ddf30e36d665a2c
+content_sha256: 2d9251bd024d3c724f9cc32ce477462be7e690b93cdeb81dba0d824ca6d8317c
 facts_sha256: d904258993703240fe0fdbc3d96db19e9c74af4de8f6a9054ddf30e36d665a2c
 ---
 

@@ -6,10 +6,10 @@ support: null
 url: https://www.city.tsushima.lg.jp/kosodate/teate/zidouteatekakuninn.html
 source: tsushima-23-d3
 source_id: zidouteatekakuninn-d5301adc
-source_updated: '2025-06-06'
+source_updated: '2026-12-25'
 license: 不明
 attribution: 津島市「津島市 各種手当・給付・支援等」を加工して作成
-content_sha256: 692a5762a22489adcf60bd9af99ff82f3396a9317bb8e391e5fab5de6d7ec2b1
+content_sha256: 6ea860a5fd55527902348cc5f187892de01d2eb45020a4f6d11dfa71ba3e4064
 facts_sha256: null
 ---
 

@@ -9,7 +9,7 @@ source_id: index-da39a3ee
 source_updated: null
 license: 不明
 attribution: 平戸市「平戸市 企業向け補助金・助成金情報」を加工して作成
-content_sha256: 67d3be82f65f623d9f67978580fee62c75edd5bf3baa3128ab11628c3e15fd1f
+content_sha256: 557ad5838ba8b61624c24418f84fd0af6752cea2c2150337f4cbd941641777fb
 facts_sha256: null
 ---
 

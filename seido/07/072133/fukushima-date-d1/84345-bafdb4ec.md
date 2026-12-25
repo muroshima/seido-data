@@ -9,7 +9,7 @@ source_id: 84345-bafdb4ec
 source_updated: '2026-12-15'
 license: 不明
 attribution: 伊達市「伊達市 助成・補助」を加工して作成
-content_sha256: f108ffa32676b5bd508d739ca7038fb1d94d7ff2a525bf59f2f931ceac727572
+content_sha256: 64d6905ac7e718821402e70372f53da58440544c5e60289fcb4f9cfe4ca877d8
 facts_sha256: 33d56fa626b50b2cc5faa7bf9305229859d10f009396c0fb72d0072e732bb613
 ---
 

@@ -6,10 +6,10 @@ support: null
 url: https://www.pref.oita.jp/soshiki/13090/suishinin.html
 source: oita-pref-d1
 source_id: suishinin-b19577e6
-source_updated: '2026-12-11'
+source_updated: '2026-12-25'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
-content_sha256: 2ed76ac4da06ad7eb6d1256fbb7d88a2089bffeb64b73dbde56aaf911754cd41
+content_sha256: d4d352288f32754b7de27e203dc49d357ac436b96e1789bd2ad691a9cdc57f89
 facts_sha256: 2ed76ac4da06ad7eb6d1256fbb7d88a2089bffeb64b73dbde56aaf911754cd41
 ---
 

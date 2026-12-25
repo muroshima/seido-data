@@ -1,19 +1,19 @@
 ---
-title: （まもなく終了）令和8年度【家庭用】エコリフォーム「所沢市スマートハウス化推進補助金」のご案内
+title: 【受付終了】令和8年度【家庭用】エコリフォーム「所沢市スマートハウス化推進補助金」のご案内
 lg_code: '112089'
 lg_name: 所沢市
 support: null
 url: https://www.city.tokorozawa.saitama.jp/kurashi/seikatukankyo/kankyo/ekojyosei/smarthouse2022.html
 source: tokorozawa-hojo-kyufu
 source_id: smarthouse2022-d6c98c81
-source_updated: '2026-12-23'
+source_updated: '2026-12-25'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 補助・給付・貸付（かんたんあれこれ検索）」を加工して作成
-content_sha256: 43c3d84f7135b8df6531e0154a8700b25d03a37c551e22b2f9ec9ed4791a6d24
+content_sha256: b19589b4b1a8697c40c84fe01fc59fac561363272c3e2fa92e987afccd640dda
 facts_sha256: 3ef333820b32898b2ed8f10a4e7316d369ead7463bda4c1b3e6ddb2fea927eab
 ---
 
-# （まもなく終了）令和8年度【家庭用】エコリフォーム「所沢市スマートハウス化推進補助金」のご案内
+# 【受付終了】令和8年度【家庭用】エコリフォーム「所沢市スマートハウス化推進補助金」のご案内
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
 

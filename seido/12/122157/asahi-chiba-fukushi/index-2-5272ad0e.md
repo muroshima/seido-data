@@ -9,7 +9,7 @@ source_id: index-2-5272ad0e
 source_updated: '2026-11-30'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 旭市「旭市 健康・福祉 > 福祉」を加工して作成
-content_sha256: 74dd3ccfb7df1fdd04b01f9384b6f614819c3ef449539435209cad22c5dd122a
+content_sha256: 92c94a67d5f2dc1c5c24cbedca1fef77e4c6d52666fa852d9143a009783b64d6
 facts_sha256: 74dd3ccfb7df1fdd04b01f9384b6f614819c3ef449539435209cad22c5dd122a
 ---
 

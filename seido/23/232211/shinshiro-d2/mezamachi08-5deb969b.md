@@ -1,19 +1,19 @@
 ---
-title: 令和8年度新城市めざせ明日のまちづくり事業補助金
+title: 令和9年度新城市めざせ明日のまちづくり事業補助金
 lg_code: '232211'
 lg_name: 新城市
 support: null
 url: https://www.city.shinshiro.lg.jp/kurashi/community/npo/mezamachi08.html
 source: shinshiro-d2
 source_id: mezamachi08-5deb969b
-source_updated: '2026-12-09'
+source_updated: '2026-12-25'
 license: 不明
 attribution: 新城市「新城市 補助金・助成金」を加工して作成
-content_sha256: 842630afd36236e7c870617a16eb648a7a95c38d41cc08390e5ff7a68a88c476
+content_sha256: 8af100880112fe803ba2dcc8ce01554d5a7abd6a0e210cf7a906e23ec30b6015
 facts_sha256: 842630afd36236e7c870617a16eb648a7a95c38d41cc08390e5ff7a68a88c476
 ---
 
-# 令和8年度新城市めざせ明日のまちづくり事業補助金
+# 令和9年度新城市めざせ明日のまちづくり事業補助金
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
 

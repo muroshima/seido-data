@@ -6,10 +6,10 @@ support: null
 url: https://www.city.makurazaki.lg.jp/life/1/53/index-2.html
 source: makurazaki-d4
 source_id: index-2-9f8c210c
-source_updated: '2026-10-26'
+source_updated: '2026-12-25'
 license: 不明
 attribution: 枕崎市「枕崎市 給付金」を加工して作成
-content_sha256: 801b17bedd41aa8e2c35926656a5356376d5365ea11c994ab98f25e2a05c01aa
+content_sha256: 39671dc1619acfbb08b155df8036d9cf859c3ffd82e9b5fd28b2dba3fc67277d
 facts_sha256: null
 ---
 

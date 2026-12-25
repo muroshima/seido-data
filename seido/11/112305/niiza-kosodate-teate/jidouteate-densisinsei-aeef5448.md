@@ -6,10 +6,10 @@ support: null
 url: https://www.city.niiza.lg.jp/site/kosodate/jidouteate-densisinsei.html
 source: niiza-kosodate-teate
 source_id: jidouteate-densisinsei-aeef5448
-source_updated: '2026-10-27'
+source_updated: '2026-12-24'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 手当・助成（子育て）」を加工して作成
-content_sha256: ec68d7494a39610943ec9bca20da1079055cf993a4ef2e90fe71a328e9551d28
+content_sha256: d42b7f420c47f7bdb9f171433ad811a339c7389a59e992fd879f083f380e5001
 facts_sha256: ec68d7494a39610943ec9bca20da1079055cf993a4ef2e90fe71a328e9551d28
 ---
 

@@ -9,7 +9,7 @@ source_id: shokibo_saigai-0719804b
 source_updated: '2024-02-01'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
-content_sha256: 8459d17e92710fc316ac9e746a37c64a4de3672abb6bdf41e44913cfb6ae8127
+content_sha256: d797055c92fad93e4b7659fc3ebf1598846bc88db2d50ac29f1a347a90c991a7
 facts_sha256: 8459d17e92710fc316ac9e746a37c64a4de3672abb6bdf41e44913cfb6ae8127
 ---
 

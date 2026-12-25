@@ -9,7 +9,7 @@ source_id: foreign-language-cca52ce0
 source_updated: '2021-03-31'
 license: 不明
 attribution: 伊達市「伊達市 各種給付・助成制度」を加工して作成
-content_sha256: 8b4f3092f49b1f66c954ed2892beb947f404ff86469ff3b3e9fb8f0ff81fb286
+content_sha256: 611853b3991fe598fe0c693a53c04af892896548e1d84a10e1769096716fc209
 facts_sha256: 8b4f3092f49b1f66c954ed2892beb947f404ff86469ff3b3e9fb8f0ff81fb286
 ---
 

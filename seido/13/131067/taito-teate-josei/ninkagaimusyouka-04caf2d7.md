@@ -6,10 +6,10 @@ support: null
 url: https://www.city.taito.lg.jp/kosodatekyouiku/kosodate/mokutei/hoiku_youjikyouiku/hoikutakuji/youji_mushou/ninkagaimusyouka.html
 source: taito-teate-josei
 source_id: ninkagaimusyouka-04caf2d7
-source_updated: '2026-07-28'
+source_updated: '2026-12-25'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
-content_sha256: 44327c51b2ca958ec57f960bb6428b8ed1ddffb310d1b07af285e81b644014b5
+content_sha256: 52af88c34988f6ea0d2d9fca733c1d4b39d9d64040f668affee7fa2aa90400e8
 facts_sha256: 44327c51b2ca958ec57f960bb6428b8ed1ddffb310d1b07af285e81b644014b5
 ---
 

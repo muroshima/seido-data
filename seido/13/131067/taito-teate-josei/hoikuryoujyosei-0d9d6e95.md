@@ -6,10 +6,10 @@ support: null
 url: https://www.city.taito.lg.jp/kosodatekyouiku/kosodate/mokutei/hoiku_youjikyouiku/hoikutakuji/ninshohoikusho/hoikuryoujyosei.html
 source: taito-teate-josei
 source_id: hoikuryoujyosei-0d9d6e95
-source_updated: '2026-09-16'
+source_updated: '2026-12-25'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
-content_sha256: cf6ee017676ba61a9ec98d19af6aaab1f2db6fbc9ef1a99b36ecae8bef3e962e
+content_sha256: 820a4f019fa52ba20a655027e996a4e24447754af3445a78f90a73474ad99aab
 facts_sha256: cf6ee017676ba61a9ec98d19af6aaab1f2db6fbc9ef1a99b36ecae8bef3e962e
 ---
 

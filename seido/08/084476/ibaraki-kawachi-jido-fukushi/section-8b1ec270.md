@@ -9,7 +9,7 @@ source_id: section-8b1ec270
 source_updated: null
 license: 無断転載・複製・翻訳を禁止（私的使用・引用を除く）
 attribution: 河内町「河内町 児童福祉」を加工して作成
-content_sha256: c65c4f73639341b4e358d692f4ed32583b19f76a5b404b63e8508aa837c52401
+content_sha256: 8599d466fce3eb2643111fad7892bddbb636cd5ab8665d531758140e062a3e3b
 facts_sha256: 08f58059e44f3669c537b08448563b02a8dc24ebd15ea5dbea3383ab82299d3b
 ---
 

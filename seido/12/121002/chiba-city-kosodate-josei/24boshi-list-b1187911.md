@@ -6,10 +6,10 @@ support: null
 url: https://www.city.chiba.jp/hokenfukushi/kenkofukushi/shien/24boshi-list.html
 source: chiba-city-kosodate-josei
 source_id: 24boshi-list-b1187911
-source_updated: '2026-11-20'
+source_updated: '2026-12-24'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 子育てへの助成」を加工して作成
-content_sha256: e01beff8a335c76f16d2920ca0e2c69ff834d62d7048d4363195008434959e0c
+content_sha256: be2e3be95fc3170f2f118e895420e38198336101ace06aabf2e6caa727188113
 facts_sha256: e01beff8a335c76f16d2920ca0e2c69ff834d62d7048d4363195008434959e0c
 ---
 

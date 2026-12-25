@@ -6,10 +6,10 @@ support: null
 url: https://www.city.chiba.jp/hokenfukushi/kenkofukushi/shien/syoumann.html
 source: chiba-city-kosodate-josei
 source_id: syoumann-7e62adcf
-source_updated: '2026-12-15'
+source_updated: '2026-12-25'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 子育てへの助成」を加工して作成
-content_sha256: f5eac6f4ab9ff9f2200201dd77a7e23769f9d85589e25d8ed7b114a82abfb179
+content_sha256: 871569808aa55c680d5130c77b4d919babb1cca2e5973c7cf225528a7b69fedb
 facts_sha256: f5eac6f4ab9ff9f2200201dd77a7e23769f9d85589e25d8ed7b114a82abfb179
 ---
 

@@ -9,7 +9,7 @@ source_id: page4685-32fdecb9
 source_updated: '2026-06-08'
 license: 不明
 attribution: 津奈木町「津奈木町 高齢者向け補聴器購入費用の助成について」を加工して作成
-content_sha256: d26b147d5eb5fd495d05b81f79b0b31631892c54fe3c2ef316270fb20d9ad5ac
+content_sha256: 79675e730eef54a6bb93a07dceed7eab2e2e638582882c2ee19f2796e3d219ea
 facts_sha256: d26b147d5eb5fd495d05b81f79b0b31631892c54fe3c2ef316270fb20d9ad5ac
 ---
 

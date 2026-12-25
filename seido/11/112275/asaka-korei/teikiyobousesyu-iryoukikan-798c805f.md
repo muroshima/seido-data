@@ -6,10 +6,10 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/24/teikiyobousesyu-iryoukikan.html
 source: asaka-korei
 source_id: teikiyobousesyu-iryoukikan-798c805f
-source_updated: '2026-11-01'
+source_updated: '2026-12-23'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
-content_sha256: 40a1325e5baa32c40e85f50134784d728f7fcbca7e2ee9952d79162f055b5a0e
+content_sha256: 7a6f8a24f75911d2caedb55e939711da8164782f0336fbf40f108a8d656a15cb
 facts_sha256: 40a1325e5baa32c40e85f50134784d728f7fcbca7e2ee9952d79162f055b5a0e
 ---
 

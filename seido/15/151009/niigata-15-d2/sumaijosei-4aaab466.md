@@ -6,10 +6,10 @@ support: null
 url: https://www.city.niigata.lg.jp/kurashi/jyutaku/jukankyo/yushi_josei/sumaijosei.html
 source: niigata-15-d2
 source_id: sumaijosei-4aaab466
-source_updated: '2026-06-18'
+source_updated: '2026-12-25'
 license: 不明
 attribution: 新潟市「新潟市 助成・手当」を加工して作成
-content_sha256: 6191b0e8b222148e4855c4ade49b5f7b44ae4842350413c172ab3344df777345
+content_sha256: 854929a9ab0da8022708aaf82bd23d48a5f8a84aa7270d5660749fbf2687c5d4
 facts_sha256: 6191b0e8b222148e4855c4ade49b5f7b44ae4842350413c172ab3344df777345
 ---
 

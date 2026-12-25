@@ -6,10 +6,10 @@ support: null
 url: https://web.pref.hyogo.lg.jp/kf10/universaldesign.html
 source: hyogo-pref-kenko-fukushi-hojo
 source_id: universaldesign-285d3825
-source_updated: '2026-09-01'
+source_updated: '2026-12-25'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 兵庫県「兵庫県 補助・融資（健康・福祉）」を加工して作成
-content_sha256: 3868d42058d1ba96f815f1aee03b86580ee2c7e3ed665ae63c91bdf1c9de5df9
+content_sha256: 1d5dbd83a0ea2f6cb263e3b1cd7015374eda4e65a457960561fd3e6dc143fe77
 facts_sha256: 3868d42058d1ba96f815f1aee03b86580ee2c7e3ed665ae63c91bdf1c9de5df9
 ---
 

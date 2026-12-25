@@ -6,10 +6,10 @@ support: null
 url: https://www.city.fukui-sakai.lg.jp/machi-zukuri/joseikin/siminkatudousupport.html
 source: fukui-sakai-d7
 source_id: siminkatudousupport-7717d7c7
-source_updated: '2026-05-27'
+source_updated: '2026-12-25'
 license: 不明
 attribution: 坂井市「坂井市 助成事業」を加工して作成
-content_sha256: c8a14fe9d35893f055696947d281a8aa3985db800edeb9c478fed4c3f4223771
+content_sha256: 3eed6777b52cb4d3ccf7b0d02b24b08901043ffdff76e6b597211950eb15c60d
 facts_sha256: c8a14fe9d35893f055696947d281a8aa3985db800edeb9c478fed4c3f4223771
 ---
 

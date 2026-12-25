@@ -6,10 +6,10 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/siencenter.html
 source: asaka-kosodate-shien
 source_id: siencenter-9ddcccd5
-source_updated: '2026-12-03'
+source_updated: '2026-12-25'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
-content_sha256: 60ef2caef0a525efb1f2e8f6bbcb5732965600258418cdb3acef78ed6a6c0a75
+content_sha256: e0696c44b7fa3dd4619eba1143f1c486abc896f3881ee1a8ae37395d8516b809
 facts_sha256: 60ef2caef0a525efb1f2e8f6bbcb5732965600258418cdb3acef78ed6a6c0a75
 ---
 

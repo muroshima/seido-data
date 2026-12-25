@@ -1,5 +1,5 @@
 ---
-title: 【市民活動助成事業】3．チャレンジ部門
+title: 【市民活動助成事業】2．チャレンジ部門
 lg_code: '202053'
 lg_name: 飯田市
 support: null
@@ -9,11 +9,11 @@ source_id: mutosu-cyarenji-8a51e40a
 source_updated: '2026-04-28'
 license: 不明
 attribution: 飯田市「飯田市 市民向けの補助制度・助成制度・融資制度」を加工して作成
-content_sha256: 608c3aa5dc249fd5f1298681abd5eeb210973c7e7d62fdbdda39a4bb278b55e4
+content_sha256: 5f71cef159c62f8ae27cc3e8716b4b775188c71700d94ade17449d52a252af5b
 facts_sha256: 608c3aa5dc249fd5f1298681abd5eeb210973c7e7d62fdbdda39a4bb278b55e4
 ---
 
-# 【市民活動助成事業】3．チャレンジ部門
+# 【市民活動助成事業】2．チャレンジ部門
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
 

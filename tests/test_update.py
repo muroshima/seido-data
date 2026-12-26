@@ -397,6 +397,55 @@ def test_single_page_gone_for_days_is_removed(repo, monkeypatch, tmp_path_factor
     assert not run("status", "--porcelain").stdout
 
 
+def test_listing_gone_for_days_is_removed(repo, monkeypatch, tmp_path_factory):
+    """一覧ページそのものが 3 日続けて見つからなければ、辿っていた制度ページも削除する。"""
+    root, run = repo
+    sid = "kagawa-pref-d4"  # format が html の行（香川県は 2026-12-22 に転送なしで一覧を消した）
+    seido = Seido(title="p", support="金銭", url=None, source_updated=None, sections={})
+    record = Record(lg_code="370002", lg_name="", record_id="p", raw={"title": "p"}, seido=seido)
+    page = Fetched(date(2026, 1, 1), {"370002": [record]})
+
+    def gone(row):
+        raise urllib.error.HTTPError(row["url"], 404, "Not Found", {}, None)
+
+    fetch = SimpleNamespace(fetch=lambda row: page)
+    monkeypatch.setattr(cli, "loader_for", lambda row: fetch)
+    failed_file = tmp_path_factory.mktemp("out") / "failed.tsv"
+    monkeypatch.setattr(cli, "FAILED_FILE", str(failed_file))
+    args = ["--root", str(root), "update", sid, "--commit"]
+    md = root / "seido/37/370002" / sid / "p.md"
+
+    assert cli.main(args) == 0 and md.exists()
+    fetch.fetch = gone
+    for day in (1, 2):
+        monkeypatch.setattr(cli, "today", lambda day=day: date(2026, 1, day))
+        assert cli.main(args) == 2
+        assert md.exists()
+        assert f"PageGone: 一覧ページが HTTP 404（2026-01-01 から {day} 日）" in (
+            failed_file.read_text()
+        )
+    monkeypatch.setattr(cli, "today", lambda: date(2026, 1, 3))
+    assert cli.main(args) == 0
+    assert not md.exists()
+    assert not run("status", "--porcelain").stdout
+
+
+def test_gone_is_only_for_web_pages(repo, monkeypatch, tmp_path_factory):
+    """オープンデータなど Web の一覧ではない取得元の 404 は、消失として数えずに失敗で知らせる。"""
+    root, _ = repo
+    sid = "fussa-opendata-kyufu"
+
+    def gone(row):
+        raise urllib.error.HTTPError(row["url"], 404, "Not Found", {}, None)
+
+    monkeypatch.setattr(cli, "loader_for", lambda row: SimpleNamespace(fetch=gone))
+    failed_file = tmp_path_factory.mktemp("out") / "failed.tsv"
+    monkeypatch.setattr(cli, "FAILED_FILE", str(failed_file))
+    assert cli.main(["--root", str(root), "update", sid, "--commit"]) == 2
+    assert "HTTPError: HTTP Error 404" in failed_file.read_text()
+    assert not (root / "raw" / sid / "gone.json").exists()
+
+
 def test_gone_counts_days_seen_not_calendar_days(repo, monkeypatch):
     """巡回が飛んだ日は数えない。同じ日に何度見ても 1 日と数える。"""
     root, run = repo

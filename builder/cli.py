@@ -31,7 +31,8 @@ from pathlib import Path
 from . import BUILDER_VERSION, backlog, discover, extract, gitsync, http, registry, trial
 from . import map as map_
 from .model import SourceInfo, is_gov
-from .sources import Fetched, loader_for, source_info, stopped_at, today
+from .sources import Fetched, loader_for, source_info, stopped_at, today, webindex
+from .sources import loader_for as loader_of  # テストが loader_for を差し替えても形式で判断する
 from .sources.webindex import GONE, LG, PDF, SINGLE_PAGE
 from .store import (
     OBSERVATIONS,
@@ -57,7 +58,7 @@ class SharpDrop(Exception):
 
 
 class PageGone(Exception):
-    """制度ページそのものを登録した行（html-page・pdf）のページが 404・410 を返した。"""
+    """対応表の URL のページ（制度ページそのもの、または一覧ページ）が 404・410 を返した。"""
 
 
 # 制度ページが見つからなかった日がこの日数に達したら、制度が終わったとみなしてファイルを削除する。
@@ -66,11 +67,13 @@ GONE_DAYS = 3
 
 
 def page_gone(root: Path, row: dict[str, str], code: int, do_commit: bool, info) -> Fetched:
-    """制度ページそのものを登録した行のページが消えたときの取り込み結果。
+    """対応表の URL のページが消えたときの取り込み結果。
 
-    見つからなかった日を raw/<source_id>/gone.json に残す（since は最初の日、seen は見つからなかった
-    日の一覧）。GONE_DAYS 日に達するまでは失敗として知らせ（URL が変わっただけなら対応表を直す）、
-    達したら制度が終わったとみなして空の結果を返す。
+    制度ページそのもの（html-page・pdf）でも一覧ページでも同じに扱う。一覧ページが消えたら、
+    そこから辿っていた制度ページも見つからない（香川県は 2026-12-22 のサイト刷新で、転送なしに
+    古い一覧を消した）。見つからなかった日を raw/<source_id>/gone.json に残す（since は最初の日、
+    seen は見つからなかった日の一覧）。GONE_DAYS 日に達するまでは失敗として知らせ（URL が
+    変わっただけなら対応表を直す）、達したら制度が終わったとみなして空の結果を返す。
     """
     sid, observed = row["source_id"], today()
     marker = root / "raw" / sid / "gone.json"
@@ -95,11 +98,13 @@ def page_gone(root: Path, row: dict[str, str], code: int, do_commit: bool, info)
                 root,
                 info,
                 Fetched(observed, {}),
-                f"制度ページが見つからない（HTTP {code}・{len(seen)} 日目）",
+                f"{'制度ページ' if row['format'] in (SINGLE_PAGE, PDF) else '一覧ページ'}"
+                f"が見つからない（HTTP {code}・{len(seen)} 日目）",
             )
     if len(seen) < GONE_DAYS:
+        what = "制度ページ" if row["format"] in (SINGLE_PAGE, PDF) else "一覧ページ"
         raise PageGone(
-            f"制度ページが HTTP {code}（{since} から {len(seen)} 日）。"
+            f"{what}が HTTP {code}（{since} から {len(seen)} 日）。"
             f"{GONE_DAYS} 日見つからなければ制度が終わったとみなして削除する。"
             "URL が変わっただけなら対応表を直す"
         )
@@ -419,7 +424,9 @@ def update(
                     skipped.append(sid)
                     continue
                 except urllib.error.HTTPError as e:
-                    if e.code not in GONE or row["format"] not in (SINGLE_PAGE, PDF):
+                    # Web の取得元だけ。一覧から辿った先の 404 は webindex が飛ばすので、ここに
+                    # 来るのは対応表の URL のページそのものの 404
+                    if e.code not in GONE or loader_of(row) is not webindex:
                         raise
                     fetched = page_gone(root, row, e.code, do_commit, info)
                     page_was_gone = True

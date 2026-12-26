@@ -9,7 +9,7 @@ source_id: syougakukinn-a0a45c23
 source_updated: '2026-12-17'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
-content_sha256: bd273583ddb64dc0ad157d16753f057b480bf4051069a963b7b3d3f102206552
+content_sha256: 08978b61babb5a7a714ed3b833821b795c3d46a526ea38e6ad3252482c1ce011
 facts_sha256: 0db2ccf735c48ea06f5eee956940ce8ccfef3132b8e5f80945b788e1b9956215
 ---
 

@@ -9,7 +9,7 @@ source_id: nichigu-902dd9cc
 source_updated: '2026-08-20'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 高齢者生活支援」を加工して作成
-content_sha256: 1e6cf86164905620656e0b4b56d125f013c1508d4e9cbc86ee8e707022560473
+content_sha256: 4a6014d8105b2f917cddbc039c7bc2eb22b0fa4187e66323bfe612c263d7d70a
 facts_sha256: 420e037033e617ef27deb33cbd53654f6e547a3b1eefd8a778eac75aee7ae9ed
 ---
 

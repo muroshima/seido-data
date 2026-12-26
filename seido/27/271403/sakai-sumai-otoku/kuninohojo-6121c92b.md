@@ -9,7 +9,7 @@ source_id: kuninohojo-6121c92b
 source_updated: '2024-07-08'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 住まいのお得情報」を加工して作成
-content_sha256: 2c68d82b32df9414dfe36692130f9d6ba2b4d601c325bc115a9ecfd6985924e6
+content_sha256: 5c9ab4f215ca6c071362c0d943c6bfbf553fc463e0feb3005a4f6f67e7c4f696
 facts_sha256: a0074d4d43c80c044af2996e95e60205a32e346b2d44fbe2bd8dd895af796a9f
 ---
 

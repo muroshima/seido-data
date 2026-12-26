@@ -6,10 +6,10 @@ support: null
 url: https://www.city.kaminoyama.yamagata.jp/life/6/index-2.html
 source: kaminoyama-d1
 source_id: index-2-7ace6f3c
-source_updated: '2026-12-21'
+source_updated: '2026-12-25'
 license: 不明
 attribution: 上山市「上山市 補助金」を加工して作成
-content_sha256: b4ba911da3439fa1a9f5e81aafd7892b2f0481a2be664a001e19d20f5b106a1d
+content_sha256: 35e4c490b5efaa4a9eb4c53e458f48435083fb58caaaa1841c99c7a6aa85f020
 facts_sha256: 0a5b19d140bea9626d412100fdf7b3e28f3b243479741ffdad8f0a0d0b9a60a5
 ---
 

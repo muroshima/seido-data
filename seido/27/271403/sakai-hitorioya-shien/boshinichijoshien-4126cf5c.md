@@ -9,7 +9,7 @@ source_id: boshinichijoshien-4126cf5c
 source_updated: '2026-09-01'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: d58435c0267179606129e758218357bfa06ae535e6f7bf57a85268493b26245f
+content_sha256: 9398d2efa2f99406db4d1e507e523e471d7e72c75636f3f29ca2c4cb7eebb4b9
 facts_sha256: f2a797f8faf45335476948ff1d9e324a861a3317e6f98885235e53c7ebe5eab4
 ---
 

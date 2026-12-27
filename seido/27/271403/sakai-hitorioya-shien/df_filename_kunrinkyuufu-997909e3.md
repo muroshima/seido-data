@@ -9,7 +9,7 @@ source_id: df_filename_kunrinkyuufu-997909e3
 source_updated: '2025-10-03'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: c69ff89feef648d73411c67098b574a9ab39d1ef2f0e52874b08376536e191ec
+content_sha256: 5376979ea14e37743cc110711f4bb776d0095f7117d7fe8f8c2493799b7682d4
 facts_sha256: 7f1fba3be1aa93ac9c570bd18302cd5f87c5c11b27e9790feba06697a9706381
 ---
 

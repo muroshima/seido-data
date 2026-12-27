@@ -6,10 +6,10 @@ support: null
 url: https://www.city.amagasaki.hyogo.jp/kurashi/koreisya/sien/041syougai.html
 source: amagasaki-koreisha-keizai-shien
 source_id: 041syougai-dcfc930e
-source_updated: '2026-02-03'
+source_updated: '2026-12-28'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 尼崎市「尼崎市 高齢者 経済的支援」を加工して作成
-content_sha256: 18601e43936942f32f4f35c18211ead77ab44d07dfba5366a402ffa8fa99bdd0
+content_sha256: f8cd626ea2987b8d56b936ae56de0b267de43661d8fcc4e06b0387d02e145d4a
 facts_sha256: 18601e43936942f32f4f35c18211ead77ab44d07dfba5366a402ffa8fa99bdd0
 ---
 

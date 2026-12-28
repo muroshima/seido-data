@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sodegaura.lg.jp/life/13/112/index-2.html
 source: sodegaura-kosodate-shien
 source_id: index-2-c2cad55a
-source_updated: '2026-12-14'
+source_updated: '2026-12-28'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 育児支援」を加工して作成
-content_sha256: 186d2599e0d9e770e612fad67593f1d021e6931e880b37a538aeccf129e998f3
+content_sha256: 20bc031f5fddce2a7360f66d6340ebcec4a467433c7a1ddb65bc23becf353fe5
 facts_sha256: 186d2599e0d9e770e612fad67593f1d021e6931e880b37a538aeccf129e998f3
 ---
 

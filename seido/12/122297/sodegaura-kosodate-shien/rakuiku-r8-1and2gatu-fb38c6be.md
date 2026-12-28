@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sodegaura.lg.jp/soshiki/kokasen/rakuiku-r8-1and2gatu.html
 source: sodegaura-kosodate-shien
 source_id: rakuiku-r8-1and2gatu-fb38c6be
-source_updated: '2026-12-14'
+source_updated: '2026-12-28'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 育児支援」を加工して作成
-content_sha256: 40247e554ccd39e8818dc8872737cf5ebc741be6336fa3fb1d547e7611846a71
+content_sha256: afe8b9281910147b0f4ac83306781e91b2dba07cf5f9e02904efed5e3dc9e279
 facts_sha256: 40247e554ccd39e8818dc8872737cf5ebc741be6336fa3fb1d547e7611846a71
 ---
 

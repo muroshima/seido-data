@@ -6,10 +6,10 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3140kyoushitsu/6-2-3_rinyuusyokukyousitu.html
 source: kurume-d1
 source_id: 6-2-3_rinyuusyokukyousitu-83ad1660
-source_updated: '2026-03-27'
+source_updated: '2026-12-28'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
-content_sha256: 2939f60cfe1ecb0f1e126cc3f58eb2101c074265a5f2f12b23352a4588714c73
+content_sha256: 814ba9d884424569a082802534c74baa07c1fec25be877418c45bd29080ad9ef
 facts_sha256: 2939f60cfe1ecb0f1e126cc3f58eb2101c074265a5f2f12b23352a4588714c73
 ---
 

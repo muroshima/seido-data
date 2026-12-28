@@ -6,10 +6,10 @@ support: null
 url: https://www.city.kurume.fukuoka.jp/1060manabi/2010kosodate/3090hoikusho/hoikushodenshishinsei.html
 source: kurume-d1
 source_id: hoikushodenshishinsei-7ef1fc78
-source_updated: '2026-06-03'
+source_updated: '2026-12-28'
 license: 不明
 attribution: 久留米市「久留米市 手当・助成金」を加工して作成
-content_sha256: f097521342b73c9678bd5806f3ec6872ac5cf8d2fce9851258adad7564a76e66
+content_sha256: 102aa0928ba2e82332744e2776de0088eaa09aa9fe7b1468420b03cb1668d95c
 facts_sha256: f097521342b73c9678bd5806f3ec6872ac5cf8d2fce9851258adad7564a76e66
 ---
 

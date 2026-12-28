@@ -6,10 +6,10 @@ support: null
 url: https://www.city.toyonaka.osaka.jp/machi/kenchiku_kaihatsu/taisin/taisinhojo.html
 source: toyonaka-teate-josei
 source_id: taisinhojo-631058fe
-source_updated: '2026-04-01'
+source_updated: '2026-12-28'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当・助成等（分野横断）」を加工して作成
-content_sha256: ae964518a866832934ed82d14b5ad8d44ff14ab7c3ee1a18c810394c5eace7b3
+content_sha256: 7e7202e6a27bb1fb42b2e73f51897e62e150cee63c6edee7a4399be0e1e09f5f
 facts_sha256: ae964518a866832934ed82d14b5ad8d44ff14ab7c3ee1a18c810394c5eace7b3
 ---
 

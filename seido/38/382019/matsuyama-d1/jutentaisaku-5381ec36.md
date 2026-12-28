@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kurashi/hojokin/jutentaisaku.html
 source: matsuyama-d1
 source_id: jutentaisaku-5381ec36
-source_updated: '2026-10-16'
+source_updated: '2026-12-28'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
-content_sha256: 603e1f3b5dc75e56144edb083f64e40782b1919ba83b1fbda62c1f78a91bfd50
+content_sha256: 5fbaf4bdccd4732eabf4ac40e7a3af58804d0ae9d7bfe7a82bd8834a24b5016c
 facts_sha256: e8fd9dcadd392b9687feec7b8ae8b719197311fad75045e5c7b308d4753b92d0
 ---
 

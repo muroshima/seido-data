@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/kurashi/hojokin/zero-carbon.html
 source: matsuyama-d1
 source_id: zero-carbon-65da74ac
-source_updated: '2026-10-30'
+source_updated: '2026-12-28'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
-content_sha256: 80338df3f3aede5d5842bc5d2690c39e22353609efbd2f819ab2aa09e29554b7
+content_sha256: d96a9004f9e93186e2c1041d7f703d3d2506722da667908b1a0eebe731b0f8b2
 facts_sha256: c4820795c88bc18f32ee2b91d6e228311a723feea67b9337d1afbce212fb70a0
 ---
 

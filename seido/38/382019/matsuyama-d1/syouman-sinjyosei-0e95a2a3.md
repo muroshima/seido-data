@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsuyama.ehime.jp/kurashi/iryo/bosikenko/syouman-sinjyosei.html
 source: matsuyama-d1
 source_id: syouman-sinjyosei-0e95a2a3
-source_updated: '2026-10-07'
+source_updated: '2026-12-28'
 license: 不明
 attribution: 松山市「松山市 補助金」を加工して作成
-content_sha256: ce27e13df742e302d2756419645cde2a3b6c2c70203758555d992ad3daeb0dc8
+content_sha256: db6156e7d95c1c5299be48a53e37b2895d09ceb8360e339ef74bb69b8dba6c2f
 facts_sha256: bfdf50e37172ed621dc08dc2e5fd56b6b03a519286b2d275340e13706335fc40
 ---
 

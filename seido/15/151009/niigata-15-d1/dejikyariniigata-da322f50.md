@@ -6,10 +6,10 @@ support: null
 url: https://www.city.niigata.lg.jp/kurashi/shigoto/dejikyariniigata.html
 source: niigata-15-d1
 source_id: dejikyariniigata-da322f50
-source_updated: '2026-07-29'
+source_updated: '2026-12-24'
 license: 不明
 attribution: 新潟市「新潟市 補助金・助成金一覧」を加工して作成
-content_sha256: cf3aceeabb901862a2f857783af9eec8d260ab4bba0a5dea1fffbd1e6d7238d7
+content_sha256: e1aac8ef8b1de3d4b2291996a8d7f98fa5afaffb85748ffbb3f4b78ae8628120
 facts_sha256: cf3aceeabb901862a2f857783af9eec8d260ab4bba0a5dea1fffbd1e6d7238d7
 ---
 

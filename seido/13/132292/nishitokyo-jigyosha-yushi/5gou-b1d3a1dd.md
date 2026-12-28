@@ -6,10 +6,10 @@ support: null
 url: https://www.city.nishitokyo.lg.jp/kurasi/sangyou/yushi_houkaisei/safety_net_hosyou/5gou.html
 source: nishitokyo-jigyosha-yushi
 source_id: 5gou-b1d3a1dd
-source_updated: '2026-10-01'
+source_updated: '2026-12-28'
 license: 法律で認められた場合を除き無断転用・引用を禁止
 attribution: 西東京市「西東京市 融資制度・補助金・法改正・その他制度」を加工して作成
-content_sha256: b35f6a5fbd4e55f4bea110463d5b64b62a5927b5b46239526ea44958b17965f7
+content_sha256: dc0b4c24f69dda0ce0802a542c67bfbda22f36e5e899158cbff3deefdc0946fd
 facts_sha256: b35f6a5fbd4e55f4bea110463d5b64b62a5927b5b46239526ea44958b17965f7
 ---
 

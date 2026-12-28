@@ -6,10 +6,10 @@ support: null
 url: https://www.pref.oita.jp/soshiki/11830/shogakukyuhukin.html
 source: oita-pref-d1
 source_id: shogakukyuhukin-046b14ee
-source_updated: '2026-12-01'
+source_updated: '2026-12-28'
 license: 不明
 attribution: 大分県「大分県 助成金・補助金」を加工して作成
-content_sha256: 4dc31edaf33cdbdedef0a6363d86eafbfe04db81ed2c3a1b375fa88430ed9b71
+content_sha256: 42bf8a4f0da6519ace8ae1bae768e8f4a0390c684c07959196e617122313de84
 facts_sha256: 4dc31edaf33cdbdedef0a6363d86eafbfe04db81ed2c3a1b375fa88430ed9b71
 ---
 

@@ -9,7 +9,7 @@ source_id: itc_shien-45d1a1a4
 source_updated: '2026-10-30'
 license: 著作権法上の行為を除き無断使用・転載・二次利用禁止
 attribution: 江東区「各種補助金（中小企業）」を加工して作成
-content_sha256: 52f362e1e7f95832bf27dbc3cda4fb1e0962f990b47b1f5351a96ccb83ba2dd0
+content_sha256: 71bece20c0a9a19a0fe6171c4967289d403aee2c13ecfca3b9966c5a765c9b10
 facts_sha256: 52f362e1e7f95832bf27dbc3cda4fb1e0962f990b47b1f5351a96ccb83ba2dd0
 ---
 

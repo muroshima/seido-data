@@ -9,7 +9,7 @@ source_id: jigyoshokei-89eff75e
 source_updated: '2026-04-01'
 license: 著作権法上の行為を除き無断使用・転載・二次利用禁止
 attribution: 江東区「各種補助金（中小企業）」を加工して作成
-content_sha256: b6603d75407036ce76b02a668d3ce182af6fb45ce384459edf5a990377c4e02d
+content_sha256: 25757b74183a9894e5731e843d4f937038166588a93b88bfabc997cebc67e234
 facts_sha256: b6603d75407036ce76b02a668d3ce182af6fb45ce384459edf5a990377c4e02d
 ---
 

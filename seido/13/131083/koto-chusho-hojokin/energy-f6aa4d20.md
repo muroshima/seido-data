@@ -1,19 +1,19 @@
 ---
-title: 令和8年度江東区エネルギー価格高騰対策補助金
+title: 【受付終了】令和8年度江東区エネルギー価格高騰対策補助金
 lg_code: '131083'
 lg_name: 江東区
 support: null
 url: https://www.city.koto.lg.jp/102020/sangyoshigoto/chusho/hojokin/energy.html
 source: koto-chusho-hojokin
 source_id: energy-f6aa4d20
-source_updated: '2026-10-31'
+source_updated: '2026-12-29'
 license: 著作権法上の行為を除き無断使用・転載・二次利用禁止
 attribution: 江東区「各種補助金（中小企業）」を加工して作成
-content_sha256: 8c6d25bc94eb43b67fee27bdc1efc7176f526b1fdb271462dccc4bb668084ebd
+content_sha256: 474c1f844b8e1184a90b392cc211db451fe6f7272c6883a456e6bf20088331ae
 facts_sha256: 8c6d25bc94eb43b67fee27bdc1efc7176f526b1fdb271462dccc4bb668084ebd
 ---
 
-# 令和8年度江東区エネルギー価格高騰対策補助金
+# 【受付終了】令和8年度江東区エネルギー価格高騰対策補助金
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
 

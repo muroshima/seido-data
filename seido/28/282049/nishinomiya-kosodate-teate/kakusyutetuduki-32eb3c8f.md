@@ -6,10 +6,10 @@ support: null
 url: https://www.nishi.or.jp/kosodate/teate/jidofuyoteate/kakusyutetuduki.html
 source: nishinomiya-kosodate-teate
 source_id: kakusyutetuduki-32eb3c8f
-source_updated: '2026-03-25'
+source_updated: '2026-12-29'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 手当・助成（子育て）」を加工して作成
-content_sha256: 363a4b86256c7b0bba43bd06b2fbb2e86e1d4ead51cc88ae56f755d217f1d030
+content_sha256: 25d4b5ce08b46dcb1360a6de00f823462701ec81bbb1bb3aed4fbf3b19729276
 facts_sha256: 363a4b86256c7b0bba43bd06b2fbb2e86e1d4ead51cc88ae56f755d217f1d030
 ---
 

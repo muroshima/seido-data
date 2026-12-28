@@ -6,10 +6,10 @@ support: null
 url: https://www.nishi.or.jp/kosodate/teate/jidofuyoteate/tokuteishawaribiki.html
 source: nishinomiya-kosodate-teate
 source_id: tokuteishawaribiki-70c825bd
-source_updated: '2024-11-05'
+source_updated: '2026-12-29'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 手当・助成（子育て）」を加工して作成
-content_sha256: e1be147206d9d8c1b8c205f8a8c51f6dc4eeea847800fb1d4a53182e634dde5e
+content_sha256: 718b2bc28a2c063e5e42809a9523a33c6673fb0c23d50a68e93eaa873e44ef35
 facts_sha256: e1be147206d9d8c1b8c205f8a8c51f6dc4eeea847800fb1d4a53182e634dde5e
 ---
 

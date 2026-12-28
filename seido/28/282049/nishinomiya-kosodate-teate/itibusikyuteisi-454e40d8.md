@@ -6,10 +6,10 @@ support: null
 url: https://www.nishi.or.jp/kosodate/teate/jidofuyoteate/itibusikyuteisi.html
 source: nishinomiya-kosodate-teate
 source_id: itibusikyuteisi-454e40d8
-source_updated: '2024-05-24'
+source_updated: '2026-12-29'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 手当・助成（子育て）」を加工して作成
-content_sha256: 25d56bcdeec386f67dbc3d28262b175e948426574e5dee2b189ca988eceb7c09
+content_sha256: cd9a224389da1b627aa9a37f183fb4b18e7a8061fdd1e734ad793758a0d9de8a
 facts_sha256: 25d56bcdeec386f67dbc3d28262b175e948426574e5dee2b189ca988eceb7c09
 ---
 

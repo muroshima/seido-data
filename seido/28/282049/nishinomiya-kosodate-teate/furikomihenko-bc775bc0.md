@@ -6,10 +6,10 @@ support: null
 url: https://www.nishi.or.jp/kosodate/teate/jidofuyoteate/furikomihenko.html
 source: nishinomiya-kosodate-teate
 source_id: furikomihenko-bc775bc0
-source_updated: '2025-07-10'
+source_updated: '2026-12-29'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 手当・助成（子育て）」を加工して作成
-content_sha256: 8c23423d045fc79b1d5cdb377e976f8691c93261bbe7ae299548a77d2f9426fc
+content_sha256: 8f8c04f3d1afa384f6dfe7ba839159527dd74db0fdbd4f6eec5614f917e34853
 facts_sha256: 8c23423d045fc79b1d5cdb377e976f8691c93261bbe7ae299548a77d2f9426fc
 ---
 

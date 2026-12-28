@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsudo.chiba.jp/shisei/toshiseubi/kawadukuri/usuitank_hojokin.html
 source: matsudo-josei-teate
 source_id: usuitank_hojokin-1dd24280
-source_updated: '2026-11-24'
+source_updated: '2026-12-28'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 くらしの目的別 助成・手当」を加工して作成
-content_sha256: dcf02a831302bdccef53872f70f2b5a2e39dc2fc15ca99f19c12e06dd4b95891
+content_sha256: a0d8f921f0e6d7b5c490aaca83f01d1b0fdeae7aad78e19a4d46bc84e636be79
 facts_sha256: dcf02a831302bdccef53872f70f2b5a2e39dc2fc15ca99f19c12e06dd4b95891
 ---
 

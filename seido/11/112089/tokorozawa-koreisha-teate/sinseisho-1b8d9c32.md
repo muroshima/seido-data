@@ -6,10 +6,10 @@ support: null
 url: https://www.city.tokorozawa.saitama.jp/dl/korei/sinseisho.html
 source: tokorozawa-koreisha-teate
 source_id: sinseisho-1b8d9c32
-source_updated: '2026-01-01'
+source_updated: '2027-01-04'
 license: 無断使用・複製・転載・改変等を禁止
 attribution: 所沢市「所沢市 手当・助成・税（高齢者）」を加工して作成
-content_sha256: 88a74d04fa467072a0b665185dc2cacd088b1c5329fb113bb55f156d769e40f0
+content_sha256: e9c6eaa1b9492a37e18b534f00a9605391d137c0acdf1549157ab229a831dc9d
 facts_sha256: 88a74d04fa467072a0b665185dc2cacd088b1c5329fb113bb55f156d769e40f0
 ---
 

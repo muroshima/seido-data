@@ -9,7 +9,7 @@ source_id: koujo_genmen-53499f5e
 source_updated: '2024-06-13'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 障害者への助成・減免」を加工して作成
-content_sha256: 1e99ccfcacaa0c85819508f98d7d6c743a3d079b9fee97efd6970762bd771201
+content_sha256: 72d3b4b336ba1d679ec663c3b9b9b23b682f56b0b6ab16708892b70f69c04c1a
 facts_sha256: 1e99ccfcacaa0c85819508f98d7d6c743a3d079b9fee97efd6970762bd771201
 ---
 

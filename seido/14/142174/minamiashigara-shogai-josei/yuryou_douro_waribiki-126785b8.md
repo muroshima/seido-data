@@ -9,7 +9,7 @@ source_id: yuryou_douro_waribiki-126785b8
 source_updated: '2026-03-06'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 障害者への助成・減免」を加工して作成
-content_sha256: 97c2e27b29bb6db2f1488e5f1b3178a46c5419d21d232c0e30313f6beb0cd8ea
+content_sha256: 7dfd23f31310f766001ff9d648910b02e818dbcb04ab70499bd4860a1b97da38
 facts_sha256: 97c2e27b29bb6db2f1488e5f1b3178a46c5419d21d232c0e30313f6beb0cd8ea
 ---
 

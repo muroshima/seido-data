@@ -6,10 +6,10 @@ support: null
 url: https://www.city.edogawa.tokyo.jp/e049/kosodate/kosodate/teateshien/iryoujosei.html
 source: edogawa-kosodate-teateshien
 source_id: iryoujosei-632dcb97
-source_updated: '2026-12-23'
+source_updated: '2026-12-28'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 江戸川区「児童手当・子ども医療費助成・ひとり親への支援」を加工して作成
-content_sha256: a6cb4a013381057ff22309c90c4affa23347bf25d6fb798d86abc2989e3031da
+content_sha256: ac5cf0a5bcfc10632cc67563af7c107dc142edb4f38dc431e85629e92795b7e4
 facts_sha256: 4608d4bd2db3dd251abc300f572d58c8eddce00f86a0a9762c750b561e5e7f1b
 ---
 

@@ -6,10 +6,10 @@ support: null
 url: https://www.city.edogawa.tokyo.jp/e077/kosodate/kosodate/mamapapa_ouentai.html
 source: edogawa-kosodate-teateshien
 source_id: mamapapa_ouentai-47e3b394
-source_updated: '2025-10-01'
+source_updated: '2026-12-28'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 江戸川区「児童手当・子ども医療費助成・ひとり親への支援」を加工して作成
-content_sha256: ab7b6718c4679a1ad394f411c36b48afb7dcf68d0479c22ea5010e9048660431
+content_sha256: e7e794cc5ce053736b27f0f01d3b2fc8fdd52f1dee14d290f8ed00c548ef7770
 facts_sha256: ab7b6718c4679a1ad394f411c36b48afb7dcf68d0479c22ea5010e9048660431
 ---
 

@@ -9,7 +9,7 @@ source_id: chiikishien-275e286e
 source_updated: '2026-07-27'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 高齢者生活支援」を加工して作成
-content_sha256: 4fe34cec571c57c0e9d52d5cdc9756b51e6a2ef4da6472a03583d76db0b8ada8
+content_sha256: c80567303d4bac580e4d44cb5e5676aa298035f0815cc09cea592b540890d684
 facts_sha256: null
 ---
 

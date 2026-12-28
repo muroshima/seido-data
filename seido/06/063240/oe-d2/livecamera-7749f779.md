@@ -9,7 +9,7 @@ source_id: livecamera-7749f779
 source_updated: null
 license: 不明
 attribution: 大江町「大江町 医療助成等」を加工して作成
-content_sha256: 0a6698c7bd8525bc9028567d193d93c39d86246447ca84e8fe37d9da3a022f3b
+content_sha256: 7f31ca0adbf20682e28a80b3a0834cb6d4ed7bb06a9ebaf6114a2cbf88937d77
 facts_sha256: 0a6698c7bd8525bc9028567d193d93c39d86246447ca84e8fe37d9da3a022f3b
 ---
 

@@ -9,7 +9,7 @@ source_id: koureisyougai-8b52f52c
 source_updated: '2022-06-15'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 住まいのお得情報」を加工して作成
-content_sha256: 81d0d4dd7a3c3d0261f4797740e475a0534adaf8adc95ce2587ead3f258b1a72
+content_sha256: cf8b0b83562d92f28b5e07ae4bca94b095ef7b187d6ea5b3d72abd839554bae8
 facts_sha256: a0ebc648681de763e6a00019c78646460efcf5fa59a0b6cbed7dfa7b8e926ecf
 ---
 

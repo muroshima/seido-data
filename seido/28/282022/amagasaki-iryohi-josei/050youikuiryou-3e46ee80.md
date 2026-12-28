@@ -6,10 +6,10 @@ support: null
 url: https://www.city.amagasaki.hyogo.jp/kurashi/kenko/josei/050youikuiryou.html
 source: amagasaki-iryohi-josei
 source_id: 050youikuiryou-3e46ee80
-source_updated: '2026-07-07'
+source_updated: '2026-12-28'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 尼崎市「尼崎市 医療費の助成」を加工して作成
-content_sha256: 68c288d4c7ac3d4333342c138a8e432fc81dc6c63a0ab817377327b6d496e9aa
+content_sha256: 67b906fb47863a3abbf5397b18e3eaa54fff76f36c31b25de794afdf9b5449b9
 facts_sha256: 68c288d4c7ac3d4333342c138a8e432fc81dc6c63a0ab817377327b6d496e9aa
 ---
 

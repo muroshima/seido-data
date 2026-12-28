@@ -9,7 +9,7 @@ source_id: ninsanp-koutuhi-c49352d6
 source_updated: '2026-04-01'
 license: 不明
 attribution: 国東市「国東市 医療費助成」を加工して作成
-content_sha256: acc11b6d5ed3331c91353dab639611bcff77079d061d4483f9a45dc64e638764
+content_sha256: 1b07ec33bde4bd4bf3825f010463668219b6787336f9bce0be419af6129974e1
 facts_sha256: acc11b6d5ed3331c91353dab639611bcff77079d061d4483f9a45dc64e638764
 ---
 

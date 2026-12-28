@@ -9,7 +9,7 @@ source_id: nyuuen_moushikomi-60fff0c6
 source_updated: null
 license: 不明
 attribution: 音更町「音更町 こども 保育園、小中学校、補助制度など、こどもに関する情報をご案内しています。」を加工して作成
-content_sha256: 582d6f08611cb4aac81d86f00daa39413169de265a609f567e6dfdb2057de97d
+content_sha256: a8b8de824d9b73bceaf6f1403a225abcd4bbd4589146442b46be65442c07bcb4
 facts_sha256: 582d6f08611cb4aac81d86f00daa39413169de265a609f567e6dfdb2057de97d
 ---
 

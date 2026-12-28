@@ -9,7 +9,7 @@ source_id: kodomoiryo-c068a1c7
 source_updated: '2026-04-01'
 license: 不明
 attribution: 志免町「志免町 助成・手当などの一覧を見る」を加工して作成
-content_sha256: e32cf07711349ecdee9498371923bec74e9026f74b9c4bc619d5d3b77bb4b67d
+content_sha256: 6d1092da310f39ed248991f4515ff243bc371f8e546135942950e02ef9ec7c13
 facts_sha256: e32cf07711349ecdee9498371923bec74e9026f74b9c4bc619d5d3b77bb4b67d
 ---
 

@@ -6,10 +6,10 @@ support: null
 url: https://www.city.onomichi.hiroshima.jp/life/sub/7/index-2.html
 source: onomichi-d3
 source_id: index-2-33b500ad
-source_updated: '2026-12-08'
+source_updated: '2026-12-21'
 license: 不明
 attribution: 尾道市「尾道市 支援・助成・手当」を加工して作成
-content_sha256: fa59a760b8832277b585677b8b62ff8ffb8deb3d26d29e1704518518cd17ab31
+content_sha256: 13593514cdaadcf7ab291a4e2715c59f976a77466a9e9b66b0179812a22d5e98
 facts_sha256: fa59a760b8832277b585677b8b62ff8ffb8deb3d26d29e1704518518cd17ab31
 ---
 

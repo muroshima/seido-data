@@ -9,7 +9,7 @@ source_id: shuukatsu-45968473
 source_updated: null
 license: 政府標準利用規約（第2.0版）準拠（CC BY 4.0互換）
 attribution: 神戸市「神戸市 高齢者福祉」を加工して作成
-content_sha256: 4bde1e346495d904069f7239a4a0c4ae8d97a2bec29ec4e1bd59bfff65075be7
+content_sha256: 18baeff83549de7baa0991e07213f8d1b33119affaee1a666ec6cd603ed78fa6
 facts_sha256: 4bde1e346495d904069f7239a4a0c4ae8d97a2bec29ec4e1bd59bfff65075be7
 ---
 

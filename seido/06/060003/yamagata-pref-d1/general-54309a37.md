@@ -6,10 +6,10 @@ support: null
 url: https://www.pref.yamagata.jp/337001/kurashi/kendo/kuukou/shounaikuukou/general.html
 source: yamagata-pref-d1
 source_id: general-54309a37
-source_updated: '2026-12-16'
+source_updated: '2026-12-28'
 license: 不明
 attribution: 山形県「山形県 助成・支援制度」を加工して作成
-content_sha256: 7fcec71c3a175648ffcfda60eae8280ff0152a33485d43082ff7a8158fa8beb0
+content_sha256: 4334cc237d6d11c2fba30ca3e72ac21a6c8d0451d2a3e9b10ab2c3ad07367cdc
 facts_sha256: 6085cf9c3c33cedf6b2a43696fa5fd6cf3f3d8c3722085d3daa0736d06e3d416
 ---
 

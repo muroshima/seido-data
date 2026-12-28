@@ -6,10 +6,10 @@ support: null
 url: https://www.city.asaka.lg.jp/site/kosodate/food-drive.html
 source: asaka-kosodate-shien
 source_id: food-drive-202247e4
-source_updated: '2026-04-01'
+source_updated: '2026-12-28'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 子育て支援」を加工して作成
-content_sha256: 39f21d6dd56b90c100799462aac7c02344aa145595abbd0f9aad710818ac21d4
+content_sha256: cc5c52b28b96941bb4c2833561c41776a66f8f8aa4587731b1a95445a421d935
 facts_sha256: 39f21d6dd56b90c100799462aac7c02344aa145595abbd0f9aad710818ac21d4
 ---
 

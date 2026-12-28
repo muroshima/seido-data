@@ -6,10 +6,10 @@ support: null
 url: https://www.pref.niigata.lg.jp/site/jutaku/komusubijutaku2.html
 source: niigata-pref-d1
 source_id: komusubijutaku2-06c0a2c4
-source_updated: '2026-12-23'
+source_updated: '2026-12-28'
 license: 不明
 attribution: 新潟県「新潟県 補助・助成・融資」を加工して作成
-content_sha256: dfddee00cf13cd78e7e8da4cbc040a2e250ca28988ca3f6544d8f9580c409fd1
+content_sha256: c01b182a8420fd1781dbc0a19dd7676c88e15e376affdc6cc8b9db630d0a52b0
 facts_sha256: 5b702c5c4afe8d862907bc8d95be17f59501135b8839b88fcbd3086702ea16fd
 ---
 

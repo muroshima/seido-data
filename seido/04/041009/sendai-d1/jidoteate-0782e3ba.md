@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sendai.jp/kodomo-jigyo/kurashi/kenkotofukushi/kosodate/teate/jidoteate.html
 source: sendai-d1
 source_id: jidoteate-0782e3ba
-source_updated: '2026-12-22'
+source_updated: '2026-12-28'
 license: 不明
 attribution: 仙台市「仙台市 各種支援・助成・給付」を加工して作成
-content_sha256: 7429919876d854d0c555b356b69ad74cab69579c5ccfb874d41a93e353ec92f4
+content_sha256: 040e66eb6e9908ea22be72587b1a4e77cba411f22599293b98ceed88f35f5c23
 facts_sha256: 414816ea9ec868a01a1abb5edd1ed346e41bdabf91d225b8fb7f57def288d4ea
 ---
 

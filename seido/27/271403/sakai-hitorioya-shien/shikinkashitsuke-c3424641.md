@@ -9,7 +9,7 @@ source_id: shikinkashitsuke-c3424641
 source_updated: '2026-12-21'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: 6d6eb58e3f7f8574e1cb2016e93a1fb01844098f2cdaf614851456c12665422b
+content_sha256: 240368cb941128a9645094a62ca084fc9e99f2e48d4919d12a410c26e5c2b69a
 facts_sha256: 172bf02ef828b31894bc0bcc3a1bd5636da9a3db13a120adb601b4202559ae23
 ---
 

@@ -10,7 +10,7 @@ source_updated: null
 license: 無断転載を禁止（転載は担当課の承認が必要）
 attribution: 埼玉県「埼玉県 中小企業支援」を加工して作成
 content_sha256: 1e037c3f184eddd45fb6fa1611f7de087fbfc7acad491e10b51c957b8bdc61af
-facts_sha256: f1f663489bc78abd041ca8bb0c4b133f139a4e82f30b6fdaf72cec699293983c
+facts_sha256: 1e037c3f184eddd45fb6fa1611f7de087fbfc7acad491e10b51c957b8bdc61af
 ---
 
 # 【申請受付終了】埼玉県特別高圧受電事業者等支援金について
@@ -27,4 +27,8 @@ facts_sha256: f1f663489bc78abd041ca8bb0c4b133f139a4e82f30b6fdaf72cec699293983c
 
 ## 期間
 
-令和8年7月～9月使用分（申請受付中）
+令和8年7月～9月使用分（申請終了）
+
+## 利用方法
+
+申請が必要

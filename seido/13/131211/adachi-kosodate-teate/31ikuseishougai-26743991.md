@@ -10,7 +10,7 @@ source_updated: '2026-12-24'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 足立区「手当・医療費助成（子育て）」を加工して作成
 content_sha256: 23bf1c944a1f299fec71697a205d42ee027c6175acc20ba56ebbd3bfcc6d2b4e
-facts_sha256: bd0e0ed15eebeb8404d95ba86478f07aa6877057a650c7b709738478b475fb06
+facts_sha256: 23bf1c944a1f299fec71697a205d42ee027c6175acc20ba56ebbd3bfcc6d2b4e
 ---
 
 # 児童育成手当（障害）
@@ -19,7 +19,7 @@ facts_sha256: bd0e0ed15eebeb8404d95ba86478f07aa6877057a650c7b709738478b475fb06
 
 ## 対象者
 
-20歳未満の障害児童を養育する父または母、または養育者
+20歳未満の障害児童を養育する父・母・養育者
 
 ## 支援内容
 

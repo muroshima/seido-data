@@ -10,7 +10,7 @@ source_updated: null
 license: 許可なく他メディアへの転載・引用はお断り
 attribution: 越谷市「越谷市 住まい」を加工して作成
 content_sha256: 74cd64f904041eef1f6200fae9356a8c27e11badb13d72cf2d78c66d9960340b
-facts_sha256: null
+facts_sha256: 74cd64f904041eef1f6200fae9356a8c27e11badb13d72cf2d78c66d9960340b
 ---
 
 # マイホーム借上げ制度について

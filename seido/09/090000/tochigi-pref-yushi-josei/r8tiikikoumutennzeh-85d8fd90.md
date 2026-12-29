@@ -10,7 +10,7 @@ source_updated: '2026-12-23'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: 5470ca6ccb87f4351d1bf78ef6deca0c395f62a9837afe88d55f424a98fd8777
-facts_sha256: 6853d35dae263f79a4d08092a31e7c86891d0c44d44ef413305907878821cc15
+facts_sha256: 5470ca6ccb87f4351d1bf78ef6deca0c395f62a9837afe88d55f424a98fd8777
 ---
 
 # 地域工務店によるZEH普及促進事業
@@ -23,7 +23,7 @@ facts_sha256: 6853d35dae263f79a4d08092a31e7c86891d0c44d44ef413305907878821cc15
 
 ## 支援内容
 
-ZEH高断熱化等の材料・設備購入・工事経費。1戸あたり20万円（定額）
+ZEH高断熱化等の材料・設備購入・工事経費
 
 ## 期間
 

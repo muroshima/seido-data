@@ -10,7 +10,7 @@ source_updated: '2026-12-22'
 license: 無断転載を禁止（転載は事前に担当課へ報告し承認が必要）
 attribution: 栃木県「栃木県 融資・助成・補助」を加工して作成
 content_sha256: 2e7c40f06ca4fdd1a4679db6e79362a7b238ccd19611282502a5c76e167be0e4
-facts_sha256: 3d0f5843856471f6b76888f7d689e9986154ae884eb00c4aa8c7b2f6406ccbcb
+facts_sha256: 2e7c40f06ca4fdd1a4679db6e79362a7b238ccd19611282502a5c76e167be0e4
 ---
 
 # 令和８年度介護施設等エネルギー価格等高騰対策支援助成金について
@@ -35,4 +35,4 @@ facts_sha256: 3d0f5843856471f6b76888f7d689e9986154ae884eb00c4aa8c7b2f6406ccbcb
 
 ## 問い合わせ
 
-コールセンター028-612-5530
+コールセンターTEL 028-612-5530

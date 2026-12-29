@@ -10,7 +10,7 @@ source_updated: '2026-12-23'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・助成・支援（子育て応援サイト）」を加工して作成
 content_sha256: e443667c3639767e1fe72e10b61014aec4f265627ffd9b63ddbb29396bca1d7a
-facts_sha256: b549f9164ec87994dda8103496ba270d891bff33d24df6ceda3737d1a0a1557c
+facts_sha256: e443667c3639767e1fe72e10b61014aec4f265627ffd9b63ddbb29396bca1d7a
 ---
 
 # ひとり親手当関係の電子申請について
@@ -23,7 +23,7 @@ facts_sha256: b549f9164ec87994dda8103496ba270d891bff33d24df6ceda3737d1a0a1557c
 
 ## 支援内容
 
-児童扶養手当・児童育成手当・医療費助成
+ひとり親手当
 
 ## 利用方法
 
@@ -31,4 +31,4 @@ facts_sha256: b549f9164ec87994dda8103496ba270d891bff33d24df6ceda3737d1a0a1557c
 
 ## 問い合わせ
 
-墨田区子育て支援課
+子育て支援課

@@ -10,7 +10,7 @@ source_updated: '2026-12-28'
 license: 不明
 attribution: 平塚市「平塚市 子育て支援」を加工して作成
 content_sha256: c0d41033e27a74eb826c0e65677f33db2cd930e05f0bc9f2ad53bb5a739b9adf
-facts_sha256: 8eeb4cb84bdda3ce34acd77fd048b8bdd50405ecd8b3fb364e4f56fd19adc88d
+facts_sha256: c0d41033e27a74eb826c0e65677f33db2cd930e05f0bc9f2ad53bb5a739b9adf
 ---
 
 # ファミリー・サポート・センター
@@ -19,19 +19,15 @@ facts_sha256: 8eeb4cb84bdda3ce34acd77fd048b8bdd50405ecd8b3fb364e4f56fd19adc88d
 
 ## 対象者
 
-市内在住の20歳以上
+市内在住の0歳～小学校6年生の保護者（依頼会員）、20歳以上で心身健康な市内在住者（支援会員）
 
 ## 支援内容
 
-送迎・お預かり
+保育所・学童保育の送迎・お預かり
 
 ## 期間
 
 午前6時～午後10時
-
-## 利用方法
-
-依頼会員が支援会員に支払う
 
 ## 問い合わせ
 

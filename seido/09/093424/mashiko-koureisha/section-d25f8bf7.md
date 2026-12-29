@@ -10,7 +10,7 @@ source_updated: null
 license: 許可なく引用・転載・加工することを禁止
 attribution: 益子町「益子町 高齢者福祉」を加工して作成
 content_sha256: 8120687a005ef5a77e5f11551b9898f9f666ba3693da1f842d2557b3a45e2f1b
-facts_sha256: 0948b5a03ae48f464f63d68ca69677ed1366510da137ae2ffc6bf40d24e079ee
+facts_sha256: 8120687a005ef5a77e5f11551b9898f9f666ba3693da1f842d2557b3a45e2f1b
 ---
 
 # 高齢者支援課
@@ -23,11 +23,11 @@ facts_sha256: 0948b5a03ae48f464f63d68ca69677ed1366510da137ae2ffc6bf40d24e079ee
 
 ## 支援内容
 
-介護サービス・福祉用具・移動支援
+介護サービス
 
 ## 利用方法
 
-申請が必要
+申請
 
 ## 問い合わせ
 

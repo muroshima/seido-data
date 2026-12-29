@@ -10,7 +10,7 @@ source_updated: '2025-12-22'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 経営支援（中小企業支援）」を加工して作成
 content_sha256: 95729395bc25be1165f923fbf3aa8531cbc50232d9a113bd426f342fc3c2e301
-facts_sha256: 9ed8051d5dbd1a1626854bbdb9262d498c5ee0510da5feca0b73bcfbcbea1996
+facts_sha256: 95729395bc25be1165f923fbf3aa8531cbc50232d9a113bd426f342fc3c2e301
 ---
 
 # 横浜知財みらい企業支援事業

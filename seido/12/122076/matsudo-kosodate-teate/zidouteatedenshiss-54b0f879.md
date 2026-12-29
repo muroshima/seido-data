@@ -10,7 +10,7 @@ source_updated: '2026-12-23'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 まつどDE子育て 各種給付・助成」を加工して作成
 content_sha256: b3861ce105c141b1c71870f822149cec0a36c9a4c72b0c66bc7e9b6787651782
-facts_sha256: f5cd05ce01be116c454414a7e005b5e9acb5ca9117c7c6b12c04efe00a26d8ab
+facts_sha256: b3861ce105c141b1c71870f822149cec0a36c9a4c72b0c66bc7e9b6787651782
 ---
 
 # 児童手当の電子申請と紙面書類
@@ -23,7 +23,7 @@ facts_sha256: f5cd05ce01be116c454414a7e005b5e9acb5ca9117c7c6b12c04efe00a26d8ab
 
 ## 期間
 
-2026年12月9日更新
+2026年12月23日更新
 
 ## 利用方法
 

@@ -10,7 +10,7 @@ source_updated: '2026-08-18'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 在宅の要援護高齢者への支援」を加工して作成
 content_sha256: 184dc63aec405f4b3b8062a1bffab5401aebe811308b4345b70afd727b951413
-facts_sha256: eb56e856e14f3038855352f5ac2300f0b4171c0bc72ea3eea482df73c9eea6c5
+facts_sha256: 184dc63aec405f4b3b8062a1bffab5401aebe811308b4345b70afd727b951413
 ---
 
 # ヨコハマあんしん登録（情報登録事業）
@@ -27,7 +27,7 @@ facts_sha256: eb56e856e14f3038855352f5ac2300f0b4171c0bc72ea3eea482df73c9eea6c5
 
 ## 利用方法
 
-電子申請または区役所で書面提出
+電子申請または各区社会福祉協議会で手続き
 
 ## 問い合わせ
 

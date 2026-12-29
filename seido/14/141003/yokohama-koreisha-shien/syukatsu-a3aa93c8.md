@@ -10,7 +10,7 @@ source_updated: '2026-04-14'
 license: 私的使用・引用を除き無断複製・転用不可
 attribution: 横浜市「横浜市 在宅の要援護高齢者への支援」を加工して作成
 content_sha256: 2a7a7f6c7ee94ad8129f0a055697eebc8218b46b994fada0a416b9cef45374ad
-facts_sha256: 988e2d9c089dad264761bf306d1e1749f90c0dfd09fb4825dcead6e8fd892497
+facts_sha256: 2a7a7f6c7ee94ad8129f0a055697eebc8218b46b994fada0a416b9cef45374ad
 ---
 
 # 終活みちしるべ
@@ -23,7 +23,7 @@ facts_sha256: 988e2d9c089dad264761bf306d1e1749f90c0dfd09fb4825dcead6e8fd892497
 
 ## 支援内容
 
-終活に関する行政サービス案内・民間業者選定の留意点
+終活に関する行政サービス案内
 
 ## 問い合わせ
 

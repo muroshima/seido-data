@@ -10,7 +10,7 @@ source_updated: '2026-12-23'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 住宅」を加工して作成
 content_sha256: 80f7f7ca25b9042de16e67bada5a44332b1d86b4bd84376dead0dc7004807ec8
-facts_sha256: 2bf8a767df4971364013ce8c5c7b8203efd6ebcc06d0ad9cf0da07d5cc9d8cb8
+facts_sha256: 80f7f7ca25b9042de16e67bada5a44332b1d86b4bd84376dead0dc7004807ec8
 ---
 
 # 耐震助成制度
@@ -19,8 +19,8 @@ facts_sha256: 2bf8a767df4971364013ce8c5c7b8203efd6ebcc06d0ad9cf0da07d5cc9d8cb8
 
 ## 対象者
 
-昭和56年5月31日以前着工の木造住宅・分譲マンション
+昭和56年5月31日以前に着工した木造住宅・分譲マンション
 
 ## 支援内容
 
-耐震診断・改修・シェルター設置
+耐震診断・改修・建替え・耐震シェルター等

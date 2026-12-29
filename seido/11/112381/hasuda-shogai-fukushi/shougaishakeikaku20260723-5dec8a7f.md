@@ -10,7 +10,7 @@ source_updated: '2026-12-28'
 license: 権利者の許可なく複製・転用・販売等の二次利用を禁止
 attribution: 蓮田市「蓮田市 障がい者福祉」を加工して作成
 content_sha256: a130d17afbf7bed993c8cf0d872ba4a4dd676947ac8c9c2a3e02b7270a8f2630
-facts_sha256: a28f9feaa99b65468297236b570b1ea13f54e59df2e2dadc48a388d4fbd5603d
+facts_sha256: a130d17afbf7bed993c8cf0d872ba4a4dd676947ac8c9c2a3e02b7270a8f2630
 ---
 
 # 障害者計画等策定委員会の結果（令和8年度第2回）

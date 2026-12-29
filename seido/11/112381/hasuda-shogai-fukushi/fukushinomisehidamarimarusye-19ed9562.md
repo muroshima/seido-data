@@ -10,7 +10,7 @@ source_updated: '2026-01-01'
 license: 権利者の許可なく複製・転用・販売等の二次利用を禁止
 attribution: 蓮田市「蓮田市 障がい者福祉」を加工して作成
 content_sha256: f5d320b24f0ee42b56c6d6098d0d93f7740845514fa27568fd1d958136c3d18b
-facts_sha256: 9477e62e22fccf47d595173e76eaa976bbd6acb44b4d64826574c8fdad48e396
+facts_sha256: f5d320b24f0ee42b56c6d6098d0d93f7740845514fa27568fd1d958136c3d18b
 ---
 
 # 福祉の店ひだまりマルシェ
@@ -19,7 +19,7 @@ facts_sha256: 9477e62e22fccf47d595173e76eaa976bbd6acb44b4d64826574c8fdad48e396
 
 ## 支援内容
 
-就労支援と理解促進
+就労施設の販路支援
 
 ## 期間
 
@@ -27,4 +27,8 @@ facts_sha256: 9477e62e22fccf47d595173e76eaa976bbd6acb44b4d64826574c8fdad48e396
 
 ## 利用方法
 
-各事業所の都合により出店
+出店事業所に問い合わせ
+
+## 問い合わせ
+
+各事業所

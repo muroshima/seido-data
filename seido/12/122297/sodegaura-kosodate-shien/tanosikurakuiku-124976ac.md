@@ -10,7 +10,7 @@ source_updated: '2026-12-28'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 袖ケ浦市「袖ケ浦市 育児支援」を加工して作成
 content_sha256: 83b6c4b82c34aabbe61294b3f7d4d8203820f234a0c340847b9c0f93fb44ceaf
-facts_sha256: eccd4895c0a1e5b00ed461edd21cef341b2c88b0473461bd51af67c7f7adac49
+facts_sha256: 83b6c4b82c34aabbe61294b3f7d4d8203820f234a0c340847b9c0f93fb44ceaf
 ---
 
 # ラクイク～楽しく子育て～
@@ -19,7 +19,7 @@ facts_sha256: eccd4895c0a1e5b00ed461edd21cef341b2c88b0473461bd51af67c7f7adac49
 
 ## 支援内容
 
-親子のコミュニケーションスキルの向上
+親子のコミュニケーションスキルの習得
 
 ## 問い合わせ
 

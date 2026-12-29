@@ -10,7 +10,7 @@ source_updated: '2026-12-24'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 医療費助成」を加工して作成
 content_sha256: 02e5dabff5276f4da2a5dacf53857b898ac20f9d689bf2a67962c8b45c1d74c3
-facts_sha256: 9d1c4eac250d581388b6847d79e67fa02eea110ff7fba4e330a7ef0596eea05f
+facts_sha256: 02e5dabff5276f4da2a5dacf53857b898ac20f9d689bf2a67962c8b45c1d74c3
 ---
 
 # 朝霞市早期不妊検査・不育症検査
@@ -24,10 +24,6 @@ facts_sha256: 9d1c4eac250d581388b6847d79e67fa02eea110ff7fba4e330a7ef0596eea05f
 ## 支援内容
 
 検査費用の自己負担額を助成（上限3万円または2万円）
-
-## 期間
-
-検査終了年度または開始日から1年経過した年度の末日まで
 
 ## 利用方法
 

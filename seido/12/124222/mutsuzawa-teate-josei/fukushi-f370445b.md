@@ -10,7 +10,7 @@ source_updated: null
 license: 私的使用・引用を除き無断で転用・引用不可
 attribution: 睦沢町「睦沢町 手当・助成」を加工して作成
 content_sha256: 47522db4ce910f352efd1478d5a96777d41a49ab3db68140868c95e78f5944c3
-facts_sha256: 1643d1ca7ca9a84216fb91724ea835ed1825f160e2f4785b2890d414104bec18
+facts_sha256: 47522db4ce910f352efd1478d5a96777d41a49ab3db68140868c95e78f5944c3
 ---
 
 # 福祉・介護

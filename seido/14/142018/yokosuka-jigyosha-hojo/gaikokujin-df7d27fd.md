@@ -10,7 +10,7 @@ source_updated: '2026-12-23'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 経済・産業振興」を加工して作成
 content_sha256: 1348ca7b91a04b90a6d35f565ad84f60f792d71989b5f5e42c60ada9e756afe1
-facts_sha256: 7a49998fec1d8033943fa581572739f62a073bcb8dc0af0bd5205c5224ecc1f6
+facts_sha256: 1348ca7b91a04b90a6d35f565ad84f60f792d71989b5f5e42c60ada9e756afe1
 ---
 
 # 外国人材の活用について
@@ -27,7 +27,7 @@ facts_sha256: 7a49998fec1d8033943fa581572739f62a073bcb8dc0af0bd5205c5224ecc1f6
 
 ## 期間
 
-令和8年9月10日～令和9年1月28日
+令和8年9月10日～令和9年2月4日
 
 ## 利用方法
 

@@ -10,7 +10,7 @@ source_updated: '2026-11-02'
 license: 無断転載を禁止
 attribution: 戸田市「戸田市 高齢者福祉サービス」を加工して作成
 content_sha256: 7de9e0b48e19f3d2bddae85ee176c773425f6ec5030f07b3226cc611a1555e81
-facts_sha256: 6cd6c64d28726d1396d5796b7602ee3ff7396b9f761f91be68a8d37705ac311a
+facts_sha256: 7de9e0b48e19f3d2bddae85ee176c773425f6ec5030f07b3226cc611a1555e81
 ---
 
 # 高齢者福祉サービス

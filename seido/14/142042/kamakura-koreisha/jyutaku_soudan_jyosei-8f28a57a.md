@@ -10,7 +10,7 @@ source_updated: '2026-12-22'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 高齢者福祉・介護保険」を加工して作成
 content_sha256: 1182d0925f3bce985c83e261208a9ee8f4fdc3aaff7d029d9446cfffeaa2ac0f
-facts_sha256: a37c4389cdee914b9918b8725e02aeb2f53ed52a34891a63265aade54089576b
+facts_sha256: 1182d0925f3bce985c83e261208a9ee8f4fdc3aaff7d029d9446cfffeaa2ac0f
 ---
 
 # 住宅相談（民間賃貸住宅など）

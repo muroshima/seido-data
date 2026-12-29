@@ -10,7 +10,7 @@ source_updated: '2026-12-28'
 license: 私的使用・引用を除き無断転載不可（引用時は出所明示）
 attribution: 鎌倉市「鎌倉市 高齢者福祉・介護保険」を加工して作成
 content_sha256: 4fb647fcb4bdcacdaede9ed2066b4a4d8feae9373bd8e8ebbc0e068c8fa04c17
-facts_sha256: ccd398af4cb4a080f2d77eb6f2f6bd5496407433135deee1345b024d12071d91
+facts_sha256: 4fb647fcb4bdcacdaede9ed2066b4a4d8feae9373bd8e8ebbc0e068c8fa04c17
 ---
 
 # 各種割引券・助成券など
@@ -19,12 +19,12 @@ facts_sha256: ccd398af4cb4a080f2d77eb6f2f6bd5496407433135deee1345b024d12071d91
 
 ## 対象者
 
-65歳以上
+65歳以上で、協賛店舗等で優待サービスを受けられる
 
 ## 支援内容
 
-割引や優待サービス
+割引やサービスの特典。1人あたり1年度3,000円分の割引助成券を交付
 
 ## 問い合わせ
 
-高齢者支援課8番窓口
+市役所高齢者支援課8番窓口

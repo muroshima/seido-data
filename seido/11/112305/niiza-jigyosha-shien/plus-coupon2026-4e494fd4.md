@@ -10,7 +10,7 @@ source_updated: '2026-12-28'
 license: 無断転載を禁止（転載は許可が必要）
 attribution: 新座市「新座市 企業支援」を加工して作成
 content_sha256: c0233c441a053ce6bdc420d13ed52028118bbb706c2a6fd1a6d334a9c2736c4a
-facts_sha256: f80560fa8bfc3ef8d8c7d6363bf7ef86cc9e58b26ab54d94649863a4453ebf8a
+facts_sha256: c0233c441a053ce6bdc420d13ed52028118bbb706c2a6fd1a6d334a9c2736c4a
 ---
 
 # 令和8年度新座市くらし応援ぷらすクーポンについて
@@ -23,7 +23,7 @@ facts_sha256: f80560fa8bfc3ef8d8c7d6363bf7ef86cc9e58b26ab54d94649863a4453ebf8a
 
 ## 支援内容
 
-4,000円分のクーポン（500円券×8枚）
+4,000円分のクーポン（共通券3,000円、専用券1,000円）
 
 ## 期間
 

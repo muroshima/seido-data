@@ -10,7 +10,7 @@ source_updated: '2026-12-22'
 license: 法令で認められる場合等を除き無断転載・複製禁止
 attribution: 練馬区「子どもの手当・医療費助成」を加工して作成
 content_sha256: 10809532c6a9f89d30f752760abbc876b93488728b5239fadc61eef4aee6cd1d
-facts_sha256: 11228d6d134b3bcdac81993c1bc7be5bcc14910bb5c1fd47be26c41a697e92ee
+facts_sha256: 10809532c6a9f89d30f752760abbc876b93488728b5239fadc61eef4aee6cd1d
 ---
 
 # 児童手当
@@ -19,7 +19,7 @@ facts_sha256: 11228d6d134b3bcdac81993c1bc7be5bcc14910bb5c1fd47be26c41a697e92ee
 
 ## 支援内容
 
-児童の健やかな成長を支援。3歳未満：15,000円、3歳から高校生年代：10,000円、第3子以降：30,000円
+児童の健やかな成長を支援
 
 ## 期間
 
@@ -31,4 +31,4 @@ facts_sha256: 11228d6d134b3bcdac81993c1bc7be5bcc14910bb5c1fd47be26c41a697e92ee
 
 ## 問い合わせ
 
-児童手当係（電話：03-5984-5824）
+練馬区役所子育て支援課児童手当係（電話：03-5984-5824）

@@ -10,7 +10,7 @@ source_updated: '2026-06-01'
 license: 許可なく複製・転用・販売を禁止
 attribution: 玉村町「玉村町 高齢者・介護支援」を加工して作成
 content_sha256: 7b428d9e9c48ff332e76d0c1b96101b687e3789b2ebf595620aaa2bd6cd2bdf7
-facts_sha256: 5253b68468f6c76d6e362915290a6f1ecd32ae674eab67489f01f386e0a76ef9
+facts_sha256: 7b428d9e9c48ff332e76d0c1b96101b687e3789b2ebf595620aaa2bd6cd2bdf7
 ---
 
 # 高齢者・介護支援
@@ -23,8 +23,4 @@ facts_sha256: 5253b68468f6c76d6e362915290a6f1ecd32ae674eab67489f01f386e0a76ef9
 
 ## 期間
 
-2026年11月19日
-
-## 問い合わせ
-
-地域包括支援センター
+2026年12月23日

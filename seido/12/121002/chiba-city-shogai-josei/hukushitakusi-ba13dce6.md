@@ -10,7 +10,7 @@ source_updated: '2026-12-22'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 障害者への助成・支援制度」を加工して作成
 content_sha256: 61a26b6863fbb4da52af32e68b11d1f31c549644ded2b130c17462b159631d0b
-facts_sha256: bc4dc36770e91d8d7b529355f393225c6ed97c0740d11ee5bae14fe6adcbddfe
+facts_sha256: 61a26b6863fbb4da52af32e68b11d1f31c549644ded2b130c17462b159631d0b
 ---
 
 # 福祉タクシー事業・自動車燃料費等助成事業のご案内

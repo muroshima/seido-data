@@ -10,7 +10,7 @@ source_updated: '2025-05-01'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 手当・補助（子育て）」を加工して作成
 content_sha256: 75cafb4514012b893c18bdff12844b732511d966a0c207ca4b4cacdee73f5c03
-facts_sha256: 6844bf215705220639c9b9b64a6ced2a6b8247e6e14aec86870407a93827a9a1
+facts_sha256: 75cafb4514012b893c18bdff12844b732511d966a0c207ca4b4cacdee73f5c03
 ---
 
 # 母子および父子家庭生活資金の貸付

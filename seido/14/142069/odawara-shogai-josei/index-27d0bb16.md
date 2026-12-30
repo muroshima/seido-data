@@ -10,7 +10,7 @@ source_updated: null
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 各種助成・給付制度（障がい）」を加工して作成
 content_sha256: d02c71896c6fe9151cb6fb0db2266bec10e201b9639d6103b9567f1c222e5376
-facts_sha256: 3f058e1d7e3cf96a253ee93734b2a8e1b498aaafbb717a4686f6043ed3c21d52
+facts_sha256: d02c71896c6fe9151cb6fb0db2266bec10e201b9639d6103b9567f1c222e5376
 ---
 
 # 一覧を見る
@@ -25,6 +25,6 @@ facts_sha256: 3f058e1d7e3cf96a253ee93734b2a8e1b498aaafbb717a4686f6043ed3c21d52
 
 福祉タクシー利用助成
 
-## 利用方法
+## 問い合わせ
 
-福祉健康部：障がい福祉課
+福祉健康部 障がい福祉課

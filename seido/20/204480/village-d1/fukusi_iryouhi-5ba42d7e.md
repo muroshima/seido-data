@@ -9,7 +9,7 @@ source_id: fukusi_iryouhi-5ba42d7e
 source_updated: null
 license: 不明
 attribution: 生坂村「生坂村 福祉医療費給付制度」を加工して作成
-content_sha256: 946746f424c9861ffbef485c33b567b4d513bb55d31662e060cc1ce8c5fb9698
+content_sha256: 71fc34d080a53bda1be6ae8d882210cdb3caf07f526fa2e9a7159174d7dcf3f1
 facts_sha256: 946746f424c9861ffbef485c33b567b4d513bb55d31662e060cc1ce8c5fb9698
 ---
 

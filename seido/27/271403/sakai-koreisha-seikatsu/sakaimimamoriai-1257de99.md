@@ -9,7 +9,7 @@ source_id: sakaimimamoriai-1257de99
 source_updated: '2025-09-01'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 高齢者生活支援」を加工して作成
-content_sha256: aa9adadf3c9357d3efab5101974f34ec3a68c5afe9b582dda124988db120f53a
+content_sha256: 9effa7c39969e215aec26917c5c5049e286e85ca05510bbbd578383b03d0e75c
 facts_sha256: null
 ---
 

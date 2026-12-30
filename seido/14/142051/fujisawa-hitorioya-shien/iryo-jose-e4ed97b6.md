@@ -10,7 +10,7 @@ source_updated: '2026-12-08'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 ひとり親家庭支援」を加工して作成
 content_sha256: 6a6a87d68fe94dc49aea48cc5cb1690a80352884ae9e8a9859768136648ebce7
-facts_sha256: 526d2e34b38e6bfbc39d1c9d26abaa6768076dc49137891887a778a6f0a45be7
+facts_sha256: 6a6a87d68fe94dc49aea48cc5cb1690a80352884ae9e8a9859768136648ebce7
 ---
 
 # ひとり親家庭等医療費助成制度
@@ -35,4 +35,4 @@ facts_sha256: 526d2e34b38e6bfbc39d1c9d26abaa6768076dc49137891887a778a6f0a45be7
 
 ## 問い合わせ
 
-藤沢市役所 子育て給付課（046-222-2222）
+藤沢市役所 子育て給付課（046-222-1111）

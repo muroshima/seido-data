@@ -10,7 +10,7 @@ source_updated: '2026-05-01'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 ひとり親家庭支援」を加工して作成
 content_sha256: fedb34bd48d11f106203fc6ff09703773c5307d569cc917d738fefdb92d14718
-facts_sha256: f0cb2171d26dc0e24666029510d44e5d92896c39dad8bc83d5b31b58397bc666
+facts_sha256: fedb34bd48d11f106203fc6ff09703773c5307d569cc917d738fefdb92d14718
 ---
 
 # ひとり親家庭相談
@@ -31,4 +31,4 @@ facts_sha256: f0cb2171d26dc0e24666029510d44e5d92896c39dad8bc83d5b31b58397bc666
 
 ## 問い合わせ
 
-0466-50-3580
+0466-50-3580（直通）

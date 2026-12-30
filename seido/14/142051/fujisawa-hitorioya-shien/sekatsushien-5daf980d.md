@@ -10,7 +10,7 @@ source_updated: '2026-03-30'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 ひとり親家庭支援」を加工して作成
 content_sha256: 2d604f7e56d64b55b0b6bbdfcc194986a5332ec7bd5925b082f3039cc36e762b
-facts_sha256: 91aad942996d8f37d493acd49587e6a2cb6e29fc35bc194b48afe114e19683cf
+facts_sha256: 2d604f7e56d64b55b0b6bbdfcc194986a5332ec7bd5925b082f3039cc36e762b
 ---
 
 # ひとり親家庭等日常生活支援事業

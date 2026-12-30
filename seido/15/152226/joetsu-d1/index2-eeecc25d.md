@@ -9,7 +9,7 @@ source_id: index2-eeecc25d
 source_updated: '2026-12-28'
 license: 不明
 attribution: 上越市「上越市 医療費助成」を加工して作成
-content_sha256: c597b3c9b30589dad83da1578cf546d988d214f712015e16a39f853304d66e94
+content_sha256: 6419e8604122273f040b4b6a2744f888cc4ed4ddd1d45f343cddf3b8a9ac2a38
 facts_sha256: a33842f9fefc67f049d50f8924b6e0ba344648e018a6ae850e667c749a2bd35b
 ---
 

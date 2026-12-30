@@ -10,7 +10,7 @@ source_updated: '2026-03-16'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 手当・年金（障がい）」を加工して作成
 content_sha256: e907d13318683d5b1a81052302659f85259a38f08042d34b770381eb871adf4e
-facts_sha256: b2fa40ac17dd47b0c71614c136bc12b8431c3e7f17139d105e512fdfea3ec6a9
+facts_sha256: e907d13318683d5b1a81052302659f85259a38f08042d34b770381eb871adf4e
 ---
 
 # 障害児福祉手当について

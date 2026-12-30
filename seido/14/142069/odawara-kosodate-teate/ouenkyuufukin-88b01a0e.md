@@ -10,7 +10,7 @@ source_updated: '2026-03-19'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 届出・手当・給付金」を加工して作成
 content_sha256: 01319ffaefcd4ccacd353fdcafe1807d1c4a289a6397b4a159b370d43f51cbc8
-facts_sha256: 41f1098bab6c0f7ba7cb68f9bc9d472882940dde4a47f8799b33fb87847d1979
+facts_sha256: 01319ffaefcd4ccacd353fdcafe1807d1c4a289a6397b4a159b370d43f51cbc8
 ---
 
 # 妊婦のための支援給付（旧・出産・子育て応援給付金）
@@ -19,7 +19,7 @@ facts_sha256: 41f1098bab6c0f7ba7cb68f9bc9d472882940dde4a47f8799b33fb87847d1979
 
 ## 対象者
 
-令和7年4月1日以降妊娠届出書提出者、または胎児心拍確認後の流産・死産・人工妊娠中絶者
+令和7年4月1日以降妊娠届出書提出者、または胎児心拍確認後の流産・人工妊娠中絶者
 
 ## 支援内容
 

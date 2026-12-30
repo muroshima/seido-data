@@ -10,7 +10,7 @@ source_updated: '2026-12-24'
 license: 無断使用・転載・二次利用を禁止（個人的・非営利の複製は可）
 attribution: 海老名市「海老名市 障がいのある方・事業所の方へ」を加工して作成
 content_sha256: 447a10cd35c3e4ce63df47e258022ca7054befcf39c9402ac2f94de3a16ad107
-facts_sha256: 9bc1c19c3720363cd5ef17b28ba930824f1002df7d8f96ee54a77f4fd2cab027
+facts_sha256: 447a10cd35c3e4ce63df47e258022ca7054befcf39c9402ac2f94de3a16ad107
 ---
 
 # 要約筆記講習会
@@ -23,7 +23,7 @@ facts_sha256: 9bc1c19c3720363cd5ef17b28ba930824f1002df7d8f96ee54a77f4fd2cab027
 
 ## 支援内容
 
-話の内容を聞き取り、要点をまとめながら文字にすること
+話の内容を聞き取り、要点をまとめた文字で伝える方法
 
 ## 期間
 
@@ -31,7 +31,7 @@ facts_sha256: 9bc1c19c3720363cd5ef17b28ba930824f1002df7d8f96ee54a77f4fd2cab027
 
 ## 利用方法
 
-パソコンでキーボード入力
+ノートパソコンを持参し、ソフトをインストール
 
 ## 問い合わせ
 

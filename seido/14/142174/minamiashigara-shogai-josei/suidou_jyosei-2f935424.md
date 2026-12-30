@@ -10,7 +10,7 @@ source_updated: '2024-12-25'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 障害者への助成・減免」を加工して作成
 content_sha256: 8e9ab5ee898c530ce8b521f065d88a05a20a99013bce52b45db5f1a28688fd24
-facts_sha256: c02a103f27d4db2a2b523844d6414600df8a6f5b7fe5b031e9e9e7b4e80506a2
+facts_sha256: 8e9ab5ee898c530ce8b521f065d88a05a20a99013bce52b45db5f1a28688fd24
 ---
 
 # 水道料金・下水道使用料の助成

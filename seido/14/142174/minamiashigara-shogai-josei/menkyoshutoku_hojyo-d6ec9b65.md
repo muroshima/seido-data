@@ -10,7 +10,7 @@ source_updated: '2014-03-11'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 障害者への助成・減免」を加工して作成
 content_sha256: 8023717dd0477b35b192f4ded9dc6435f0443c23aeb36bc1a344844b34401e25
-facts_sha256: 72ccee31a2e64b8ea5d17f2b375d41b7f53323cc263af1dbbce39f4da72c93cc
+facts_sha256: 8023717dd0477b35b192f4ded9dc6435f0443c23aeb36bc1a344844b34401e25
 ---
 
 # 運転免許取得費用補助

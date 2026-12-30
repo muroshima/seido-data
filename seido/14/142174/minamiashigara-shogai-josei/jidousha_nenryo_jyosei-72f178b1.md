@@ -10,7 +10,7 @@ source_updated: '2014-03-11'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 障害者への助成・減免」を加工して作成
 content_sha256: 51a7e5f1b10446b7dffd82484d2dd7e8bbd6df55dbce5bac3a872c8ce8cafefc
-facts_sha256: 74d37e70bd4c24ce7ef28b3385f345172ef74087ef5826d65561c7b40438c5ba
+facts_sha256: 51a7e5f1b10446b7dffd82484d2dd7e8bbd6df55dbce5bac3a872c8ce8cafefc
 ---
 
 # 自動車燃料費助成
@@ -19,7 +19,7 @@ facts_sha256: 74d37e70bd4c24ce7ef28b3385f345172ef74087ef5826d65561c7b40438c5ba
 
 ## 対象者
 
-身体障害者手帳1級、2級で、本人または同居家族が所有する自家用自動車を自ら運転し、市民税非課税世帯に属する者
+身体障害者手帳1級・2級で、本人または同居家族が所有する自家用車を自ら運転し、市民税非課税世帯に属する者
 
 ## 支援内容
 

@@ -10,7 +10,7 @@ source_updated: '2014-03-11'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 障害者への助成・減免」を加工して作成
 content_sha256: faa3409edeb2f3ccd4d3246c8ceaca3e2e52fd93a92513e21c47a08b84bccea4
-facts_sha256: 60990c0e32ed571d7909f52b66bddf85cbe985a86cd9cb7683b501c7d80e059f
+facts_sha256: faa3409edeb2f3ccd4d3246c8ceaca3e2e52fd93a92513e21c47a08b84bccea4
 ---
 
 # 日常生活の援助
@@ -23,11 +23,11 @@ facts_sha256: 60990c0e32ed571d7909f52b66bddf85cbe985a86cd9cb7683b501c7d80e059f
 
 ## 支援内容
 
-文化施設入場料無料または割引
+文化施設入場料無料・割引
 
 ## 利用方法
 
-施設等に提示
+施設等に直接問い合わせ
 
 ## 問い合わせ
 

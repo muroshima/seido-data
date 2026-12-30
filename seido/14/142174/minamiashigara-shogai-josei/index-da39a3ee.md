@@ -10,7 +10,7 @@ source_updated: null
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 障害者への助成・減免」を加工して作成
 content_sha256: 1cff4af2d6015255a8c8b06de2f20eafd5c62523e4bbd43128dae35f7e497db8
-facts_sha256: 3ca8b0ad52cb99922ed25adbada3c1faabea761a1183b1512227d06ec76ba5a1
+facts_sha256: 1cff4af2d6015255a8c8b06de2f20eafd5c62523e4bbd43128dae35f7e497db8
 ---
 
 # 南足柄市

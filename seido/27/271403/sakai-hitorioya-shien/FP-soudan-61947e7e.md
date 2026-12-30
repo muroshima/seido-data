@@ -9,7 +9,7 @@ source_id: FP-soudan-61947e7e
 source_updated: '2026-11-11'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: 9a9c3947f5be92327c573ba1fd1a79b8cef1e068cae1579d53e05e05cfaaf374
+content_sha256: 869e7cc368633d78f53f941c622f9f34202ffce0d6e847ada6f4a05f837f5cb9
 facts_sha256: 31c341d8a4186d8bb1909199b0b3cc9a80098379f1db7cd628a2f127c457c16a
 ---
 

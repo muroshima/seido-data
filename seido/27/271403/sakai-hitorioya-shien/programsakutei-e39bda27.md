@@ -9,7 +9,7 @@ source_id: programsakutei-e39bda27
 source_updated: '2020-02-05'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: 01112244c18036d6ee5e50a6bd8d003ed2a7a200c4b656ec32971adc8c71af1a
+content_sha256: 87d10790b966772927db2d93b33c6b2fc226e961a388d3a08553dca99484bd0c
 facts_sha256: 18f53d9283f43c99b879a568b3120385bf6b2416aad59fb09b54445b9f9d096f
 ---
 

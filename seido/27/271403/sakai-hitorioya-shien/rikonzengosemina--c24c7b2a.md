@@ -9,7 +9,7 @@ source_id: rikonzengosemina--c24c7b2a
 source_updated: '2026-11-20'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: 8ebc285297bd8eb20e54e92ac1027163967b82b3c8922b1f90a93fa16cfc7a9c
+content_sha256: 4d20543a9db806777860eb69c435a76252b3909e380cc73de587a32865bef8a5
 facts_sha256: c4b09c0222950a3d4128287d05540dca1c2dd83acc84355fd3159996c58491d1
 ---
 

@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kenko_fukushi/seikatsushien/seikatsushien/seikatsukonkyuusha/juukyokakuhokyuuhu.html
 source: matsudo-josei-teate
 source_id: juukyokakuhokyuuhu-d3954958
-source_updated: '2026-07-13'
+source_updated: '2027-01-01'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 くらしの目的別 助成・手当」を加工して作成
-content_sha256: 4a3eae2a8aaacd17d43d7e4c3573a85cece591b7d4a65b47c53d9dd0161a266e
+content_sha256: d0b03e751fc1b12bc7a6bb8feefda9853536fb596fc3aafdf805667b51de49b0
 facts_sha256: 4a3eae2a8aaacd17d43d7e4c3573a85cece591b7d4a65b47c53d9dd0161a266e
 ---
 

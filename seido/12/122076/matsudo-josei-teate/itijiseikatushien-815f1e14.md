@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kenko_fukushi/seikatsushien/seikatsushien/seikatsukonkyuusha/itijiseikatushien.html
 source: matsudo-josei-teate
 source_id: itijiseikatushien-815f1e14
-source_updated: '2025-04-01'
+source_updated: '2027-01-01'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 くらしの目的別 助成・手当」を加工して作成
-content_sha256: 1851b4f2b36b99075c7df81bec05d710d17bf34e748fddae7a7a0924e52ec135
+content_sha256: 2d0da6975fe5d43acbba429cc2115b6ee787a8013b6670f0c0b560ff4621dbcf
 facts_sha256: 1851b4f2b36b99075c7df81bec05d710d17bf34e748fddae7a7a0924e52ec135
 ---
 

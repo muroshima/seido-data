@@ -6,10 +6,10 @@ support: null
 url: https://www.city.saijo.ehime.jp/soshiki/kosodateshien/omutsu-kigen.html
 source: saijo-d1
 source_id: omutsu-kigen-a5e641c3
-source_updated: '2026-01-13'
+source_updated: '2027-01-01'
 license: 不明
 attribution: 西条市「西条市 手当・助成」を加工して作成
-content_sha256: 161e2511b69a1628c5252a42ea8a24acb5d92587432902a1764ba109588386e0
+content_sha256: b2feb8a680ae1f6baec9e747a1b8d3cd0f6ae7396319d81a874089798afa6823
 facts_sha256: 161e2511b69a1628c5252a42ea8a24acb5d92587432902a1764ba109588386e0
 ---
 

@@ -9,7 +9,7 @@ source_id: takusiken-3445a874
 source_updated: '2026-03-18'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 各種助成・給付制度（障がい）」を加工して作成
-content_sha256: ab180fcae2c4c20ca1f9548fafbd0117d99e5948ce892a0f2ca3228e06897bb5
+content_sha256: 43bfc3d07db74ae1363dded075404f76de3a30fc8083d4fc135445607ec2dfe5
 facts_sha256: ab180fcae2c4c20ca1f9548fafbd0117d99e5948ce892a0f2ca3228e06897bb5
 ---
 

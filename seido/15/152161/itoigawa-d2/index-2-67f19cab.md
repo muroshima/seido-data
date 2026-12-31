@@ -9,7 +9,7 @@ source_id: index-2-67f19cab
 source_updated: '2026-12-21'
 license: 不明
 attribution: 糸魚川市「糸魚川市 支援・補助」を加工して作成
-content_sha256: 02f3ec5032fed76f9cad10b42d75674ad98a9fa308693bfbb1e6ad8b4d928f56
+content_sha256: d26cc3cba1131ec7daf7353b46f959e7671f2353623c896414391646c6687fa7
 facts_sha256: f4bcfacfae5def549938826f5f91c11b93529064897f720358889df0c0b0d744
 ---
 

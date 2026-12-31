@@ -9,7 +9,7 @@ source_id: hitori_iryo-416d4e01
 source_updated: null
 license: 不明
 attribution: 越知町「越知町 ひとり親家庭等の医療費の助成 住民課」を加工して作成
-content_sha256: 41669ebf1da7e94f34717d7284dded4ac1877c90510c19a34bd820869e0fcab8
+content_sha256: 3443ba6a1592213d06e9dfad7049d94bcc76904a2eb65397630fac31e65629f1
 facts_sha256: 41669ebf1da7e94f34717d7284dded4ac1877c90510c19a34bd820869e0fcab8
 ---
 

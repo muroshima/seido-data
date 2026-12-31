@@ -6,10 +6,10 @@ support: null
 url: https://www.city.fujisawa.kanagawa.jp/shogaifu/kenko/kenko/iryohi/netakiri.html
 source: fujisawa-iryohi-josei
 source_id: netakiri-0e18ea0d
-source_updated: '2026-05-01'
+source_updated: '2027-01-01'
 license: 私的使用・引用を除き無断使用・複製・転載・改変を禁止
 attribution: 藤沢市「藤沢市 医療費助成」を加工して作成
-content_sha256: b45f2fac107f28e99316ec19fa0c30f968818664ec1f96a8fc9f6cc04b68291e
+content_sha256: 0324bb5b76055ec1cf075f12307050a6bea7c172049d19d7faa4c3372b9014c8
 facts_sha256: b45f2fac107f28e99316ec19fa0c30f968818664ec1f96a8fc9f6cc04b68291e
 ---
 

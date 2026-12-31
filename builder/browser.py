@@ -10,7 +10,8 @@
 - ブラウザは 1 度に 1 つだけ開き、Cookie をもらったら閉じる。サンドボックスを効かせる
 - ブラウザが読みに行くのは同じホストだけ。ほかのホスト（解析タグ・地図など）と画像・フォント・
   動画は読まない。改ざんされたページから LAN や別のサイトへ向けられないように
-- 画面は DISPLAY のものを使う。ウィンドウは画面の外に置く
+- 画面は DISPLAY のものを使う。ウィンドウは最小化して画面の外に置く（WSLg は位置の指定を
+  聞かずにデスクトップへ出すので、最小化しないと巡回のたびに自宅 PC の作業の邪魔になる）
 - ブラウザが失敗したら（画面が無い・時間切れなど）、理由を標準エラーに出して None を返す
 """
 
@@ -79,7 +80,7 @@ def _open(top: str, host: str | None, user_agent: str) -> list[dict]:
         browser = p.chromium.launch(
             headless=False,
             chromium_sandbox=True,
-            args=["--window-position=-3000,-3000", "--window-size=800,600"],
+            args=["--start-minimized", "--window-position=-3000,-3000", "--window-size=800,600"],
         )
         try:
             context = browser.new_context(user_agent=user_agent)

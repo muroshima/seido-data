@@ -6,10 +6,10 @@ support: null
 url: https://www.city.sumida.lg.jp/kosodate_kyouiku/kosodate_site/teate_jyosei_shien/teate_zyosei/jyosei/hitorioyairyou.html
 source: sumida-kosodate-teate
 source_id: hitorioyairyou-833a5254
-source_updated: '2026-03-16'
+source_updated: '2027-01-01'
 license: 著作権法上の行為を除き無断使用・転載禁止
 attribution: 墨田区「手当・助成・支援（子育て応援サイト）」を加工して作成
-content_sha256: b78365d5625cc18afc5a6cc85cd297ac311d1b35a72b12d608311360eba04ba9
+content_sha256: 4d598213a9e272509eab499a52471ed1a0bd9c75f17c550507e5922ea59fe73e
 facts_sha256: b78365d5625cc18afc5a6cc85cd297ac311d1b35a72b12d608311360eba04ba9
 ---
 

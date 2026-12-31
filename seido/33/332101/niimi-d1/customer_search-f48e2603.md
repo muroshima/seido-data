@@ -9,7 +9,7 @@ source_id: customer_search-f48e2603
 source_updated: '2024-09-02'
 license: 不明
 attribution: 新見市「新見市 移住への支援制度」を加工して作成
-content_sha256: f57a875d187969d1bbd35bd089666a708fa7bb95b2eaa250138bb63492efe216
+content_sha256: cf95288846ce5e43f4504e8398dd86d7ddf6360d2cc3db03e8a552b51bc77f5b
 facts_sha256: 47a9b1935d08902aec381e509c22ed646595410c1b10be4d385d7d56052bb580
 ---
 

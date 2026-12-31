@@ -9,7 +9,7 @@ source_id: shougaijifukusiteate-31d9a9a2
 source_updated: '2026-03-16'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 手当・年金（障がい）」を加工して作成
-content_sha256: e907d13318683d5b1a81052302659f85259a38f08042d34b770381eb871adf4e
+content_sha256: 057dcc2f9bff25ed3a1ad69e2363d0c92d97c0c0c1f4d9a3310946af12ffda9b
 facts_sha256: e907d13318683d5b1a81052302659f85259a38f08042d34b770381eb871adf4e
 ---
 

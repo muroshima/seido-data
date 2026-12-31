@@ -6,10 +6,10 @@ support: null
 url: https://www.city.matsudo.chiba.jp/kosodate/matsudodekosodate/kosodatenavi/teate_jyosei/funin-senshiniryou.html
 source: matsudo-kosodate-teate
 source_id: funin-senshiniryou-7817c21d
-source_updated: '2025-04-01'
+source_updated: '2027-01-01'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 まつどDE子育て 各種給付・助成」を加工して作成
-content_sha256: 8c13fadf0e65c83a77e84e18bab69fa2572e10ac11eaeb961aef7d0fac85bee1
+content_sha256: 4a71aa9a6a92daf1925018cc6442f8c25ee0130f76780e73e6df7da018663231
 facts_sha256: 8c13fadf0e65c83a77e84e18bab69fa2572e10ac11eaeb961aef7d0fac85bee1
 ---
 

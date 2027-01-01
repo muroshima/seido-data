@@ -10,7 +10,7 @@ source_updated: '2026-12-24'
 license: 文章は出所明示で引用・転載・複製可（それ以外の無断転載は禁止）
 attribution: 箕面市「箕面市 助成・手当（こんなときは）」を加工して作成
 content_sha256: 07ac0d29edac6ab0bcbae211d6fc847ed57a4dd5aa927ac0067441ec19f2e74a
-facts_sha256: a52b1e3ca8bc556b58086fdefa21d2545659b9838c8c99a79a4377fa7535c052
+facts_sha256: 07ac0d29edac6ab0bcbae211d6fc847ed57a4dd5aa927ac0067441ec19f2e74a
 ---
 
 # 未熟児養育医療給付について

@@ -9,7 +9,7 @@ source_id: kurumaisubank-99094025
 source_updated: '2025-06-10'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 高齢者生活支援」を加工して作成
-content_sha256: 5a1b22bd9c4c6b96995c61e7f81968d6d94977a6a1a29f18f6b1f6e25c7c4975
+content_sha256: 69abcb7a85ef1cc2cf9f9601399ec9950a6514da039fc222d93a442f44df1398
 facts_sha256: 5a1b22bd9c4c6b96995c61e7f81968d6d94977a6a1a29f18f6b1f6e25c7c4975
 ---
 

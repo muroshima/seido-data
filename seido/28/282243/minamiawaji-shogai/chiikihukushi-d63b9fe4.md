@@ -10,7 +10,7 @@ source_updated: '2026-12-24'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 南あわじ市「南あわじ市 障害者」を加工して作成
 content_sha256: 2aac0ea98d72a695c4f412fcb2c784b51bdc11066b37d2f9f01b4d4fea08c431
-facts_sha256: a06a6b6ed8cc8d7f857f57844b47075c60b1bcc71b0a4304fb0e50a218de5af6
+facts_sha256: 2aac0ea98d72a695c4f412fcb2c784b51bdc11066b37d2f9f01b4d4fea08c431
 ---
 
 # 第3期南あわじ市地域福祉計画（素案）に対する意見募集について
@@ -27,8 +27,8 @@ facts_sha256: a06a6b6ed8cc8d7f857f57844b47075c60b1bcc71b0a4304fb0e50a218de5af6
 
 ## 利用方法
 
-ホームページ・市役所・市民交流センター
+郵送・持参・FAX・メール
 
 ## 問い合わせ
 
-福祉課直通
+福祉課直通電話（0799-43-5216）

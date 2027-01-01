@@ -10,7 +10,7 @@ source_updated: '2026-12-23'
 license: 無断使用・複製・転載・改変を禁止（私的使用・引用を除く）
 attribution: 南あわじ市「南あわじ市 障害者」を加工して作成
 content_sha256: a1c111ebb9c20108b494a9f6441d16f92008b94747af0d860741b3ca2cdd537e
-facts_sha256: 1e26bf492fd2abf18fd5016bd418b8b493886614e7c6357ad1b752791f0e64ee
+facts_sha256: a1c111ebb9c20108b494a9f6441d16f92008b94747af0d860741b3ca2cdd537e
 ---
 
 # 障害のある方に対する主な福祉制度について

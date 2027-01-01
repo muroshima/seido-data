@@ -10,7 +10,7 @@ source_updated: '2027-01-01'
 license: 無断の転用・引用・改変を禁止（私的使用・引用など著作権法上認められた場合を除く）
 attribution: 松戸市「松戸市 くらしの目的別 助成・手当」を加工して作成
 content_sha256: ae4c193ee5482d7660ec4c2ad652a7350e0a94bfec25f3e309ffacb07499afe0
-facts_sha256: 8108209ae353cce28ac05601a5ee2e667d2609ea59a194da8005156dcef19b8f
+facts_sha256: ae4c193ee5482d7660ec4c2ad652a7350e0a94bfec25f3e309ffacb07499afe0
 ---
 
 # 家計改善支援事業
@@ -31,4 +31,4 @@ facts_sha256: 8108209ae353cce28ac05601a5ee2e667d2609ea59a194da8005156dcef19b8f
 
 ## 問い合わせ
 
-電話047-366-0077
+松戸市自立相談支援センター

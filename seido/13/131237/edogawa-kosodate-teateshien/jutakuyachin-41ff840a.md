@@ -10,7 +10,7 @@ source_updated: '2026-12-24'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 江戸川区「児童手当・子ども医療費助成・ひとり親への支援」を加工して作成
 content_sha256: ccea40e9c055db02df31856200d25e540719d9f842984997a42946afd86edd1b
-facts_sha256: 955dabf60d356eda06cdb654ab9afa2f799712bc16ef37de3002e9c68164ae5e
+facts_sha256: ccea40e9c055db02df31856200d25e540719d9f842984997a42946afd86edd1b
 ---
 
 # ひとり親家庭民間賃貸住宅家賃等助成
@@ -23,11 +23,7 @@ facts_sha256: 955dabf60d356eda06cdb654ab9afa2f799712bc16ef37de3002e9c68164ae5e
 
 ## 支援内容
 
-転居後の家賃等一部を助成
-
-## 期間
-
-老朽化による立ち退き時
+民間賃貸住宅の家賃等一部を助成
 
 ## 利用方法
 

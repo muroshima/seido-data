@@ -10,7 +10,7 @@ source_updated: '2025-05-07'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 商工業・企業情報」を加工して作成
 content_sha256: a61162635cccf07ec9c93906141100a4ec8d44f9e3fd74b56b590649728e151b
-facts_sha256: 50bc99dc79933ada3a4dce700d48925f4cdb62c6acaab606fa592c55eef9d3e1
+facts_sha256: a61162635cccf07ec9c93906141100a4ec8d44f9e3fd74b56b590649728e151b
 ---
 
 # 生産性向上特別措置法に基づく先端設備等導入計画について

@@ -10,7 +10,7 @@ source_updated: '2026-04-16'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 商工業・企業情報」を加工して作成
 content_sha256: f5ac0c97720ba80aa1017632770af89fc3e6b2967abea63099f6ee92b82c365d
-facts_sha256: dfd2fb94bd65173670d0474753c5e00993e784aa3cf09bf026b352496f50023a
+facts_sha256: f5ac0c97720ba80aa1017632770af89fc3e6b2967abea63099f6ee92b82c365d
 ---
 
 # 中小企業融資制度

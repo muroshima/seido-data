@@ -6,10 +6,10 @@ support: null
 url: https://www.town.harima.lg.jp/sangyo/business/shokogyo/chusho-safety/chusho5gou.html
 source: harima-jigyosha-shokogyo
 source_id: chusho5gou-e1106fd5
-source_updated: '2026-10-01'
+source_updated: '2027-01-01'
 license: 無断複製・転用を禁止
 attribution: 播磨町「播磨町 商工業」を加工して作成
-content_sha256: da061b1e2aa61e58b0fc64a76b983d97705ace9f707a63b5aa9165d834f38caf
+content_sha256: 3e192e3924d1f01d2afa7596c683798d366cbbc7dfe58483b889bd779df0e3a2
 facts_sha256: da061b1e2aa61e58b0fc64a76b983d97705ace9f707a63b5aa9165d834f38caf
 ---
 

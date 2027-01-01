@@ -10,7 +10,7 @@ source_updated: '2027-01-01'
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 千葉市「千葉市 経営・起業の支援」を加工して作成
 content_sha256: a99fc56b48cc327e82379919feb175070e35fe94acc67e8f41cb5aae8cef7047
-facts_sha256: 650730553574eb60a29d791d99c7241b51b5d80e5ae16ccaa8bd48d00831a3e2
+facts_sha256: a99fc56b48cc327e82379919feb175070e35fe94acc67e8f41cb5aae8cef7047
 ---
 
 # セーフティネット保証

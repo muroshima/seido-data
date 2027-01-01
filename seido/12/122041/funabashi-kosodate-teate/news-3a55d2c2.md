@@ -10,7 +10,7 @@ source_updated: null
 license: 無断複製・転用を禁止（私的使用・引用を除く）
 attribution: 船橋市「船橋市 子育てに関する手当・助成」を加工して作成
 content_sha256: 7ae5f187f1fb0546e36c46e1504cc852bd6554f9363268b958ad4f1cb00c0ab5
-facts_sha256: 0cbf236e3a78f45224306600d094b15eff8f695909db06ee1ac8c722bda96a0b
+facts_sha256: 7ae5f187f1fb0546e36c46e1504cc852bd6554f9363268b958ad4f1cb00c0ab5
 ---
 
 # ひとり親家庭等への支援
@@ -23,12 +23,8 @@ facts_sha256: 0cbf236e3a78f45224306600d094b15eff8f695909db06ee1ac8c722bda96a0b
 
 ## 支援内容
 
-学習・キャリア支援
+日常生活支援事業
 
 ## 期間
 
-令和8年度
-
-## 利用方法
-
-申込が必要
+令和8年12月15日

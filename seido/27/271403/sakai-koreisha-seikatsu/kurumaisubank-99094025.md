@@ -10,7 +10,7 @@ source_updated: '2025-06-10'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 高齢者生活支援」を加工して作成
 content_sha256: 5a1b22bd9c4c6b96995c61e7f81968d6d94977a6a1a29f18f6b1f6e25c7c4975
-facts_sha256: 49f01a4bde6287ee3f8874373d88a97f94df3b7b059b72c86fd1b8fbb339a6cb
+facts_sha256: 5a1b22bd9c4c6b96995c61e7f81968d6d94977a6a1a29f18f6b1f6e25c7c4975
 ---
 
 # 車いすバンク事業
@@ -19,11 +19,11 @@ facts_sha256: 49f01a4bde6287ee3f8874373d88a97f94df3b7b059b72c86fd1b8fbb339a6cb
 
 ## 対象者
 
-堺市内に居住し、歩行困難な65歳以上
+堺市内に居住し、疾病等により歩行が困難な65歳以上
 
 ## 支援内容
 
-車いすを無償貸与（3カ月上限）
+車いすを無償で貸与（3カ月上限）
 
 ## 期間
 

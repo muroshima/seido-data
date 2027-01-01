@@ -6,10 +6,10 @@ support: null
 url: https://www.city.asaka.lg.jp/soshiki/60/kaigosiryou0601.html
 source: asaka-korei
 source_id: kaigosiryou0601-ce91e049
-source_updated: '2026-12-01'
+source_updated: '2027-01-01'
 license: 無断複製・転用を禁止（使用は事前相談）
 attribution: 朝霞市「朝霞市 高齢者」を加工して作成
-content_sha256: f4ea46108e782b98d878d274401cad00534cd519cca729bc6373d297ed9f3074
+content_sha256: 4d7dbe45a8322d8953fbd6264f0a2fb3dc1171768b8e7f135b4c8ce4262a7dd3
 facts_sha256: f4ea46108e782b98d878d274401cad00534cd519cca729bc6373d297ed9f3074
 ---
 

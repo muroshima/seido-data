@@ -10,7 +10,7 @@ source_updated: '2026-12-28'
 license: 著作権法上の行為を除き無断転載・改変不可
 attribution: 台東区「手当・助成（便利情報）」を加工して作成
 content_sha256: a6b84b97711af4f329a8d98cdad51fafe607c6160a16270ca8b4ce02ce0a3004
-facts_sha256: 7d8ec96f0632a238f12005a499ffe893cfb447eb29b6a90c6b1ecf283f4bde1d
+facts_sha256: a6b84b97711af4f329a8d98cdad51fafe607c6160a16270ca8b4ce02ce0a3004
 ---
 
 # ひとり親家庭等医療費助成
@@ -19,7 +19,7 @@ facts_sha256: 7d8ec96f0632a238f12005a499ffe893cfb447eb29b6a90c6b1ecf283f4bde1d
 
 ## 対象者
 
-18歳まで（障害者20歳未満）の児童をひとり親家庭等で養育する保護者。
+18歳まで（障害者20歳未満）の児童を養育するひとり親家庭。離婚・死亡・DV・遺棄・障害・措置入所など。
 
 ## 支援内容
 
@@ -31,7 +31,7 @@ facts_sha256: 7d8ec96f0632a238f12005a499ffe893cfb447eb29b6a90c6b1ecf283f4bde1d
 
 ## 利用方法
 
-医療機関で（親）医療証を提示
+医療機関で（親）医療証提示
 
 ## 問い合わせ
 

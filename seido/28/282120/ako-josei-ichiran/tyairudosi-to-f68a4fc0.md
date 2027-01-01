@@ -10,7 +10,7 @@ source_updated: '2026-12-01'
 license: 無断で複写・複製・配布・送信を禁止
 attribution: 赤穂市「赤穂市 助成事業一覧」を加工して作成
 content_sha256: 5749ee0ea5325bf254ef43beb32f33c7ee63ce020e64947c2541fe06dc497bfe
-facts_sha256: aaa48a1c0360057a21b6f57a15748753a0299bff0e53e2af5ba897c346c920da
+facts_sha256: 5749ee0ea5325bf254ef43beb32f33c7ee63ce020e64947c2541fe06dc497bfe
 ---
 
 # チャイルドシート購入費助成事業
@@ -31,4 +31,4 @@ facts_sha256: aaa48a1c0360057a21b6f57a15748753a0299bff0e53e2af5ba897c346c920da
 
 ## 利用方法
 
-申請書提出と領収書等の提出が必要
+領収書・保証書・取扱説明書を提出

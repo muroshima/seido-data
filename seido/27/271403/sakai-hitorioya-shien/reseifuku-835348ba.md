@@ -10,7 +10,7 @@ source_updated: '2026-09-18'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: 96ace15c8f84f8492b7a075eef8508cc8de896c96294ba12d5b5feac8ef743b0
-facts_sha256: ca2b859a322d0b87889e9d5d3a65bb567afb55d40859b6e5dfadf6a30b9a7cdd
+facts_sha256: 96ace15c8f84f8492b7a075eef8508cc8de896c96294ba12d5b5feac8ef743b0
 ---
 
 # リユース制服×ひとり親応援プロジェクト「Re制服」
@@ -25,13 +25,9 @@ facts_sha256: ca2b859a322d0b87889e9d5d3a65bb567afb55d40859b6e5dfadf6a30b9a7cdd
 
 リユース学生服を半額で購入可能
 
-## 期間
-
-令和4年5月10日から
-
 ## 利用方法
 
-ひとり親家庭医療証など提示で購入
+LINEで希望の制服情報を問い合わせ、証書またはクーポン提示で購入
 
 ## 問い合わせ
 

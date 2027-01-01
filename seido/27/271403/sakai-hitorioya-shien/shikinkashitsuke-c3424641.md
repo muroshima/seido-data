@@ -10,7 +10,7 @@ source_updated: '2026-12-21'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: 6064cdd1417f9eec3c5fd7670c1cd8dbfaf80a47fc54988547e297ceb571c0f1
-facts_sha256: 172bf02ef828b31894bc0bcc3a1bd5636da9a3db13a120adb601b4202559ae23
+facts_sha256: 6064cdd1417f9eec3c5fd7670c1cd8dbfaf80a47fc54988547e297ceb571c0f1
 ---
 
 # 母子及び父子並びに寡婦福祉資金貸付制度
@@ -19,7 +19,11 @@ facts_sha256: 172bf02ef828b31894bc0bcc3a1bd5636da9a3db13a120adb601b4202559ae23
 
 ## 対象者
 
-母子・父子・寡婦
+母子・父子・寡婦・孤児等の家庭
+
+## 支援内容
+
+生活支援金の貸付
 
 ## 期間
 
@@ -27,8 +31,8 @@ facts_sha256: 172bf02ef828b31894bc0bcc3a1bd5636da9a3db13a120adb601b4202559ae23
 
 ## 利用方法
 
-申請が必要
+申請書の提出
 
 ## 問い合わせ
 
-堺市役所各区役所子育て支援課、またはこども青少年育成部こども家庭課
+各区役所の子育て支援課

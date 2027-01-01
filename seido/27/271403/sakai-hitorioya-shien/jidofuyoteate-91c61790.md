@@ -10,7 +10,7 @@ source_updated: '2026-08-03'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
 content_sha256: 3ff8286a4195ea58fdfb6110748d4a7d463f8eccbc59b748511ff7e5a172e95f
-facts_sha256: 5d2aed8b4514c1da6a9c44ad2faa544da741b6405b9ecd685bb5e028fb4301e6
+facts_sha256: 3ff8286a4195ea58fdfb6110748d4a7d463f8eccbc59b748511ff7e5a172e95f
 ---
 
 # 児童扶養手当

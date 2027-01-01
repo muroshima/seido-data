@@ -10,7 +10,7 @@ source_updated: null
 license: 無断転載を禁止
 attribution: かすみがうら市「かすみがうら市 高齢者福祉」を加工して作成
 content_sha256: ab3183e30664abbfad9ef0e0e04ac489f8aadf862bf479d60c22da3c53d772d7
-facts_sha256: c248f319eac3ae3d448c3750ce8feb230f8adfcd2f793e6688595eb54d10a4df
+facts_sha256: ab3183e30664abbfad9ef0e0e04ac489f8aadf862bf479d60c22da3c53d772d7
 ---
 
 # 介護長寿課

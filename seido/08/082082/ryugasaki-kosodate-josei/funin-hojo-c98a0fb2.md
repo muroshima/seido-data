@@ -10,7 +10,7 @@ source_updated: '2026-12-22'
 license: 無断使用・転載を禁止（記事紹介時は出典表記を依頼）
 attribution: 龍ケ崎市「龍ケ崎市 子育てに関する手当・助成など」を加工して作成
 content_sha256: d69ac605bf09ea07d2b397f41129cbf7ef42c2835e2da6e6439a8c22db6741bc
-facts_sha256: f40e54961c3597c1d028a71bf56627cb835720eee50432fb08a3529c8eb36a96
+facts_sha256: d69ac605bf09ea07d2b397f41129cbf7ef42c2835e2da6e6439a8c22db6741bc
 ---
 
 # 不妊治療費の助成金
@@ -23,7 +23,7 @@ facts_sha256: f40e54961c3597c1d028a71bf56627cb835720eee50432fb08a3529c8eb36a96
 
 ## 支援内容
 
-生殖補助医療、男性不妊治療、先進医療
+生殖補助医療、男性不妊治療、先進医療の一部
 
 ## 期間
 

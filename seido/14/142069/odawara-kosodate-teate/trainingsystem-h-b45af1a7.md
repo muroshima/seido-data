@@ -10,7 +10,7 @@ source_updated: '2026-06-02'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 届出・手当・給付金」を加工して作成
 content_sha256: 0482c47754c4fefd35f1e7eb67df37b9c89befd82d858c5bb79158bb33fa0265
-facts_sha256: 1808dee991e1627c4ac0e08e1e14bd8ded9d77e5b8a73d09b6499d1670e06970
+facts_sha256: 0482c47754c4fefd35f1e7eb67df37b9c89befd82d858c5bb79158bb33fa0265
 ---
 
 # 母子家庭等自立支援教育訓練給付金事業の支給内容と手続きの方法

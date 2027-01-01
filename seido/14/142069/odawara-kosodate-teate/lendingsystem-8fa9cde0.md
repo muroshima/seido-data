@@ -10,7 +10,7 @@ source_updated: '2026-06-26'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 届出・手当・給付金」を加工して作成
 content_sha256: e1849f9c76876e5835eb508648aedcb4a2a9c154790a47d6067e489333a8be34
-facts_sha256: c7bdda47b4fdebc28088edbf874d274e4250586e4b7f7b43b6300d529672a6b5
+facts_sha256: e1849f9c76876e5835eb508648aedcb4a2a9c154790a47d6067e489333a8be34
 ---
 
 # 神奈川県母子・父子・寡婦福祉資金貸付制度（就学支度資金・修学資金）
@@ -31,4 +31,4 @@ facts_sha256: c7bdda47b4fdebc28088edbf874d274e4250586e4b7f7b43b6300d529672a6b5
 
 ## 問い合わせ
 
-電話0465-33-1453
+小田原市子ども政策課

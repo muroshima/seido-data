@@ -10,7 +10,7 @@ source_updated: '2026-10-22'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 届出・手当・給付金」を加工して作成
 content_sha256: a688c5e0287a50792c82bbd9025c3b3b067b6c384f2ab1e554deed74773208eb
-facts_sha256: 3498569e6bc021b4eee22d520ccc3351036f8e0672911968dd68ecaa1c6136a8
+facts_sha256: a688c5e0287a50792c82bbd9025c3b3b067b6c384f2ab1e554deed74773208eb
 ---
 
 # ひとり親家庭のための各種手当、助成、支援制度について

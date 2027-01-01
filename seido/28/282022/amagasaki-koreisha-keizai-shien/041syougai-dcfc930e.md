@@ -10,7 +10,7 @@ source_updated: '2026-12-28'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 尼崎市「尼崎市 高齢者 経済的支援」を加工して作成
 content_sha256: f8cd626ea2987b8d56b936ae56de0b267de43661d8fcc4e06b0387d02e145d4a
-facts_sha256: 18601e43936942f32f4f35c18211ead77ab44d07dfba5366a402ffa8fa99bdd0
+facts_sha256: f8cd626ea2987b8d56b936ae56de0b267de43661d8fcc4e06b0387d02e145d4a
 ---
 
 # 障害者控除対象者認定書の発行について

@@ -108,17 +108,18 @@ jobs:
           # 始めてから 210 分で、残りの取得元は（取れていても）次の実行に回す
           SEIDO_RUN_BUDGET: "12600"
           SEIDO_FAILED_FILE: ${{ runner.temp }}/failed.tsv
-          # 関門は画面ありのブラウザでないと通らない。自宅 PC（WSL）の WSLg の画面を使う
+          # 関門は画面ありのブラウザでないと通らない。画面は Xvfb の仮想の画面にする。
+          # WSLg の画面（DISPLAY=:0）では、外に置いてもウィンドウが自宅 PC のデスクトップに出る
           SEIDO_BROWSER: "1"
-          DISPLAY: ":0"
         run: |
           allow=()
           for sid in $ALLOW_DROP; do allow+=(--allow-drop "$sid"); done
+          # -a: 空いている画面番号を使う。終わったら Xvfb も止まる
           if [ -n "$SOURCE_IDS" ]; then
             # shellcheck disable=SC2086 # 空白区切りを引数に分けたい
-            uv run seido update $SOURCE_IDS --commit "${allow[@]}"
+            xvfb-run -a uv run seido update $SOURCE_IDS --commit "${allow[@]}"
           else
-            uv run seido update --daily --commit "${allow[@]}"
+            xvfb-run -a uv run seido update --daily --commit "${allow[@]}"
           fi
       # 一部の取得元が失敗して exit 2 でも、取れた分のコミットは積む。
       # 実行中に main へ入った変更の上に載せ直してから push する。Mac の fill が同じページの

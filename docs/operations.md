@@ -48,7 +48,7 @@ macOS の launchd で起動する例です（`gh` が認証済みであること
 
 ## 巡回の runner に要るもの
 
-- 画面: Imperva（Incapsula）の関門は画面ありの Chromium でないと通らない（#238）。`update.yml` は `DISPLAY=:0`（自宅 PC の WSL の WSLg の画面）を使う。ウィンドウは画面の外に開き、Cookie をもらったら閉じる
+- 画面: Imperva（Incapsula）の関門は画面ありの Chromium でないと通らない（#238）。`update.yml` は `xvfb-run` で Xvfb の仮想の画面を用意して使う（runner に `xvfb` パッケージが要る）。WSLg の画面（`DISPLAY=:0`）ではウィンドウが自宅 PC のデスクトップに出るので使わない。Cookie をもらったらブラウザを閉じる
 - Chromium: `update.yml` が `uv run playwright install chromium` で入れる（約 700MB、`~/.cache/ms-playwright`）
 
 ## Mac の取り出しを止めている

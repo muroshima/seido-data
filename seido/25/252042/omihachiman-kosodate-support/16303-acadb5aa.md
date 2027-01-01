@@ -10,7 +10,7 @@ source_updated: '2026-03-09'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 近江八幡市「近江八幡市 サポート（未就学児）」を加工して作成
 content_sha256: d4ce75298c50e0704b70c892685196c6def51485b883c1e825d2150769fa1a35
-facts_sha256: 43c2f81f3aa6dce8a00eb25adef2eb2cd926e31d9b62809d9a3cc706caf1daf8
+facts_sha256: d4ce75298c50e0704b70c892685196c6def51485b883c1e825d2150769fa1a35
 ---
 
 # 「離乳食教室」のお知らせ

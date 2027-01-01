@@ -10,7 +10,7 @@ source_updated: null
 license: 許可なく使用・複製・転載を禁止（私的利用等を除く）
 attribution: 境町「境町 医療費助成」を加工して作成
 content_sha256: bd885fbc8b747a0b8abecf7d000fca651f63e35e9d494a40a3dfe4ceb44a5766
-facts_sha256: a4c2f4bf106213e41d7007f264e16d0db7aa44b90dfddcdcc9ef26471ad8423f
+facts_sha256: bd885fbc8b747a0b8abecf7d000fca651f63e35e9d494a40a3dfe4ceb44a5766
 ---
 
 # 社会福祉課
@@ -19,11 +19,11 @@ facts_sha256: a4c2f4bf106213e41d7007f264e16d0db7aa44b90dfddcdcc9ef26471ad8423f
 
 ## 対象者
 
-非課税世帯
+孤立・孤独に悩む方
 
 ## 期間
 
-令和6年度
+2026年12月17日掲載
 
 ## 問い合わせ
 

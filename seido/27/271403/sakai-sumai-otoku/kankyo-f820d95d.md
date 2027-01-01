@@ -10,7 +10,7 @@ source_updated: '2025-12-16'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 住まいのお得情報」を加工して作成
 content_sha256: 3bc297b2b6cafafb85bc273f1b9b650099a82dcf08de9f49bcff431ef898c8f8
-facts_sha256: 8b5b8936d8d43775d1b3fde2f0c990c0c08362e2d35930f10908ffea41b38484
+facts_sha256: 3bc297b2b6cafafb85bc273f1b9b650099a82dcf08de9f49bcff431ef898c8f8
 ---
 
 # 環境への配慮に関するもの
@@ -19,4 +19,16 @@ facts_sha256: 8b5b8936d8d43775d1b3fde2f0c990c0c08362e2d35930f10908ffea41b38484
 
 ## 支援内容
 
-環境配慮関連の補助金
+住まいに関する補助・助成
+
+## 期間
+
+2026年 第46週
+
+## 利用方法
+
+各ページの担当部署へ問い合わせ
+
+## 問い合わせ
+
+堺市広報課 Twitter

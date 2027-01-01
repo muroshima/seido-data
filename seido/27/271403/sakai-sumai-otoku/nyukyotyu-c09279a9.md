@@ -10,9 +10,13 @@ source_updated: '2026-02-12'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 住まいのお得情報」を加工して作成
 content_sha256: 2740a0a14b43aea85af2f7eaa36f0202bb20f744ba74f459c376cb164adfbdb1
-facts_sha256: null
+facts_sha256: 2740a0a14b43aea85af2f7eaa36f0202bb20f744ba74f459c376cb164adfbdb1
 ---
 
 # 堺市営住宅に入居中の方へ
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 問い合わせ
+
+電話072-228-8113

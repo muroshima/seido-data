@@ -10,7 +10,7 @@ source_updated: '2024-07-08'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 住まいのお得情報」を加工して作成
 content_sha256: e7d1143dc4408224517b9fa2b50d7dfc6fb765115843832a3eca5a14494a186d
-facts_sha256: a0074d4d43c80c044af2996e95e60205a32e346b2d44fbe2bd8dd895af796a9f
+facts_sha256: e7d1143dc4408224517b9fa2b50d7dfc6fb765115843832a3eca5a14494a186d
 ---
 
 # 国の補助制度等

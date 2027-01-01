@@ -10,7 +10,7 @@ source_updated: null
 license: 無断使用・複製・転載・改変等を禁止（著作権法上認められた場合を除く）
 attribution: 山添村「山添村 福祉・医療・健康」を加工して作成
 content_sha256: 7deea3376b2be80ab64045b0a0436fc1fdb5a09303cd0c92537fbcac17b8c58a
-facts_sha256: 05ce26026838be7761838da3479a3d60d7097aff4d69cf2262cbd26c067a04ec
+facts_sha256: 7deea3376b2be80ab64045b0a0436fc1fdb5a09303cd0c92537fbcac17b8c58a
 ---
 
 # 介護保険で受けられるサービス

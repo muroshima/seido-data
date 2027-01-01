@@ -10,7 +10,7 @@ source_updated: null
 license: 無断使用・複製・転載・改変等を禁止（著作権法上認められた場合を除く）
 attribution: 山添村「山添村 福祉・医療・健康」を加工して作成
 content_sha256: eb1c8f24855015e704ccd5fb4774c7a444b26f75ec02cb3b47f4bc4f069198d5
-facts_sha256: 7fe4c0daecd852e6374db40bdf6e27dceda649260d60d4c1b4685c02b5fd0946
+facts_sha256: eb1c8f24855015e704ccd5fb4774c7a444b26f75ec02cb3b47f4bc4f069198d5
 ---
 
 # 健康山添２１（３期）計画
@@ -31,4 +31,4 @@ facts_sha256: 7fe4c0daecd852e6374db40bdf6e27dceda649260d60d4c1b4685c02b5fd0946
 
 ## 問い合わせ
 
-住民福祉課 TEL：0743-85-0045
+住民福祉課 TEL:0743-85-0045

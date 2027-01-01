@@ -10,7 +10,7 @@ source_updated: '2026-12-24'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 産業振興（事業者向け）」を加工して作成
 content_sha256: b1eae62f6ec1b1f208a8fdfc831de065d1389bbe789a72563a702c4201b72951
-facts_sha256: e1aaff8780c23f868daac7f1b853358aa03de127a2c0d7a0195721350bb9afcd
+facts_sha256: b1eae62f6ec1b1f208a8fdfc831de065d1389bbe789a72563a702c4201b72951
 ---
 
 # 合理的配慮の提供支援に係る助成金事業について
@@ -23,7 +23,7 @@ facts_sha256: e1aaff8780c23f868daac7f1b853358aa03de127a2c0d7a0195721350bb9afcd
 
 ## 支援内容
 
-合理的配慮の提供費用
+合理的配慮の提供費用を助成
 
 ## 期間
 

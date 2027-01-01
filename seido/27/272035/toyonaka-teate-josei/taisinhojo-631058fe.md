@@ -10,7 +10,7 @@ source_updated: '2026-12-28'
 license: 無断複製・転用を禁止
 attribution: 豊中市「豊中市 手当・助成等（分野横断）」を加工して作成
 content_sha256: 7e7202e6a27bb1fb42b2e73f51897e62e150cee63c6edee7a4399be0e1e09f5f
-facts_sha256: ae964518a866832934ed82d14b5ad8d44ff14ab7c3ee1a18c810394c5eace7b3
+facts_sha256: 7e7202e6a27bb1fb42b2e73f51897e62e150cee63c6edee7a4399be0e1e09f5f
 ---
 
 # 耐震補助制度について
@@ -27,8 +27,12 @@ facts_sha256: ae964518a866832934ed82d14b5ad8d44ff14ab7c3ee1a18c810394c5eace7b3
 
 ## 期間
 
-着手（契約）前から申請が必要
+令和8年度（2026年度）受付終了
+
+## 利用方法
+
+着手前手続きが必要
 
 ## 問い合わせ
 
-建築審査課管理係
+建築審査課管理係へ事前連絡必要

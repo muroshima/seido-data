@@ -10,7 +10,7 @@ source_updated: '2025-08-21'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 障害福祉制度」を加工して作成
 content_sha256: ef3ca403667be06f5a486812996c770c929548a1f0d5aaaaa665222404c5f45a
-facts_sha256: 7d8ed2ef9b88f510d98ff7d07dc4ca8fcfffee214928da34fe3170994db3857a
+facts_sha256: ef3ca403667be06f5a486812996c770c929548a1f0d5aaaaa665222404c5f45a
 ---
 
 # 就労系障害福祉サービスの在宅利用の提供について
@@ -19,7 +19,11 @@ facts_sha256: 7d8ed2ef9b88f510d98ff7d07dc4ca8fcfffee214928da34fe3170994db3857a
 
 ## 支援内容
 
-在宅でのサービス利用（在宅訓練）
+在宅での訓練を推進
+
+## 利用方法
+
+通所から在宅訓練併用へ変更
 
 ## 問い合わせ
 

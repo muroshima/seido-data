@@ -10,7 +10,7 @@ source_updated: '2025-03-06'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 障害福祉制度」を加工して作成
 content_sha256: f2045498f480dda883638f958a8f8f87f1970e9a3216d7518bef0340cc4060e0
-facts_sha256: 2d82b29cedf73da1ce93b7da94af0fc410b3823013cc4083f797aae5a9fdd84c
+facts_sha256: f2045498f480dda883638f958a8f8f87f1970e9a3216d7518bef0340cc4060e0
 ---
 
 # 視覚障害者点字新聞購読助成金交付事業
@@ -35,4 +35,4 @@ facts_sha256: 2d82b29cedf73da1ce93b7da94af0fc410b3823013cc4083f797aae5a9fdd84c
 
 ## 問い合わせ
 
-健康福祉部 障害福祉課 障害福祉係
+健康福祉部 障害福祉課 障害福祉係（電話077-561-6972）

@@ -10,7 +10,7 @@ source_updated: '2026-09-09'
 license: 私的使用・引用等を除き無断複製・転用禁止
 attribution: 草津市「草津市 障害福祉制度」を加工して作成
 content_sha256: 7317f3335364a4711dbad32a4a35c9cbb45ec1c0a7f3343fdbb562d31f022e29
-facts_sha256: 41a6d3eb8ac038228f28cdaaf8a136effdcc4d4d0e24cb65dce6cb2806f35735
+facts_sha256: 7317f3335364a4711dbad32a4a35c9cbb45ec1c0a7f3343fdbb562d31f022e29
 ---
 
 # 障害者手帳について
@@ -28,11 +28,3 @@ facts_sha256: 41a6d3eb8ac038228f28cdaaf8a136effdcc4d4d0e24cb65dce6cb2806f35735
 ## 期間
 
 2年間（更新必要）
-
-## 利用方法
-
-申請書・診断書・写真・マイナンバー確認書提出
-
-## 問い合わせ
-
-滋賀県健康福祉部 障害福祉課 障害福祉係

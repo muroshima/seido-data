@@ -10,9 +10,13 @@ source_updated: null
 license: 無断で複製・転用を禁止
 attribution: 高山村「高山村 福祉・介護一覧」を加工して作成
 content_sha256: 5ac402d4996b822dfa2c0bec62de7cb7f0ad4bfb5a64bfdeb83adb7b58dd18de
-facts_sha256: null
+facts_sha256: 5ac402d4996b822dfa2c0bec62de7cb7f0ad4bfb5a64bfdeb83adb7b58dd18de
 ---
 
 # 役場窓口開庁時間
 
 取得元の利用規約により本文は掲載せず、制度の情報だけを取り出しています。正確な内容は `url` のページで確かめてください。
+
+## 問い合わせ
+
+高山村役場 総務課 電話：０２７９－６３－２１１１

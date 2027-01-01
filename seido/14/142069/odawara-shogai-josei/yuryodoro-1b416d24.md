@@ -10,7 +10,7 @@ source_updated: '2023-03-27'
 license: 権利者の許可なく複製・転用等の二次利用を禁止
 attribution: 小田原市「小田原市 各種助成・給付制度（障がい）」を加工して作成
 content_sha256: 16bee39562aebd0e2df539db419d39bb8c910af09e89527eaa8df08ecf759835
-facts_sha256: 69ecdeb257f4116d84755a25a4880455cb8f60ba2c214dd3b060a42661959af4
+facts_sha256: 16bee39562aebd0e2df539db419d39bb8c910af09e89527eaa8df08ecf759835
 ---
 
 # 有料道路の割引(2023年3月27日から制度変更)

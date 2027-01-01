@@ -10,7 +10,7 @@ source_updated: '2026-12-26'
 license: 私的使用・引用を除き無断複製・転載不可
 attribution: 松田町「松田町 子育て支援」を加工して作成
 content_sha256: 0934aac193a83e930e0a108d1f0bcbb2134149b77e69b79eba4cd799c5cfc495
-facts_sha256: 2904d263ddbedc87ed6077bd79f9e5a09b52d7e6cde7bc855b1809b47b8eaf9a
+facts_sha256: 0934aac193a83e930e0a108d1f0bcbb2134149b77e69b79eba4cd799c5cfc495
 ---
 
 # 学童保育
@@ -27,7 +27,7 @@ facts_sha256: 2904d263ddbedc87ed6077bd79f9e5a09b52d7e6cde7bc855b1809b47b8eaf9a
 
 ## 期間
 
-月曜～金曜日
+月曜日から金曜日
 
 ## 問い合わせ
 

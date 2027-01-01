@@ -10,7 +10,7 @@ source_updated: '2027-01-01'
 license: 私的使用・引用を除き無断転載不可
 attribution: 横須賀市「横須賀市 障害者福祉」を加工して作成
 content_sha256: b0a23a4f8ba3a4222521d11508bbc99a6f020bd3c3a0bc5e3db8ccc9d78673d4
-facts_sha256: c130e27b4a7911878b798f1ce579687b719eb8e188026c4acb9710dd4fd246fa
+facts_sha256: b0a23a4f8ba3a4222521d11508bbc99a6f020bd3c3a0bc5e3db8ccc9d78673d4
 ---
 
 # 10.外出支援（割引・タクシー券・交通費等）

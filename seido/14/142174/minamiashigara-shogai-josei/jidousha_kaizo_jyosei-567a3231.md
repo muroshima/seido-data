@@ -9,7 +9,7 @@ source_id: jidousha_kaizo_jyosei-567a3231
 source_updated: '2014-03-11'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 障害者への助成・減免」を加工して作成
-content_sha256: f57e1af4621999c5048a75f23140fb7f59552a33f0bbb3faf649ec27162d96ff
+content_sha256: 756fc211ba26b97d565507a09f8cb4c173e785ebcc76716f2ae2545ba4ffe3df
 facts_sha256: f57e1af4621999c5048a75f23140fb7f59552a33f0bbb3faf649ec27162d96ff
 ---
 

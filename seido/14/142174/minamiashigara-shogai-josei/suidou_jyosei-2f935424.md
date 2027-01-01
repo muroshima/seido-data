@@ -9,7 +9,7 @@ source_id: suidou_jyosei-2f935424
 source_updated: '2024-12-25'
 license: 私的使用・引用を除き無断転載不可
 attribution: 南足柄市「南足柄市 障害者への助成・減免」を加工して作成
-content_sha256: 8e9ab5ee898c530ce8b521f065d88a05a20a99013bce52b45db5f1a28688fd24
+content_sha256: 66d3c1d1b0d6610057c017f7e57393b697e6f87fc79e2bc9fbe024700ae2d1b3
 facts_sha256: 8e9ab5ee898c530ce8b521f065d88a05a20a99013bce52b45db5f1a28688fd24
 ---
 

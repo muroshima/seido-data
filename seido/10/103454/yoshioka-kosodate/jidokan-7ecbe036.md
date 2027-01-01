@@ -10,7 +10,7 @@ source_updated: '2026-12-25'
 license: 無断使用・転載を禁止
 attribution: 吉岡町「吉岡町 子育て」を加工して作成
 content_sha256: 453ea61984935ddcd0542bcdab5671bc74936669063dadfe048dc29fc853ba51
-facts_sha256: f6fe9d273775357761a4d56a26f8a5855dbd586651379cdbaf19533e0f30e404
+facts_sha256: 453ea61984935ddcd0542bcdab5671bc74936669063dadfe048dc29fc853ba51
 ---
 
 # 吉岡町児童館

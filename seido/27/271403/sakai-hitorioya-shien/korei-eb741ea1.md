@@ -9,7 +9,7 @@ source_id: korei-eb741ea1
 source_updated: '2025-12-23'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: 0813b1b7d6d138f452ba637dc8540b5aacb66a9ec0c434b8552cc3e975ef67f9
+content_sha256: 46d2f39df4c04eb075c35ae669e076f16a170411241c0416ab62a44a2e3b9ced
 facts_sha256: 0813b1b7d6d138f452ba637dc8540b5aacb66a9ec0c434b8552cc3e975ef67f9
 ---
 

@@ -9,7 +9,7 @@ source_id: jiritsushien-a67f5308
 source_updated: '2026-08-17'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: 2cdc212f81cba4fb01b3a5b0154aadf9195e9fd459eb17433972c7688b9dd95c
+content_sha256: ff259a823dcd702387192e2b6110d6a5bc98013376effbecbc470af8fdbb7bd1
 facts_sha256: 2cdc212f81cba4fb01b3a5b0154aadf9195e9fd459eb17433972c7688b9dd95c
 ---
 

@@ -9,7 +9,7 @@ source_id: reseifuku-835348ba
 source_updated: '2026-09-18'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: 96ace15c8f84f8492b7a075eef8508cc8de896c96294ba12d5b5feac8ef743b0
+content_sha256: 0dfbe3194f3c8aee8514b66253a1f5b4f541d5546afc839de4c874faf6946934
 facts_sha256: 96ace15c8f84f8492b7a075eef8508cc8de896c96294ba12d5b5feac8ef743b0
 ---
 

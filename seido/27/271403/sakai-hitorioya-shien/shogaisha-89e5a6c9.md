@@ -9,7 +9,7 @@ source_id: shogaisha-89e5a6c9
 source_updated: '2026-09-07'
 license: 無断複製・転用を禁止
 attribution: 堺市「堺市 ひとり親家庭の方」を加工して作成
-content_sha256: 499c6b16885120c08fee57f2eea5170af5a81a8290e463ecfa52f78f436e1206
+content_sha256: 571d1d357ea5e98d70ecc764a2d90acf774dc729798d217f07f28aa8492def68
 facts_sha256: 499c6b16885120c08fee57f2eea5170af5a81a8290e463ecfa52f78f436e1206
 ---
 

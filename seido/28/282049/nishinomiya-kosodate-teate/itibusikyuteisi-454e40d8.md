@@ -10,7 +10,7 @@ source_updated: '2026-12-29'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 手当・助成（子育て）」を加工して作成
 content_sha256: cd9a224389da1b627aa9a37f183fb4b18e7a8061fdd1e734ad793758a0d9de8a
-facts_sha256: 25d56bcdeec386f67dbc3d28262b175e948426574e5dee2b189ca988eceb7c09
+facts_sha256: cd9a224389da1b627aa9a37f183fb4b18e7a8061fdd1e734ad793758a0d9de8a
 ---
 
 # 児童扶養手当一部支給停止について
@@ -23,11 +23,11 @@ facts_sha256: 25d56bcdeec386f67dbc3d28262b175e948426574e5dee2b189ca988eceb7c09
 
 ## 期間
 
-支給開始月から5年または支給要件満たした月から7年
+支給開始から5年または要件満たしてから7年
 
 ## 利用方法
 
-届出で一部支給停止適用除外可能
+届出で除外可能
 
 ## 問い合わせ
 

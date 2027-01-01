@@ -10,7 +10,7 @@ source_updated: '2026-12-29'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 手当・助成（子育て）」を加工して作成
 content_sha256: 6e34c3c6e2cec91d9798ff14c137db9409b4a933f0b9d29488c5f09c5a63db7b
-facts_sha256: c4352f6f58f2245fd39c6faea5d982b4af1ea3afbf202583aa03b4a5d7d1e071
+facts_sha256: 6e34c3c6e2cec91d9798ff14c137db9409b4a933f0b9d29488c5f09c5a63db7b
 ---
 
 # 障害基礎年金等を受給しているひとり親家庭が「児童扶養手当」を受給できるよう見直されます

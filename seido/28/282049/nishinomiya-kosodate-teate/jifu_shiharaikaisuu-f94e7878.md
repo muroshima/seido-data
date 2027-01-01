@@ -10,7 +10,7 @@ source_updated: '2026-12-29'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 手当・助成（子育て）」を加工して作成
 content_sha256: 990bd986d04fc39d1c8ed18f07a9a258f3a20652834890772cfe2b5413dddbb8
-facts_sha256: 4dba9510c1fd0a51b2d14c6fdf91151cfcd11577b7f429923348dd0d713b4f99
+facts_sha256: 990bd986d04fc39d1c8ed18f07a9a258f3a20652834890772cfe2b5413dddbb8
 ---
 
 # 児童扶養手当の支払い回数が年6回払いになります
@@ -27,4 +27,4 @@ facts_sha256: 4dba9510c1fd0a51b2d14c6fdf91151cfcd11577b7f429923348dd0d713b4f99
 
 ## 問い合わせ
 
-子育て手当課 児童扶養手当チーム
+西宮市役所

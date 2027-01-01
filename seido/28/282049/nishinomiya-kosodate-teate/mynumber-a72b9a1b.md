@@ -10,7 +10,7 @@ source_updated: '2026-12-29'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 手当・助成（子育て）」を加工して作成
 content_sha256: a0bf74b06a5d7c67899b91ccccb153c0b9ec1883df0ad18d9c3fd50dea5374bd
-facts_sha256: 36bfa0b91baf3708276a060555b62ff546b02e27e52c969d97244d244b4a4e02
+facts_sha256: a0bf74b06a5d7c67899b91ccccb153c0b9ec1883df0ad18d9c3fd50dea5374bd
 ---
 
 # マイナンバーの利用開始について

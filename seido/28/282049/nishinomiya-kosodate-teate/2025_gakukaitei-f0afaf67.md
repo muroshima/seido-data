@@ -10,7 +10,7 @@ source_updated: '2026-12-29'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 手当・助成（子育て）」を加工して作成
 content_sha256: 600aa7cabae2ec423b644b36771d8f57d96a42955d3e32e8d73ee0408618ef2a
-facts_sha256: 18c8412f87cc52b5a65d542b65df477505d9f8d18993b39ec672151d9f87c7f0
+facts_sha256: 600aa7cabae2ec423b644b36771d8f57d96a42955d3e32e8d73ee0408618ef2a
 ---
 
 # 児童扶養手当額の改定について（令和8年度）

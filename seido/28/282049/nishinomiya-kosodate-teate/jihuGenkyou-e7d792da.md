@@ -10,7 +10,7 @@ source_updated: '2026-12-29'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 手当・助成（子育て）」を加工して作成
 content_sha256: 3ccbb1b7093f0a636cb76497dfdb7eed0fa224aeddc421851d64b17b51c57091
-facts_sha256: a89c70a9aacc9deda850e916b8b011d9b33583814101608484484e821dadc168
+facts_sha256: 3ccbb1b7093f0a636cb76497dfdb7eed0fa224aeddc421851d64b17b51c57091
 ---
 
 # 児童扶養手当現況届
@@ -19,7 +19,7 @@ facts_sha256: a89c70a9aacc9deda850e916b8b011d9b33583814101608484484e821dadc168
 
 ## 対象者
 
-児童扶養手当を継続受給希望者
+児童扶養手当を継続受給する者
 
 ## 支援内容
 

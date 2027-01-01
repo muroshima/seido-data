@@ -10,7 +10,7 @@ source_updated: '2026-12-29'
 license: 無断で複製・転用不可（私的使用・引用を除く）
 attribution: 西宮市「西宮市 手当・助成（子育て）」を加工して作成
 content_sha256: 285f7bebb1a55cd786c8ff09ca2cac0e2892e04f27b13da54b349c33924d2878
-facts_sha256: d60707e943ae7ef73cb42c52550a90b505a2425c7ecf51d0c1a3fbf8404a7d19
+facts_sha256: 285f7bebb1a55cd786c8ff09ca2cac0e2892e04f27b13da54b349c33924d2878
 ---
 
 # 支給停止関係届
@@ -21,17 +21,9 @@ facts_sha256: d60707e943ae7ef73cb42c52550a90b505a2425c7ecf51d0c1a3fbf8404a7d19
 
 扶養義務者
 
-## 支援内容
-
-支給額の変更
-
 ## 期間
 
-同居または別居翌月分
-
-## 利用方法
-
-届け出が必要
+翌月分
 
 ## 問い合わせ
 
